@@ -98,7 +98,7 @@ Marit|B2|Länsstyrelsen prövar tillståndet, men enligt miljöbalken får en vi
 Viktor|B2|Utan kommunens tillstyrkan kan parken inte få tillstånd, vilket gör enskilda ledamöter till lätta måltavlor.|코뮌의 동의 없이는 단지가 허가를 받을 수 없고, 그래서 의원 개개인이 손쉬운 표적이 되는 거군요.
 Marit|B2|Ja. Det har jag tänkt på länge, och jag har sagt det i fullmäktige också, men ingen lyssnade så länge det bara gällde vår lilla kommun.|네. 저도 오래 그 생각을 했어요. 의회에서도 말했고요. 그런데 우리 작은 코뮌 얘기일 뿐일 땐 아무도 귀 기울이지 않았죠.
 Amira|B1|Regeringen har ju utrett om vetot ska tas bort, eller om kommunerna ska få betalt i stället. Vad tycker du om det?|정부가 거부권을 없앨지, 아니면 대신 코뮌에 보상을 줄지 검토했잖아요. 어떻게 생각하세요?
-Marit|B2|Jag tycker att vetot gör precis det som kritikerna säger: makten hamnar hos ett fåtal fritidspolitiker. Skillnaden är att jag vill att vi ska vara svåra att köpa, inte att vi ska slippa bestämma.|거부권이 비판하는 사람들 말 그대로라고 생각해요. 권력이 소수의 비전업 정치인한테 몰리죠. 다른 점은, 전 우리가 결정을 안 하게 되는 게 아니라 매수하기 어려운 사람이 되길 바란다는 거예요.
+Marit|B2|Jag tycker att vetot gör precis det som kritikerna säger: makten hamnar hos ett fåtal fritidspolitiker. Skillnaden är att jag vill att vi ska vara svåra att köpa, inte att vi ska slippa bestämma.|거부권은 딱 비판하는 사람들 말대로 돌아간다고 생각해요. 권력이 소수의 비전업 정치인한테 몰리죠. 다른 점은, 전 우리가 결정을 안 하게 되는 게 아니라 매수하기 어려운 사람이 되길 바란다는 거예요.
 Viktor|A2|Varför röstade du nej båda gångerna?|두 번 다 왜 반대하셨어요?
 Marit|B1|För att ingen har kunnat förklara för mig varför byn ska stå för bullret när vinsten hamnar någon annanstans.|이익은 다른 데로 가는데 왜 소음은 마을이 떠안아야 하는지, 아무도 제게 설명하지 못했으니까요.
 Henrik|A1|Det förstår jag.|그건 이해가 가네요.
@@ -122,7 +122,7 @@ Noah|B1|Till kommunen skickade jag den för tjugo minuter sedan: alla mejl till 
 Viktor|A1|Och svaret?|그래서 답은?
 Noah|B1|Begäran är registrerad. Den har ett diarienummer, så nu kan de inte låtsas att den aldrig kom.|청구가 등록됐어요. 접수번호가 있으니 이제 못 받은 척 못 해요.
 Henrik|A1|Vilket nummer?|몇 번인데?
-Noah|A2|KS 2026/0418. Jag skickar det till er alla.|KS 2026/0418이요. 다들한테 보내 드릴게요.
+Noah|A2|KS 2026/0418. Jag skickar det till er alla.|KS 2026/0418이요. 모두한테 보내 드릴게요.
 Viktor|B1|Bra. Men är ledamöternas mejl verkligen allmänna? De är ju fritidspolitiker.|좋아. 근데 의원들 메일이 정말 공문서야? 다들 비전업 정치인이잖아.
 Noah|B2|Det som rör ett ärende i fullmäktige och kommer in till kommunens adress är en allmän handling, men partiinterna mejl är det inte – och om någon har använt sin privata Gmail får vi ingenting alls.|의회 안건에 관한 거고 코뮌 주소로 들어온 거면 공문서예요. 근데 정당 내부 메일은 아니고요. 누가 개인 지메일을 썼으면 아무것도 못 받아요.
 Amira|A1|Typiskt.|그럼 그렇지.
@@ -142,7 +142,7 @@ Amira|B1|Noah, kan du lägga till en begäran hos länsstyrelsen? Alla mejl i ä
 Noah|A2|Jag gör det nu. Två minuter.|지금 할게요. 2분이면 돼요.
 Henrik|B2|Naturinventeringen kan jag kolla. Om någon har gått omkring på åsen en hel sommar och räknat fåglar, så minns folk i byn det – här lägger man märke till en främling på långt håll.|자연 조사는 내가 알아볼게. 누가 여름 내내 산등성이를 돌아다니면서 새를 셌다면 마을 사람들이 기억할 거야. 여기선 낯선 사람이 멀리서도 눈에 띄거든.
 Viktor|B2|Bra, Hesa, men fråga Bertil först och säg inget om varför. Vi kontaktar varken honom, henne eller Fjällvind förrän vi har dokumenten – sedan får de svara på allt.|좋아, 헤사. 근데 베르틸 씨한테 먼저 묻고, 왜 묻는지는 말하지 마. 서류를 다 갖추기 전엔 그 남자도, 그 여자도, Fjällvind도 연락하지 않아. 그다음에 전부 반론할 기회를 주는 거야.
-Amira|B2|Och om ingen har sett någon inventerare, då har Fjällvind betalat två komma fyra miljoner för en rapport som kanske är kopierad. Jag har redan hittat tre hela stycken som är ordagrant lika en ansökan för en park i Västernorrland.|그리고 아무도 조사원을 본 적이 없다면, Fjällvind는 베낀 걸지도 모르는 보고서에 240만 크로나를 낸 거야. 벌써 베스테르노를란드의 어느 단지 신청서랑 토씨 하나 안 틀리고 똑같은 문단을 세 개나 찾았어.
+Amira|B2|Och om ingen har sett någon inventerare, då har Fjällvind betalat två komma fyra miljoner för en rapport som kanske är kopierad. Jag har redan hittat tre hela stycken som står ordagrant i en ansökan för en park i Västernorrland.|그리고 아무도 조사원을 본 적이 없다면, Fjällvind는 베낀 걸지도 모르는 보고서에 240만 크로나를 낸 거야. 벌써 베스테르노를란드의 어느 단지 신청서랑 토씨 하나 안 틀리고 똑같은 문단을 세 개나 찾았어.
 Noah|B1|Begäran till länsstyrelsen är skickad. Den automatiska kvittensen har kommit, men diarienumret får vi först i morgon.|도청 청구 보냈어요. 자동 수신 확인은 왔는데, 접수번호는 내일에야 나온대요.
 Henrik|A2|Du är tyst, Amira. Vad är det?|조용하네, 아미라. 왜 그래?
 Amira|B2|Det är det här jag både älskar och hatar med jobbet. I morse var det bara siffror i en tabell, och nu är det ett gult hus med en barncykel på gräsmattan.|이게 내가 이 일에서 좋아하면서도 싫어하는 부분이야. 오늘 아침엔 그냥 표 속 숫자였는데, 이젠 잔디밭에 아이 자전거가 놓인 노란 집이잖아.
