@@ -20,7 +20,7 @@ Ingrid|C1|Den 20 oktober. FI begär en redogörelse för hur styrelsen säkerst�
 Sofia|A2|Varför just vi?|왜 하필 저희예요?
 Ingrid|C1|Vår revisionsbyrå granskar koncernens räkenskaper och skulle i praktiken få granska sina egna slutsatser, och konsulten som byggde vårt övervakningssystem kan knappast bedöma sitt eget arbete. Per-Olof Sandberg i Mälarvik sa att ni var dyra och besvärliga – och att han tänker anlita er igen.|저희 회계법인은 그룹 회계를 감사하고 있으니 사실상 자기 결론을 다시 감사하는 셈이 되고, 저희 거래 감시 시스템을 만든 컨설팅사가 자기 작업을 평가할 수는 없죠. Mälarvik의 퍼-울로프 산드베리 씨가 그러더군요. 여러분이 비싸고 까다롭다고요. 그리고 또 맡길 생각이라고요.
 Elin|B2|Det tar vi som en komplimang, även om jag misstänker att den var dubbeltydig.|칭찬으로 받을게요. 이중적인 뜻이었을 것 같긴 하지만요.
-Ingrid|C1|Det var menat så. Jag har läst ert uppdragsbrev, och det som avskräcker andra uppdragsgivare – fast pris och ingen rätt för oss att påverka slutsatserna – är precis det som fick mig att välja er.|칭찬으로 한 말이에요. 의뢰 계약서 읽었어요. 다른 의뢰인들이 꺼리는 것, 그러니까 고정 가격과 저희가 결론에 영향을 줄 권리가 없다는 조항, 바로 그게 제가 여러분을 고른 이유예요.
+Ingrid|C1|Det var menat så. Jag har läst ert uppdragsbrev, och det som avskräcker andra uppdragsgivare – fast pris och ingen rätt för oss att påverka slutsatserna – är precis det som fick mig att välja er.|그런 뜻으로 한 말이에요. 의뢰 계약서 읽었어요. 다른 의뢰인들이 꺼리는 것, 그러니까 고정 가격과 저희가 결론에 영향을 줄 권리가 없다는 조항, 바로 그게 제가 여러분을 고른 이유예요.
 Elin|B2|Då säger jag villkoren högt, så att de står i protokollet. Fast pris 690 000 kronor plus moms, tak 760 000. Rapporten går oredigerad till hela styrelsen den 18 december, och vi har tillgång till alla system och all personal i Riga.|그럼 조건을 소리 내서 말할게요. 회의록에 남도록요. 고정가 69만 크로나에 부가세 별도, 상한 76만. 보고서는 12월 18일에 수정 없이 이사회 전원에게 갑니다. 그리고 저희는 리가의 모든 시스템과 모든 직원에게 접근할 수 있어요.
 Ingrid|B1|Det är godkänt. Styrelsen beslutade i fredags, och vd har informerats.|승인됐어요. 이사회가 지난 금요일에 결정했고, 대표이사에겐 통보했어요.
 Jonas|B2|”Informerats” låter som om vd inte riktigt var med på beslutet.|'통보했다'라는 말은 대표이사가 그 결정에 그다지 동의하지 않았다는 것처럼 들리네요.
@@ -28,7 +28,7 @@ Ingrid|C1|Vd har sin egen bild. Han har anlitat en extern rådgivare för en str
 Sofia|B1|Vem är rådgivaren?|자문이 누군데요?
 Ingrid|B1|Ett litet bolag. Namnet har jag inte i huvudet, men ni får det från vd:s kansli i dag.|작은 회사예요. 이름이 지금 떠오르지 않는데, 오늘 중으로 대표이사실에서 보내 드릴 거예요.
 Elin|C1|En sak till innan vi åker. Om vi hittar brister som borde ha rapporterats till myndigheterna, kommer vi att skriva det – även om det påverkar en försäljning eller FI:s bedömning av styrelsen själv.|떠나기 전에 하나 더요. 당국에 보고됐어야 할 결함을 찾으면 저희는 그대로 씁니다. 그게 매각에 영향을 주든, 금융감독청이 이사회 자체를 어떻게 평가하든 상관없이요.
-Ingrid|C1|Jag satt i en annan banks riskfunktion när Swedbank och Danske Bank stod på förstasidorna. Där lärde jag mig att en styrelse inte kan försvara sig med att den inte visste. Den kan bara försvara sig med att den frågade – och att den lyssnade på svaret.|스웨드방크와 단스케 은행이 1면을 장식할 때 저는 다른 은행의 리스크 부서에 있었어요. 거기서 배웠죠. 이사회는 몰랐다는 말로 자신을 변호할 수 없다는 걸요. 변호할 수 있는 방법은 하나뿐이에요. 물어봤다는 것, 그리고 그 답을 들었다는 것.
+Ingrid|C1|Jag satt i en annan banks riskfunktion när Swedbank och Danske Bank stod på förstasidorna. Där lärde jag mig att en styrelse inte kan försvara sig med att den inte visste. Den kan bara försvara sig med att den frågade – och att den lyssnade på svaret.|스웨드방크와 단스케 은행이 1면을 장식할 때 저는 다른 은행의 리스크 부서에 있었어요. 거기서 배웠죠. 이사회는 몰랐다는 말로 자신을 변호할 수 없다는 걸요. 변호할 수 있는 방법은 하나뿐이에요. 물어봤다는 것, 그리고 그 답에 귀를 기울였다는 것.
 Jonas|B2|Då frågar jag rakt ut: vet du redan nu något som vi borde känna till?|그럼 단도직입적으로 여쭐게요. 지금 이미 알고 계신 것 중에 저희가 알아야 할 게 있나요?
 Ingrid|B2|Jag vet att Riga står för ungefär en procent av koncernens kunder men för mer än en fjärdedel av våra internationella betalningar. Jag vet inte varför. Det är det jag betalar er för att ta reda på.|리가가 그룹 고객의 약 1%인데, 국제 결제의 4분의 1 넘게를 차지한다는 건 알아요. 왜 그런지는 몰라요. 그걸 알아내라고 여러분께 돈을 드리는 거예요.
 Sofia|B1|Vi flyger till Riga i morgon bitti. Vet chefen där att vi kommer?|저희 내일 아침 일찍 리가로 가요. 거기 소장님은 저희가 오는 걸 아세요?
@@ -83,7 +83,7 @@ Jonas|C1|Ett svar som skjuter frågan till ett möte där den aldrig tas upp. Vi
 Sofia|B2|Varför har du inte visat promemorian för styrelsen själv?|왜 그 메모를 직접 이사회에 보여 주지 않으셨어요?
 Mārtiņš|B2|För att jag har en fru och två döttrar här i Riga, och för att jag stängde två konton förra hösten. Veckan efter ringde någon hem till oss och frågade om min yngsta dotter tyckte om sin nya skola.|여기 리가에 아내와 딸 둘이 있으니까요. 그리고 작년 가을에 계좌 두 개를 닫았거든요. 그다음 주에 누가 집으로 전화해서, 제 막내딸이 새 학교를 좋아하느냐고 물었어요. (발걸음을 멈춘다)
 Sofia|B1|Har du anmält det till polisen?|경찰에 신고하셨어요?
-Mārtiņš|B2|Ja. De skrev ner det, och där tog det slut. Och jag är rädd för en sak till: när sådant här spricker är det alltid chefen på plats som hamnar i tidningen, aldrig de som läste hans mejl i Stockholm.|네. 받아 적었고, 거기서 끝났어요. 그리고 하나 더 두려운 게 있어요. 이런 일이 터지면 신문에 나는 건 언제나 현지 책임자예요. 스톡홀름에서 그 사람 메일을 읽은 사람들은 절대 안 나오고요.
+Mārtiņš|B2|Ja. De skrev ner det, och där tog det slut. Och jag är rädd för en sak till: när sådant här kommer ut är det alltid chefen på plats som hamnar i tidningen, aldrig de som läste hans mejl i Stockholm.|네. 받아 적었고, 거기서 끝났어요. 그리고 하나 더 두려운 게 있어요. 이런 일이 터지면 신문에 나는 건 언제나 현지 책임자예요. 스톡홀름에서 그 사람 메일을 읽은 사람들은 절대 안 나오고요.
 Sofia|C1|Då ska jag vara tydlig med vad vi kan och inte kan lova. Både Sverige och Lettland har visselblåsarlagar som bygger på samma EU-direktiv, och den som i god tro rapporterar misstänkt penningtvätt får inte straffas eller missgynnas för det.|그럼 저희가 약속할 수 있는 것과 없는 걸 분명히 말씀드릴게요. 스웨덴과 라트비아 모두 같은 EU 지침에 기반한 내부고발자 보호법이 있어요. 그리고 선의로 의심스러운 자금세탁을 보고한 사람은 그 일로 처벌받거나 불이익을 당해선 안 돼요.
 Jonas|C1|Det gör det inte lättare, men det innebär att det är arbetsgivaren som måste visa att en eventuell repressalie inte hade med din rapport att göra – inte du. Lagen står på din sida.|그렇다고 쉬워지진 않아요. 하지만 혹시 불이익이 생기면, 그게 소장님 보고와 상관없다는 걸 증명해야 하는 쪽은 소장님이 아니라 고용주라는 뜻이에요. 법은 소장님 편이에요.
 Mārtiņš|B2|Lagen har jag haft på min sida i ett och ett halvt år. Det har inte hjälpt särskilt mycket.|법이 제 편이었던 건 1년 반째예요. 그게 크게 도움이 되진 않았어요.
@@ -97,7 +97,7 @@ Mārtiņš|B2|En sak till. Det har suttit en svensk i baren på ert hotell sedan
 Jonas|B1|Efter oss? Sa han vad han hette, eller bara att han var svensk?|저희를요? 이름을 말하던가요, 아니면 스웨덴 사람이라고만 하던가요?
 # 장면 4 — 리가 구시가, 호텔 바, 같은 날 밤 9시 30분
 Henrik|B1|Gul anteckningsbok, te och en hotellbar i Riga. Vissa saker förändras aldrig, Elin.|노란 노트, 차 한 잔, 그리고 리가의 호텔 바. 어떤 건 절대 안 변하네, 엘린. (밤 9시 30분. 구시가의 오래된 호텔, 벽돌 아치 아래의 바. 피아노 없이 낮은 재즈. 엘린은 구석 자리에서 노트를 펴 놓고 있다. 요나스는 방에서 러브와 통화 중이고, 소피아는 면담 기록을 정리하고 있다. 헨리크 로센스탐, 짙은 남색 코트, 손에 위스키 한 잔)
-Elin|B2|Rosenstam Advisory AB. Vd:s kansli skickade namnet klockan fem, och sedan dess har jag suttit här och undrat hur länge du skulle vänta innan du kom fram.|Rosenstam Advisory AB. 대표이사실에서 다섯 시에 이름을 보냈어. 그때부터 여기 앉아서, 네가 얼마나 뜸을 들이다 나타날지 궁금해하고 있었지. (고개를 들지 않는다)
+Elin|B2|Rosenstam Advisory AB. Vd:s kansli skickade namnet först i dag, klockan fem, och sedan dess har jag suttit här och undrat hur länge du skulle vänta innan du kom fram.|Rosenstam Advisory AB. 대표이사실에서 오늘 다섯 시에야 이름을 보냈어. 그때부터 여기 앉아서, 네가 얼마나 뜸을 들이다 나타날지 궁금해하고 있었지. (고개를 들지 않는다)
 Henrik|B1|Riga är en ännu mindre stad än Stockholm. Får jag sätta mig?|리가는 스톡홀름보다 더 좁은 도시야. 앉아도 될까?
 Elin|A2|Det är en bar. Jag äger den inte.|바잖아. 내 거 아니야.
 Henrik|B2|Jag tar det som ett ja. Jag hjälper Vallby med en strategisk översyn, och strategin är enkel: den baltiska verksamheten ska säljas.|좋다는 걸로 알게. 난 Vallby의 전략 검토를 돕고 있어. 그리고 전략은 간단해. 발트 사업을 판다. (맞은편에 앉아 잔을 내려놓는다)
@@ -141,10 +141,10 @@ Henrik|B1|Fråga Bertil om Kronbanken, 1991. Sen kan vi prata om oberoende.|베�
 | `B1` | **Pengarna går genom tre länder innan de kommer hit.** | 돈이 여기 오기 전에 세 나라를 거쳐요. | *gå genom* = ~을 통과하다. *innan* + 절 = ~하기 전에(종속절이라 *de kommer* 어순). *ett land – länder* 불규칙 복수 |
 | `B1` | **Vi tar det i samband med årsplaneringen.** | 연간 계획 때 같이 다루죠. | *i samband med* = ~와 관련해서, ~할 때 함께. 실제로는 '지금은 안 한다'는 뜻의 전형적인 미루기 화법 |
 | `B2` | **Banken kände sina kunder på pappret, men inte i verkligheten.** | 은행은 서류상으로만 고객을 알았지, 실제로는 몰랐어요. | *på pappret* = 서류상으로 ↔ *i verkligheten* = 실제로. *sina* 는 주어(*banken*)를 가리키는 재귀 소유대명사. *kundkännedom*(고객 확인, KYC)의 *känna* 와 연결 |
-| `B2` | **Relationen ryms inte längre inom deras riskaptit.** | 이 관계는 더 이상 그들의 위험 선호 범위에 들지 않는다. | *rymmas inom* = ~ 안에 들어가다(수동형 -s 동사). *riskaptit* = risk appetite. 은행이 이유 없이 거래를 끊을 때 쓰는 문장 |
+| `B2` | **…om att relationen inte längre ryms inom deras riskaptit.** | …이 관계가 더 이상 자기들의 위험 선호 범위에 들지 않는다고. | *rymmas inom* = ~ 안에 들어가다(-s 동사). *att* 종속절이라 *inte längre* 가 동사 *ryms* 앞에 온다(주절이면 *Relationen ryms inte längre …*). *riskaptit* = risk appetite. 은행이 이유 없이 거래를 끊을 때 쓰는 문장 |
 | `B2` | **I Lärkan fick du läsa det som handlade om dig. Det här handlar inte om dig. Än.** | Lärkan 때는 너에 관한 부분을 읽게 해 줬지. 이건 너에 관한 게 아니야. 아직은. | *handla om* = ~에 관한 것이다. 단독 *Än.* = 아직은(*inte än* 의 생략). 마지막 한 단어로 경고를 남기는 화법 |
 | `C1` | **Tonen i rapporten bestäms av fynden, inte av vem som betalar för den.** | 보고서의 톤은 발견 사항이 정하는 거지, 누가 돈을 내느냐가 정하는 게 아니야. | 수동형 *bestäms av* = ~에 의해 정해진다. *fynd* = 발견(ett fynd – fynden). 간접의문절 *vem som betalar* 에서 주어 의문사 뒤 *som* 필수 |
-| `C1` | **En styrelse kan inte försvara sig med att den inte visste.** | 이사회는 몰랐다는 말로 자신을 변호할 수 없다. | *försvara sig med att* + 절 = ~라는 이유로 자신을 변호하다. 종속절 부정어 위치 *att den inte visste* |
+| `C1` | **…att en styrelse inte kan försvara sig med att den inte visste.** | …이사회는 몰랐다는 말로 자신을 변호할 수 없다는 것. | *försvara sig med att* + 절 = ~라는 이유로 자신을 변호하다. 종속절 부정어 위치 *att en styrelse inte kan*, *att den inte visste*(주절이면 *En styrelse kan inte …*) |
 | `C1` | **Då kan jag inte lova att ingen får veta. Men jag kan lova att du får veta det först.** | 그땐 아무도 모르게 하겠다고 약속할 수 없어요. 하지만 당신이 제일 먼저 알게 될 거라는 건 약속할 수 있어요. | *få veta* = 알게 되다. 같은 동사로 '못 하는 약속'과 '할 수 있는 약속'을 나란히 놓아 신뢰를 얻는 내부고발자 면담 화법 |
 
 ## 현안 메모
@@ -158,4 +158,4 @@ Henrik|B1|Fråga Bertil om Kronbanken, 1991. Sen kan vi prata om oberoende.|베�
 - **거래 패턴 분석의 네 가지 질문** — ① 고객의 규모·업종에 비해 거래량이 말이 되는가(비거주자 18%가 결제의 74%) ② 돈이 머무는가, 지나가는가(평균 36시간) ③ 같은 주소·같은 실소유자·같은 중개인처럼 고객 사이에 공통점이 있는가 ④ 경보가 울렸다면 누가, 얼마나 빨리, 어떤 이유로 닫았는가(1,870건, 평균 6분). 서류가 완벽하다는 것은 고객 확인이 됐다는 뜻이 아니다. 서류 속 사람이 실제로 그 사업을 할 수 있는 사람인지가 고객 확인이다.
 
 ## 다음 화 예고 — Nittiotalet
-**3부 14화.** 12월 2일 밤, 호른스가탄 사무실의 유리창이 깨진다. 'RAMAR & GLAS' 자국도, 세 번 닦아도 남아 있던 마커 자국도 함께 바닥에 흩어진다. 경찰은 Omsorg Plus 사건과의 연관을 의심하고, 팀은 처음으로 진짜 두려움을 마주한다. 그리고 셰르홀멘의 집에서, 베르틸이 마침내 서류가방을 연다. 1991년, 서른두 살의 젊은 감사인, 크론방켄, 그리고 "적정"이라는 서명 하나. 엘린은 묻는다. "왜 처음에 말하지 않았어요?" 헨리크가 그 이야기를 꺼내기 전에, Klarsyn은 자기 자신부터 감사해야 한다.
+**3부 14화.** 12월 2일 밤, 호른스가탄 사무실의 유리창이 깨진다. 'RAMAR & GLAS' 자국도, 세 번 닦아도 남아 있던 마커 자국도 함께 바닥에 흩어진다. 경찰은 Omsorg Plus 사건과의 연관을 의심하고, 팀은 처음으로 진짜 두려움을 마주한다. 그리고 마리아토리에트 근처의 집에서, 베르틸이 마침내 서류가방을 연다. 1991년, 서른두 살의 젊은 감사인, 크론방켄, 그리고 "적정"이라는 서명 하나. 엘린은 묻는다. "왜 처음에 말하지 않았어요?" 헨리크가 그 이야기를 꺼내기 전에, Klarsyn은 자기 자신부터 감사해야 한다.

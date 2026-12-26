@@ -35,7 +35,7 @@ Elin|B2|Det femte hotet i analysmodellen heter skrämsel, och nu har vi fått de
 Jonas|B1|Jag skrev till Bertil om fönstret – och om Kronbanken. Han svarade nyss: ”Kom hem till mig klockan sju i kväll. Alla fyra. Jag har väntat på den frågan i trettiofyra år. /B”|베르틸한테 창문 얘기를 문자로 보냈어. 크론방켄 얘기도. 방금 답이 왔어. "오늘 저녁 7시에 우리 집으로 오게. 넷 다. 그 질문을 34년 동안 기다렸네. /B" (휴대전화 화면을 들어 보인다. 하늘이 아주 조금 밝아지고 있다)
 # 장면 2 — 마리아토리에트 근처, 베르틸의 아파트 4층 거실, 같은 날 저녁 7시
 Bertil|B1|Kom in, kom in. Ni kan ha skorna på er – golvet har sett värre saker än snömodd. Sätt er där det finns plats.|들어오게, 들어와. 신발은 신고 있어도 되네. 이 바닥은 눈 녹은 진창보다 험한 것도 봤으니. 자리 있는 데 아무 데나 앉게. (저녁 7시. 엘리베이터 없는 오래된 건물의 4층. 벽마다 책이 천장까지 꽂혀 있고, 라디오에서 클래식 음악이 작게 흐른다. 거실 탁자 위에 보온병 커피와 마사리네르 한 접시, 그리고 낡은 가죽 서류가방)
-Sofia|A2|Vad mycket böcker du har.|책이 정말 많으시네요.
+Sofia|A2|Vad många böcker du har.|책이 정말 많으시네요.
 Bertil|B1|Fyrtio år av revisionsstandarder och en hel del deckare. Deckarna är ärligare.|40년 치 감사 기준서하고 추리소설이 꽤 되지. 추리소설 쪽이 더 정직하네.
 Jonas|B1|Bertil, vi kan vänta om du vill. Det har varit en lång dag för alla.|베르틸, 원하시면 나중에 해도 돼요. 다들 긴 하루였잖아요.
 Bertil|B2|Nej, Jonas. Jag har väntat länge nog. Om inte en gatsten genom ert fönster räcker för att jag ska öppna den här väskan, då räcker ingenting.|아니, 요나스. 기다릴 만큼 기다렸네. 자네들 창문으로 날아든 돌멩이로도 내가 이 가방을 못 연다면, 그땐 아무것도 소용없을 걸세. (서류가방 위에 손을 얹는다. 4월 카페에서와 같은 동작)
@@ -88,7 +88,7 @@ Elin|C1|Han berättade det för att Henrik tvingade fram det och för att en gat
 Amir|B2|Men det är ju just därför han är bra. Han vet exakt hur det låter när någon säger ”vi väntar till nästa kontrollstation” – för han har själv sagt ja till det.|그런데 바로 그래서 그분이 좋은 거잖아요. 누가 "다음 점검 시점까지 기다리자"고 할 때 그게 어떻게 들리는지 정확히 아니까요. 자기가 직접 거기에 '네'라고 했으니까.
 Elin|B1|Det gör honom inte ärligare, Amir. Det gör honom bara erfaren.|그렇다고 더 정직해지는 건 아니야, 아미르. 경험이 많아질 뿐이지.
 Amir|C1|Asså, för mig gör det honom till den enda jag litar på helt. Den som en gång har tigit vet bättre än någon annan vad tystnad kostar.|저한테는 그래서 완전히 믿을 수 있는 유일한 사람이 돼요. 한 번 침묵해 본 사람은 침묵의 대가를 누구보다 잘 알아요.
-Sofia|B2|Jag tänker på Mārtiņš. Han skrev ett mejl och fick ett telefonsamtal hem. Bertil skrev ett brev och lät bli att skicka det. Skillnaden mellan dem är ett frimärke – och trettiofyra år.|마르틴스 생각이 나요. 그 사람은 메일을 썼고, 집으로 전화를 받았죠. 베르틸은 편지를 쓰고 안 부쳤고요. 두 사람의 차이는 우표 한 장, 그리고 34년이에요.
+Sofia|B2|Jag tänker på Mārtiņš. Han skrev en promemoria och fick ett telefonsamtal hem. Bertil skrev ett brev och lät bli att skicka det. Skillnaden mellan dem är ett frimärke – och trettiofyra år.|마르틴스 생각이 나요. 그 사람은 메모를 썼고, 집으로 전화를 받았죠. 베르틸은 편지를 쓰고 안 부쳤고요. 두 사람의 차이는 우표 한 장, 그리고 34년이에요.
 Jonas|B1|Så vad gör vi? Ska han sluta?|그래서 어떻게 할 건데? 그만두시게 해?
 Elin|B2|Jag vet inte. Men innan vi bestämmer något om Bertil vill jag att vi gör samma sak med oss själva. Annars är vi inte bättre än Kronbankens styrelse.|모르겠어. 하지만 베르틸에 대해 뭘 정하기 전에 우리 자신한테도 같은 걸 해 봤으면 좋겠어. 안 그러면 우리도 크론방켄 이사회보다 나을 게 없어.
 Sofia|A2|Vad menar du?|무슨 뜻이에요?
@@ -96,11 +96,11 @@ Elin|C1|Vi har ägnat åtta månader åt att granska andra. Vi borde ha börjat 
 Jonas|B2|Okej, jag börjar. I oktober bad jag Linus att vänta med en artikel om Mälarvik, och det gjorde han. Det är en tjänst som jag inte har betalat tillbaka. Än.|좋아, 내가 먼저 할게. 10월에 리누스한테 Mälarvik 기사를 미뤄 달라고 부탁했고, 리누스는 그렇게 해 줬어. 아직 갚지 않은 호의야. 아직은.
 Elin|B2|Och du och jag hade adresserna i Dubai inlåsta i kassaskåpet på Hallberg från april 2024 till februari i år utan att anmäla dem. Om tullens förundersökning tar upp det, är det våra namn som står där, inte Kjells.|그리고 너랑 나는 두바이 주소들을 2024년 4월부터 올해 2월까지 할베리 금고에 넣어 두고 신고하지 않았어. 세관 예비수사가 그걸 다루면 거기 적힐 건 우리 이름이야. 셸이 아니라.
 Amir|B1|Jag gjorde analyser åt Hallberg på nätterna när jag jobbade på Norrström. Ingen tidrapport, inget avtal. Gunilla anade det, men hon frågade aldrig.|저는 노르스트룀에 다닐 때 밤마다 할베리 분석을 해 줬어요. 시간 기록도 없고 계약도 없이요. 군닐라는 눈치챘지만 한 번도 묻지 않았어요.
-Sofia|B1|Och jag var anställd på Hallberg fram till i maj. Jag känner hälften av dem som kan bli förhörda.|그리고 난 5월까지 할베리 직원이었어요. 신문받을 수도 있는 사람 절반을 알아요.
+Sofia|B1|Och jag var anställd på Hallberg fram till i maj. Jag känner hälften av dem som kan bli förhörda.|그리고 저는 5월까지 할베리 직원이었어요. 신문받을 수도 있는 사람 절반을 알아요.
 Amir|B2|Plus Kevin. Jag lärde honom bråktal när han var nio. Det står redan i akten, men det borde stå i rapporten också.|그리고 케빈이요. 걔가 아홉 살 때 제가 분수를 가르쳤어요. 기록철엔 이미 있지만, 보고서에도 있어야 해요.
 Jonas|C1|Ingenting av det här är olagligt, men allt skulle kunna användas mot oss av någon som vill att våra rapporter ska se partiska ut. Och Henrik har uppenbarligen bestämt sig för att bli den någon.|이 중에 불법인 건 하나도 없어. 하지만 우리 보고서가 편파적으로 보이길 바라는 누군가는 이걸 전부 우리한테 불리하게 쓸 수 있지. 그리고 헨리크는 분명히 그 누군가가 되기로 마음먹었고.
 Elin|B2|Därför lägger vi in en oberoendebilaga i varje rapport från och med nu. Varje person, varje relation, varje gammal namnteckning – skriven av oss själva, inte av honom. Sörvikenrapporten blir först ut.|그러니까 지금부터 모든 보고서에 독립성 부록을 넣자. 사람마다, 관계마다, 옛날 서명 하나하나까지. 헨리크가 아니라 우리 손으로 쓴 걸로. 쇠르비켄 보고서가 첫 번째야.
-Sofia|B2|Och Bertil? Han måste skriva sin del själv. Om vi skriver den åt honom blir det ännu en sak han inte har sagt.|베르틸은요? 자기 부분은 직접 써야 해요. 우리가 대신 써 주면, 그건 또 하나의 그가 말하지 않은 게 돼요.
+Sofia|B2|Och Bertil? Han måste skriva sin del själv. Om vi skriver den åt honom blir det ännu en sak han inte har sagt.|베르틸은요? 자기 부분은 직접 써야 해요. 우리가 대신 써 주면, 그분이 직접 말하지 않은 게 또 하나 늘어나는 거예요.
 Jonas|B1|Jag vill att han stannar. Jag säger det rakt ut.|난 그분이 남았으면 좋겠어. 대놓고 말할게.
 Elin|C1|Jag vet att du vill det, Jonas. Du vill att alla ska tycka om varandra igen före klockan tio. Men det här är inget omklädningsrum efter en förlorad match.|그러고 싶은 거 알아, 요나스. 넌 10시 전에 다들 다시 서로 좋아하게 되길 바라지. 하지만 여긴 경기에 진 다음의 라커룸이 아니야.
 Amir|A2|Vem pratar med honom då?|그럼 누가 그분이랑 얘기해요?
@@ -158,4 +158,4 @@ Elin|B2|Vi skriver in det i rapporten. Allt. Innan Henrik hinner göra det åt o
 - **왜 먼저 쓰는가** — 공개의 가치는 내용보다 순서에 있다. 남이 먼저 꺼내면 감사인은 해명하는 사람이 되고, 보고서의 결론까지 의심받는다. 스스로 먼저 쓰면 같은 사실이 '알려진 위험'이 되어 독자가 판단할 수 있다. 원칙은 두 가지다: 두루뭉술하게 쓰지 말 것(날짜·금액·역할), 그리고 당사자가 자기 부분을 직접 쓰고 서명할 것.
 
 ## 다음 화 예고 — Rapporten
-**3부 15화.** 12월, 쇠르비켄 시의회 본회의장. 카린 베딘이 통학버스와 재가요양 사건을 묶은 종합 보고서를 읽어 내려가고, 감사인들은 책임 면제를 승인하지 말 것을 제안한다. 보고서 맨 뒤 '부록 3'에는 1991년 3월 14일이라는 날짜와 베르틸 류웅의 서명이 실려 있다. 헨리크가 준비한 폭로는 도착하기도 전에 김이 빠진다. 리누스의 기사가 1면을 장식하고, SVT 토론 대기실에서 한 여성이 엘린에게 다가온다. "보고서를 세 번 읽었어요." 그리고 같은 날 알뷔의 청소년 센터에서, 아미르는 다니얄과 나란히 앉아 휴대전화를 경찰에게 내민다.
+**3부 15화.** 12월, 쇠르비켄 시의회 본회의장. 카린 베딘이 통학버스와 재가요양 사건을 묶은 종합 보고서를 읽어 내려가고, 감사인들은 책임 면제를 승인하지 말 것을 제안한다. 보고서의 '부록 3'에는 1991년 3월 14일이라는 날짜와 베르틸 류웅의 서명이 실려 있다. 헨리크가 준비한 폭로는 도착하기도 전에 김이 빠진다. 리누스의 기사가 1면을 장식하고, SVT 토론 대기실에서 한 여성이 엘린에게 다가온다. "보고서를 세 번 읽었어요." 그리고 같은 날 알뷔의 청소년 센터에서, 아미르는 다니얄과 나란히 앉아 휴대전화를 경찰에게 내민다.
