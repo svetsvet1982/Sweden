@@ -88,10 +88,10 @@ Viktor|B2|Det intressanta är inte vad lägenheterna kostade, utan vilken dag de
 Deniz|A2|Den tjugofjärde oktober. En fredag.|10월 24일. 금요일.
 Amira|B1|Vänta. Hans sista story från balkongen i Dubai lades upp den tjugotredje, kvart i åtta på kvällen.|잠깐. 두바이 발코니에서 올린 마지막 스토리가 23일 저녁 7시 45분이야.
 Viktor|A2|Och dagen efter köper han.|그리고 다음 날 산 거네.
-Amira|B2|Om balkongen tystnar en torsdagskväll och köpekontrakten skrivs under på fredagen, då flyttade han inte på en impuls. Då var allt förberett.|발코니가 목요일 저녁에 조용해지고 매매 계약서에 금요일에 서명했다면, 충동적으로 옮긴 게 아니야. 다 준비돼 있었던 거지.
+Amira|B2|Om balkongen tystnar en torsdagskväll och köpekontrakten skrivs under på fredagen, då flyttade han inte på impuls. Då var allt förberett.|발코니가 목요일 저녁에 조용해지고 매매 계약서에 금요일에 서명했다면, 충동적으로 옮긴 게 아니야. 다 준비돼 있었던 거지.
 Viktor|A1|Vem köpte?|누가 샀어?
 Deniz|B2|Ett bolag som heter Kuzey Yıldız Gayrimenkul, ungefär Nordstjärnan Fastigheter, och som registrerades bara fyra dagar före köpet. Titta längst ner: det är en svensk som har skrivit under.|쿠제이 이을드즈 가이리멘쿨이라는 회사야. 대충 '북극성 부동산'이란 뜻인데, 매입 겨우 나흘 전에 등록됐어. 맨 아래 봐. 서명한 사람이 스웨덴 사람이야.
-Amira|A1|"S. Laine."|"S. 라이네."
+Amira|A1|”S. Laine.”|"S. 라이네."
 Viktor|B1|Jag ritar av namnteckningen i blocket. Om den dyker upp någon annanstans, känner jag igen den.|서명을 수첩에 따라 그려 둘게. 다른 데서 또 나오면 알아볼 수 있게.
 Amira|B1|Sami? Han som spelade schack med honom på balkongen?|사미? 발코니에서 그 사람이랑 체스 두던?
 Viktor|B2|Kanske, men ett förnamn som vi gissar oss till är inget bevis, och ett S kan stå för hundra namn. Jag skriver det som en fråga, inte som ett svar.|그럴지도. 하지만 짐작한 이름은 증거가 아니고, S는 백 가지 이름일 수 있어. 대답이 아니라 질문으로 적어 둘게.

@@ -24,7 +24,7 @@ Noah|B1|Filmstycket har en ny källa sedan i natt. Kanal Sverige skickade origin
 Amira|B2|Och den passar. Huvudrörelsen mellan sekund sjutton och tjugotvå i den falska filmen är samma som i sändningen, bildruta för bildruta – bara spegelvänd. Rösten liknar sändningen, men det kan vi bara beskriva, inte bevisa.|그리고 딱 맞아. 가짜 영상 17초에서 22초 사이의 고개 움직임이 방송이랑 똑같아. 프레임 하나하나까지. 좌우만 뒤집었어. 목소리도 방송이랑 비슷하지만, 그건 묘사만 할 수 있지 증명은 못 해.
 Viktor|B1|Jag minns den kvällen. Jag vred på huvudet för att jag inte hörde frågan.|그날 밤 기억나. 질문이 안 들려서 고개를 돌렸었어.
 Sofia|B1|Viktor, det där är ett minne, inte en källa. Du är fortfarande målsägande, och filmstycket skrev Amira och Noah.|빅토르, 그건 기억이지 출처가 아니야. 넌 아직 피해 당사자고, 영상 단락은 아미라랑 노아가 썼어.
-Viktor|A2|Jag vet. Jag skrev Kvist och pengarna. Inget annat.|알아요. 전 크비스트랑 돈 부분만 썼어요. 다른 건 안 썼고요.
+Viktor|A2|Jag vet. Jag skrev Kvist och pengarna. Inget annat.|알아. 난 크비스트랑 돈 부분만 썼어. 다른 건 안 썼고.
 Fredrik|B2|Då återstår den stora frågan. Sextio konton som gillar Arbetarpartiet mot fyrahundra som styrs från Hemlandspartiets digitala grupp – ger vi dem samma utrymme, ser det ut som om vi vill att det ska väga jämnt.|그럼 큰 질문이 남았네. Arbetarpartiet 좋아하는 계정 60개 대 Hemlandspartiet 디지털팀이 굴리는 400개. 같은 지면을 주면, 우리가 일부러 무게를 맞추려는 것처럼 보일 거야.
 Amira|B1|Och lägger vi dem i en liten ruta längst ner, säger Hemlandspartiet att vi gömmer de andra.|반대로 맨 아래 작은 박스에 넣으면, Hemlandspartiet는 우리가 다른 쪽을 숨긴다고 하겠지.
 Noah|B1|De sextio har en ny sak också. I juni postade ett av kontona i fem minuter som en pr-byrås företagssida, innan någon bytte tillbaka. Amiras program sparade det.|60개 쪽에도 새로운 게 있어요. 6월에 그중 한 계정이 5분 동안 어느 PR 회사 기업 페이지로 게시했다가, 누가 다시 바꿨어요. 아미라 프로그램이 그걸 저장해 뒀고요.
@@ -34,19 +34,19 @@ Sofia|B2|Då bestämmer jag så här: båda nätverken står i huvudtexten, gran
 Fredrik|A1|Okej. Rimligt.|좋아. 합리적이네.
 Elin|B1|En sak till. Ekwall satt i glasrummet den trettioförsta augusti. Jag såg honom med egna ögon.|하나 더요. 8월 31일에 에크발이 유리방에 앉아 있었어요. 제 눈으로 봤어요.
 Sofia|B2|Du såg honom dricka svart kaffe bakom en trasig persienn. Vad han beställde hörde du inte, och tavlan nämner honom inte. Att sitta i ett rum är ingen nyhet.|넌 그 사람이 고장 난 블라인드 뒤에서 블랙커피 마시는 걸 봤지. 뭘 주문했는지는 못 들었고, 보드에도 그 사람 이름은 없어. 방에 앉아 있었다는 건 뉴스가 아니야.
-Viktor|A2|Precis. Det räknade han med.|바로 그거예요. 그 사람은 그걸 노린 거예요.
+Viktor|A2|Precis. Det räknade han med.|바로 그거야. 그 사람은 그걸 노린 거야.
 Elin|A2|”Ingen ska kunna bevisa någonting.” Det var det enda jag läste på hans läppar.|"아무도 아무것도 증명할 수 없어야 한다." 그 사람 입술에서 읽은 건 그 한 문장뿐이었어요.
 Sofia|B2|Då står han inte i texten. Inte för att vi är rädda för honom, utan för att vi inte kan visa det. Det är en skillnad som jag tänker hålla fast vid.|그럼 그 사람은 기사에 안 들어가. 그 사람이 무서워서가 아니라, 증명할 수 없어서야. 난 그 차이를 끝까지 붙들 거야.
 Lars|A1|Och inget från Kommundata. Inte en rad.|그리고 Kommundata 건은 아무것도 안 돼요. 한 줄도.
 Fredrik|A2|Valet är på söndag. Varför väntar vi till tio i kväll? Lunch ger fler läsare.|선거는 일요일이야. 왜 밤 10시까지 기다려? 점심에 내면 독자가 더 많을 텐데.
 Sofia|B1|Vi ger partiet tjugofyra timmar att svara innan vi publicerar. Frågorna gick klockan tio i går kväll.|우린 보도 전에 당에 답변할 시간 24시간을 줘. 질문은 어젯밤 10시에 나갔어.
 Lars|B2|Den som kritiseras ska ha en verklig chans att svara, inte en formell. Tjugofyra timmar fem dagar före ett val är redan snålt – kortare än så vore svårt att försvara.|비판받는 쪽은 형식적인 게 아니라 실제로 답할 기회를 가져야 해요. 선거 5일 전에 24시간이면 이미 빠듯해요. 그보다 짧으면 정당화하기 어렵죠.
-Amira|B1|Partiets presstjänst svarade automatiskt klockan tio och fjorton: ”Frågor tas endast emot skriftligt på partikansliet.” Så någon måste bära dit ett kuvert.|당 언론 담당에서 10시 14분에 자동 응답이 왔어. "질문은 당사에서 서면으로만 접수합니다." 그러니까 누가 봉투를 들고 가야 해.
-Viktor|A2|Jag tar det. Ett kuvert kan jag bära.|제가 갈게요. 봉투 하나는 들 수 있어요.
+Amira|B1|Partiets presstjänst svarade automatiskt fjorton över tio i går kväll: ”Frågor tas endast emot skriftligt på partikansliet.” Så någon måste bära dit ett kuvert.|당 언론 담당에서 어젯밤 10시 14분에 자동 응답이 왔어. "질문은 당사에서 서면으로만 접수합니다." 그러니까 누가 봉투를 들고 가야 해.
+Viktor|A2|Jag tar det. Ett kuvert kan jag bära.|내가 갈게. 봉투 하나는 들 수 있어.
 Sofia|B2|Du bär det, Henrik följer med och fotograferar fasaden, och om någon därinne vill prata med dig läser du Amiras frågor ordagrant. Inget eget, inte ett ord.|네가 들고 가. 헨릭이 같이 가서 건물 정면을 찍고. 안에서 누가 너랑 얘기하겠다고 하면, 아미라가 쓴 질문을 글자 그대로 읽어. 네 말은 하나도 안 돼, 한 마디도.
 # 장면 2 — 오전 11시 4분경, 상트 에릭스가탄 Hemlandspartiet 당사 앞 인도 (접수 도장이 찍힌 영수증, 3층 창문의 커튼, 스피커폰) → 낮 12시 40분, Källaren (아미라의 메일함, 노아의 모니터, 클라라의 전화)
 Henrik|A2|Kansliet ligger på tredje våningen. Gardinerna rör sig.|당사는 3층이다. 커튼이 움직이네.
-Viktor|A2|Kuvertet är lämnat. Receptionisten stämplade kvittot: elva och fyra.|봉투 맡겼어. 접수 직원이 영수증에 도장 찍어 줬어. 11시 4분.
+Viktor|A2|Kuvertet är lämnat. Receptionisten stämplade kvittot: fyra över elva.|봉투 맡겼어. 접수 직원이 영수증에 도장 찍어 줬어. 11시 4분.
 Henrik|B1|Bra. Jag tar fasaden utan folk, bara skylten och fönstren. Ingen ska kunna säga att vi jagade någon på trottoaren.|좋다. 사람 없이 건물 정면만 찍는다. 간판이랑 창문만. 우리가 인도에서 누굴 쫓아다녔다는 말은 아무도 못 하게.
 Viktor|A1|Telefonen. Okänt nummer.|전화다. 모르는 번호.
 Henrik|A1|Ta det. På högtalare.|받아라. 스피커로.
@@ -68,7 +68,7 @@ Viktor|B1|Då noterar jag att ni inte svarar på fråga elva. Svaren måste komm
 Theo|B1|Du får ett pressmeddelande om en timme. Det får alla andra också. Hej då, Viktor.|한 시간 뒤에 보도자료 받을 거야. 다른 데도 다 받고. 잘 있어, 빅토르.
 Henrik|B2|Han pratade i fem minuter och sa ingenting. Det är en konst det också, fast inte en som man får medalj för.|5분 동안 떠들고 아무 말도 안 했네. 그것도 재주는 재주다. 훈장 받을 재주는 아니지만.
 Viktor|B1|Han svarade på en fråga ändå. Han visste vad ”Nedåt” var utan att fråga.|그래도 질문 하나엔 답했어. "Nedåt"가 뭔지 묻지도 않고 알았잖아.
-Amira|B1|Pressmeddelandet kom tolv och trettiofem, till alla redaktioner samtidigt. Rubriken: ”Stockholmsposten förbereder smutskastning av svenska väljare.”|보도자료는 12시 35분에 모든 언론사에 동시에 왔어. 제목은 "Stockholmsposten, 스웨덴 유권자 흑색선전 준비 중."
+Amira|B1|Pressmeddelandet kom tolv trettiofem, till alla redaktioner samtidigt. Rubriken: ”Stockholmsposten förbereder smutskastning av svenska väljare.”|보도자료는 12시 35분에 모든 언론사에 동시에 왔어. 제목은 "Stockholmsposten, 스웨덴 유권자 흑색선전 준비 중."
 Noah|B1|Och fyrtio sekunder senare delade de första kontona det. Samma fras, utan citattecken.|그리고 40초 뒤에 첫 계정들이 그걸 공유했어요. 같은 문장을, 따옴표도 없이.
 Amira|B2|Svarar de på någon av de tolv frågorna? Nej. Men pressmeddelandet säger inte heller att filmen är äkta eller att Moa ljög. De förnekar ingenting konkret.|열두 질문 중 하나라도 답했냐고? 아니. 근데 보도자료엔 영상이 진짜라는 말도, 모아가 거짓말했다는 말도 없어. 구체적으로는 아무것도 부인하지 않아.
 Noah|A2|Klara Bergkvist ringer. Arbetarpartiet.|클라라 베리크비스트 전화예요. Arbetarpartiet요.
@@ -115,10 +115,10 @@ Fredrik|A2|Sofia. Har du två minuter? Inte i glasrummet.|소피아. 2분 있어
 Sofia|A2|Korridoren, då. Vad är det?|그럼 복도에서. 무슨 일이야?
 Fredrik|B1|Kjellberg ringde dig, eller hur? Hela huset har läst pressmeddelandet, så jag gissade resten.|셸베리가 너한테 전화했지? 온 건물이 보도자료를 읽었으니까, 나머진 짐작했어.
 Sofia|A1|Han ringde.|했어.
-Fredrik|B2|Då säger jag det här som din kollega, inte som desk. Texten är bra – den är det bästa vi har gjort i år. Men fem dagar före ett val blir vi själva rubriken, oavsett vad som står i den.|그럼 데스크장이 아니라 동료로서 말할게. 기사 좋아. 올해 우리가 한 것 중 최고야. 하지만 선거 5일 전이면 우리 자신이 제목이 돼. 기사에 뭐가 쓰였든.
+Fredrik|B2|Då säger jag det här som din kollega, inte som nyhetschef. Texten är bra – den är det bästa vi har gjort i år. Men fem dagar före ett val blir vi själva rubriken, oavsett vad som står i den.|그럼 데스크장이 아니라 동료로서 말할게. 기사 좋아. 올해 우리가 한 것 중 최고야. 하지만 선거 5일 전이면 우리 자신이 제목이 돼. 기사에 뭐가 쓰였든.
 Sofia|A2|Det sa Kjellberg också.|셸베리도 그 말 했어.
 Fredrik|B2|Han har rätt av fel skäl. Jag har jobbat med fyra valrörelser, och det finns redaktioner som har en oskriven regel: inga nya avslöjanden den sista veckan.|그 사람은 틀린 이유로 맞는 말을 한 거야. 난 선거를 네 번 치러 봤어. 마지막 주엔 새로운 폭로를 안 한다는 불문율이 있는 편집국들도 있어.
-Sofia|B2|Den regeln finns för att den granskade ska hinna svara innan folk röstar. Därför publicerar vi på tisdag och inte på fredag. Det finns ingen valtystnad i Sverige, Fredrik, och det finns en anledning till det.|그 규칙은 검증받는 쪽이 사람들이 투표하기 전에 답할 시간을 가지라고 있는 거야. 그래서 금요일이 아니라 화요일에 내는 거고. 스웨덴엔 선거 전 보도 침묵 기간이 없어, 프레드릭. 거기엔 이유가 있고.
+Sofia|B2|Den regeln finns för att den granskade ska hinna svara innan folk röstar. Därför publicerar vi i dag och inte på fredag. Det finns ingen valtystnad i Sverige, Fredrik, och det finns en anledning till det.|그 규칙은 검증받는 쪽이 사람들이 투표하기 전에 답할 시간을 가지라고 있는 거야. 그래서 금요일이 아니라 오늘 내는 거고. 스웨덴엔 선거 전 보도 침묵 기간이 없어, 프레드릭. 거기엔 이유가 있고.
 Fredrik|A2|Många har redan förtidsröstat.|이미 사전투표한 사람도 많아.
 Sofia|B1|Ja, och de har gjort det utan att veta. Ju längre vi väntar, desto fler gör samma sak.|그래, 모른 채로 했지. 우리가 오래 기다릴수록 더 많은 사람이 그렇게 될 거야.
 Fredrik|B1|Vänta till efter valet, för tidningens skull. Det är fortfarande sant på måndag.|선거 끝날 때까지 기다리자, 신문을 위해서. 월요일에도 여전히 사실이잖아.
@@ -138,11 +138,11 @@ Sofia|A2|Tack, Fredrik. Och tryckeriet?|고마워, 프레드릭. 인쇄소는?
 Fredrik|A2|Deadline kvart över elva. Första exemplaren tjugo i tolv.|마감 11시 15분. 첫 부수는 11시 40분.
 # 장면 5 — 밤 9시 58분 ~ 10시 5분, Källaren (게시 버튼, 아미라의 트래픽 그래프, 노아의 군집 모니터) → 밤 11시 40분경, 도시 북쪽 외곽의 인쇄소 (윤전기에서 막 나온 신문, 잉크 냄새, 소피아의 휴대폰)
 Noah|A1|Två minuter. Inga nya svar.|2분 남았어요. 새 답변은 없어요.
-Viktor|A2|Klockan är tio.|10시예요.
+Viktor|A2|Klockan är tio.|10시야.
 Sofia|A1|Publicera.|게시해.
 Noah|A1|Den är ute.|나갔어요.
 Amira|A2|Titta på kurvan. Den går rakt upp.|그래프 봐. 수직 상승이야.
-Noah|B1|Fyra minuter senare skriver tvåhundratio av de fyrahundra ”smutskastning”. Samma ord som i pressmeddelandet.|4분 지났는데, 400개 중 210개가 "흑색선전"이라고 써요. 보도자료랑 같은 단어예요.
+Noah|B1|Fyra minuter har gått, och tvåhundratio av de fyrahundra skriver ”smutskastning”. Samma ord som i pressmeddelandet.|4분 지났는데, 400개 중 210개가 "흑색선전"이라고 써요. 보도자료랑 같은 단어예요.
 Amira|B1|Och de sextio delar artikeln, fast de klipper bort stycket om sig själva.|그리고 60개는 기사를 공유해. 자기들 얘기 나오는 단락만 잘라 내고.
 Viktor|B1|Båda sidor läser bara halva texten. Då har vi kanske skrivit den rätt.|양쪽 다 기사를 절반만 읽네. 그럼 우리가 제대로 쓴 건지도 몰라.
 Elin|A2|Var ligger tryckeriet? Jag vill se den på papper.|인쇄소가 어디예요? 종이로 보고 싶어요.
@@ -156,10 +156,10 @@ Elin|B1|Det står ”Moa” här. Som om hon fanns på riktigt.|여기 '모아'�
 Henrik|B1|Hon fanns. I sex veckor och tre dagar. Nu finns hon bara på papper.|있었지. 6주하고 사흘. 이제 그 애는 종이 위에만 있다.
 Elin|B2|Det är konstigt. Jag har skrivit hundra artiklar, men det här är första gången som jag läser om någon som jag själv har varit.|이상해요. 기사를 백 개는 썼는데, 제가 직접 되어 봤던 사람에 대한 글을 읽는 건 처음이에요.
 Henrik|A2|Din telefon, Sofia. Den har ringt två gånger.|소피아, 네 전화다. 두 번 울렸어.
-Sofia|A2|Kjellberg igen. Sofia Brandt.|셸베리예요, 또. 소피아 브란트입니다.
+Sofia|A2|Kjellberg igen. Sofia Brandt.|또 셸베리네. 소피아 브란트입니다.
 Lennart|B2|Jag har läst den, Sofia. Två gånger. Den är bra, och annonsörerna ringer ändå i morgon bitti. På torsdag sitter jag framför en styrelse som inte blev tillfrågad.|읽었어, 소피아. 두 번. 좋더군. 그래도 광고주들은 내일 아침 일찍 전화할 거야. 목요일엔 의견도 묻지 않은 이사회 앞에 내가 앉아 있겠지.
 Sofia|B1|Den är sann också. Det brukade räcka för styrelsen.|사실이기도 해요. 예전엔 이사회한테 그걸로 충분했죠.
-Lennart|B1|Styrelsen kommer att minnas det här, Sofia.|이사회가 이걸 기억할 거요, 소피아.
+Lennart|B1|Styrelsen kommer att minnas det här, Sofia.|이사회가 이걸 기억할 거야, 소피아.
 @@footer
 ## 이번 화의 표현
 

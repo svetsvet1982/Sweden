@@ -130,7 +130,7 @@ Viktor|A1|Nästan.|거의.
 Amira|A2|Kapten, det är din andra telefon som surrar.|캡틴, 두 번째 폰 울려요.
 Fredrik|B1|Förlåt, det är båtmekanikern. Han ringer alltid när man äter.|미안, 보트 정비사야. 꼭 밥 먹을 때 전화하더라.
 Noah|A2|Ringer båtmekaniker i november?|11월에도 보트 정비사가 전화해요?
-Henrik|B2|I november ligger båtarna på land, grabben, och då har mekanikerna mer att göra än under hela sommaren.|11월엔 배들이 뭍에 올라와 있어, 이 녀석아. 그때가 정비사들은 여름 내내보다 할 일이 더 많아.
+Henrik|B2|I november ligger båtarna på land, grabben, och då har mekanikerna mer att göra än under hela sommaren.|11월엔 배들이 뭍에 올라와 있어, 이 녀석아. 그땐 정비사들이 여름 내내보다 할 일이 더 많아.
 Sofia|B1|Viktor, du har inte rört maten. Ät, annars tar Amira din bit också.|빅토르, 음식에 손도 안 댔네. 먹어, 안 그러면 아미라가 네 것까지 먹는다.
 Viktor|A2|Advokaten har inte svarat. Polisen inte heller.|변호사는 답이 없어. 경찰도.
 Fredrik|B2|Varvet ville ha besked om vinterförvaringen i kväll, annars hamnar båten längst in i hallen till april. Jag går hem nu. Onsdag klockan sex, va?|조선소에서 오늘 밤 안에 겨울 보관 답을 달래요. 안 그러면 배가 4월까지 창고 맨 안쪽에 처박힌대요. 이제 집에 갈게요. 수요일 여섯 시죠?
@@ -171,7 +171,7 @@ Noah|A2|Kvällsbladet är ute med det. Med våra detaljer.|크벨스블라데트
 | `B1` | **Hon är inte bara misstänkt, hon är också vår källa.** | 그 사람은 혐의자이기만 한 게 아니에요. 우리 취재원이기도 해요. | *inte bara …, också …* = ~일 뿐 아니라 ~이기도 하다. *misstänkt*는 *misstänka*(의심하다)의 과거분사로 "혐의를 받는, 혐의자" |
 | `B1` | **Rubriken dömer honom innan rätten gör det.** | 제목이 법원보다 먼저 그를 유죄로 만들잖아. | *döma*(판결하다, 유죄를 선고하다). *innan* + 절 = ~하기 전에. 뒤 절의 *gör det*는 앞 동사 *dömer honom*을 받는 대동사 — 같은 동사를 반복하지 않는 스웨덴어의 습관 |
 | `B2` | **Att namnge henne skulle kanske ge fler klick, men det vore ett svek som vi aldrig kunde ta tillbaka.** | 그 사람 이름을 밝히면 클릭은 더 나오겠지. 하지만 그건 우리가 절대 되돌릴 수 없는 배신이야. | *att* + 동사원형이 문장의 주어. *skulle … ge*와 *vore*(= *skulle vara*, 문어적 가정형)로 "실제로 하지 않을 일"을 말한다. *ett svek* = 배신. *ta tillbaka* = 되돌리다, 취소하다 |
-| 구어 | **bli snuvad på konfekten** | 다 된 밥을 빼앗기다, 남에게 선수를 빼앗기다 | 직역하면 "사탕을 가로채이다". 프레드릭: *Annars blir vi snuvade på konfekten.* 주어가 복수면 분사도 *snuvade*. 일을 다 해 놓고 마지막 보상을 남이 가져갈 때 쓴다 |
+| 구어 | **bli snuvad på konfekten** | 다 된 밥을 빼앗기다, 남에게 선수를 빼앗기다 | 직역하면 "사탕을 가로채이다". 프레드릭: *Annars blir vi snuvade på konfekten av en tidning …* 주어가 복수면 분사도 *snuvade*. 일을 다 해 놓고 마지막 보상을 남이 가져갈 때 쓴다 |
 | 언론·법 | **samtidigt bemötande** | 동시 반론 | 비판받는 사람의 답을 비판과 *같은 기사 안에* 싣는다는 언론윤리 원칙. 라르스: *Ett bemötande som kommer efter publiceringen är inget bemötande.* 시한은 상대가 실제로 답할 수 있을 만큼 주어야 한다 |
 
 ## 저널리즘·법 메모

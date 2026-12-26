@@ -3,7 +3,7 @@
 @meta 날짜|2026년 11월 26일 목요일 오전 9시 ~ 오후 5시 50분경 (헨릭이 2019년 수첩을 건넨 지 사흘 뒤, 노아 정직 13일째)
 @meta 장소|순드뷔베리, 크로노포그덴(집행청) 민원창구 — 번호표 42번 (오전 9시) → 살트셰바덴, 요트 겨울 보관소 — 비닐 덮인 배들과 관리인의 파일철 (정오) → 보관소 앞에 세운 빅토르의 차 안 — 김 서린 유리, 전화 두 통 (오후 1시 반) → 함마르뷔 셰스타드, 프레드릭이 사는 건물 지하 주차장 — 엘린이 빌린 렌터카 (오후 4시 50분)
 @meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Elin** (엘린 셰크비스트, 28, 잠입 전문 기자) · **Yvonne** (이본, 50대, 크로노포그덴 민원 담당 공무원 — 첫 등장) · **Leif** (레이프, 70대, 살트셰바덴 요트 겨울 보관소 관리인 — 첫 등장) · **Lars** (라르스 몰린, 62, 법률고문 — 전화) · **Maria** (마리아 벤베리, 50, NOA 경감 — 전화, 비공식) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장) · **Ville** (빌레 발, 11, 프레드릭의 아들 — 첫 등장)
-@intro **지난 이야기** — 코펜하겐 뇌레브로의 계단에서 쓰러진 헨릭은 스텐트 시술을 받고 쇠데르 병원으로 옮겨졌고, 병상에서 고무줄로 묶인 2019년 취재 수첩을 빅토르에게 건넸다. 엘리아스의 실명을 안 사람은 셋 — 빅토르, 헨릭, 그리고 "법률 검토"를 이유로 이름을 요구한 당시 야간 데스크장 프레드릭. 헨릭은 그해 가을 선착장에서 프레드릭의 새 요트 *Frihet*를 보고도 칠 년 동안 침묵했다고 고백했다. 9월 14일 밤의 근무자, desk-admin 권한자, 2019년의 세 사람 — 빅토르의 종이 수첩 위에서 세 개의 원이 겹치는 자리엔 이름이 하나뿐이다.
+@intro **지난 이야기** — 코펜하겐 뇌레브로가데의 길모퉁이에서 쓰러진 헨릭은 스텐트 시술을 받고 쇠데르 병원으로 옮겨졌고, 병상에서 고무줄로 묶인 2019년 취재 수첩을 빅토르에게 건넸다. 엘리아스의 실명을 안 사람은 셋 — 빅토르, 헨릭, 그리고 "법률 검토"를 이유로 이름을 요구한 당시 야간 데스크장 프레드릭. 헨릭은 그해 가을 살트셰바덴에서 프레드릭의 새 요트 *Frihet*를 보고도 칠 년 동안 침묵했다고 고백했다. 9월 14일 밤의 근무자, desk-admin 권한자, 2019년의 세 사람 — 빅토르의 종이 수첩 위에서 세 개의 원이 겹치는 자리엔 이름이 하나뿐이다.
 @intro 그러나 교집합은 증거가 아니라 방향일 뿐이다. 월요일 밤부터 빅토르는 소피아에게도 알리지 않고 아미라·엘린과 함께 동료를 조사하고 있다. 사내 시스템은 쓰지 않는다. 누구나 청구할 수 있는 공문서만 쓴다. 목요일 아침 9시, 순드뷔베리의 집행청 민원실에서 번호표 기계가 42번을 부른다.
 # 장면 1 — 오전 9시, 순드뷔베리 크로노포그덴 민원창구 (번호표 전광판, 유리 칸막이, 아미라가 접어 온 쪽지 한 장, 빅토르의 종이 수첩)
 Amira|A1|Fyrtiotvå. Det är vi.|42번. 우리야.
@@ -47,7 +47,7 @@ Leif|A1|Vad har han för båt?|무슨 배인데?
 Elin|A2|En gammal Maxi. Den ligger på Värmdö nu.|오래된 막시요. 지금은 베름된에 있어요.
 Leif|B2|Då har ni kommit för sent i år. Hallen har varit full sedan oktober, men om han inte har något emot att vänta kan jag sätta upp honom på listan till nästa höst.|그럼 올해는 늦었네. 10월부터 창고가 꽉 찼거든. 근데 기다리는 게 괜찮으시면 내년 가을 명단에 올려 줄 수는 있지.
 Viktor|A1|Får vi titta runt?|좀 둘러봐도 될까요?
-Leif|A2|Titta på, ni. Men rör inga presenningar.|둘러봐요. 근데 덮개는 건드리지 말고.
+Leif|A2|Titta runt, ni. Men rör inga presenningar.|둘러봐. 근데 덮개는 건드리지 말고.
 Elin|B1|Jag visste inte att det fick plats så många båtar på ett enda varv.|보관소 한 곳에 배가 이렇게 많이 들어가는 줄 몰랐어요.
 Leif|B1|Hundrafyrtio stycken, och jag känner varenda en. Den blå där är en läkares, och den där bredvid har inte betalat sedan 2022.|백마흔 척인데, 하나하나 다 알아. 저 파란 건 의사 거고, 그 옆에 건 2022년부터 돈을 안 냈어.
 Viktor|A1|Vems båt är det? Den med grön presenning.|저건 누구 배예요? 초록색 덮개 씌운 거요.
@@ -62,7 +62,7 @@ Viktor|A2|Ja. Fortsätt du, jag lyssnar.|응. 계속해. 듣고 있어.
 Elin|B1|Köpte han henne av någon här på varvet, eller kom han hit med henne?|여기 보관소에 있던 누구한테서 산 거예요, 아니면 배를 끌고 온 거예요?
 Leif|B2|Av en tandläkare som hade haft henne i tjugo år. Tandläkaren ville ha en vanlig banköverföring, men Kaptenen kom hit en lördag och betalade på stället.|20년 동안 그 배를 갖고 있던 치과의사한테서 샀지. 치과의사는 그냥 계좌이체를 원했는데, 선장이 어느 토요일에 여기 와서 그 자리에서 값을 치렀어.
 Elin|A1|Kontant?|현금으로요?
-Leif|A2|Kontant, ja. I en sportbag. Sånt glömmer man inte.|현금이었죠. 스포츠백에 담아서. 그런 건 안 잊혀요.
+Leif|A2|Kontant, ja. I en sportbag. Sånt glömmer man inte.|현금이었지. 스포츠백에 담아서. 그런 건 안 잊혀.
 Viktor|A1|Hur mycket?|얼마였어요?
 Leif|B2|Fyrahundrafemtio tusen, enligt tandläkaren, som räknade sedlarna två gånger på min arbetsbänk eftersom han inte trodde sina ögon.|45만이라더군. 치과의사가 자기 눈을 못 믿어서 내 작업대 위에서 지폐를 두 번이나 셌어.
 Elin|B1|Det låter inte som en vanlig lördag. Var du inte nyfiken på var pengarna kom ifrån?|평범한 토요일은 아니었네요. 그 돈이 어디서 났는지 궁금하지 않으셨어요?
@@ -73,7 +73,7 @@ Elin|B1|Får jag se? Pappa vill veta hur kontrakten ser ut innan han bestämmer 
 Leif|B1|Titta du. Här: "Frihet, ny ägare F. Wahl, från och med den 23 november 2019." Och där har han skrivit under själv.|봐. 여기. "프리헤트, 새 소유자 F. 발, 2019년 11월 23일부터." 그리고 여기 본인이 직접 서명했고.
 Viktor|A2|Kan jag ta en bild på sidan?|그 페이지 사진 한 장 찍어도 될까요?
 Elin|B1|Ta den med min gamla kamera, Viktor. Den har inget moln.|제 옛날 카메라로 찍으세요, 빅토르. 그건 클라우드가 없어요.
-Leif|A2|Ta bild, ni. Det är bara en pärm.|찍어요, 찍어. 그냥 파일철인데 뭐.
+Leif|A2|Ta bild, ni. Det är bara en pärm.|찍어, 찍어. 그냥 파일철인데 뭐.
 Elin|B1|Kommer han hit ofta, Kaptenen? Pappa vill gärna ha trevliga grannar.|그 선장님은 여기 자주 와요? 아빠가 이웃이 좋은 사람이면 좋겠다고 하셔서요.
 Leif|B2|Varannan helg, med sin pojke. Grabben är elva och vill redan styra. Fast första sommaren körde Kaptenen själv rakt in i bryggan, med en hel båt full av journalister.|격주 주말마다 아들이랑 와. 꼬마가 열한 살인데 벌써 키를 잡고 싶어 해. 근데 첫해 여름엔 선장 본인이 기자들을 배에 가득 태우고 선착장을 그대로 들이받았지.
 Elin|A2|Var det farligt?|위험했어요?
@@ -104,7 +104,7 @@ Lars|B1|Mohlin. Du ringer mig mitt på dagen en torsdag, Viktor. Det brukar bety
 Viktor|B1|Jag har en hypotetisk fråga. Om en av oss granskar en kollega i hemlighet, är det lagligt?|가정적인 질문이 하나 있어요. 우리 중 누가 동료 한 명을 몰래 조사한다면, 그게 합법인가요?
 Lars|B2|Hypotetiska frågor klockan halv två en torsdag brukar ha ett namn, och det vill jag inte höra. Men svaret är ja: efterforskningsförbudet binder det allmänna, inte en privat tidning som granskar sin egen personal.|목요일 1시 반의 가정적인 질문엔 보통 이름이 붙어 있죠. 그 이름은 듣고 싶지 않습니다. 하지만 답은 '그렇다'예요. 색출 금지는 공공 부문을 묶는 거지, 자기 직원을 조사하는 사기업 신문사를 묶는 게 아니에요.
 Amira|A2|Så vi får fortsätta?|그럼 계속해도 되는 거죠?
-Lars|B2|Ni får använda allmänna handlingar, precis som vem som helst. Men det finns en sak som ni aldrig får röra: Brevlådans loggar. De trettioen hemadresserna är källor, inte spår, och ni får inte jämföra dem med någons nätverk hemma.|공문서는 쓰셔도 됩니다. 누구나 그러듯이요. 하지만 절대 손대면 안 되는 게 하나 있어요. 브레블로단 로그요. 집에서 보낸 그 서른한 개 주소는 취재원이지 흔적이 아닙니다. 그걸 누군가의 집 네트워크와 대조해선 안 돼요.
+Lars|B2|Ni får använda allmänna handlingar, precis som vem som helst. Men det finns en sak som ni aldrig får röra: Brevlådans loggar. De trettioen som skrev hemifrån är källor, inte spår, och ni får inte jämföra deras IP-adresser med någons nätverk hemma.|공문서는 쓰셔도 됩니다. 누구나 그러듯이요. 하지만 절대 손대면 안 되는 게 하나 있어요. 브레블로단 로그요. 집에서 보낸 그 서른한 명은 취재원이지 흔적이 아닙니다. 그 사람들의 IP 주소를 누군가의 집 네트워크와 대조해선 안 돼요.
 Amira|A2|Jag tänkte på det. I natt.|그 생각 했어요. 어젯밤에.
 Lars|B2|Då är jag glad att du lät bli. Om ni letar i Brevlådan efter en mullvad gör ni exakt det som lagen förbjuder myndigheterna, och ni bränner tipsare som aldrig har gjort något fel.|그럼 안 하셔서 다행입니다. 두더지를 찾겠다고 브레블로단을 뒤지면, 법이 관청에 금지한 바로 그 짓을 하는 거고, 아무 잘못도 없는 제보자들을 태우게 돼요.
 Elin|B1|Och det jag gjorde i dag? Jag sa att jag var någon annan.|그럼 제가 오늘 한 건요? 다른 사람인 척했는데요.
@@ -183,4 +183,4 @@ Amira|B1|Skulden betalades den 4 november 2019. Två veckor efter att Elias dog.
 - ⚠️ 이번 화의 인물(이본, 레이프, 빌레 등), Nordfast Fastigheter, 요트 *Frihet*, 살트셰바덴의 보관소, 나카의 뺑소니 사건은 모두 허구이며 실제 기관 내부 인물이나 사건을 묘사하지 않는다.
 
 ## 다음 화 예고
-> 닷새 뒤 밤, 세데르말름 소피아의 부엌. 식은 차 앞에서 빅토르가 마침내 모든 것을 털어놓는다. *"Du granskade en av mina chefer i en vecka utan att säga ett ord till mig?"*
+> 닷새 뒤 밤, 쇠데르말름 소피아의 부엌. 식은 차 앞에서 빅토르가 마침내 모든 것을 털어놓는다. *"Du granskade en av mina chefer i en vecka utan att säga ett ord till mig?"*
