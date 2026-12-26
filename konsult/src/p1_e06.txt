@@ -5,7 +5,7 @@
 @meta 등장인물|**Elin Bergqvist** (엘린 베리크비스트, 34, 시니어 매니저) · **Jonas Ekholm** (요나스 에크홀름, 41, 프린시플) · **Sofia Mäkinen** (소피아 매키넨, 30, 변화관리 컨설턴트) · **Amir Nouri** (아미르 누리, 27, 애널리스트) · **Anders Holm** (안데르스 홀름, 58, Nära Mat CEO) · **Camilla Fors** (카밀라 포르스, Nära Mat CMO·마케팅 총괄) · **Petra Lindgren** (페트라 린드그렌, 셰르홀멘점 점장, 녹음) · **Linus Falk** (리누스 팔크, 38, *Stockholms-Kuriren* 기자, TV 화면) · 「Kvällsfrågan」 진행자와 프로듀서 · **Gunilla Ahlström** (군닐라 알스트룀, 59, 대표 파트너)
 @meta 이번 화의 도구|이해관계자 맵(intressentkarta — '힘 × 영향' 2×2 격자)과 "한 문장 메시지"(무엇을, 언제부터 — 먼저 말하고, 일찍 말하고, 끝에 다시 말한다)
 @meta 스웨덴 현안|식료품 물가 상승률 연 20% 안팎 — 물가가 정치 쟁점이 되고, 소수 대형 체인이 장악한 시장의 마진에 비판이 쏠린다 · 업계의 '가격 동결·인하' 경쟁 · 단기 마진 대 소비자 신뢰
-@intro **지난 이야기** — 아미르와 소피아는 앞치마를 두르고 셰르홀멘과 외스테르말름의 Nära Mat 매장에 하루씩 섰다. 셰르홀멘 점장 페트라는 절도와 욕설에 지친 직원들 이야기를 털어놓았고, 외스테르말름에선 아무도 우유 값을 몰랐다. 고객들은 스무 개 남짓한 기본 품목의 가격만 기억했다. 그날 밤 엘린은 동네별 기억 품목을 묶은 '가격 인식 지수'를 떠올렸고, 소피아는 말했다. "Vi har letat efter svaret i Excel. Det fanns i kassakön." 아미르는 셰르홀멘역 개찰구에서 동생 다니얄을 기다렸다.
+@intro **지난 이야기** — 아미르와 소피아는 앞치마를 두르고 셰르홀멘과 외스테르말름의 Nära Mat 매장에 하루를 나눠 섰다. 셰르홀멘 점장 페트라는 절도와 욕설에 지친 직원들 이야기를 털어놓았고, 외스테르말름에선 아무도 우유 값을 몰랐다. 고객들은 스무 개 남짓한 기본 품목의 가격만 기억했다. 그날 밤 엘린은 동네별 기억 품목을 묶은 '가격 인식 지수'를 떠올렸고, 소피아는 말했다. "Vi har letat efter svaret i Excel. Det fanns i kassakön." 아미르는 셰르홀멘역 개찰구에서 동생 다니얄을 기다렸다.
 @intro 3주 뒤. 2월 6일 Nära Mat 이사회는 연말 실적을 승인했고, 다음 날 발표 직후 주가는 하루 만에 6% 빠졌다. 의장은 홀름에게 5월 정기주총 전까지 "신뢰 회복 계획"을 가져오라고 했다. 그사이 팀은 회원 프로그램 영수증 400만 장으로 셰르홀멘의 가설을 검증해, 쉰 개의 기본 품목 목록을 만들었다. 오늘 아침 솔나 7층에서는 마케팅 총괄 카밀라가 4천만 크로나짜리 광고 캠페인을 펼친다. 그리고 오늘 밤, 홀름은 리누스 팔크가 나오는 생방송 토론에 출연하기로 되어 있다. 엘린은 아직도 1월 16일 밤의 전화를 아무에게도 말하지 않았다.
 # 장면 1 — 솔나, Nära Mat 본사 7층 회의실, 오전 8시 반
 Holm|B1|God morgon, allihop. Kaffet står på bordet, och jackorna får ni gärna ha på er – värmen är fortfarande nedskruvad. Vi har två timmar, och i kväll sitter jag i direktsänd tv. Camilla, varsågod.|좋은 아침입니다, 여러분. 커피는 테이블에 있고, 외투는 그냥 입고 계셔도 됩니다. 난방은 아직 낮춰 둔 상태라서요. 두 시간 있습니다. 그리고 저는 오늘 저녁 생방송에 나갑니다. 카밀라 씨, 시작하시죠. (7층 회의실, 홀름이 상석에 앉는다)
@@ -27,7 +27,7 @@ Jonas|B2|Var för sig har de nästan ingen makt alls. Men tillsammans, och med e
 Elin|B1|Och var hamnar personalen i butikerna? Den syns inte på er bild alls.|그럼 매장 직원들은 어디에 들어가요? 여러분 그림엔 아예 안 보이는데요. (카밀라의 시안 쪽을 턱으로 가리키며)
 Jonas|C1|Personalen står mitt i korselden. De saknar inflytande över priserna, men de är de enda som möter kunden varje dag, öga mot öga. Det är de som får bära kampanjen – eller skämmas för den, när kunden ser att ingenting har förändrats.|직원들은 십자포화 한가운데 서 있어요. 가격에 대한 영향력은 없지만, 매일 고객과 얼굴을 맞대는 유일한 사람들이죠. 캠페인을 짊어지는 것도, 고객이 바뀐 게 하나도 없다는 걸 알아챘을 때 그 캠페인 때문에 창피를 당하는 것도 그 사람들이에요. (맵 한가운데에 '직원'이라고 쓰고 동그라미를 친다)
 Camilla|C1|Med all respekt – det här är en klassisk konsultövning. Ni ritar rutor medan konkurrenterna redan syns i varje reklampaus. Vi har ett varumärkesproblem, och sådana löser man med kommunikation, inte med kalkylblad.|외람되지만, 이건 전형적인 컨설턴트식 연습이에요. 여러분이 네모를 그리는 동안 경쟁사들은 벌써 광고 시간마다 나오고 있어요. 우리한텐 브랜드 문제가 있고, 그런 문제는 스프레드시트가 아니라 커뮤니케이션으로 푸는 겁니다.
-Elin|C1|Det håller jag inte med om. Ni har ett prisproblem som har vuxit till ett varumärkesproblem. Om ni bara behandlar symptomet riskerar ni att lägga fyrtio miljoner på att påminna kunderna om just det som gör dem arga.|저는 동의하지 않아요. 여러분은 가격 문제가 브랜드 문제로 커진 상황이에요. 증상만 다루면, 고객을 화나게 하는 바로 그걸 고객에게 상기시키는 데 4천만을 쓰게 될 수 있어요.
+Elin|C1|Det håller jag inte med om. Ni har ett prisproblem som har vuxit till ett varumärkesproblem. Om ni bara behandlar symptomet riskerar ni att lägga fyrtio miljoner på att påminna kunderna om just det som gör dem arga.|저는 동의하지 않아요. 여러분한테 있는 건 브랜드 문제로 커져 버린 가격 문제예요. 증상만 다루면, 고객을 화나게 하는 바로 그걸 고객에게 상기시키는 데 4천만을 쓰게 될 수 있어요.
 Camilla|B1|Och vad föreslår du i stället?|그럼 대신 뭘 제안하시는데요?
 Elin|B2|Att ni sänker priset på de femtio basvaror som kunderna faktiskt minns. Inte på fyratusenåttahundra artiklar – på femtio.|고객이 실제로 기억하는 기본 품목 50가지의 가격을 내리는 거요. 4,800개 품목 전부가 아니라, 50개요.
 Holm|B1|Femtio varor? Det är ju ingenting.|50개요? 그건 아무것도 아니잖아요.
@@ -66,7 +66,7 @@ Holm|C1|Och styrelsen, då? Den sjätte februari bad ordföranden mig att återk
 Jonas|B2|Vad är frågan bakom frågan, Anders? Är det ”vad tycker styrelsen om ett lägre resultat i år”, eller ”vad tycker styrelsen om en vd som såg kunderna gå och inte gjorde något”?|안데르스 씨, 질문 뒤의 질문이 뭘까요? '올해 이익이 줄면 이사회가 뭐라고 할까'일까요, 아니면 '고객이 떠나는 걸 보고도 아무것도 안 한 CEO를 이사회가 어떻게 볼까'일까요?
 Holm|A2|Det där var elakt.|그건 좀 심하네요.
 Jonas|A2|Lite. Förlåt.|조금요. 죄송합니다.
-Sofia|B2|Det finns en sak till som inte syns i Excel. Förtroende är svårare att bygga upp igen än marginaler. En marginal kan ni höja på en måndag – ett förtroende tar år.|엑셀에 안 보이는 게 하나 더 있어요. 신뢰는 마진보다 되살리기가 어렵습니다. 마진은 월요일 하루 만에 올릴 수 있지만, 신뢰는 몇 년이 걸려요.
+Sofia|B2|Det finns en sak till som inte syns i Excel. Förtroende är svårare att bygga upp igen än marginaler. En marginal kan ni höja på en måndag – förtroende tar år.|엑셀에 안 보이는 게 하나 더 있어요. 신뢰는 마진보다 되살리기가 어렵습니다. 마진은 월요일 하루 만에 올릴 수 있지만, 신뢰는 몇 년이 걸려요.
 Camilla|B2|Det är lätt att säga för den som inte behöver stå framför ägarna och förklara varför marginalen har sjunkit.|주주들 앞에 서서 마진이 왜 떨어졌는지 설명할 필요가 없는 사람은 쉽게 말할 수 있죠.
 Sofia|B1|Det är sant. Men jag har med mig någon som står framför kunderna varje dag. Får jag spela upp något?|맞아요. 하지만 매일 고객 앞에 서는 사람의 목소리를 가져왔어요. 하나 틀어 드려도 될까요?
 # 장면 3 — 같은 회의실, 오전 10시 — 녹음과 침묵
@@ -126,7 +126,7 @@ Holm|C1|Ja, på vissa varor har vi det. Vi har inte gjort fel i varje enskilt be
 Amir|A2|Han sa ja! Han sa faktiskt ja!|그렇다고 했어요! 진짜 그렇다고 했어요!
 Sofia|B1|Och han sa meningen direkt. Jonas måste vara nöjd.|그리고 그 문장을 바로 말했어. 요나스 엄청 뿌듯하겠다.
 Linus|B2|Det är ett ovanligt ärligt svar. Hur ska tittarna kunna veta att priserna inte går upp igen om tre månader?|보기 드물게 솔직한 답변이네요. 석 달 뒤에 가격이 다시 오르지 않으리라는 걸 시청자들은 어떻게 알 수 있습니까? (TV 화면 속)
-Holm|B2|Vi kommer att publicera listan med alla femtio varor och deras priser på vår webbplats varje månad. Gå in och granska oss – och håll oss ansvariga om vi inte håller vad vi lovar.|50개 품목 전체 목록과 가격을 매달 저희 웹사이트에 공개하겠습니다. 들어가서 저희를 검증하시고, 약속을 지키지 않으면 책임을 물어 주십시오. (TV 화면 속)
+Holm|B2|Vi kommer att publicera listan med alla femtio varor och deras priser på vår webbplats varje månad. Gå in och granska oss – och ställ oss till svars om vi inte håller vad vi lovar.|50개 품목 전체 목록과 가격을 매달 저희 웹사이트에 공개하겠습니다. 들어가서 저희를 검증하시고, 약속을 지키지 않으면 책임을 물어 주십시오. (TV 화면 속)
 Elin|B1|Det där stod inte i manuset.|저건 원고에 없었는데. (노란 노트를 내려놓으며)
 Amir|A2|Bättre än manuset. Vill du ha en bulle? Jag köpte dem i dag.|원고보다 낫네요. 시나몬롤 드실래요? 오늘 제가 사 왔어요.
 Elin|B1|Tack. … Oj. Ett sms från Linus: ”Bra svar. Någon har lärt honom att svara på frågan. Jag gissar att det var ni.”|고마워. …어머. 리누스한테서 문자 왔어. "좋은 답변이었어요. 누군가 그분께 질문에 답하는 법을 가르쳤네요. 아마 여러분이겠죠." (방송이 광고로 넘어가는 순간, 엘린의 휴대폰 화면이 켜진다)
@@ -158,4 +158,4 @@ Gunilla|C1|Inte i kväll, Elin. Ett sms som kommer en halvtimme efter sändnings
 - **한 문장 메시지** — 위기 커뮤니케이션의 핵심 메시지는 한 문장에 "무엇을 하는가, 언제부터"가 들어가야 한다. 질문을 받으면 먼저 질문에 답하고(브리지 전에 답), 메시지를 일찍 말하고, 끝에 다시 말한다. 홀름의 첫 리허설처럼 질문받지 않은 원인(전기요금·운송비)부터 설명하면 시청자에게는 '변명'으로 들린다. 숫자로는 순비용 약 5,500만 크로나(영업이익 약 4억 7천만의 10% 남짓) 대 고객 이탈 비용 2억 남짓 — 이 비교가 메시지 뒤에 서 있어야 한 문장이 버틴다.
 
 ## 다음 화 예고 — BankID
-2023년 3월 6일 월요일. 군닐라가 내려놓은 서류철의 주인은 쇠데르말름의 핀테크 Payvik이다. 결제와 후불결제로 빠르게 큰 회사에 금융감독원(FI)의 서한이 날아왔고, 창업자 올리버 샌드베리는 영어 섞인 스타트업 스웨덴어로 성장 지표만 이야기한다. 고객센터 헤드셋을 쓴 아미르는 하루 종일 "은행 직원이라고 했어요"라는 노인들의 전화를 듣고, 준법감시인 마리는 FI의 질의서에 답할 사람이 자기 하나뿐이라고 털어놓는다. 요나스는 창업자에게 "성장이 통제보다 빨랐다"고 말할 방법을 찾고 — 그날 밤, 아들 러브에게 전화를 건다.
+2023년 3월 6일 월요일. 군닐라가 내려놓은 서류철의 주인은 쇠데르말름의 핀테크 Payvik이다. 결제와 후불결제로 빠르게 큰 회사에 금융감독원(FI)의 서한이 날아왔고, 창업자 올리버 산드베리는 영어 섞인 스타트업 스웨덴어로 성장 지표만 이야기한다. 고객센터 헤드셋을 쓴 아미르는 하루 종일 "은행 직원이라고 했어요"라는 노인들의 전화를 듣고, 준법감시인 마리는 FI의 질의서에 답할 사람이 자기 하나뿐이라고 털어놓는다. 요나스는 창업자에게 "성장이 통제보다 빨랐다"고 말할 방법을 찾고 — 그날 밤, 아들 러브에게 전화를 건다.

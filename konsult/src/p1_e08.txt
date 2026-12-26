@@ -60,7 +60,7 @@ Johanna|B1|Och undantagen? Ni får ju välja ut tre personer nu. Vilka blir det?
 Oliver|B2|Tre utvecklare som bygger vår nya betalmotor. Utan dem står allt still. De har varit här i mindre än ett år, så annars är de de första som får gå.|새 결제 엔진을 만들고 있는 개발자 세 명이요. 그 사람들 없으면 다 멈춰요. 들어온 지 1년도 안 돼서, 안 그러면 제일 먼저 나가야 해요.
 Johanna|B2|Det är er rätt enligt lagen, och jag tänker inte bråka om den. Men jag vill ha namnen innan turordningen fastställs, inte efteråt.|그건 법에 따른 회사의 권리니까, 그걸로 싸울 생각은 없어요. 하지만 이름은 선임순위가 확정되기 전에 받고 싶어요. 나중이 아니라요.
 Sofia|B1|Det låter rimligt. Ni får namnen på torsdag.|합리적이네요. 목요일에 이름을 드릴게요.
-Johanna|B2|En sak till. De som sägs upp ska få stöd från omställningsorganisationen, och jag vill att Payvik betalar utbildning för dem som vill byta bana. Reformen i höstas gav folk rätt att söka omställningsstudiestöd, men det räcker inte för alla.|하나 더요. 해고되는 사람들은 전직 지원 기관의 지원을 받아야 하고, 진로를 바꾸고 싶은 사람에겐 Payvik이 교육비를 내 줬으면 해요. 작년 가을 개혁으로 '전환 학습 지원금'을 신청할 권리가 생겼지만, 그걸로 모두가 충분하진 않거든요.
+Johanna|B2|En sak till. De som sägs upp ska få stöd från omställningsorganisationen, och jag vill att Payvik betalar utbildning för dem som vill byta bana. Reformen i höstas gav folk rätt att söka omställningsstudiestöd, men det räcker inte för alla.|하나 더요. 해고되는 사람들은 전직 지원 기관의 지원을 받아야 하고, 진로를 바꾸고 싶은 사람에겐 Payvik이 교육비를 내 줬으면 해요. 작년 가을 개혁으로 '전환 학습 지원금'을 신청할 권리가 생겼지만, 그걸로는 모두에게 충분하지 않거든요.
 Oliver|B2|Och vem ska betala för det, när vi redan går med förlust?|그럼 그 돈은 누가 내요? 이미 적자인데.
 Jonas|B2|Det kostar mindre än en enda tvist i Arbetsdomstolen. Och betydligt mindre än en artikel om att Payvik kastar ut folk samtidigt som FI granskar bolaget.|노동법원 소송 한 건보다 적게 들어요. 그리고 FI가 회사를 들여다보는 와중에 Payvik이 사람들을 내쫓는다는 기사 한 편보다는 훨씬 적게 들죠.
 Johanna|C1|Jag uppskattar att någon säger det högt. Ärligt talat hade jag räknat med att få sitta här i två timmar och höra ordet ”effektivisering” utan att någon förklarade vad det innebar.|누군가 그걸 대놓고 말해 주니 고맙네요. 솔직히 전 여기 두 시간 앉아서 '효율화'라는 말만 듣고, 그게 무슨 뜻인지는 아무도 설명 안 할 줄 알았어요.
@@ -117,13 +117,13 @@ Simon|B1|Han sa att jag inte skulle bry mig om det. Det är väl så det blir n�
 Amir|B1|Simon. Vad som än händer så ringer du mig, okej? Inte som konsult. Som kompis.|시몬. 무슨 일이 생기든 나한테 전화해, 알았지? 컨설턴트로서가 아니라. 친구로서.
 Simon|A2|Okej. Tack, Amir.|응. 고마워, 아미르. (시몬이 먼저 계단으로 내려간다. 아미르는 휴대폰 메모장에 "loggdatabas – 10/3"이라고 적는다)
 # 장면 5 — 저녁의 "Tryckpressen", 오후 6시 반
-Amir|B1|Elin? Är du fortfarande kvar? Alla andra har gått hem.|엘린 선배? 아직 계세요? 다른 사람들은 다 집에 갔어요. (회의실에 엘린 혼자. 노트북 두 대와 노란 노트, 식은 커피)
+Amir|B1|Elin? Är du fortfarande kvar? Alla andra har gått hem.|엘린? 아직 계세요? 다른 사람들은 다 집에 갔어요. (회의실에 엘린 혼자. 노트북 두 대와 노란 노트, 식은 커피)
 Elin|A2|Kom in och stäng dörren. Var är Jonas och Sofia?|들어와서 문 닫아. 요나스랑 소피아는?
 Amir|A2|De kommer strax. De köper kaffe.|곧 와요. 커피 사러 갔어요.
 Jonas|B1|Här är vi. Sofia har köpt kanelbullar. Vad är det du har hittat?|왔어. 소피아가 시나몬롤 사 왔어. 뭘 찾았는데?
 Sofia|A2|Fika halv sju. Bara i dag.|6시 반 피카. 오늘만이야. (봉지를 테이블에 내려놓는다)
 Elin|B2|Jag började med besparingen. Om de säger upp fyrtio personer i maj sparar de knappt tjugonio miljoner på helårsbasis. Men i år blir det högst tolv, när man har räknat bort lönerna under uppsägningstiden och utbildningen som Johanna kräver.|절감액부터 봤어. 5월에 40명을 해고하면 연간 기준으론 2,900만 조금 안 되게 아껴. 근데 해고 예고 기간 급여랑 요한나가 요구한 교육비를 빼면, 올해는 많아야 1,200만이야.
-Jonas|C1|Tolv miljoner mot ett resultat på minus nittiofem – det är en droppe i havet. Ingen styrelse har så bråttom för en besparing som knappt syns.|1,200만 대 이익 마이너스 9,500만. 새 발의 피야. 티도 안 나는 절감에 그렇게 서두르는 이사회는 없어.
+Jonas|C1|Tolv miljoner mot ett resultat på minus nittiofem – det är en droppe i havet. Ingen styrelse har så bråttom med en besparing som knappt syns.|1,200만 대 이익 마이너스 9,500만. 새 발의 피야. 티도 안 나는 절감에 그렇게 서두르는 이사회는 없어.
 Elin|B2|Nej. Så jag frågade mig varför den här styrelsen har så bråttom. Oliver gav oss styrelsematerialet från den nionde, för kommunikationsplanens skull. Titta på sista bilagan.|그렇지. 그래서 이 이사회는 왜 이렇게 서두르는지 스스로 물어봤어. 올리버가 커뮤니케이션 플랜 때문에 9일 이사회 자료를 줬잖아. 마지막 첨부 자료 봐. (노트북 화면을 돌린다)
 Amir|B1|”Projekt Hägern. Indikativt bud. Due diligence i april.” Vad betyder det?|"헤게른(왜가리) 프로젝트. 예비 인수 제안. 4월 실사." 이게 무슨 뜻이에요?
 Sofia|B2|Att någon vill köpa bolaget. Och fyrtio uppsägningar får siffrorna att se bättre ut för en köpare.|누군가 회사를 사고 싶어 한다는 뜻이지. 그리고 40명 해고는 인수자 눈에 숫자를 더 좋아 보이게 만들고.
@@ -140,7 +140,7 @@ Elin|B1|Då vet vi två saker. Payvik ska köpas upp. Och någon har tagit bort 
 | `A2` | **Har du tid en stund?** | 잠깐 시간 있어요? | *en stund* = 잠깐, 한동안. 대화를 여는 가장 무난한 말. 비슷하게 *Har du en minut?*, *Kan vi prata lite?* 소피아의 요점: 이 한 문장 다음엔 바로 본론으로 |
 | `A2` | **Ingen fara.** | 괜찮아. / 별일 아니야. | 사과나 감사에 대한 가벼운 대답. 직역은 '위험 없음'. *Det gör inget.* / *Ingen orsak.* (천만에)와 함께 외워 두자 |
 | `B1` | **Vi måste förhandla med facket innan vi fattar beslutet.** | 결정을 내리기 전에 노조와 협의해야 해요. | *fatta (ett) beslut* = 결정을 내리다(*göra ett beslut* 는 틀림). *facket* = 노조(*fackföreningen* 의 구어). *förhandla med någon* |
-| `B1` | **Sist in, först ut.** | 마지막에 들어온 사람이 먼저 나간다. | LAS 선임순위 원칙의 별명. 동사 없이 쓰는 표어형 표현. 반대 개념은 *först till kvarn* (먼저 온 사람이 먼저) |
+| `B1` | **Sist in, först ut.** | 마지막에 들어온 사람이 먼저 나간다. | LAS 선임순위 원칙의 별명. 동사 없이 쓰는 표어형 표현. 비슷한 표어형 속담으로 *först till kvarn (får först mala)* (선착순)도 있다 |
 | `B1` | **Vad som än händer så ringer du mig.** | 무슨 일이 생기든 나한테 전화해. | *vad … än* = 무엇이 ~하든. *vem som än*, *hur mycket … än* 도 같은 틀. 구어에서는 뒤 절을 *så* 로 이어 준다 |
 | `B2` | **Enligt den nya lagen får ni undanta fler personer från turordningen än tidigare.** | 새 법에 따르면 예전보다 더 많은 사람을 선임순위 규정에서 예외로 둘 수 있어요. | *undanta någon från något* = ~을 ~에서 제외하다. *får* 는 여기서 '허가'(~해도 된다). *fler … än tidigare* 비교 구문 |
 | `B2` | **Kundtjänsten lyfter vi ut ur förslaget – tills vidare.** | 고객센터는 안에서 빼죠. 일단은요. | 목적어를 문장 앞에 놓아 강조(V2 어순: 목적어 → 동사 → 주어). *lyfta ut* = 들어내다, 제외하다. *tills vidare* = 당분간, 추후 통지가 있을 때까지 |
@@ -159,4 +159,4 @@ Elin|B1|Då vet vi två saker. Payvik ska köpas upp. Och någon har tagit bort 
 - **커뮤니케이션 플랜** — 누구에게(이해관계자), 무엇을(메시지), 언제(시각), 누가(전달자), 어떤 채널로를 표로 정한다. 감원에서의 철칙은 순서다: ① 당사자에게 직속 상사가 1:1로 ② 같은 날 전 직원 회의(CEO가 맨 앞) ③ 서면 공지 ④ 외부·언론. 당사자가 소문이나 메일로 먼저 알게 되면, 메시지의 주도권은 회사가 아니라 소문에 넘어간다.
 
 ## 다음 화 예고 — Due diligence
-2023년 4월 12일 수요일. '헤게른 프로젝트'의 정체가 드러난다. Payvik 인수를 노리는 중견 은행이 Norrström에 실사를 맡긴 것이다 — 한 달 전까지 고객이던 회사를 이번엔 사는 쪽을 위해 들여다보는 일. 가상 데이터룸에서 아미르는 지워진 11월 대신 남은 흔적을 쫓다가, 소수의 법인 계좌로 같은 금액이 잘게 쪼개져 오간 패턴을 찾아낸다. 올리버는 "기술적 오류"라고 말하고, 은행은 "하지 전에 서명하고 싶다"고 서두른다. 군닐라는 두 고객을 모두 지키는 '조심스러운 문구'를 내밀고, 요나스와 엘린은 처음으로 군닐라와 정면으로 부딪친다.
+2023년 4월 12일 수요일. '헤게른 프로젝트'의 정체가 드러난다. Payvik 인수를 노리는 중견 은행이 Norrström에 실사를 맡긴 것이다 — 몇 주 전까지 고객이던 회사를 이번엔 사는 쪽을 위해 들여다보는 일. 가상 데이터룸에서 아미르는 지워진 11월 대신 남은 흔적을 쫓다가, 소수의 법인 계좌로 같은 금액이 잘게 쪼개져 오간 패턴을 찾아낸다. 올리버는 "기술적 오류"라고 말하고, 은행은 "하지 전에 서명하고 싶다"고 서두른다. 군닐라는 두 고객을 모두 지키는 '조심스러운 문구'를 내밀고, 요나스와 엘린은 처음으로 군닐라와 정면으로 부딪친다.
