@@ -166,7 +166,7 @@ Lennart|B1|Styrelsen kommer att minnas det här, Sofia.|이사회가 이걸 기�
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
 | `A1` | **Publicera.** | 게시해. / 내보내. | 동사 *publicera*(출판하다, 게시하다)의 명령형. *-era*로 끝나는 동사는 원형과 명령형이 같다(*publicera!*, *kontrollera!*). 발행책임자의 이 한 단어로 기사는 '초고'에서 '출판물'이 되고, 그 순간부터 법적 책임은 그녀 한 사람에게 있다 |
-| `A2` | **Valet är på söndag.** | 선거는 일요일이야. | 요일 앞의 *på*는 '이번 ~요일에'(*på söndag*), *i söndags*는 '지난 일요일에', *på söndagar*는 '일요일마다'. 스웨덴 총선은 늘 9월 둘째 일요일이라, 이 한 문장이 선거 주간의 시계가 된다 |
+| `A2` | **Valet är på söndag.** | 선거는 일요일이에요. | 요일 앞의 *på*는 '이번 ~요일에'(*på söndag*), *i söndags*는 '지난 일요일에', *på söndagar*는 '일요일마다'. 스웨덴 총선은 늘 9월 둘째 일요일이라, 이 한 문장이 선거 주간의 시계가 된다 |
 | `A2` | **Varje mening ska ha en källa i marginalen. Varenda en.** | 모든 문장 여백에 출처가 있어야 해. 한 문장도 빠짐없이. | *ska* = ~해야 한다(규칙·지시). *varenda* = *varje* + *enda*, '하나도 빠짐없이 모든'(중성은 *vartenda*: *vartenda ord*). 뒤에 *en*만 남기면 강조가 더 세진다 |
 | `B1` | **Vi ger partiet tjugofyra timmar att svara innan vi publicerar.** | 우린 보도 전에 당에 답변할 시간 24시간을 줘. | *ge någon tid att* + 원형 = ~에게 …할 시간을 주다. 간접목적어(*partiet*)가 직접목적어(*tjugofyra timmar*) 앞에 온다. *innan*은 접속사(뒤에 문장), *före*는 전치사(뒤에 명사: *före valet*) |
 | `B2` | **Att tiga fem dagar före ett val är också ett beslut som påverkar väljarna.** | 선거 5일 전에 입 다무는 것도 유권자에게 영향을 주는 결정이야. | *att* + 원형이 문장의 주어가 된다(~하는 것은). *tiga*(침묵하다)는 불규칙 동사 *tiga – teg – tigit*. *påverka*(영향을 주다)는 이 부의 핵심어 *påverkan*(영향, 영향 공작)의 동사형 |

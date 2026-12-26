@@ -137,7 +137,7 @@ Viktor|A2|Fråga tre: hur kan du veta det här?|질문 셋. 이걸 어떻게 알
 Gråsparven|B1|Det behöver ni inte veta för att kontrollera det. Allt jag har skrivit finns i offentliga handlingar.|확인하는 데 그걸 아실 필요는 없습니다. 제가 쓴 것은 전부 공개 문서에 있습니다.
 Viktor|B1|Du har inte frågat mig om någonting. Inte vad jag vet, inte när vi publicerar.|당신은 저한테 아무것도 안 물었어요. 제가 뭘 아는지도, 언제 보도하는지도.
 Gråsparven|A1|Nej. Det behövs inte.|네. 그럴 필요가 없습니다.
-Viktor|A2|Varför jag? Och varför nu?|왜 나죠? 그리고 왜 지금이죠?
+Viktor|A2|Varför jag? Och varför nu?|왜 저죠? 그리고 왜 지금이죠?
 Gråsparven|B1|Ni kontrollerar innan ni skriver. Och nu går det fortfarande att kontrollera.|당신은 쓰기 전에 확인합니다. 그리고 지금은 아직 확인할 수 있습니다.
 Viktor|B2|Det ligger i sakens natur att en källa som själv söker upp oss också kan vara en del av ett spel som vi ännu inte förstår.|스스로 우리를 찾아오는 취재원은 우리가 아직 이해하지 못하는 게임의 일부일 수도 있다는 것, 그게 이런 일의 본질이에요.
 Gråsparven|B1|Det stämmer. Därför skickar jag inga filer. Bara sidnummer.|맞습니다. 그래서 파일은 보내지 않습니다. 쪽수만 보냅니다.

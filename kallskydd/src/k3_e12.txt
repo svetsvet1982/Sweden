@@ -74,7 +74,7 @@ Viktor|B2|Inget är bråttom. Men i Tallinn lovade jag dig att fråga dig först
 Amira|B1|Vi lägger ut tre beten, Sasha. Katja och IT-konsulten får var sin falsk uppgift, och du får en egen.|미끼 세 개를 놓는 거예요, 사샤. 카탸랑 IT 컨설턴트가 가짜 정보를 하나씩 받고, 당신도 하나 받아요.
 Sasha|A2|Jag också? Varför?|저도요? 왜요?
 Viktor|B1|För att du kände till dörr två, och för att vi testar din telefon, inte dig. Om din version dyker upp, har någon läst dina meddelanden på Signal.|2번 문을 알았으니까. 그리고 시험하는 건 네가 아니라 네 휴대폰이야. 네 버전이 나타나면, 누가 네 Signal 메시지를 읽었다는 거야.
-Sasha|A2|Så jag är också en kanariefågel. Okay. Jag förstår. Men jag gillar det inte.|그러니까 나도 카나리아군요. 좋아요. 이해해요. 하지만 마음에 들진 않아요.
+Sasha|A2|Så jag är också en kanariefågel. Okay. Jag förstår. Men jag gillar det inte.|그러니까 저도 카나리아군요. 좋아요. 이해해요. 하지만 마음에 들진 않아요.
 Henrik|B1|Ingen här gillar det, Sasha. Om någon gör det, är det den personen som borde gå hem.|여기 좋아하는 사람 아무도 없어, 사샤. 좋아하는 사람이 있다면, 그 사람이 집에 가야지.
 Sasha|B2|I flottan kallade vi sådant här för vilseledning, och ryssarna är mästare på det. Jag hade aldrig trott att en tidning skulle göra samma sak.|해군에선 이런 걸 기만 작전이라고 불렀어요. 러시아 놈들이 이 분야의 대가죠. 신문사가 같은 짓을 할 줄은 몰랐네요.
 Viktor|B2|Skillnaden är att vår lögn aldrig når läsarna, och att alla som vi har lurat får veta det efteråt. Allt står i ett förseglat PM, och du får läsa det när det är över.|차이는 우리 거짓말은 독자한테 절대 닿지 않는다는 거야. 그리고 우리가 속인 사람은 전부 나중에 알게 돼. 다 봉인 메모에 적혀 있고, 끝나면 너도 읽을 수 있어.
@@ -90,7 +90,7 @@ Katja|A2|Kanske. Var exakt?|어쩌면요. 정확히 어디요?
 Viktor|A2|Säg inget till någon, men marinen följer ett systerfartyg utanför Slite.|아무한테도 말하지 마요. 해군이 슬리테 앞바다에서 자매선을 쫓고 있대요.
 Katja|A1|Verkligen?|정말요?
 Viktor|B1|Två fartyg, faktiskt, sedan i söndags. Systrar till Eventide Star, enligt min källa. Men vi har ingenting som vi kan publicera än.|사실 두 척이에요. 일요일부터요. 제 취재원 말로는 Eventide Star의 자매선들이래요. 하지만 아직 보도할 만한 건 없어요.
-Katja|B1|Viktor, du vet att jag aldrig frågar om källor. Men Slite, två fartyg – det kan jag söka på i arkivet i kväll.|빅토르, 내가 취재원은 절대 안 묻는 거 알죠. 그래도 슬리테, 두 척 — 그건 오늘 밤 아카이브에서 찾아볼 수 있어요.
+Katja|B1|Viktor, du vet att jag aldrig frågar om källor. Men Slite, två fartyg – det kan jag söka på i arkivet i kväll.|빅토르, 제가 취재원은 절대 안 묻는 거 알죠. 그래도 슬리테, 두 척 — 그건 오늘 밤 아카이브에서 찾아볼 수 있어요.
 Noah|A2|Ska jag följa dig ner till entrén?|입구까지 모셔다 드릴까요?
 Katja|A2|Det behövs inte, jag hittar.|괜찮아요. 길 알아요.
 Noah|A2|Jag ska ändå ner. Kom.|어차피 내려가는 길이에요. 가요.

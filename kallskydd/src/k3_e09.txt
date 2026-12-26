@@ -67,7 +67,7 @@ Henrik|A1|Fan också.|젠장.
 Katja|A2|Förlåt, dörren stod öppen. Stör jag?|죄송해요, 문이 열려 있어서요. 방해되나요?
 Viktor|A2|Lite. Vad gäller det, Katja?|조금요. 무슨 일이에요, 카탸?
 Katja|B1|Viktor, jag lovade bilder från Primorsk. Här är tre på ett usb-minne, gratis, så att ni kan se kvaliteten innan ni bestämmer er.|빅토르, 프리모르스크 사진 약속했잖아요. USB에 세 장 담아 왔어요. 공짜예요. 결정하시기 전에 화질 보시라고요.
-Amira|B1|Tack. Lägg den på bordet, så öppnar jag den på en dator som inte är kopplad till något.|고마워. 탁자에 놔 둬. 아무 데도 연결 안 된 컴퓨터에서 열어 볼게.
+Amira|B1|Tack. Lägg den på bordet, så öppnar jag den på en dator som inte är kopplad till något.|고마워요. 탁자에 놔 두세요. 아무 데도 연결 안 된 컴퓨터에서 열어 볼게요.
 Katja|B1|Självklart, Amira, det skulle jag också ha gjort. Jag hörde inte vad ni pratade om, och jag går nu. Men jag hörde namnet Sasha.|물론이죠, 아미라. 저라도 그렇게 했을 거예요. 무슨 얘기 하셨는지는 못 들었어요. 이제 갈게요. 그런데 사샤라는 이름은 들렸어요.
 Henrik|A2|Det var jag som lämnade dörren öppen. Mitt fel.|문 열어 둔 건 나야. 내 잘못이야.
 Katja|B2|Henrik, jag vill inte lägga mig i, och jag känner honom knappt. Men om det är honom ni oroar er för, så finns det en sak som jag skulle ha börjat med. Har någon kollat hans tid i flottan? Jag bara frågar.|헨릭, 끼어들고 싶진 않아요. 그 사람 거의 알지도 못하고요. 그런데 그 사람 때문에 걱정하시는 거라면, 저라면 먼저 확인했을 게 하나 있어요. 누가 그 사람 해군 시절 확인해 봤어요? 그냥 묻는 거예요.

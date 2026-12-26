@@ -50,15 +50,15 @@ Viktor|A1|Du skrattar.|웃네.
 Noah|B1|Det är första gången på en månad. Säg ingenting, annars försvinner det.|한 달 만에 처음이에요. 아무 말 마요. 안 그러면 사라져요.
 # 장면 2 — 오후 1시, 카롤린스카 솔나 중환자실 (소독제 냄새, 모니터의 초록 숫자들, 침대 옆 접이식 의자, 근무복 위에 카디건을 걸친 미리야나)
 Mirjana|A2|Du kom snabbt. Sprit på händerna först.|빨리 왔네. 손 소독부터 해.
-Viktor|B1|Jag satt mitt i ett tv-spel med en kollega när ditt sms kom. Hur mår han?|동료랑 게임하던 중에 네 문자가 왔어. 오빠는 어때?
+Viktor|B1|Jag satt mitt i ett tv-spel med en kollega när ditt sms kom. Hur mår han?|동료랑 게임하던 중에 문자 받았어요. 데얀은 어때요?
 Mirjana|A2|Han vaknade i morse och frågade efter dig.|오빠가 오늘 아침에 깼어. 그리고 너를 찾았어.
 Viktor|A1|Efter mig?|나를?
 Mirjana|B1|De har dragit ner på sömnmedicinen sedan i fredags. I morse tog de bort slangen, och det första han sa var ditt namn.|금요일부터 수면제를 줄여 왔어. 오늘 아침에 관을 뺐는데, 처음 한 말이 네 이름이었어.
-Viktor|B1|Jag trodde att du aldrig ville se mig här igen. Det sa du i oktober.|네가 다시는 날 여기서 보고 싶지 않을 줄 알았어. 10월에 그렇게 말했잖아.
+Viktor|B1|Jag trodde att du aldrig ville se mig här igen. Det sa du i oktober.|다시는 절 여기서 보고 싶지 않으실 줄 알았어요. 10월에 그렇게 말씀하셨잖아요.
 Mirjana|B2|Jag sa att det var ert fel, och det tar jag inte tillbaka. Men det är inte jag som ligger där inne, och han har bestämt att du ska komma, så nu kommer du.|너희 잘못이라고 했지. 그 말 안 물러. 근데 저 안에 누워 있는 건 내가 아니고, 오빠가 너 오라고 정했으니까, 넌 오는 거야.
-Viktor|A2|Hur länge får jag stanna?|얼마나 있어도 돼?
+Viktor|A2|Hur länge får jag stanna?|얼마나 있어도 돼요?
 Mirjana|B1|Tio minuter. Och få honom inte att skratta, för stygnen i magen tål inte dina skämt.|10분. 그리고 웃기지 마. 배에 꿰맨 데가 네 농담을 못 견뎌.
-Viktor|A2|Jag är inte särskilt rolig. Fråga vem som helst.|나 별로 안 웃겨. 아무한테나 물어봐.
+Viktor|A2|Jag är inte särskilt rolig. Fråga vem som helst.|저 별로 안 웃겨요. 아무한테나 물어보세요.
 Dejan|A1|Len… du ser ut som skit.|형… 꼴이 말이 아니네.
 Viktor|A2|Och du ser ut som någon som har sovit i tio veckor.|그리고 넌 10주 동안 잔 사람 같아.
 Dejan|A2|Tio veckor? Walla? Ingen sa det till mig.|10주? 진짜? 아무도 안 알려 줬어.
@@ -84,7 +84,7 @@ Dejan|A1|Kapten.|Kapten.
 Mirjana|A2|Dejan? Han tittar bara i taket. Dejan, vad är det?|오빠? 천장만 보네. 오빠, 왜 그래?
 Dejan|B1|Inget. Inte i dag, len. Fråga mig igen när jag kan sitta upp själv.|아무것도. 오늘은 아니야, 형. 혼자 앉을 수 있을 때 다시 물어봐.
 Mirjana|A2|Han frågade efter dig först, bre. Inte efter mig. Efter dig.|오빠가 제일 먼저 너를 찾았어. 나 말고. 너를.
-Viktor|B2|Jag vet att jag inte förtjänar det. Du har suttit här i tio veckor, och så vaknar han och frågar efter en journalist.|나도 그럴 자격 없는 거 알아. 넌 10주 동안 여기 있었는데, 오빠는 깨어나서 기자를 찾았지.
+Viktor|B2|Jag vet att jag inte förtjänar det. Du har suttit här i tio veckor, och så vaknar han och frågar efter en journalist.|저도 그럴 자격 없는 거 알아요. 미리야나 씨는 10주 동안 여기 있었는데, 데얀은 깨어나서 기자를 찾았죠.
 Mirjana|B1|Gå nu, innan jag börjar gråta framför dig. Och kom tillbaka på lördag. Han vill ha riktigt kaffe, inte ditt automatkaffe.|이제 가. 네 앞에서 울기 전에. 그리고 토요일에 다시 와. 오빠는 네 자판기 커피 말고 진짜 커피 원해.
 Dejan|A1|Kom tillbaka, len.|다시 와, 형.
 # 장면 3 — 오후 4시, Källaren (데스크와 지하실 직원 스무 명 남짓이 선 채로, 식어 가는 커피, 라르스가 들고 온 서명된 봉투, 탁자 위의 작은 금속 열쇠)

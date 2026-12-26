@@ -144,11 +144,11 @@ Sofia|B1|Skriv det också. Men bara i boken.|그것도 적어. 하지만 수첩�
 Viktor|A1|Redan skrivet.|벌써 적었어.
 # 장면 5 — 밤 9시 40분, 베링뷔 아파트 발코니 (해가 진 뒤에도 밝은 5월의 하늘, 무릎 위의 수첩, 차례로 울리는 휴대폰)
 Raj|A2|Hello Sir. It is Raj. This is my mother – Kerala, today. Jag är hemma.|(영어로) 안녕하세요, 선생님. 라즈예요. 이분이 우리 어머니예요. 케랄라, 오늘이요. (스웨덴어로) 저 집이에요.
-Viktor|B2|Vi har letat efter dig i en månad, och Ann-Sofie har ringt polisen i Helsingfors varje dag, så du får förlåta om jag först vill vara säker på att det verkligen är du.|한 달 동안 널 찾았어. 안소피 씨는 매일 헬싱키 경찰에 전화했고. 그러니까 정말 너인지 먼저 확인하고 싶은 건 이해해 줘.
+Viktor|B2|Vi har letat efter dig i en månad, och Ann-Sofie har ringt polisen i Helsingfors varje dag, så du får förlåta om jag först vill vara säker på att det verkligen är du.|한 달 동안 당신을 찾았어요. 안소피 씨는 매일 헬싱키 경찰에 전화했고요. 그러니까 정말 당신인지 먼저 확인하고 싶은 건 이해해 줘요.
 Raj|B1|Sorry, Sir. Two men came to the hotel, so I ran – no passport, no phone. The embassy helped me later. But your paper I kept.|(영어로) 죄송해요, 선생님. 남자 둘이 호텔에 와서 도망쳤어요. 여권도, 휴대폰도 없이요. 나중에 대사관이 도와줬어요. 그래도 선생님이 준 쪽지는 갖고 있었어요.
-Viktor|A2|Är du säker nu? Safe?|이제 안전해? 세이프?
+Viktor|A2|Är du säker nu? Safe?|이제 안전해요? 세이프?
 Raj|A1|Inte rädd nu. Lugnt.|(스웨덴어로) 이제 안 무서워요. 괜찮아요.
-Viktor|B1|Ta hand om din mamma, Raj. Och skriv till mig när du vill berätta resten.|어머니 잘 챙겨, 라즈. 나머지 얘기는 하고 싶을 때 연락해.
+Viktor|B1|Ta hand om din mamma, Raj. Och skriv till mig när du vill berätta resten.|어머니 잘 챙겨요, 라즈. 나머지 얘기는 하고 싶을 때 연락해요.
 Raj|A2|Tack, Sir. Fika in Kerala some day.|(스웨덴어로) 고마워요, (영어로) 선생님. 언젠가 케랄라에서 (스웨덴어로) 피카해요.
 Viktor|B1|Förlåt för torsdagen, gumman. Jag vet att det inte räcker att skriva det, så jag ringer i morgon.|목요일 일 미안해, 우리 딸. 문자로 쓰는 걸로는 부족한 거 알아. 그러니까 내일 전화할게.
 Alva|A2|Okej pappa. Men nästa helg är min. Lovar du?|알았어 아빠. 근데 다음 주말은 내 거야. 약속해?

@@ -27,7 +27,7 @@ Alva|A2|Och sen? Vad gör man med lapparna?|그다음엔요? 그 종이로 뭘 �
 Viktor|B1|Man går in i båset och lägger varje valsedel i ett kuvert. Sedan visar man legitimation för valförrättaren, och kuverten hamnar i lådorna.|칸막이 안에 들어가서 투표용지를 하나씩 봉투에 넣어. 그다음 투표 사무원한테 신분증을 보여 주면, 봉투들이 투표함으로 들어가.
 Alva|A1|Får jag gå in?|나도 들어가도 돼?
 Dejan|A1|Nej, guss. Inte i båset.|안 돼, 아가씨. 칸막이 안은 안 돼.
-Alva|A2|Jag vet. Jag får inte ens rösta!|알아요. 난 투표도 못 하잖아요!
+Alva|A2|Jag vet. Jag får inte ens rösta!|알아요. 전 투표도 못 하잖아요!
 Viktor|A2|Du är sexton, Alva.|넌 열여섯 살이야, 알바.
 Alva|B1|Ja, och det är min framtid de väljer om. Klimatet, skolan, allt. Men jag får bara titta på när andra bestämmer.|응, 근데 저 사람들이 정하는 건 내 미래라고. 기후, 학교, 전부. 근데 난 남들이 정하는 걸 구경만 해야 해.
 Dejan|B1|Lugnt, guss. Om fyra år får du rösta, och då bestämmer du över oss gubbar.|진정해, 아가씨. 4년 뒤엔 투표할 수 있잖아. 그땐 네가 우리 아저씨들 위에서 결정하는 거야.
@@ -94,13 +94,13 @@ Sofia|B2|En förfalskning som avslöjas innan den släpps tappar det enda den ha
 Amira|A1|Jävlar. Kolla här.|젠장. 여기 봐.
 Elin|A2|Vad är det?|뭔데요?
 Amira|B1|Tre filmer om valfusk. De sprids just nu, på svenska, och den största har redan fyrtio tusen visningar.|부정선거 영상 세 개. 지금 스웨덴어로 퍼지고 있어. 제일 큰 건 벌써 조회수 4만이야.
-Fredrik|B1|Kvällsbladet har redan en notis om ”uppgifter om fusk i flera vallokaler”. Ska vi svara?|크벨스블라데트엔 벌써 "여러 투표소에서 부정 의혹" 단신이 떴어. 우리도 대응해?
+Fredrik|B1|Kvällsbladet har redan en notis om ”uppgifter om fusk i flera vallokaler”. Ska vi svara?|크벨스블라데트엔 벌써 "여러 투표소에서 부정 의혹" 단신이 떴어요. 우리도 대응해요?
 Sofia|B2|Inte innan vi vet vad filmerna visar. En ogranskad fuskfilm i vårt flöde är en fuskfilm med vår logga på. Noah, Henrik, Amira – en film var.|영상이 뭘 보여 주는지 알기 전엔 안 돼. 검증 안 된 부정선거 영상이 우리 피드에 올라가면, 우리 로고 찍힌 부정선거 영상이 되는 거야. 노아, 헨릭, 아미라 — 하나씩 맡아.
 Noah|B1|Den första är inte ens svensk. Valurnorna har ett annat lands vapen, och samma film laddades upp på ett utländskt forum för fem år sedan.|첫 번째는 스웨덴 것도 아니에요. 투표함에 다른 나라 문장이 있고, 같은 영상이 5년 전에 외국 포럼에 올라왔어요.
 Henrik|B1|Den andra är äkta, men det är inget fusk. Jag har sett många rösträkningar: man öppnar kuverten och lägger valsedlarna i högar, ett parti i taget. Det ska se ut så.|두 번째는 진짜다. 근데 부정은 아니야. 개표는 많이 봤다. 봉투를 열고 투표용지를 정당별로 하나씩 더미로 쌓지. 원래 그렇게 보여야 해.
-Amira|B2|Den tredje kan jag inte bekräfta åt något håll. Ingen plats, inget datum, och ljudet är bortklippt. Om vi inte vet något om den, säger vi ingenting om den.|세 번째는 어느 쪽으로도 확인이 안 돼. 장소도, 날짜도 없고, 소리는 잘려 있어. 아무것도 모르면 아무 말도 안 하는 거야.
+Amira|B2|Den tredje kan jag inte bekräfta åt något håll. Ingen plats, inget datum, och ljudet är bortklippt. Om vi inte vet något om den, säger vi ingenting om den.|세 번째는 어느 쪽으로도 확인이 안 돼요. 장소도, 날짜도 없고, 소리는 잘려 있어요. 아무것도 모르면 아무 말도 안 하는 거죠.
 Sofia|B2|Vi skriver en kort faktagranskning om de två första, utan att bädda in dem, och den tredje lägger vi åt sidan tills någon kan visa var den är filmad.|처음 두 개는 짧은 팩트체크로 쓰되 영상은 삽입하지 않아. 세 번째는 누군가 어디서 찍었는지 보여 줄 수 있을 때까지 보류해.
-Fredrik|A2|Jag tar rubriken. ”Nej, filmen visar inte valfusk.”|제목은 내가 잡을게. "아니요, 이 영상은 부정선거가 아닙니다."
+Fredrik|A2|Jag tar rubriken. ”Nej, filmen visar inte valfusk.”|제목은 제가 잡을게요. "아니요, 이 영상은 부정선거가 아닙니다."
 Alva|A2|Pappa, nu har det vänt igen. Nu leder den andra sidan.|아빠, 또 뒤집혔어. 이제 다른 쪽이 앞서.
 Viktor|B2|Det kommer att vända flera gånger i natt, eftersom storstäderna räknas fort medan små distrikt på landsbygden rapporterar senare. Den som utropar en vinnare före midnatt gissar.|오늘 밤에 몇 번은 더 뒤집힐 거야. 대도시는 빨리 세고 시골의 작은 선거구는 늦게 보고하거든. 자정 전에 승자를 외치는 사람은 찍는 거야.
 Noah|A1|Sofia. Amira. Kom hit.|소피아. 아미라. 이리 와 보세요.
@@ -112,7 +112,7 @@ Sofia|A2|Så de lever.|그러니까 살아 있다는 거네.
 Noah|B1|De är inte döda. De väntar. Inte ett enda inlägg sedan midnatt.|죽은 게 아니에요. 기다리는 거예요. 자정 이후로 게시물이 하나도 없어요.
 Elin|B1|”Fas 2 – efter valet.” Det stod längst ner på tavlan, med två streck under.|"2단계 — 선거 후." 화이트보드 맨 아래 그렇게 쓰여 있었어요. 밑줄 두 개 쳐서.
 Sofia|B1|Och de sextio på andra sidan? Vi tittar på dem med samma ögon.|반대편 60개는? 똑같은 눈으로 봐야지.
-Amira|B1|De har postat som vanligt i dag, mest bilder från vallokaler. Ingen tystnad, ingen förändring.|오늘 평소처럼 올렸어. 대부분 투표소 사진. 침묵도 없고 변화도 없어.
+Amira|B1|De har postat som vanligt i dag, mest bilder från vallokaler. Ingen tystnad, ingen förändring.|오늘 평소처럼 올렸어요. 대부분 투표소 사진이요. 침묵도 없고 변화도 없어요.
 Viktor|B2|Fyrahundra konton som har skrikit varje dag i ett och ett halvt år och sedan tystnar exakt på valdagen. Det är ingen paus, det är en order.|1년 반 동안 매일 소리 지르던 계정 400개가 딱 선거 날에 조용해진다. 그건 쉬는 게 아니라 명령이야.
 Sofia|B2|Det låter rimligt, Viktor, men du står fortfarande utanför den här granskningen. Noah, skriv ner tiderna och visa mig i morgon. Om en tystnad publicerar vi ingenting i kväll.|그럴듯하네, 빅토르. 그래도 넌 여전히 이 취재 밖에 있어. 노아, 시각 적어 두고 내일 보여 줘. 침묵에 대해서는 오늘 밤 아무것도 안 내.
 Noah|A2|Okej. Men jag sover inte i natt.|알겠어요. 근데 저 오늘 밤 못 자요.

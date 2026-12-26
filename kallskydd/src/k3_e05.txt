@@ -123,7 +123,7 @@ Viktor|B1|Han har inte sovit ordentligt på flera dagar. Och fråga mig inte vem
 Ann-Sofie|B1|Jag har int tänkt fråga. Men jag vill gärna använda hans bilder på kättingen i morgon.|물어볼 생각 없었어요. 그래도 내일 사슬 사진은 쓰고 싶어요.
 Viktor|B2|Bilderna kan du få, med Stockholmspostens namn under. Men han citeras inte, han beskrivs inte och han finns inte med i någon text – varken hos dig eller hos mig.|사진은 드릴 수 있어요. 밑에 스톡홀름스포스텐 이름을 달고요. 하지만 저 사람은 인용되지도, 묘사되지도 않고, 어떤 기사에도 등장하지 않아요. 당신 쪽에서도 제 쪽에서도요.
 Ann-Sofie|B2|Då har vi samma regel. I eftermiddags sa du att du vet var spåret vid Gotland slutar, men du sa int hur – och det tänker jag int heller fråga om.|그럼 규칙이 같네요. 오후에 고틀란드 흔적이 어디서 끝나는지 안다고 하면서, 어떻게 아는지는 말 안 했죠. 그것도 안 물을 거예요.
-Viktor|A2|Tack. Vad har du som jag inte har?|고마워요. 당신한텐 있고 나한텐 없는 게 뭐예요?
+Viktor|A2|Tack. Vad har du som jag inte har?|고마워요. 당신한텐 있고 저한텐 없는 게 뭐예요?
 Ann-Sofie|B2|En person som har sett polisens sjökort säger att släpspåret här i viken är nästan sextio kilometer långt. Vem det är säger jag int, och du kan int skriva det förrän du har en egen bekräftelse.|경찰 해도를 본 사람이 그러는데, 이 만에 난 닻 끈 흔적이 거의 60킬로미터래요. 누군지는 말 안 해요. 그리고 당신도 따로 확인받기 전엔 그걸 쓰면 안 돼요.
 Viktor|B2|Sextio här och fyrtio vid Gotland. Ju fler kilometer det blir, desto svårare blir det att kalla det en olycka.|여기 60, 고틀란드 40. 킬로미터가 늘어날수록 사고라고 부르기가 더 어려워지네요.
 Ann-Sofie|B1|Det är därför försvarsadvokaterna int pratar om olyckor. De pratar om jurisdiktion. Ge mig en servett.|그래서 변호인들은 사고 얘길 안 해요. 관할권 얘기를 하죠. 냅킨 좀 줘 봐요.
@@ -136,7 +136,7 @@ Ann-Sofie|B1|Som int svarar i telefon. Fast fartyget har säkert aldrig ens vari
 Viktor|B1|Finland har beslagtagit fartyget, men det är oklart vilket land som ska döma.|핀란드가 배를 압류했지만, 어느 나라가 재판할지는 불분명하네요.
 Ann-Sofie|B2|Våra åklagare säger att skadan drabbade Finland och därför hör hemma i en finsk domstol. Försvaret kommer att säga att det var en olycka i den ekonomiska zonen och att bara Gabon får döma – och då kan det ta år innan någon vet vem som har rätt.|우리 검찰은 피해가 핀란드에 났으니 핀란드 법정에서 다뤄야 한다고 해요. 변호인 측은 경제수역에서 난 사고고 가봉만 재판할 수 있다고 하겠죠. 그러면 누가 옳은지 알기까지 몇 년이 걸릴 수도 있어요.
 Viktor|B2|Och under tiden ligger ett ankare på botten öster om Gotland, medan rederiet hinner byta namn på fartyget en femte gång.|그리고 그동안 닻 하나는 고틀란드 동쪽 바닥에 누워 있고, 선사는 그 배 이름을 다섯 번째로 바꿀 시간을 버는 거죠.
-Ann-Sofie|B1|Därför behöver vi varandra. Du har Gotland, jag har viken, och ingen av oss har hela kartan.|그래서 우리가 서로 필요한 거예요. 당신은 고틀란드를, 나는 이 만을 가졌고, 우리 둘 다 지도 전체는 없죠.
+Ann-Sofie|B1|Därför behöver vi varandra. Du har Gotland, jag har viken, och ingen av oss har hela kartan.|그래서 우리가 서로 필요한 거예요. 당신은 고틀란드를, 저는 이 만을 가졌고, 우리 둘 다 지도 전체는 없죠.
 Viktor|B1|Hur fungerar källskyddet hos er? Jag vill veta vad som händer om en finsk domstol frågar dig om personen med sjökortet.|여긴 취재원 보호가 어떻게 돼요? 핀란드 법원이 그 해도 본 사람에 대해 물으면 어떻게 되는지 알고 싶어요.
 Ann-Sofie|B2|Hos oss är det en rättighet som står i grundlagen och i yttrandefrihetslagen. En domstol kan bara tvinga mig att avslöja en källa om brottet kan ge minst sex års fängelse – och skadegörelse når int dit.|우리한텐 헌법이랑 표현의 자유법에 있는 권리예요. 법원이 기자한테 취재원을 밝히라고 강제할 수 있는 건 최고 징역 6년 이상인 범죄일 때뿐이에요. 그리고 기물 손괴는 거기까지 안 가요.
 Viktor|B2|Hos oss är det mer än en rättighet. Jag har tystnadsplikt, och om jag röjer en källa utan lov kan jag själv dömas – så den dörren är stängd redan innan någon knackar.|우리한텐 권리 그 이상이에요. 저한텐 침묵 의무가 있어서, 허락 없이 취재원을 드러내면 제가 처벌받을 수 있어요. 그러니까 그 문은 누가 두드리기도 전에 이미 닫혀 있는 거죠.

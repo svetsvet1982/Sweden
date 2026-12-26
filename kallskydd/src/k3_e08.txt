@@ -42,7 +42,7 @@ Lars|B2|Det tror jag på. Och oavsett vem som skickade det har ni tystnadsplikt 
 Viktor|A2|Ett bete, alltså. Inte en källa.|그러니까 미끼네요. 취재원이 아니라.
 Lars|B2|Det vet vi inte än, och därför ska ni inte gå i fällan innan ni vet vilken sorts fälla det är. Svensk polis får inte framkalla brott genom brottsprovokation – men den som har skickat det här följer knappast svenska regler.|그건 아직 모릅니다. 그러니까 어떤 종류의 함정인지 알기 전에 함정에 빠지면 안 되는 거예요. 스웨덴 경찰은 범죄 유발로 범행을 끌어내선 안 됩니다. 하지만 이걸 보낸 사람이 스웨덴 규칙을 따를 것 같진 않군요.
 # 장면 2 — 오전 10시 30분, Källaren 보도 회의 (닫힌 문, 소피아의 커피잔, 라르스가 들고 온 갈색 봉투와 서명 목록 한 장)
-Fredrik|A2|Jag hörde att ni hade möte med Lars redan klockan nio. Vad har hänt?|9시에 벌써 라르스 씨랑 회의했다며. 무슨 일이야?
+Fredrik|A2|Jag hörde att ni hade möte med Lars redan klockan nio. Vad har hänt?|9시에 벌써 라르스 씨랑 회의하셨다면서요. 무슨 일이에요?
 Sofia|B1|Källaren har fått en handling som ser ut att komma från MUST. Den är stämplad hemlig och handlar om Eventide Star.|Källaren에 MUST에서 나온 것 같은 문서가 들어왔어. 기밀 도장이 찍혀 있고, Eventide Star에 관한 거야.
 Fredrik|A1|Jävlar. Äkta?|세상에. 진짜예요?
 Viktor|B1|Vi vet inte. Vi har bara sett första sidan, och Amira ska undersöka filen i dag.|몰라. 첫 쪽만 봤어. 아미라가 오늘 파일을 조사할 거야.
@@ -124,11 +124,11 @@ Noah|A1|Nej då. Kom in.|아니요. 들어오세요.
 Katja|B1|Jag var ändå i huset och lämnade min faktura till ekonomiavdelningen, så jag tänkte säga hej.|어차피 건물에 와서 경리부에 청구서를 내고 가는 길이라, 인사나 하려고요.
 Noah|A2|Kaffe? Med mjölk?|커피요? 우유 넣어요?
 Katja|A2|Noah, tack. Lite mjölk, inget socker.|노아, 고마워요. 우유 조금, 설탕은 빼고요.
-Amira|A1|Hej, Katja.|안녕, 카탸.
+Amira|A1|Hej, Katja.|안녕하세요, 카탸.
 Katja|A2|Är det där Försvarsmaktens gamla mall? Den känner jag igen.|저거 국군 옛날 양식이에요? 알아보겠는데요.
-Amira|B1|Ett gammalt dokument som har legat öppet på nätet i flera år. Inget spännande.|몇 년째 인터넷에 공개돼 있는 옛 문서야. 별거 아니야.
+Amira|B1|Ett gammalt dokument som har legat öppet på nätet i flera år. Inget spännande.|몇 년째 인터넷에 공개돼 있는 옛 문서예요. 별거 아니에요.
 Katja|B1|Amira, behöver ni hjälp? Jag har jobbat med försvarsdokument förut.|아미라, 도움 필요해요? 저 전에 국방 문서 다뤄 봤어요.
-Amira|B1|Tack, men vi klarar oss. Jag stänger den här ändå, batteriet håller på att ta slut.|고맙지만 괜찮아. 어차피 이거 닫을 거야. 배터리가 다 돼 가거든.
+Amira|B1|Tack, men vi klarar oss. Jag stänger den här ändå, batteriet håller på att ta slut.|고맙지만 괜찮아요. 어차피 이거 닫을 거예요. 배터리가 다 돼 가거든요.
 Katja|B1|Det var bara ett erbjudande. Jag sålde analyser av öppna försvarsdokument till en tysk tidning i vintras.|그냥 제안이었어요. 지난겨울에 독일 신문에 공개 국방 문서 분석을 팔았거든요.
 Noah|A2|Här. Lite mjölk. Inget socker.|여기요. 우유 조금. 설탕 없이.
 Katja|A2|Noah, du är en ängel. Hur går det med drönarna?|노아, 천사네요. 드론 건은 어떻게 돼 가요?

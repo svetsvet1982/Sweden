@@ -73,7 +73,7 @@ Viktor|B1|Han har bilder på Kustbevakningens fartyg från gryningen. Och han ha
 Sofia|B2|Då vill jag att någon påminner honom om att vännen har meddelarskydd, men att skyddet inte gäller om han lämnar ut något som rör rikets säkerhet.|그럼 누가 헨릭한테 일깨워 줘. 그 친구는 제보자 보호를 받지만, 국가 안보에 관한 걸 넘기면 그 보호가 적용되지 않는다는 걸.
 Viktor|A2|Jag ringer honom. Han svarar alltid efter tredje signalen.|내가 전화할게. 늘 신호가 세 번 가야 받아.
 Fredrik|B1|Hälsa Hesa att jag vill ha bilderna så fort han kommer åt nätet. Det är ju hans hemtrakt.|헤사한테 인터넷 되는 대로 사진 보내 달라고 전해 줘. 거기가 그 사람 고향이잖아.
-Amira|B1|Han kommer inte åt något nät, Fredrik. Hela byn sitter utan internet, det var ju därför han märkte det.|헤사는 인터넷 못 써요, 프레드릭. 마을 전체가 인터넷이 끊겼어요. 그래서 알아챈 거잖아요.
+Amira|B1|Han kommer inte åt något nät, Fredrik. Hela byn sitter utan internet, det var ju därför han märkte det.|헤사는 인터넷 못 써, 프레드릭. 마을 전체가 인터넷이 끊겼어. 그래서 알아챈 거잖아.
 Fredrik|A2|Mobilen, då. Kapten väntar.|그럼 휴대폰으로. 캡틴이 기다린다.
 # 장면 3 — 오전 9시 40분, Källaren, 아미라의 모니터 두 대 앞 (상업용 AIS 아카이브, 수신국 두 곳의 원시 로그, 부두의 헨릭과 스피커폰)
 Amira|A1|Viktor. Kom hit.|빅토르. 이리 와.

@@ -20,7 +20,7 @@ Viktor|B2|Nej, jag är journalist på Stockholmsposten. Förlåt – jag önskar
 Saga|A1|Mamma, jag är hungrig.|엄마, 배고파.
 Leila|B1|Vi skulle hälsa på min pappa i Beirut. Han fyller åttio i morgon, och nu vet jag inte ens om vi hinner dit.|베이루트에 계신 아빠 뵈러 가려던 참이었어요. 내일 여든이 되시는데, 이젠 제때 갈 수 있을지도 모르겠어요.
 Viktor|A1|Hur gammal är du?|넌 몇 살이니?
-Saga|A1|Nio. Jag såg drönarna!|아홉 살이요. 나 드론 봤어요!
+Saga|A1|Nio. Jag såg drönarna!|아홉 살이요. 저 드론 봤어요!
 Viktor|A1|Såg du dem?|봤어?
 Saga|A2|Från fönstret på planet. Tre små ljus. De dansade.|비행기 창문으로요. 작은 불빛 세 개. 춤추고 있었어요.
 Leila|B1|Vi satt redan i planet när piloten sa att vi måste gå av. Hon tyckte att det var spännande, men jag tänkte på helt andra saker.|이미 비행기에 타고 있었는데 기장이 내려야 한다고 했어요. 애는 신난다고 생각했지만, 저는 전혀 다른 생각을 했죠.
@@ -108,7 +108,7 @@ Noah|A1|Vem betalade dig?|누가 돈 줬어?
 Emil|A2|Jag fick tre tusen kronor i en app. Från ett företag, typ. Jag vet inte vem.|앱으로 3천 크로나 받았어요. 무슨 회사 같은 데서요. 누군지는 몰라요.
 Viktor|A2|Hur hittade de dig?|그 사람들이 널 어떻게 찾았어?
 Emil|B1|Jag la upp drönarklipp på Tiktok, från matcherna och från sjön. Någon skrev att jag var bra och att det fanns jobb för folk som kunde flyga.|틱톡에 드론 영상 올렸어요. 경기랑 호수에서 찍은 거요. 누가 제가 잘한다고, 날릴 줄 아는 사람한테 일이 있다고 댓글 달았어요.
-Tiina|B2|Den drönaren fick han i julklapp av sin pappa i Åbo. Jag sa att den var för dyr för en sjuttonåring, men ingen lyssnar på mig när det gäller presenter.|그 드론, 오보(투르쿠)에 사는 애 아빠가 크리스마스 선물로 준 거예요. 열일곱 살한테 너무 비싸다고 했는데, 선물 얘기만 나오면 아무도 내 말을 안 들어요.
+Tiina|B2|Den drönaren fick han i julklapp av sin pappa i Åbo. Jag sa att den var för dyr för en sjuttonåring, men ingen lyssnar på mig när det gäller presenter.|그 드론, 오보(투르쿠)에 사는 애 아빠가 크리스마스 선물로 준 거예요. 열일곱 살한테 너무 비싸다고 했는데, 선물 얘기만 나오면 아무도 제 말을 안 들어요.
 Emil|A1|Förlåt, mamma.|미안해, 엄마.
 Viktor|B1|Fick du veta i förväg var och när du skulle flyga?|어디서, 언제 날려야 하는지 미리 들었어?
 Emil|B1|Bara en karta med en prick, och klockslaget: 21.40. De sa att jag skulle filma lamporna i tjugo minuter och sedan åka hem.|점 찍힌 지도 하나랑 시각만요. 21시 40분. 불빛을 20분 찍고 집에 가라고 했어요.

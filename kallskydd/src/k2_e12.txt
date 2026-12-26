@@ -107,11 +107,11 @@ Amira|B1|Hon nämnde Strandvägen. Lunch en gång i månaden, nära hans kontor 
 Viktor|B1|Nordhavns kontor ligger på Strandvägen. Det skrev jag i mitt block i januari, efter mässan.|Nordhavn 사무실이 스트란드베겐에 있어. 1월에 박람회 끝나고 수첩에 적어 뒀지.
 Amira|B2|Och jag sa då att det finns minst trettio byråer på Strandvägen, vilket fortfarande gäller. Hon har inte sagt Nordhavn, och vi kan inte hitta någon Sebastian Rehn hos dem, eftersom de inte publicerar några namn.|그리고 그때 내가 스트란드베겐에 대행사가 최소 서른 개라고 했잖아. 그건 지금도 마찬가지야. 그녀는 Nordhavn이라고 한 적 없고, 그쪽에서 세바스티안 렌을 찾을 수도 없어. 직원 이름을 하나도 안 올리니까.
 Lars|B2|Låt oss ändå anta att det leder dit. Vi kan skydda det hon berättar om Nordhavn. Vi kan inte skydda henne från det hon själv har gjort.|그래도 그쪽으로 이어진다고 가정해 봅시다. 그녀가 Nordhavn에 대해 말한 건 보호할 수 있어요. 그녀가 직접 한 일로부터 그녀를 보호할 순 없습니다.
-Sofia|A2|Förklara skillnaden. Långsamt.|차이를 설명해 줘. 천천히.
+Sofia|A2|Förklara skillnaden. Långsamt.|차이를 설명해 주세요. 천천히요.
 Lars|B2|Det hon berättar för oss omfattas av meddelarfriheten, och Försäkringskassan får inte straffa henne för att hon har pratat med en tidning. Men meddelarskyddet är inget frikort: om hon har tagit emot pengar för att fatta vissa beslut i tjänsten är det tagande av muta, och det brottet försvinner inte för att hon berättar om det för oss.|그녀가 우리에게 말하는 건 제보의 자유에 해당하고, 사회보험청은 그녀가 신문과 얘기했다는 이유로 처벌할 수 없습니다. 하지만 제보자 보호는 면죄부가 아니에요. 직무상 특정한 결정을 내리는 대가로 돈을 받았다면 그건 뇌물 수수죄고, 그 죄는 그녀가 우리에게 털어놓는다고 사라지지 않습니다.
 Viktor|B1|Hon kallar det ett lån. Det står ”Lån” på överföringen, och han har aldrig bett om pengarna tillbaka.|그녀는 대출이라고 해. 이체 메모에 "대출"이라고 적혀 있고, 그 남자는 한 번도 돈을 돌려 달라고 안 했어.
 Lars|B2|Ett räntefritt lån som ingen kräver tillbaka är också en förmån. Frågan är om förmånen hänger ihop med hennes tjänst, och det är precis dit dina tre datum pekar.|아무도 갚으라 하지 않는 무이자 대출도 이익입니다. 문제는 그 이익이 그녀의 직무와 연결돼 있느냐인데, 그 세 날짜가 가리키는 곳이 바로 거기죠.
-Sofia|A1|Och handlingarna?|그리고 문서들은?
+Sofia|A1|Och handlingarna?|그리고 문서들은요?
 Lars|B2|Ta inte emot några ärendeakter från henne. Det hon säger muntligt är skyddat, men den som lämnar ut en hemlig allmän handling är inte skyddad, och de akterna är fulla av människors diagnoser.|그녀한테서 사건 서류는 하나도 받지 마세요. 말로 하는 건 보호되지만, 비밀로 분류된 공문서를 내주는 사람은 보호받지 못합니다. 게다가 그 서류들엔 사람들의 진단명이 가득하고요.
 Amira|A2|Hon har inte erbjudit några. Bara hans telefon.|아무것도 주겠다고 안 했어요. 그 사람 폰뿐이에요.
 Viktor|B1|Och den telefonen är ingen allmän handling. Den är hennes, eller i alla fall Sebastians.|그리고 그 폰은 공문서가 아니야. 그녀 거야. 아니면 적어도 세바스티안 거든가.

@@ -81,25 +81,25 @@ Katja|A2|Så det här är ett bemötande. Med polis.|그러니까 이게 반론 
 Viktor|B1|Ja. Och du kan gå när du vill, det här är inget förhör.|네. 그리고 원하면 언제든 나가도 돼요. 이건 심문이 아니니까.
 Katja|A1|Jag stannar. Börja.|있을게요. 시작해요.
 Amira|B1|Fyrtio artiklar sedan 2023. I trettioen av dem finns ett fel, och felen pekar alltid åt samma håll.|2023년 이후 기사 40편. 그중 31편에 오류가 있어요. 그리고 오류는 늘 같은 방향을 가리켜요.
-Katja|B1|Amira, jag skriver snabbt och säljer billigt. Har du någonsin läst en frilansares text som är helt utan fel?|아미라, 난 빨리 쓰고 싸게 팔아요. 오류가 하나도 없는 프리랜서 글, 읽어 본 적 있어요?
+Katja|B1|Amira, jag skriver snabbt och säljer billigt. Har du någonsin läst en frilansares text som är helt utan fel?|아미라, 전 빨리 쓰고 싸게 팔아요. 오류가 하나도 없는 프리랜서 글, 읽어 본 적 있어요?
 Amira|B1|Ja. Vi läste fyrtio texter av tre andra frilansare om samma händelser. Nio fel, och de gick åt båda hållen.|네. 같은 사건을 다룬 다른 프리랜서 셋의 글 40편을 읽었어요. 오류 아홉 개, 그것도 양쪽 방향이었어요.
 Katja|A2|Viktor, alla gör fel ibland. Även du.|빅토르, 누구나 가끔 틀려요. 당신도요.
-Viktor|B2|Det stämmer, och mina fel har kostat mer än jag tycker om att tänka på. Men mina fel gynnar inte alltid samma land.|맞아요. 그리고 내 실수들은 생각하기도 싫을 만큼 큰 대가를 치르게 했죠. 하지만 내 실수가 늘 같은 나라에 이득이 되진 않아요.
+Viktor|B2|Det stämmer, och mina fel har kostat mer än jag tycker om att tänka på. Men mina fel gynnar inte alltid samma land.|맞아요. 그리고 제 실수들은 생각하기도 싫을 만큼 큰 대가를 치르게 했죠. 하지만 제 실수가 늘 같은 나라에 이득이 되진 않아요.
 Katja|B1|Det där är en tolkning, inte ett bevis. Det vet du bättre än någon annan här.|그건 해석이지 증거가 아니에요. 여기 있는 누구보다 당신이 더 잘 알잖아요.
 Viktor|A2|Då tar vi bilden. Den tredje.|그럼 사진 얘기 하죠. 세 번째 사진.
 Katja|A1|Vilken bild?|무슨 사진요?
 Viktor|B2|Radarbilden från den artonde mars, klockan fem över två. Du sa att du hittade den i arkivet, men enligt Orbitum beställde ditt konto bilden den sextonde, två dygn innan kabeln gick av.|3월 18일 2시 5분의 레이더 사진. 아카이브에서 찾았다고 했죠. 그런데 오르비툼에 따르면 당신 계정이 16일에 그걸 주문했어요. 케이블이 끊기기 이틀 전에.
-Katja|B2|Kunderna beställer bevakning av halva Östersjön varje natt. Jag beställde ett område, inte en händelse, och att något hände just där kan knappast vara mitt fel.|고객들은 매일 밤 발트해 절반을 감시 촬영으로 주문해요. 난 사건이 아니라 구역을 주문했어요. 하필 거기서 뭔가 일어난 게 내 잘못일 리는 없죠.
+Katja|B2|Kunderna beställer bevakning av halva Östersjön varje natt. Jag beställde ett område, inte en händelse, och att något hände just där kan knappast vara mitt fel.|고객들은 매일 밤 발트해 절반을 감시 촬영으로 주문해요. 전 사건이 아니라 구역을 주문했어요. 하필 거기서 뭔가 일어난 게 제 잘못일 리는 없죠.
 Sofia|A2|Varför sa du ”arkivet”, då?|그럼 왜 '아카이브'라고 했죠?
 Katja|A1|Vana. Förlåt.|습관이에요. 미안해요.
-Amira|B1|Den åttonde april klockan 19.52 kopierade gästkontot hela min mapp med källor. Du gick in genom entrén elva minuter tidigare.|4월 8일 19시 52분에 게스트 계정이 내 취재원 폴더를 통째로 복사했어요. 당신은 그 11분 전에 정문으로 들어왔고요.
-Katja|B2|Amira, det kontot använde alla. Konsulten hade det i två veckor, och han satt i huset hela den kvällen, det vet ni lika väl som jag.|아미라, 그 계정은 다들 썼어요. 컨설턴트가 2주 동안 썼고, 그날 저녁 내내 건물에 있었어요. 당신들도 나만큼 잘 알잖아요.
+Amira|B1|Den åttonde april klockan 19.52 kopierade gästkontot hela min mapp med källor. Du gick in genom entrén elva minuter tidigare.|4월 8일 19시 52분에 게스트 계정이 제 취재원 폴더를 통째로 복사했어요. 당신은 그 11분 전에 정문으로 들어왔고요.
+Katja|B2|Amira, det kontot använde alla. Konsulten hade det i två veckor, och han satt i huset hela den kvällen, det vet ni lika väl som jag.|아미라, 그 계정은 다들 썼어요. 컨설턴트가 2주 동안 썼고, 그날 저녁 내내 건물에 있었어요. 당신들도 저만큼 잘 알잖아요.
 Amira|A1|Hur vet du det?|그걸 어떻게 알아요?
 Katja|A2|Jag såg honom i hissen. Det är ett litet hus.|엘리베이터에서 봤어요. 작은 건물이잖아요.
 Viktor|A2|Då tar vi Slite.|그럼 슬리테 얘기 하죠.
 Katja|A1|Slite?|슬리테요?
-Viktor|B1|I måndags vid kaffemaskinen sa jag att marinen följde två fartyg utanför Slite sedan i söndags. Det var inte sant. Jag hittade på det.|월요일에 커피 머신 앞에서 해군이 일요일부터 슬리테 앞바다에서 배 두 척을 쫓고 있다고 했죠. 사실이 아니었어요. 내가 지어낸 거예요.
-Katja|A2|Du ljög för mig?|나한테 거짓말했어요?
+Viktor|B1|I måndags vid kaffemaskinen sa jag att marinen följde två fartyg utanför Slite sedan i söndags. Det var inte sant. Jag hittade på det.|월요일에 커피 머신 앞에서 해군이 일요일부터 슬리테 앞바다에서 배 두 척을 쫓고 있다고 했죠. 사실이 아니었어요. 제가 지어낸 거예요.
+Katja|A2|Du ljög för mig?|저한테 거짓말했어요?
 Viktor|B2|Ja, och varje steg står i ett förseglat PM med datum och klockslag, som du har rätt att läsa. Två andra personer fick andra hamnar och andra siffror, och deras versioner har inte dykt upp någonstans.|네. 그리고 모든 단계가 날짜와 시각과 함께 봉인 메모에 적혀 있어요. 당신은 그걸 읽을 권리가 있고요. 다른 두 사람은 다른 항구, 다른 숫자를 받았는데, 그 버전들은 어디에도 나타나지 않았어요.
 Amira|B1|Din version publicerades i går 18.28 i kanalen Baltijskij Dozor. Slite, två fartyg, sedan söndag. Ordagrant.|당신 버전은 어제 18시 28분에 발티스키 도조르 채널에 올라왔어요. 슬리테, 두 척, 일요일부터. 글자 그대로.
 Sofia|A1|Katja? Vill du svara?|카탸? 답하겠어요?
@@ -109,34 +109,34 @@ Katja|B1|Jag kan ha nämnt det för någon. På en bar, kanske, eller i telefon 
 Viktor|B2|Det kan du ha gjort, och i så fall vill jag veta vem du sa det till, eftersom just den personen skickade det vidare till en rysk kanal på drygt två dygn.|그랬을 수도 있죠. 그렇다면 누구한테 말했는지 알고 싶어요. 바로 그 사람이 이틀 남짓 만에 그걸 러시아 채널에 넘겼으니까.
 Katja|A1|Ingen. Ingen särskild.|아무도요. 특별한 사람은 없어요.
 # 장면 4 — 저녁 8시 40분, 같은 사무실 (아미라가 처음으로 봉투가 아닌 자기 수첩을 펼친다)
-Amira|B1|Karwan. Min kusin i Erbil. Hans namn stod på listan som du kopierade.|카르완. 에르빌에 사는 내 사촌이요. 당신이 복사한 명단에 그 애 이름이 있었어요.
+Amira|B1|Karwan. Min kusin i Erbil. Hans namn stod på listan som du kopierade.|카르완. 에르빌에 사는 제 사촌이요. 당신이 복사한 명단에 그 애 이름이 있었어요.
 Katja|A2|Jag vet inte vem det är.|누군지 몰라요.
-Amira|B2|Förra onsdagen klockan tio på kvällen ringde en man till min mamma i Angered. Han sa Karwans namn, med efternamn, och frågade om jag fortfarande skrev om båtar. Hon har inte sovit ordentligt sedan dess.|지난주 수요일 밤 열 시에 어떤 남자가 앙에레드에 사는 우리 엄마한테 전화했어요. 카르완 이름을 성까지 대고, 내가 아직도 배에 대해 쓰냐고 물었죠. 엄마는 그 뒤로 잠을 제대로 못 자요.
+Amira|B2|Förra onsdagen klockan tio på kvällen ringde en man till min mamma i Angered. Han sa Karwans namn, med efternamn, och frågade om jag fortfarande skrev om båtar. Hon har inte sovit ordentligt sedan dess.|지난주 수요일 밤 열 시에 어떤 남자가 앙에레드에 사는 우리 엄마한테 전화했어요. 카르완 이름을 성까지 대고, 제가 아직도 배에 대해 쓰냐고 물었죠. 엄마는 그 뒤로 잠을 제대로 못 자요.
 Katja|A1|Ringde de henne?|그 사람들이 어머님한테 전화했어요?
 Amira|A2|Visste du inte det?|몰랐어요?
-Katja|B1|Nej. Jag lämnar bara över saker. Vad de gör sedan får jag aldrig veta, och jag har slutat fråga.|몰랐어요. 난 넘기기만 해요. 그 뒤에 그들이 뭘 하는지는 절대 몰라요. 묻는 것도 그만뒀고요.
+Katja|B1|Nej. Jag lämnar bara över saker. Vad de gör sedan får jag aldrig veta, och jag har slutat fråga.|몰랐어요. 전 넘기기만 해요. 그 뒤에 그들이 뭘 하는지는 절대 몰라요. 묻는 것도 그만뒀고요.
 Viktor|A2|Vilka är ”de”, Katja?|'그들'이 누구죠, 카탸?
-Katja|B2|Jag vet inte vad de heter, och jag tror inte att de vet vad jag heter heller, inte på riktigt. Jag är ett nummer i en telefon på ett kontor som jag aldrig har sett.|그들 이름은 몰라요. 그들도 진짜로는 내 이름을 모를 거예요. 난 한 번도 본 적 없는 사무실의 어떤 전화기 속 번호일 뿐이에요.
+Katja|B2|Jag vet inte vad de heter, och jag tror inte att de vet vad jag heter heller, inte på riktigt. Jag är ett nummer i en telefon på ett kontor som jag aldrig har sett.|그들 이름은 몰라요. 그들도 진짜로는 제 이름을 모를 거예요. 전 한 번도 본 적 없는 사무실의 어떤 전화기 속 번호일 뿐이에요.
 Sofia|A2|Varför gör du det här?|왜 이런 일을 하는 거예요?
 Katja|A2|Min mamma bor kvar i Sankt Petersburg.|우리 엄마는 아직 상트페테르부르크에 살아요.
 Amira|A2|Vet hon vad du gör?|어머님은 당신이 뭘 하는지 아세요?
 Katja|B2|Hon tror att jag skriver om miljön. Hon är sextiosex och var lärare i trettio år, pensionen räcker knappt till hyran och medicinerna, och varje söndag skickar hon bilder på tomaterna som hon odlar på balkongen.|환경에 대해 쓰는 줄 알아요. 예순여섯이고, 삼십 년 동안 교사였어요. 연금은 집세랑 약값에도 빠듯하고요. 일요일마다 발코니에서 키우는 토마토 사진을 보내 줘요.
 Sofia|A2|Och lägenheten?|그럼 아파트는요?
-Katja|B1|De sa att hon skulle förlora sin lägenhet om jag inte gjorde som de ville.|그들이 그랬어요. 내가 시키는 대로 안 하면 엄마가 아파트를 잃게 될 거라고.
+Katja|B1|De sa att hon skulle förlora sin lägenhet om jag inte gjorde som de ville.|그들이 그랬어요. 시키는 대로 제가 안 하면 엄마가 아파트를 잃게 될 거라고.
 Viktor|A2|När sa de det första gången?|처음 그 말을 한 게 언제였어요?
 Katja|B2|Våren 2017, innan jag reste hit. En man kom hem till oss med blommor till mamma och sa att staten gärna hjälper begåvade unga kvinnor att studera utomlands, om de bara gör några små tjänster ibland.|2017년 봄, 여기 오기 전이요. 한 남자가 엄마 줄 꽃을 들고 우리 집에 와서는, 국가는 재능 있는 젊은 여성들이 외국에서 공부하는 걸 기꺼이 돕는다고 했어요. 가끔 작은 부탁 몇 가지만 들어준다면요.
 Amira|A2|Små tjänster. Som vad?|작은 부탁. 예를 들면요?
 Katja|B1|I början bara att skriva upp namn på lärare och studenter. Sedan att gå på seminarier och berätta vem som sa vad. Det kändes som ingenting.|처음엔 그냥 교수랑 학생들 이름 적어 두기. 그다음엔 세미나에 가서 누가 무슨 말을 했는지 전하기. 아무것도 아닌 것 같았어요.
 Sofia|A2|Och ditt äktenskap?|그리고 결혼은요?
-Katja|B1|Det var planerat från början. Jag behövde ett uppehållstillstånd som ingen ifrågasatte. Han visste ingenting, och han förtjänade någon bättre än mig.|처음부터 계획된 거였어요. 아무도 문제 삼지 않을 체류 허가가 필요했거든요. 그 사람은 아무것도 몰랐어요. 나보다 나은 사람을 만났어야 했어요.
+Katja|B1|Det var planerat från början. Jag behövde ett uppehållstillstånd som ingen ifrågasatte. Han visste ingenting, och han förtjänade någon bättre än mig.|처음부터 계획된 거였어요. 아무도 문제 삼지 않을 체류 허가가 필요했거든요. 그 사람은 아무것도 몰랐어요. 저보다 나은 사람을 만났어야 했어요.
 Viktor|B2|Och felen i artiklarna? Ett datum här, en siffra där, sådant som ingen redaktör orkar kontrollera en fredag eftermiddag.|그럼 기사 속 오류는요? 여기 날짜 하나, 저기 숫자 하나. 금요일 오후엔 어떤 편집자도 굳이 확인하지 않을 그런 것들.
-Katja|B2|Det var det enda jag tyckte att jag var bra på. Ingen lögn, bara en sanning som är lite fel. De sa att det fungerar bättre än propaganda, och där hade de tyvärr rätt.|그게 내가 잘한다고 생각한 유일한 일이었어요. 거짓말이 아니라 조금 틀린 진실. 그게 선전보다 잘 먹힌다고 했죠. 안타깝게도 그 말은 맞았어요.
+Katja|B2|Det var det enda jag tyckte att jag var bra på. Ingen lögn, bara en sanning som är lite fel. De sa att det fungerar bättre än propaganda, och där hade de tyvärr rätt.|그게 제가 잘한다고 생각한 유일한 일이었어요. 거짓말이 아니라 조금 틀린 진실. 그게 선전보다 잘 먹힌다고 했죠. 안타깝게도 그 말은 맞았어요.
 Sofia|A2|Och vår redaktion?|그럼 우리 편집국은요?
-Katja|B2|Den sextonde mars fick jag koordinater och en order: beställ en bild, vänta, och sälj den sedan till Stockholmsposten. Bilden var min biljett in till er.|3월 16일에 좌표랑 지시를 받았어요. 사진을 주문하고, 기다렸다가, 스톡홀름스포스텐에 팔라고. 그 사진이 당신들한테 들어가는 내 입장권이었어요.
+Katja|B2|Den sextonde mars fick jag koordinater och en order: beställ en bild, vänta, och sälj den sedan till Stockholmsposten. Bilden var min biljett in till er.|3월 16일에 좌표랑 지시를 받았어요. 사진을 주문하고, 기다렸다가, 스톡홀름스포스텐에 팔라고. 그 사진이 당신들한테 들어가는 제 입장권이었어요.
 Amira|B1|Så du visste att något skulle hända den natten.|그러니까 그날 밤 뭔가 일어날 거라는 걸 알았던 거네요.
 Katja|B1|Jag visste att jag skulle beställa en bild. Resten har jag försökt att inte tänka på.|사진을 주문해야 한다는 것만 알았어요. 나머지는 생각하지 않으려고 애썼어요.
 Viktor|A2|Och Brevlådan?|그리고 Brevlådan은요?
-Katja|B1|Hur Brevlådan fungerar, ja. Det gav jag dem. Men dokumentet – det var inte jag.|Brevlådan이 어떻게 돌아가는지, 네. 그건 내가 넘겼어요. 하지만 그 문서는 — 내가 아니에요.
+Katja|B1|Hur Brevlådan fungerar, ja. Det gav jag dem. Men dokumentet – det var inte jag.|Brevlådan이 어떻게 돌아가는지, 네. 그건 제가 넘겼어요. 하지만 그 문서는 — 제가 아니에요.
 Sofia|B2|Var noga nu, Katja. Vad exakt gav du dem, och hur fick du tag på det?|이제 정확하게 말해요, 카탸. 정확히 뭘 넘겼고, 그걸 어떻게 손에 넣었죠?
 Katja|B2|Rutinen låg i en mapp som gästkontot kunde öppna i mars: dörr två, ingen text, annars ett dygns karantän. Jag fotograferade sidan och skickade den. Adressen och lösenfrasen har jag aldrig haft.|그 절차 문서가 3월에 게스트 계정으로 열리는 폴더에 있었어요. 2번 문, 텍스트 금지, 아니면 하루 격리. 그 페이지를 찍어서 보냈어요. 주소랑 암호 문구는 가져 본 적이 없어요.
 Amira|A1|Fan.|젠장.
@@ -149,7 +149,7 @@ Rydén|B1|Det kan jag inte lova något om. Men vi vet hur de arbetar, och det br
 Katja|A2|Hör ni? De sjunger där ute.|들려요? 밖에서 노래하네요.
 Sofia|A2|Valborg. Brasan på andra sidan vattnet.|발보리예요. 물 건너편 모닥불.
 Katja|B1|Min första vår i Stockholm trodde jag att hela staden brann. Mamma skrattade i telefonen när jag berättade det.|스톡홀름에서 맞은 첫 봄에 도시 전체가 불타는 줄 알았어요. 엄마한테 말했더니 전화기 너머로 웃더라고요.
-Amira|B2|Jag sa Karwans namn för att knäcka dig. Det var exakt det de gjorde mot min mamma, och jag vet inte om jag är stolt eller äcklad.|당신을 무너뜨리려고 카르완 이름을 꺼냈어요. 그 사람들이 우리 엄마한테 한 짓이랑 똑같죠. 내가 자랑스러운 건지 역겨운 건지 모르겠어요.
+Amira|B2|Jag sa Karwans namn för att knäcka dig. Det var exakt det de gjorde mot min mamma, och jag vet inte om jag är stolt eller äcklad.|당신을 무너뜨리려고 카르완 이름을 꺼냈어요. 그 사람들이 우리 엄마한테 한 짓이랑 똑같죠. 제가 자랑스러운 건지 역겨운 건지 모르겠어요.
 Katja|A1|Förlåt, Amira.|미안해요, 아미라.
 Rydén|A1|Kom nu.|이제 가시죠.
 Viktor|B1|Klockan är halv tio, och Alva har väntat vid sjön sedan nio.|아홉 시 반이야. 알바는 아홉 시부터 호숫가에서 기다렸을 텐데.
@@ -159,7 +159,7 @@ Sofia|A1|Vad tänker du på?|무슨 생각해?
 Viktor|B2|Det som skrämmer mig mest är inte vad hon har gjort, utan vad hon antyder att någon annan fortfarande gör.|내가 제일 무서운 건 그 여자가 한 일이 아니야. 다른 누군가가 아직도 하고 있다고 그 여자가 넌지시 말하는 거지.
 Katja|A1|Viktor.|빅토르.
 Viktor|A1|Ja?|네?
-Katja|A2|Jag var inte den enda hos er.|당신들 쪽에 나만 있었던 게 아니에요.
+Katja|A2|Jag var inte den enda hos er.|당신들 쪽에 저만 있었던 게 아니에요.
 @@footer
 ## 이번 화의 표현
 
@@ -168,8 +168,8 @@ Katja|A2|Jag var inte den enda hos er.|당신들 쪽에 나만 있었던 게 아
 | `A1` | **Sätt dig.** | 앉아요. | *sätta sig*(앉다)는 재귀동사 — 명령형 *sätt* + 재귀대명사 *dig*. 여럿에게는 *Sätt er.* '앉아 있다'는 상태는 *sitta*(*Hon sitter vid fönstret*)로, 동작과 상태를 다른 동사로 구분한다 |
 | `A2` | **Lova nu. Riktigt lova, inte pappa-lova.** | 약속해. 진짜 약속, 아빠식 약속 말고. | 동사 *lova*(약속하다)를 명사처럼 써서 *pappa-lova*라는 말을 즉석에서 만든 10대 말투. 스웨덴어는 이렇게 붙여서 새 합성어를 자유롭게 만든다. 새끼손가락 약속은 *lillfingret* |
 | `A2` | **Min mamma bor kvar i Sankt Petersburg.** | 우리 엄마는 아직 상트페테르부르크에 살아요. | *bo kvar*는 '떠나지 않고 계속 살다'. *kvar*는 '남아 있는' — *stanna kvar*(남아 있다), *Det finns inget kaffe kvar*(커피가 하나도 안 남았다) |
-| `B1` | **De sa att hon skulle förlora sin lägenhet om jag inte gjorde som de ville.** | 내가 시키는 대로 안 하면 엄마가 아파트를 잃게 될 거라고 그들이 말했어요. | 과거 시점에서 본 미래 *skulle* + 원형. 간접화법 안의 *om*-절은 과거형(*gjorde*). *sin lägenhet*은 주어 *hon* 자신의 아파트 — *hennes*를 쓰면 다른 여자의 아파트가 된다 |
-| `B1` | **Hur Brevlådan fungerar, ja. Det gav jag dem. Men dokumentet – det var inte jag.** | Brevlådan이 어떻게 돌아가는지, 네. 그건 내가 넘겼어요. 하지만 그 문서는 — 내가 아니에요. | 목적어 *det*을 문장 맨 앞에 두고 동사를 둘째 자리에(*Det gav jag dem*) — 강조하면서도 V2 어순은 지킨다. *det var inte jag*는 '내가 한 게 아니다'의 가장 흔한 말 |
+| `B1` | **De sa att hon skulle förlora sin lägenhet om jag inte gjorde som de ville.** | 시키는 대로 제가 안 하면 엄마가 아파트를 잃게 될 거라고 그들이 말했어요. | 과거 시점에서 본 미래 *skulle* + 원형. 간접화법 안의 *om*-절은 과거형(*gjorde*). *sin lägenhet*은 주어 *hon* 자신의 아파트 — *hennes*를 쓰면 다른 여자의 아파트가 된다 |
+| `B1` | **Hur Brevlådan fungerar, ja. Det gav jag dem. Men dokumentet – det var inte jag.** | Brevlådan이 어떻게 돌아가는지, 네. 그건 제가 넘겼어요. 하지만 그 문서는 — 제가 아니에요. | 목적어 *det*을 문장 맨 앞에 두고 동사를 둘째 자리에(*Det gav jag dem*) — 강조하면서도 V2 어순은 지킨다. *det var inte jag*는 '내가 한 게 아니다'의 가장 흔한 말 |
 | `B2` | **Det som skrämmer mig mest är inte vad hon har gjort, utan vad hon antyder att någon annan fortfarande gör.** | 내가 제일 무서운 건 그 여자가 한 일이 아니라, 다른 누군가가 아직도 하고 있다고 그 여자가 넌지시 말하는 거야. | *det som …*(~한 것)이 긴 주어가 되고, *inte … utan …*(~가 아니라 …)으로 대비한다. *antyda*는 '직접 말하지 않고 비치다, 암시하다' |
 | 관용구 | **släppa katten ur säcken** | 자루에서 고양이를 풀어 주다 — 비밀을 털어놓다 | 뤼덴의 경고 *tro inte att hon släpper katten ur säcken bara för att…*처럼 쓴다. 영어 *let the cat out of the bag*과 같은 그림. 비슷한 말로 *lägga korten på bordet*(패를 탁자에 내려놓다) |
 | 안보·법 | **olovlig underrättelseverksamhet** | 불법 정보활동죄 | 외국 세력을 위해 몰래 스웨덴 안의 사람이나 정보를 수집하는 활동을 처벌하는 죄. 특히 *flyktingspionage*(망명자 감시)처럼 이주 공동체를 겨냥한 정보 수집이 여기에 해당한다. 카탸의 '이름 적어 두기', 아미라의 취재원 명단 복사가 그 경계에 있다 |

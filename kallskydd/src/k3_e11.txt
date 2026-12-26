@@ -41,7 +41,7 @@ Amira|A1|Fan. Det är tydligt.|젠장. 분명하네.
 Viktor|B1|Det är tydligt, men det bevisar fortfarande inte varför hon gör det. Den frågan kan bara hon själv svara på.|분명하지. 하지만 그 사람이 왜 그러는지는 여전히 증명 못 해. 그 질문엔 그 사람만 대답할 수 있어.
 Noah|A2|IT lovade loggarna i eftermiddag. Bara mappen och tiden, inget annat.|IT가 오늘 오후에 로그 준대요. 폴더랑 시간대만요. 다른 건 없고요.
 Viktor|B2|Bra. Och Elin, Sofia sa ja till eftermiddagen, men det finns villkor: du spelar bara in för vår egen dokumentation, du frågar aldrig om hennes källor – hon är också journalist – och du ljuger inte mer än du måste.|좋아. 그리고 엘린, 소피아가 오늘 오후 건 허락했어. 조건이 있어. 녹음은 우리 내부 기록용으로만, 그 사람 취재원에 대해선 절대 묻지 말 것 — 그 사람도 기자니까 — 그리고 꼭 필요한 것 이상으론 거짓말하지 말 것.
-Elin|A2|Elin Karlsson, frilans, mest magasin. Det är nästan mitt namn.|엘린 카를손, 프리랜서, 주로 잡지. 거의 내 이름이에요.
+Elin|A2|Elin Karlsson, frilans, mest magasin. Det är nästan mitt namn.|엘린 카를손, 프리랜서, 주로 잡지. 거의 제 이름이에요.
 Viktor|B2|Jag sitter på kaféet mittemot hela tiden, och om du skriver ”regn” är jag där inom en minut, vad du än håller på med.|난 내내 맞은편 카페에 있을게. '비'라고 문자 보내면 네가 뭘 하던 중이든 1분 안에 갈게.
 # 장면 2 — 오후 4시, 쇠데르 본데가탄의 작은 바 "Nyckeln" (창가 자리, 하우스 레드와인 두 잔, 엘린의 노트북, 카탸가 수요일마다 앉는다는 바 끝자리)
 Katja|A2|Förlåt, sitter någon här? Det är min vanliga plats.|죄송해요, 여기 누가 앉아요? 제가 늘 앉는 자리라서요.
@@ -85,9 +85,9 @@ Elin|A1|Vilka skäl?|무슨 이유요?
 Katja|B1|Elin, vilka skäl har man att inte gilla någon? Antingen vet man för lite, eller så vet man för mycket. Nu måste jag gå. Tack för sällskapet.|엘린, 누군가를 싫어하는 데 무슨 이유가 있겠어요? 너무 모르거나, 너무 많이 알거나. 이제 가 봐야겠어요. 같이 있어 줘서 고마워요.
 Elin|A2|Detsamma. Lycka till med pixlarna.|저도요. 픽셀들이랑 잘해 봐요.
 Viktor|A2|Hon gick mot Nytorget. Är du okej?|그 사람 뉘토리에트 쪽으로 갔어. 괜찮아?
-Elin|B2|Hon sa mitt namn före nästan varje svar, hon svarade på varannan fråga med en ny fråga, och när jag ljög om min skilsmässa berättade hon om sin – och jag kan inte avgöra om det var sant, och det är det som skrämmer mig.|대답하기 전에 거의 매번 내 이름부터 불렀어요. 질문 두 개 중 하나엔 새 질문으로 되받았고요. 내가 이혼 얘기로 거짓말을 하니까 자기 이혼 얘기를 했는데, 그게 사실이었는지 판단이 안 돼요. 그게 무서워요.
+Elin|B2|Hon sa mitt namn före nästan varje svar, hon svarade på varannan fråga med en ny fråga, och när jag ljög om min skilsmässa berättade hon om sin – och jag kan inte avgöra om det var sant, och det är det som skrämmer mig.|대답하기 전에 거의 매번 제 이름부터 불렀어요. 질문 두 개 중 하나엔 새 질문으로 되받았고요. 제가 이혼 얘기로 거짓말을 하니까 자기 이혼 얘기를 했는데, 그게 사실이었는지 판단이 안 돼요. 그게 무서워요.
 Viktor|A1|Vet hon vem du är?|그 사람이 네가 누군지 알아?
-Elin|B1|Antingen vet hon, eller så ville hon att jag skulle tro att hon vet. Hon ljuger som en häst travar, Viktor. Och det gjorde jag också.|알고 있거나, 아니면 내가 그렇게 믿길 바랐거나. 그 여자, 말이 달리듯 술술 거짓말해요, 빅토르. 그리고 나도 그랬고요.
+Elin|B1|Antingen vet hon, eller så ville hon att jag skulle tro att hon vet. Hon ljuger som en häst travar, Viktor. Och det gjorde jag också.|알고 있거나, 아니면 제가 그렇게 믿길 바랐거나. 그 여자, 말이 달리듯 술술 거짓말해요, 빅토르. 그리고 저도 그랬고요.
 Viktor|B1|Skillnaden är att du går tillbaka och skriver ner varje lögn som du sa. Kom. Noah ringde, loggarna har kommit.|차이는 넌 돌아가서 네가 한 거짓말을 하나하나 다 적어 둔다는 거야. 가자. 노아가 전화했어. 로그가 왔대.
 # 장면 3 — 저녁 6시 10분, Källaren, 노아의 모니터 앞 (스크롤되는 접근 로그, 출입 카드 기록 출력물, 노아 책상 위의 작은 USB 두 개)
 Noah|A1|Kom hit. Titta.|이리 와 봐요. 봐요.

@@ -82,18 +82,18 @@ Liam|B1|Men vad gör jag nu? De väntar ju på att jag ska svara.|근데 이제 
 Viktor|B1|Jag vill att en kollega hör det här. Han heter Noah och kan Snap mycket bättre än jag. Är det okej?|동료 한 명이 이걸 들었으면 해. 노아라고, 스냅은 나보다 훨씬 잘 알아. 괜찮아?
 Liam|A2|Spelar han in?|녹음해요?
 Viktor|A1|Nej. Ingen spelar in.|아니. 아무도 녹음 안 해.
-Noah|B1|Hej Liam, Noah här. Jag är praktikant, och jag har inte ens en penna framme.|안녕, 리암. 노아예요. 인턴이고, 펜도 안 꺼내 놨어요.
+Noah|B1|Hej Liam, Noah här. Jag är praktikant, och jag har inte ens en penna framme.|안녕, 리암. 노아야. 인턴이고, 펜도 안 꺼내 놨어.
 Viktor|A1|Var är din telefon?|폰 어디 있어?
 Liam|A2|Här. Men snapsen försvinner ju. Det finns nästan ingenting kvar.|여기요. 근데 스냅은 사라지잖아요. 남은 게 거의 없어요.
-Noah|B1|Om du har sparat dem i chatten finns de kvar. Läs dem högt, bara texten. Jag vill inte se några bilder.|채팅에 저장해 뒀으면 남아 있어요. 소리 내서 읽어 줘요, 글자만. 사진은 보고 싶지 않아요.
+Noah|B1|Om du har sparat dem i chatten finns de kvar. Läs dem högt, bara texten. Jag vill inte se några bilder.|채팅에 저장해 뒀으면 남아 있어. 소리 내서 읽어 줘, 글자만. 사진은 보고 싶지 않아.
 Liam|B1|Det första kontot hette ”hassel.jobb” och försvann efter en vecka. Sen kom ”lattpara.08” och ”fixarn.08”. Det är samma person, för han skriver likadant, men namnet byts varje måndag.|첫 계정 이름은 'hassel.jobb'였는데 일주일 뒤에 없어졌어요. 그다음엔 'lattpara.08', 그리고 'fixarn.08'. 같은 사람이에요. 쓰는 게 똑같거든요. 근데 이름이 매주 월요일마다 바뀌어요.
 Noah|B2|Varje måndag, alltså. Det är ingen slump, Viktor. Om kontot byts innan någon hinner anmäla det, finns det aldrig något att stänga av. Och ”.08” är bara riktnumret till Stockholm, så det bevisar ingenting.|매주 월요일이라. 우연 아니에요, 빅토르. 누가 신고하기 전에 계정을 바꾸면 정지시킬 게 아예 없는 거죠. 그리고 '.08'은 그냥 스톡홀름 지역번호예요. 그러니까 아무것도 증명 못 해요.
 Viktor|A2|Läs tisdagens meddelande, Liam.|화요일 메시지 읽어 봐, 리암.
 Liam|B1|”Ett jobb, sen är du fri.” Och två emojis, en dörr och en sån där smäll. Men de sa att det inte är farligt, man ska bara lämna en grej vid en dörr och gå därifrån.|'일 하나, 그럼 넌 자유야.' 그리고 이모지 두 개요. 문이랑, 그 '쾅' 같은 거. 근데 위험한 거 아니래요. 그냥 문 앞에 뭐 하나 두고 가면 된대요.
-Noah|B2|Liam, en dörr och en smäll är en kod som vi har sett förut, exakt likadan. Den betyder en sprängning och ingenting annat.|리암, 문이랑 '쾅'은 우리가 전에 본 암호예요. 똑같아요. 그건 폭파라는 뜻이에요. 다른 뜻은 없어요.
+Noah|B2|Liam, en dörr och en smäll är en kod som vi har sett förut, exakt likadan. Den betyder en sprängning och ingenting annat.|리암, 문이랑 '쾅'은 우리가 전에 본 암호야. 똑같아. 그건 폭파라는 뜻이야. 다른 뜻은 없어.
 Viktor|B2|För snart tre veckor sedan lämnade en femtonåring en sådan grej vid en dörr i Vällingby, ett par hundra meter härifrån. Två gamla människor sov där inne.|3주쯤 전에 열다섯 살짜리가 여기서 몇백 미터 떨어진 베링뷔의 어느 문 앞에 그런 걸 두고 갔어. 안에서 노인 두 분이 자고 있었어.
 Liam|A2|Jag har inte svarat dem. Jag lovar.|저 답장 안 했어요. 진짜예요.
-Noah|B1|Bra. Svara inte, radera ingenting och ta inga skärmdumpar, eftersom Snap säger till dem direkt när någon gör det.|잘했어요. 답하지 말고, 아무것도 지우지 말고, 캡처도 하지 마요. 누가 캡처하면 스냅이 바로 걔네한테 알려 주거든요.
+Noah|B1|Bra. Svara inte, radera ingenting och ta inga skärmdumpar, eftersom Snap säger till dem direkt när någon gör det.|잘했어. 답하지 말고, 아무것도 지우지 말고, 캡처도 하지 마. 누가 캡처하면 스냅이 바로 걔네한테 알려 주거든.
 Viktor|B1|Tack, Noah. Nu ringer jag en man som sa att han aldrig skulle ringa mig. Förra veckan gjorde han det ändå.|고마워, 노아. 이제 나한테 절대 전화 안 한다던 사람한테 전화할게. 근데 지난주에 결국 하더라.
 Dejan|B2|Viktor. Om en journalist ringer mig en lördag eftermiddag har något redan gått åt helvete, så säg det rakt ut.|빅토르. 기자가 토요일 오후에 나한테 전화하면 이미 뭔가 엉망이 된 거야. 그러니까 바로 말해.
 Viktor|B1|Jag sitter med en kille på fjorton. Han har en skuld på tjugo tusen efter ett paket som försvann.|열네 살짜리랑 같이 있어. 사라진 소포 하나 때문에 2만 크로나 빚이 생겼대.

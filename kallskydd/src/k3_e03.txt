@@ -89,7 +89,7 @@ Arne|B1|Hä va bara en säkring och en gammal slang. Och det här är Jonas, han
 Jonas|A1|Hej. Ni är från Stockholm?|안녕하세요. 스톡홀름에서 오셨죠?
 Viktor|A2|Ja. Vi skriver om kabeln och om fartyget.|네. 케이블이랑 그 배에 대해 쓰고 있어요.
 Jonas|B1|Då ska ni höra vad jag såg den kvällen, men mitt namn vill jag inte ha i tidningen.|그럼 그날 저녁 제가 본 걸 들어 보세요. 근데 제 이름은 신문에 안 나왔으면 해요.
-Viktor|B2|Då skriver vi ”en fiskare” och ingenting om din båt eller var du lägger dina nät – sådant räcker för att hela Ljugarn ska veta vem det är. Berätta.|그럼 "어부 한 명"이라고만 쓰고, 배나 그물 놓는 자리 얘기는 하나도 안 넣을게요. 그런 것만으로도 류가른 사람들은 누군지 다 알 테니까. 말씀해 주세요.
+Viktor|B2|Då skriver vi ”en fiskare” och ingenting om din båt eller var du lägger dina nät – sådant räcker för att hela Ljugarn ska veta vem det är. Berätta.|그럼 "어부 한 명"이라고만 쓰고, 배나 그물 놓는 자리 얘기는 하나도 안 넣을게요. 그런 것만으로도 류가른 사람들은 누군지 다 알 테니까요. 말씀해 주세요.
 Jonas|B1|Den sjuttonde mars lade jag nät vid niotiden på kvällen. Långt ute låg ett stort fartyg alldeles stilla, och det var helt mörkt – inga lanternor, ingenting.|3월 17일 밤 9시쯤 그물을 놨어요. 먼바다에 큰 배 한 척이 꼼짝 않고 떠 있었는데, 완전히 깜깜했어요. 항해등도, 아무것도 없었어요.
 Sasha|A2|Inga ljus alls? Är du säker?|불이 하나도요? 확실해요?
 Jonas|B1|Helt säker. Jag kollade plottern i båten, för den visar alla fartyg som har AIS på. Där det låg var skärmen tom.|확실해요. 배에 있는 플로터를 봤거든요. AIS 켠 배는 다 나오는데, 그 배가 있던 자리는 화면이 비어 있었어요.

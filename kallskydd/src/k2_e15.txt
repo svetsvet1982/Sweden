@@ -23,7 +23,7 @@ Viktor|A1|Före detta kommunalråd.|전 의장이죠.
 Henrik|B1|Han gick ut genom sidodörren. Jag fick honom bakifrån, med pappret i handen.|옆문으로 나갔어. 뒷모습은 찍었어, 종이 든 손까지.
 Viktor|B1|Linus, då frågar jag dig i stället. Sitter han kvar i kommunfullmäktige?|리누스 씨, 그럼 당신한테 묻죠. 그분 시의원 자리는 그대로입니까?
 Linus|A2|Ja. Han är vald av väljarna.|네. 유권자들이 뽑은 분이니까요.
-Viktor|B1|Och du satt i bedömningsgruppen alla tre gångerna. Det står i protokollen, inte bara i vår artikel.|그리고 당신은 평가단에 세 번 다 있었죠. 우리 기사만이 아니라 회의록에도 나와요.
+Viktor|B1|Och du satt i bedömningsgruppen alla tre gångerna. Det står i protokollen, inte bara i vår artikel.|그리고 당신은 평가단에 세 번 다 있었죠. 저희 기사만이 아니라 회의록에도 나와요.
 Linus|B1|Jag har flyttats till kommunledningskontoret, och där får jag inte prata med medier.|저는 행정총괄실로 옮겼고, 거기선 언론과 얘기하면 안 됩니다.
 Viktor|A1|Vem bestämde det?|누가 정했죠?
 Linus|A2|Ring presstjänsten. Hej då.|공보실에 전화하세요. 안녕히 가세요.
@@ -52,22 +52,22 @@ Elin|B1|Men berätta först vad som hände i fredags, för jag vet bara vad som 
 Benny|B2|Klockan tre kom ett mejl från Trygga Händer: verksamheten har fått ett tillfälligt förbud, alla pass är inställda med omedelbar verkan och tack för förtroendet. Det var inte ens undertecknat.|3시에 Trygga Händer에서 메일이 왔어. 사업이 임시 금지 처분을 받았고, 모든 근무는 즉시 취소, 그동안 믿어 줘서 고맙다고. 서명도 없었어.
 Elin|A2|Och Försäkringskassan?|사회보험청은요?
 Monika|B1|De har stoppat alla utbetalningar till bolaget. Det är rätt, det förstår jag. Men Bennys timmar gick ju genom samma bolag.|회사로 가는 돈을 전부 멈췄대요. 그게 맞는 건 알아요. 근데 베니 시간도 같은 회사를 거쳐 갔잖아요.
-Elin|B1|IVO stoppade dem för att de fuskade, och det var ju det vi ville visa.|IVO가 그 사람들을 멈춘 건 부정을 저질러서고, 그게 바로 우리가 보여 주고 싶던 거잖아요.
+Elin|B1|IVO stoppade dem för att de fuskade, och det var ju det vi ville visa.|IVO가 그 사람들을 멈춘 건 부정을 저질러서고, 그게 바로 저희가 보여 주고 싶던 거잖아요.
 Benny|A2|Grattis. Nu är jag ärlig och ensam.|축하해. 이제 난 정직하고 외로워.
 Elin|A1|Benny …|베니…
 Benny|B1|Det var ett skämt, ett halvt skämt. Det är inte jag som har det värst den här veckan.|농담이야, 반쯤은. 이번 주에 제일 힘든 건 내가 아니야.
 Elin|A1|Vem då?|그럼 누구요?
 Benny|A2|Mamma måste ta ledigt från jobbet igen.|엄마가 또 일을 쉬어야 해.
 Monika|B1|I går och i dag. Chefen på köket säger att det går bra, men hon säger också att det inte kan bli veckor.|어제랑 오늘요. 주방 사장님은 괜찮다고 하는데, 몇 주씩은 안 된다고도 해요.
-Elin|B1|Det är vårt fel att ingen kommer.|아무도 안 오는 건 우리 탓이에요.
+Elin|B1|Det är vårt fel att ingen kommer.|아무도 안 오는 건 저희 탓이에요.
 Benny|B1|Nej. Det är deras fel att ingen kom innan heller.|아니. 전에도 아무도 안 왔던 건 그놈들 탓이지.
-Elin|B2|Men om vi inte hade skrivit något hade det åtminstone kommit någon på dagarna, och din mamma hade kunnat gå till jobbet.|그래도 우리가 아무것도 안 썼으면 적어도 낮엔 누가 왔을 거고, 어머님도 출근하실 수 있었잖아요.
+Elin|B2|Men om vi inte hade skrivit något hade det åtminstone kommit någon på dagarna, och din mamma hade kunnat gå till jobbet.|그래도 저희가 아무것도 안 썼으면 적어도 낮엔 누가 왔을 거고, 어머님도 출근하실 수 있었잖아요.
 Benny|B2|Någon som skrev under på tjugofyra timmar och stannade i fyra. Elin, jag vill inte ha ditt medlidande. Jag vill ha en ny anordnare.|24시간에 서명하고 네 시간 있다 가는 누군가 말이지. 엘린, 난 네 동정 필요 없어. 새 업체가 필요해.
 Elin|A2|Har du ringt några?|몇 군데 전화해 봤어요?
 Benny|B1|Fem stycken i går. Två har ingen personal, en kan börja den första april och en svarade inte.|어제 다섯 군데. 두 곳은 인력이 없고, 한 곳은 4월 1일부터 가능하고, 한 곳은 안 받았어.
 Elin|A1|Och den femte?|다섯 번째는요?
 Benny|B2|De frågade om mamma kunde jobba som anhörigassistent på heltid, så att de bara behövde hitta folk till natten. De ville ha henne, inte mig.|엄마가 가족 보조인으로 풀타임 일할 수 있냐고 묻더라. 그럼 자기들은 밤 사람만 구하면 된다고. 그 사람들은 내가 아니라 엄마를 원한 거야.
-Monika|A2|Jag sa nej. Jag är hans mamma, inte hans schema.|난 싫다고 했어요. 난 이 애 엄마지, 근무표가 아니에요.
+Monika|A2|Jag sa nej. Jag är hans mamma, inte hans schema.|전 싫다고 했어요. 전 이 애 엄마지, 근무표가 아니에요.
 Elin|A2|Vad säger Försäkringskassan om bytet?|사회보험청은 업체 변경에 대해 뭐래요?
 Benny|B1|Att det kan ta ”upp till några veckor” innan ett nytt bolag är godkänt för mig. Jag bad om det skriftligt.|새 회사가 나한테 승인되기까지 "최대 몇 주" 걸릴 수 있대. 서면으로 달라고 했어.
 Monika|B1|Och kommunen erbjuder hemtjänst två gånger om dagen, fyrtiofem minuter. Gissa vilket bolag som har hemtjänsten i Norrvik.|그리고 시에서는 하루 두 번, 45분씩 재가 돌봄을 해 주겠대요. 노르비크 재가 돌봄을 어느 회사가 하는지 맞혀 봐요.

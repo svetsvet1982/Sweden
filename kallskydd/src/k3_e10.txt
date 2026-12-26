@@ -56,7 +56,7 @@ Viktor|A1|Vem betalar?|누가 내는데요?
 Kadri|B2|Normalt försäkringen. En P&I-klubb täcker oljeutsläpp upp till enorma belopp, och därför släpper ingen seriös hamn in ett fartyg utan ett sådant bevis. Men om beviset är falskt betalar vi – du, jag och alla skattebetalare runt Östersjön.|보통은 보험이죠. P&I 클럽이 기름 유출을 엄청난 금액까지 보상해요. 그래서 제대로 된 항구는 그런 증서 없는 배를 안 받아 주고요. 그런데 증서가 가짜면 우리가 내요. 당신, 나, 그리고 발트해 주변 모든 납세자가.
 Viktor|A2|Och om hon läcker här?|그럼 그 배가 여기서 기름을 흘리면요?
 Kadri|B2|Titta på kartan. Fyrtiotusen ton råolja utanför Porkala når vår kust på två dygn. Sedan har vi ett grunt innanhav som byter vatten ungefär vart trettionde år, is som gör sanering omöjlig på vintern och fiskebyar som kan förlora ett helt decennium.|지도를 봐요. 포르칼라 앞바다에서 원유 4만 톤이 새면 이틀 만에 우리 해안에 닿아요. 그다음엔 물이 30년쯤에 한 번 바뀌는 얕은 내해, 겨울엔 방제를 불가능하게 만드는 얼음, 그리고 10년을 통째로 잃을 수 있는 어촌들이 남죠.
-Amira|A1|Jag är tillbaka.|나 왔어요.
+Amira|A1|Jag är tillbaka.|저 왔어요.
 Kadri|A1|Och?|그래서요?
 Amira|B2|Halcyon Marine registrerades 2023 med tusen euro i aktiekapital och en direktör som sitter i fyrtio andra bolag. Bolaget finns inte i Cyperns register över försäkringsbolag med tillstånd, och jag har gått igenom alla tolv klubbarna i den internationella P&I-gruppen.|핼시온 마린은 2023년에 자본금 천 유로로 등록됐고, 이사 한 명은 다른 회사 40곳에도 이름이 올라 있어요. 키프로스의 허가받은 보험사 등록부에도 없고, 국제 P&I 그룹 12개 클럽도 전부 뒤져 봤어요.
 Viktor|A1|Andreas Michael?|안드레아스 미하일?
@@ -80,7 +80,7 @@ Mart|A2|The program saves every post with the server time, in UTC – deleted po
 Amira|B1|Åtta UTC. Det betyder tio hos oss i Stockholm, och elva här och i Moskva.|UTC 8시. 그럼 스톡홀름은 10시고, 여기랑 모스크바는 11시야.
 Kadri|B2|Kanalen heter Baltijskij Kompas – liten men elak. Jag översätter: ”Svenska Stockholmsposten jagar sjömän. Besättningarna på följande fartyg står på deras lista. Sjömän, kom ihåg vem som betalar er lön, och vad som händer med dem som pratar.”|채널 이름은 '발티스키 콤파스'예요. 작지만 악랄하죠. 번역할게요. "스웨덴의 스톡홀름스포스텐이 선원 사냥을 하고 있다. 다음 배들의 선원들이 그들 명단에 올라 있다. 선원들이여, 누가 너희 월급을 주는지 기억하라. 그리고 입을 연 자들에게 무슨 일이 생기는지도."
 Viktor|A2|Och sedan? Fartygen?|그다음은요? 배들은요?
-Amira|B1|Sju namn. Saga Tern, Vinga Star, Ocean Lark, Baltic Wren… Det är min lista. Fartygen som passerade Eventide Star den tionde mars, när hon låg stilla i sex timmar.|이름 일곱 개. 사가 턴, 빙아 스타, 오션 라크, 발틱 렌… 내 명단이에요. 3월 10일에 Eventide Star가 여섯 시간 멈춰 있을 때 옆을 지나간 배들.
+Amira|B1|Sju namn. Saga Tern, Vinga Star, Ocean Lark, Baltic Wren… Det är min lista. Fartygen som passerade Eventide Star den tionde mars, när hon låg stilla i sex timmar.|이름 일곱 개. 사가 턴, 빙아 스타, 오션 라크, 발틱 렌… 제 명단이에요. 3월 10일에 Eventide Star가 여섯 시간 멈춰 있을 때 옆을 지나간 배들.
 Kadri|B2|Då är det här inte min sak längre. Det är ert hus och era källor, och jag vill inte veta mer än jag redan har sett. Ni får rummet och arkivet resten av eftermiddagen.|그럼 이건 이제 제 일이 아니네요. 당신들 집이고 당신들 취재원이에요. 이미 본 것보다 더 알고 싶지 않아요. 남은 오후 동안 이 방이랑 아카이브는 마음대로 쓰세요.
 Viktor|A1|Tack, Kadri.|고마워요, 카드리.
 Kadri|A2|Mart, lähme! Vi går ut med Kilu.|(에스토니아어로) 마르트, 가자! (스웨덴어로) 킬루 데리고 나가자.
@@ -118,14 +118,14 @@ Viktor|A2|Ser du fartygen där ute?|저기 배들 보여?
 Sasha|B1|Tre tankers på väg österut, mot Primorsk eller Ust-Luga. Den mittersta ligger högt i vattnet, så den är tom. Varför står vi här, Viktor?|유조선 세 척이 동쪽으로 가네요. 프리모르스크나 우스트루가로. 가운데 건 물 위로 높이 떠 있으니 빈 배고요. 우리 왜 여기 서 있는 거예요, 빅토르?
 Viktor|B2|För att jag ville säga det här någonstans där du kan titta på något annat än mig. I går hittade vi bevis för att det inte var du – två saker, oberoende av varandra – och Sofia har sett dem.|네가 나 말고 다른 걸 볼 수 있는 데서 이 말을 하고 싶었으니까. 어제 네가 아니었다는 증거를 찾았어. 서로 독립된 두 가지. 소피아도 봤어.
 Sasha|A1|Vilka saker?|어떤 두 가지요?
-Amira|B1|En rysk kanal publicerade min fartygslista tre timmar innan du fick den. Och den hade ett fel som bara fanns i den version som du aldrig såg.|러시아 채널이 당신이 받기 세 시간 전에 내 배 명단을 올렸어요. 그리고 거기엔 당신이 한 번도 못 본 버전에만 있던 실수가 들어 있었어요.
+Amira|B1|En rysk kanal publicerade min fartygslista tre timmar innan du fick den. Och den hade ett fel som bara fanns i den version som du aldrig såg.|러시아 채널이 당신이 받기 세 시간 전에 제 배 명단을 올렸어요. 그리고 거기엔 당신이 한 번도 못 본 버전에만 있던 실수가 들어 있었어요.
 Sasha|B1|Så någon läser era mappar, och ni trodde att det var jag eftersom jag har en svåger.|그러니까 누가 당신들 폴더를 읽고 있었고, 당신들은 그게 저라고 생각했네요. 처남이 있으니까.
 Viktor|B2|Ja. Och det värsta är hur lite som krävdes: en svåger, en lapp och en fråga som du inte ville svara på räckte för att vi skulle glömma allt du har gjort för oss.|그래. 그리고 제일 끔찍한 건 그게 얼마나 적은 걸로 충분했냐는 거야. 처남 하나, 쪽지 하나, 네가 대답하기 싫어한 질문 하나. 그걸로 네가 우리한테 해 준 걸 다 잊어버렸어.
 Sasha|A2|Vem är det?|누군데요?
 Viktor|B1|Det vet vi inte än. Och när vi vet, tänker jag inte gissa högt den här gången.|아직 몰라. 그리고 알게 되더라도, 이번엔 큰 소리로 짐작하지 않을 거야.
 Sasha|A2|Bra. Fortsätt.|좋아요. 계속해요.
 Viktor|B2|Jag hade fel, Sasha. Och jag lät andra misstänka dig utan att säga emot. Jag satt på ett kafé och lät en främling lägga ditt namn på bordet, och sedan bar jag själv in det namnet i vårt rum. Att du blev misstänkt var inte ditt fel. Det var mitt.|내가 틀렸어, 사샤. 그리고 다른 사람들이 너를 의심하는 걸 반박하지 않고 내버려 뒀지. 카페에 앉아서 낯선 사람이 네 이름을 탁자에 올려놓게 내버려 뒀고, 그다음엔 내가 직접 그 이름을 우리 방으로 들고 들어갔어. 네가 의심받은 건 네 잘못이 아니야. 내 잘못이지.
-Amira|B1|Och jag gav dig lappen, men sa aldrig tillräckligt högt att det var mitt misstag och inte ditt. Förlåt, Sasha.|그리고 난 당신한테 쪽지를 줘 놓고, 그게 당신 잘못이 아니라 내 실수였다고 충분히 크게 말하지 않았어요. 미안해요, 사샤.
+Amira|B1|Och jag gav dig lappen, men sa aldrig tillräckligt högt att det var mitt misstag och inte ditt. Förlåt, Sasha.|그리고 전 당신한테 쪽지를 줘 놓고, 그게 당신 잘못이 아니라 제 실수였다고 충분히 크게 말하지 않았어요. 미안해요, 사샤.
 Sasha|B2|I Odessa lärde jag mig att inte lita på en ursäkt som kommer för snabbt. Er kom efter fyra dagar, och med bevis i handen. Det är ovanligt.|오데사에서 너무 빨리 오는 사과는 믿지 말라고 배웠어요. 당신들 사과는 나흘 만에 왔어요. 증거를 손에 들고. 그건 흔치 않죠.
 Viktor|A2|Tar du emot det?|받아 줄 거야?
 Sasha|A2|Jag tar emot det. Men ge mig lite tid.|받아들일게요. 하지만 시간을 좀 줘요.

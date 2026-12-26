@@ -47,17 +47,17 @@ Nawal|A1|Jag vet vem du är.|누군지 알아요.
 Viktor|B1|Jag ringde inte först, eftersom jag trodde att du skulle säga nej.|미리 전화 안 드렸어요. 안 된다고 하실 것 같아서요.
 Nawal|A2|Ya Allah. Du har blivit grå.|야 알라. 머리가 하얘졌네요.
 Viktor|A2|Det har gått åtta år.|8년이 지났으니까요.
-Nawal|B1|Sju år och sex månader. Jag räknar också, Viktor. Varför kommer du just i dag?|7년 6개월이에요. 나도 세요, 빅토르. 왜 하필 오늘 왔어요?
+Nawal|B1|Sju år och sex månader. Jag räknar också, Viktor. Varför kommer du just i dag?|7년 6개월이에요. 저도 세요, 빅토르. 왜 하필 오늘 왔어요?
 Viktor|B1|Domen kom i morse. Jag ville inte att du skulle läsa om den utan att jag hade varit här.|오늘 아침에 판결이 나왔어요. 제가 오지도 않은 채로 그 기사를 읽으시게 하고 싶지 않았어요.
 Nawal|B2|Jag läste den på telefonen. Sju år för den fina herrn – och om han hade varit en pojke från Tensta, hade hans bild suttit på varenda förstasida.|휴대폰으로 읽었어요. 그 점잖은 양반한테 7년 — 그 사람이 텐스타 사내애였으면, 신문마다 1면에 사진이 걸렸겠죠.
 Viktor|A2|Ja. Och han har redan överklagat.|네. 그리고 벌써 항소했어요.
 Nawal|B1|Elias stod inte i en enda rubrik i dag. Han står aldrig i rubrikerna.|오늘 제목 어디에도 엘리아스는 없었어요. 그 애는 한 번도 제목에 없어요.
 Viktor|B1|Hans namn finns i domen, i vittnesmålet från mannen på min tidning.|이름은 판결문에 있어요. 우리 신문사에 있던 그 남자의 증언 안에요.
-Nawal|B2|Mannen som sa hans namn i telefon. Jag satt i rättssalen den dagen, längst bak, med sjal över håret. Du såg mig inte.|전화로 그 애 이름을 말한 남자. 그날 나 법정에 있었어요. 맨 뒷줄에, 머리에 스카프 쓰고. 당신은 날 못 봤죠.
+Nawal|B2|Mannen som sa hans namn i telefon. Jag satt i rättssalen den dagen, längst bak, med sjal över håret. Du såg mig inte.|전화로 그 애 이름을 말한 남자. 그날 저 법정에 있었어요. 맨 뒷줄에, 머리에 스카프 쓰고. 당신은 저를 못 봤죠.
 Viktor|A2|Nej. Jag såg dig inte. Förlåt.|네. 못 봤어요. 죄송해요.
-Nawal|B2|”Fyra sekunder”, sa han. ”Det var allt som krävdes.” Mitt barn var värt fyra sekunder i en telefon.|"4초"라고 했어요. "그거면 충분했다"고. 내 아이가 전화 4초짜리였던 거예요.
+Nawal|B2|”Fyra sekunder”, sa han. ”Det var allt som krävdes.” Mitt barn var värt fyra sekunder i en telefon.|"4초"라고 했어요. "그거면 충분했다"고. 제 아이가 전화 4초짜리였던 거예요.
 Viktor|B2|Elias litade på mig. Jag lovade att ingen skulle få veta hans namn, och den kvällen hade jag stängt av telefonen på ett tåg från Norrköping.|엘리아스는 저를 믿었어요. 아무도 그 애 이름을 모르게 하겠다고 약속했는데, 그날 밤 저는 노르셰핑에서 오는 기차에서 휴대폰을 꺼 두고 있었어요.
-Nawal|A2|Varför berättar du det för mig nu?|그걸 왜 이제 와서 나한테 말해요?
+Nawal|A2|Varför berättar du det för mig nu?|그걸 왜 이제 와서 저한테 말해요?
 Viktor|B1|För att du har rätt att veta allt jag vet, och inte bara det som står i en dom.|어머니는 제가 아는 걸 전부 아실 권리가 있으니까요. 판결문에 적힌 것만이 아니라.
 Nawal|B1|Jag såg dig från fönstret. Du har stått där nere vid porten i tjugo minuter.|창문으로 봤어요. 저 아래 현관 앞에 20분이나 서 있던데.
 Viktor|A2|Jag har något som är ditt.|어머니 물건을 갖고 있어요.
@@ -144,19 +144,19 @@ Liam|A2|Hej. Jag heter L. Jag är femton och jag vill bli journalist.|안녕하�
 Viktor|A2|Ett nytt meddelande i Brevlådan. Fem i tolv, på valborgsnatten.|Brevlådan에 새 메시지. 발보리 밤, 열두 시 5분 전.
 Liam|B1|Och på min skola försvinner det pengar. Jag vet inte vem jag ska säga det till.|그리고 우리 학교에서 돈이 사라지고 있어요. 누구한테 말해야 할지 모르겠어요.
 Viktor|B1|Jag läser. Brevlådan sparar inga namn och inga adresser, och jag letar inte efter dig.|읽고 있어. Brevlådan은 이름도 주소도 저장하지 않아. 그리고 난 널 찾지 않아.
-Liam|A2|Du behöver inte leta, len. Du tar alltid Vesuvio.|찾을 필요 없어, 형. 형은 맨날 베수비오 시키잖아.
+Liam|A2|Du behöver inte leta, len. Du tar alltid Vesuvio.|찾을 필요 없어요, 형. 형은 맨날 베수비오 시키잖아요.
 Viktor|A1|Liam.|리암.
-Liam|B1|Säg inget till Pizza än. Han tror att jag pluggar matte varje kväll, och det gör jag också.|피자 형한텐 아직 말하지 마. 내가 매일 저녁 수학 공부하는 줄 알아. 실제로 하기도 하고.
+Liam|B1|Säg inget till Pizza än. Han tror att jag pluggar matte varje kväll, och det gör jag också.|피자 형한텐 아직 말하지 마세요. 제가 매일 저녁 수학 공부하는 줄 알아요. 실제로 하기도 하고요.
 Viktor|B2|Om jag svarar nu blir han min källa igen, och då är det jag som får bära det om något händer honom.|지금 답하면 그 애는 다시 내 취재원이 되는 거야. 그러면 그 애한테 무슨 일이 생기면 그걸 짊어지는 건 나야.
-Liam|B1|Skolan får pengar för varje elev. På papperet är vi fyrtio i min klass. I klassrummet är vi tjugotvå.|학교는 학생 한 명마다 돈을 받아. 서류상으로 우리 반은 마흔 명이야. 교실엔 스물두 명이고.
+Liam|B1|Skolan får pengar för varje elev. På papperet är vi fyrtio i min klass. I klassrummet är vi tjugotvå.|학교는 학생 한 명마다 돈을 받아요. 서류상으로 우리 반은 마흔 명이에요. 교실엔 스물두 명이고요.
 Viktor|A2|Fyrtio på papperet, tjugotvå i rummet. Vem tjänar på det?|서류엔 마흔, 교실엔 스물둘. 누가 득을 보지?
-Liam|B1|Jag har räknat i tre veckor och skrivit allt i ett block. Inte i telefonen. Som du.|3주 동안 세서 전부 공책에 적었어. 폰 말고. 형처럼.
+Liam|B1|Jag har räknat i tre veckor och skrivit allt i ett block. Inte i telefonen. Som du.|3주 동안 세서 전부 공책에 적었어요. 폰 말고요. 형처럼.
 Viktor|A2|Som jag. Fan, Liam.|나처럼. 젠장, 리암.
-Liam|B1|Du sa en gång: följ pengarna. Jag har följt dem. De leder till min skola.|형이 한번 그랬잖아. 돈을 따라가라고. 따라가 봤어. 우리 학교로 이어져.
+Liam|B1|Du sa en gång: följ pengarna. Jag har följt dem. De leder till min skola.|형이 한번 그랬잖아요. 돈을 따라가라고요. 따라가 봤어요. 우리 학교로 이어져요.
 Viktor|B2|Följ pengarna. Det sa jag till en fjortonåring över en pizza, utan att tro att han skulle ta det på allvar.|돈을 따라가. 피자를 앞에 두고 열네 살짜리한테 그렇게 말했지. 그 애가 그걸 진지하게 받아들일 거라곤 생각도 못 하고.
-Liam|A2|Jag vet att jag bara är femton. Men ingen annan lyssnar.|겨우 열다섯인 거 알아. 그래도 다른 사람은 아무도 안 들어.
+Liam|A2|Jag vet att jag bara är femton. Men ingen annan lyssnar.|겨우 열다섯인 거 알아요. 그래도 다른 사람은 아무도 안 들어요.
 Viktor|B2|Källskydd har ingen åldersgräns. Första jobbet är att lyssna, och andra jobbet är att se till att ingen någonsin får veta att det var du.|취재원 보호엔 나이 제한이 없어. 첫 번째 일은 듣는 것, 두 번째 일은 그게 너였다는 걸 아무도 영영 모르게 하는 것.
-Liam|A1|Len? Är du kvar?|형? 아직 있어?
+Liam|A1|Len? Är du kvar?|형? 아직 있어요?
 Viktor|B1|Inte ”vi får se”. Inte ”prata med Dejan först”. Inte i natt.|"두고 보자"는 아니야. "데얀이랑 먼저 얘기해"도 아니고. 오늘 밤은 아니야.
 Liam|A1|Hallå?|여보세요?
 Viktor|A1|Berätta. Jag lyssnar.|말해 줘. 듣고 있어.

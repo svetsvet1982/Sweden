@@ -154,7 +154,7 @@ Ann-Sofie|B1|Receptionisten säger att två män frågade efter en av sjömänne
 Viktor|A1|Och passet?|여권은요?
 Mikaela|A2|Det ligger på bordet. Han tog det inte ens med sig.|탁자 위에 있어요. 가져가지도 않았어요.
 Sasha|A2|Bozhe… ingen sjöman lämnar sitt pass. Aldrig.|맙소사… 선원은 절대 여권을 두고 가지 않아요. 절대로.
-Viktor|B2|Jag lät honom åka tillbaka till fartyget i morse och lovade honom en vecka, som om en vecka var något jag kunde ge bort. Jag kom för sent – igen.|오늘 아침 배로 돌려보내면서 일주일을 약속했어요. 일주일이 무슨 내가 줄 수 있는 거라도 되는 것처럼. 또 늦었어요.
+Viktor|B2|Jag lät honom åka tillbaka till fartyget i morse och lovade honom en vecka, som om en vecka var något jag kunde ge bort. Jag kom för sent – igen.|오늘 아침 배로 돌려보내면서 일주일을 약속했어요. 일주일이 무슨 제가 줄 수 있는 거라도 되는 것처럼. 또 늦었어요.
 Mikaela|B2|Han sa nej till polisen för att skydda det han berättade för er. Men nu handlar det inte längre om hans ord, utan om var han är.|그 사람이 경찰은 싫다고 한 건 당신들한테 한 말을 지키려고였어요. 하지만 이제는 그의 말이 아니라, 그가 어디 있느냐의 문제예요.
 Viktor|B2|Ring dem. Men säg bara att en sjöman saknas – inte vad han har sagt, och inte att han har träffat oss.|전화하세요. 다만 선원 한 명이 없어졌다고만 하세요. 그가 무슨 말을 했는지도, 우리를 만났다는 것도 말하지 말고요.
 Ann-Sofie|B2|Jag frågar int varför. Men jag ringer, för det hade jag gjort även om jag aldrig hade sett er.|왜냐고는 안 물을게요. 그래도 전화는 해요. 두 분을 본 적이 없었더라도 그랬을 테니까.
