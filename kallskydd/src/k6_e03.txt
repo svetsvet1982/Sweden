@@ -143,7 +143,7 @@ Amira|B2|Mina anteckningar lämnar jag inte ut. Men Shirin har sagt att jag får
 Maria|A1|Jag lyssnar.|듣고 있어.
 Amira|B1|Nästan alla mejl har Teherans tidszon i datumraden. Och det sista kom den sjätte oktober: ”Vi vet var ditt fönster är.”|거의 모든 메일 날짜 줄에 테헤란 시간대가 찍혀 있어요. 그리고 마지막 메일이 10월 6일에 왔어요. "네 창문이 어디 있는지 안다."
 Maria|B1|Titta här, då. Det här är kontot som beställde Sundbyberg. Det heter Solrosen och skapades den sjunde oktober, på kvällen.|그럼 여기 봐. 이게 순드뷔베리를 주문한 계정이야. 이름은 '해바라기', 10월 7일 저녁에 만들어졌어.
-Amira|B2|Dagen efter det sista mejlet. Det skulle kunna vara en slump, men efter i natt har jag slutat tro på slumpar.|마지막 메일 다음 날이네요. 우연일 수도 있겠죠. 하지만 어젯밤 이후로 난 우연을 안 믿기로 했어요.
+Amira|B2|Dagen efter det sista mejlet. Det skulle kunna vara en slump, men efter i natt har jag slutat tro på slumpar.|마지막 메일 다음 날이네요. 우연일 수도 있겠죠. 하지만 어젯밤 이후로 전 우연을 안 믿기로 했어요.
 Maria|B1|Och på den andra skärmen: Fyrklövern, kontot som beställde Husby. Båda raderades en minut efter attacken.|그리고 다른 화면엔 '네잎클로버', 후스뷔를 주문한 계정. 둘 다 공격 1분 뒤에 삭제됐어.
 Viktor|B2|En fyrklöver och en solros. Om det är två olika beställare, har de åtminstone samma smak när det gäller blommor.|네잎클로버에 해바라기라. 주문자가 서로 다른 두 사람이라면, 적어도 꽃 취향은 똑같은 셈이네.
 Maria|B2|Någon vill att vi ska tro att det är två olika personer. Men läs meddelandena om betalningen och titta på hur de är skrivna.|누군가 우리가 두 사람이라고 믿길 바라는 거지. 근데 돈 얘기하는 메시지들을 읽어 보고, 어떻게 쓰였는지 봐.

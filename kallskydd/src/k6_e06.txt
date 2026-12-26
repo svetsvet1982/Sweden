@@ -121,7 +121,7 @@ Viktor|B1|Jag har en uppgift från en källa. Jag säger inte vem, inte var och 
 Fredrik|B1|Är det killen från Uppsala? Den du hämtade ut ur lägenheten i fjol?|웁살라 그 애야? 작년에 네가 아파트에서 데리고 나온?
 Viktor|A1|Jag svarar inte på det.|그건 대답 안 해.
 Sofia|B1|Ingen gissar högt om källor i det här rummet. Inte ens på skämt, Fredrik.|이 방에선 아무도 취재원을 소리 내서 짐작하지 않아. 농담으로도, 프레드릭.
-Fredrik|A2|Förlåt. Gammal reflex från desken.|미안. 데스크에서 생긴 오랜 버릇이라.
+Fredrik|A2|Förlåt. Gammal reflex från desken.|죄송해요. 데스크에서 생긴 오랜 버릇이라서요.
 Hedvig|B1|För min rapport behöver jag veta varifrån uppgiften kommer. Annars kan jag inte bedöma hur mycket den är värd.|제 보고서를 위해선 정보가 어디서 왔는지 알아야 합니다. 그렇지 않으면 얼마나 가치가 있는지 판단할 수 없어요.
 Sofia|B2|Källskyddet gäller även mot ägaren, Hedvig. Jag är ansvarig utgivare, jag vet vem källan är, och det får räcka för både dig och Mediehuset Norr.|취재원 보호는 사주에 대해서도 적용돼요, 헤드비그. 내가 발행책임자고, 취재원이 누군지는 내가 알아요. 그걸로 당신한테도, Mediehuset Norr한테도 충분해야 해요.
 Hedvig|B2|Då skriver jag att uppgiften inte kan kontrolleras. Och jag noterar att den kommer in i en utredning där alla tre som satt på desken den fjortonde september sitter i det här rummet just nu.|그럼 정보를 확인할 수 없다고 쓰겠습니다. 그리고 9월 14일 밤 데스크에 있던 세 사람이 지금 전부 이 방에 앉아 있는 조사에 이 정보가 들어왔다는 것도 기록해 두죠.
@@ -158,7 +158,7 @@ Noah|A1|Batteriet. Det är slut.|배터리요. 다 됐어요.
 Sofia|B2|Ingen lämnar det här rummet med det ordet i munnen. Inte i chatten, inte i korridoren, inte hemma vid köksbordet.|아무도 그 단어를 입에 달고 이 방을 나가지 마. 채팅에서도, 복도에서도, 집 식탁에서도.
 Agnes|B1|Inte ens till katten? Han är den enda jag pratar med efter tre på natten.|고양이한테도? 새벽 세 시 넘으면 내가 말 거는 건 걔밖에 없는데.
 Sofia|A2|Fredrik? Du är tyst. Det är inte likt dig.|프레드릭? 조용하네. 너답지 않게.
-Fredrik|A2|Kapten? Då är det väl jag. Grattis, ni har löst fallet.|캡틴? 그럼 나겠네. 축하해, 사건 해결했네.
+Fredrik|A2|Kapten? Då är det väl jag. Grattis, ni har löst fallet.|캡틴? 그럼 나겠네요. 축하해요, 사건 해결했네요.
 @@footer
 ## 이번 화의 표현
 
@@ -171,13 +171,13 @@ Fredrik|A2|Kapten? Då är det väl jag. Grattis, ni har löst fallet.|캡틴? �
 | `B1` | **Walla, det finns en hos er som snackar med Kungen, len. De kallar honom Kapten.** | 진짜야, 형네 쪽에 Kungen이랑 얘기하는 사람이 있어. 걔네는 그 사람을 '캡틴'이라고 불러. | 교외 슬랭 세트: *walla*(진짜로, 맹세코 — 아랍어 *wallah*), *len*(친구·형 — 친근한 호칭), *snacka*(떠들다·얘기하다). 문법은 표준 그대로: *det finns en … som …* 존재문 + 관계절, *hos er*(너희 쪽에서, 너희 집에서) |
 | `B2` | **Att placera en femtonåring bland dem som rekryterade honom är knappast vad lagen menar med vård.** | 열다섯 살을 자기를 끌어들인 애들 사이에 넣어 두는 건, 법이 말하는 보호와는 거리가 멀죠. | *att* + 동사원형 구가 문장의 주어. *knappast*(거의 ~ 않다)는 부정의 완곡어. *vad lagen menar med X* = 법이 X라고 할 때 뜻하는 것 — *mena med*(~을 ~의 뜻으로 말하다) |
 | `B2` | **Den som vill att en redaktion ska slita sig själv i stycken väljer precis det namnet.** | 편집국이 스스로를 갈가리 찢어 놓길 바라는 사람이라면 딱 그 이름을 고르지. | *den som …*(~하는 사람)이 긴 주어가 되고 본동사 *väljer*가 뒤따른다. 관용구 *slita i stycken*(갈가리 찢다) + 재귀 *sig själv* |
-| 보안·법 | **särskilt ungdomshem** | 특별 청소년 시설 | 국가기관 SiS(*Statens institutionsstyrelse*)가 운영하는 청소년 시설의 법적 명칭. LVU(청소년 보호 특별법)나 LSU(소년 폐쇄 보호 처분)에 따라 아이를 맡는다. 야네의 "서류상으로는 특별 청소년 시설"은 이 이름과 현실의 거리를 꼬집는 말 |
+| 보안·법 | **särskilt ungdomshem** | 특별 청소년 시설 | 국가기관 SiS(*Statens institutionsstyrelse*)가 운영하는 청소년 시설의 법적 명칭. LVU(청소년 보호 특별법)에 따른 배치나, 그동안은 법원이 선고하는 LSU(소년 폐쇄 보호 처분)에 따라 아이를 맡아 왔다. 다만 2026년 7월부터 LSU를 대신할 청소년 교도소(*ungdomsfängelse*) 제도가 추진되고 있어, 시점에 따라 이 부분은 달라졌을 수 있다. 야네의 "서류상으로는 특별 청소년 시설"은 이 이름과 현실의 거리를 꼬집는 말 |
 
 ## 저널리즘·법 메모
 열다섯 살 취재원은 어른 취재원보다 몇 겹 더 조심스럽게 다뤄야 한다. 빅토르는 면회 전에 보호자(리암의 어머니)와 담당 사회복지사에게 자기 이름으로 연락했고, 면회실에서는 녹음도 메모도 하지 않았다 — 시설 규칙이기도 하지만, 리암이 한 말이 종이로 남는 것 자체가 위험하기 때문이다. 정보가 밀반입 휴대폰이라는 규칙 위반을 거쳐 왔다고 해서 기자가 그것을 쓸 수 없는 것은 아니지만, 쓸 수 있다는 것과 써야 한다는 것은 다르다. 이번 화의 결정은 "리암을 *보도하지 않는* 것"이다. 리암이 누구인지는 발행책임자 소피아만 알고, 사주가 보낸 감사관 헤드비그에게도 알리지 않는다 — 기자와 편집국의 취재원 비밀유지 의무(*tystnadsplikt*)는 신문사 사주에 대해서도 그대로 유지되고, 발행책임자는 그 예외로 취재원을 알 수 있는 사람이다. 반대로 시설 직원 야네는 국가기관 SiS의 공무원이므로 *meddelarskydd*로 보호받는다. 그의 상사는 누가 기자에게 말했는지 찾아서는 안 된다(*efterforskningsförbud*). 다만 야네의 말처럼 법은 색출을 금지할 뿐, 열두 명이 일하는 병동에서 서로 알아보는 눈까지 막아 주지는 못한다. 그래서 인용은 이름도 직함도 없이, 알아볼 수 있는 세부도 빼고 쓴다. 마지막으로 정보의 질: "캡틴"은 취재원이 스피커폰 너머로 엿들은 제3자의 말이다. 프레드릭의 지적대로 그대로는 기사가 될 수 없고, 빅토르의 말대로 이것은 "기사가 아니라 질문"이다.
 
 ## 문화·현안 메모
-- **SiS와 특별 청소년 시설** — 스웨덴에서는 위험에 처한 청소년을 보호하기 위해 지자체 사회복지 당국이 LVU에 따라 국가 시설에 배치할 수 있다. 그런데 최근 몇 년간 감독기관과 언론은 이런 시설에서의 폭력, 마약, 인력 부족, 그리고 시설 안에서 나이 많은 아이들이 어린 아이들을 범죄 조직으로 끌어들이는 문제를 거듭 지적해 왔다. "보호하려고 맡긴 곳에서 더 깊이 빠진다"는 비판이다.
+- **SiS와 특별 청소년 시설** — 스웨덴에서는 위험에 처한 청소년을 보호하기 위해 지자체 사회복지 당국이 LVU에 따라 국가 시설에 배치할 수 있다. 그런데 최근 몇 년간 감독기관과 언론은 이런 시설에서의 폭력, 마약, 인력 부족, 그리고 시설 안에서 나이 많은 아이들이 어린 아이들을 범죄 조직으로 끌어들이는 문제를 거듭 지적해 왔다. "보호하려고 맡긴 곳에서 더 깊이 빠진다"는 비판이다. 범죄로 선고받은 청소년을 SiS가 맡던 소년 폐쇄 보호 처분(LSU)은 교정청이 운영하는 청소년 교도소(*ungdomsfängelse*)로 넘기는 개편이 2026년 7월 시행을 목표로 추진되어, 이야기 시점에는 제도가 바뀌어 있을 가능성도 있다. 리암이 머무는 곳은 SiS의 특별 청소년 시설이다.
 - **교외 슬랭** — 리암의 말에는 스톡홀름 교외 청소년 은어가 가득하다: *len*(친구·형), *walla*(진짜로), *para*(돈), *guss*(여자애), *shuno*(녀석, 여기선 '만만한 놈'), *gola*(밀고하다), *lax*(천 크로나 — 야네의 "två lax"는 2천 크로나). 여러 언어(아랍어, 튀르키예어, 소말리어 등)에서 온 단어가 섞인 이 말투를 스웨덴에서는 흔히 *förortssvenska*라고 부른다.
 - **사내 별명 "Kapten"** — 스웨덴 직장에서는 별명이 흔하고, 프레드릭의 별명은 요트 취미에서 왔다. 이번 화에서 그 별명이 사내 채팅과 신문사 사이트에까지 공개돼 있다는 사실은, 이 단서가 가리키는 사람을 좁혀 주기보다 오히려 넓혀 놓는다.
 - ⚠️ 이번 화의 시설 *Björkbacken*, 인물(리암, 야네, 시설의 소년들), 사건은 모두 허구이며 실제 시설·직원·수용자를 묘사하지 않는다.

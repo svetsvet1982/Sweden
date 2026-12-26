@@ -8,15 +8,15 @@
 # 장면 1 — 오전 9시, 쇠데르, 수네 헤글룬드의 부엌 (오렌지색 봉투, 냉장고의 손주 사진, 두 번째 커피)
 Sune|A2|Kom in, kom in. Ta av dig skorna, om du vill. Kaffet är klart.|들어와요, 들어와. 신발은 벗고 싶으면 벗고. 커피는 다 됐어요.
 Viktor|A1|Tack. Viktor Holm.|감사합니다. 빅토르 홀름입니다.
-Sune|A2|Sune Hägglund. Sätt dig vid fönstret, där är det ljusast.|수네 헤글룬드요. 창가에 앉아요, 거기가 제일 밝아.
+Sune|A2|Sune Hägglund. Sätt dig vid fönstret, där är det ljusast.|수네 헤글룬드요. 창가에 앉아요, 거기가 제일 밝아요.
 Viktor|A2|Ni bor fint. Har ni bott här länge?|집이 좋네요. 여기 오래 사셨어요?
 Sune|B1|Säg du, för all del. Jag har bott här sedan 1981, och min fru dog här för sex år sedan. Jag tänker inte flytta.|말 편하게 해요, 얼마든지. 1981년부터 여기 살았고, 집사람은 6년 전에 여기서 떠났어요. 이사 갈 생각은 없어요.
 Viktor|B1|Du skrev i mejlet att du läste om Nordcell. Vad var det som fick dig att skriva?|메일에 노르셀 기사를 읽으셨다고 쓰셨죠. 무엇 때문에 메일을 보내셨어요?
 Sune|B1|Det här brevet. Det kom i torsdags, och jag har aldrig skrivit till en tidning förut.|이 편지요. 목요일에 왔어요. 신문사에 편지 써 본 건 처음이에요.
 Viktor|A1|Ett orange kuvert?|오렌지색 봉투요?
-Sune|B2|Det ser ut som det orange kuvertet från Pensionsmyndigheten, men det är det inte – det är från Norrsken. De har gjort sina kuvert orange också, sedan några år. Jag antar att någon på en reklambyrå kom på att vi gamla litar på den färgen.|연금청에서 오는 오렌지색 봉투처럼 생겼는데, 아니에요. 노르셴에서 온 거예요. 몇 년 전부터 자기들 봉투도 오렌지색으로 바꿨어요. 아마 어느 광고회사 사람이, 우리 늙은이들은 그 색을 믿는다는 걸 알아냈겠지.
+Sune|B2|Det ser ut som det orange kuvertet från Pensionsmyndigheten, men det är det inte – det är från Norrsken. De har gjort sina kuvert orange också, sedan några år. Jag antar att någon på en reklambyrå kom på att vi gamla litar på den färgen.|연금청에서 오는 오렌지색 봉투처럼 생겼는데, 아니에요. 노르셴에서 온 거예요. 몇 년 전부터 자기들 봉투도 오렌지색으로 바꿨어요. 아마 어느 광고회사 사람이, 우리 늙은이들은 그 색을 믿는다는 걸 알아냈겠죠.
 Viktor|A1|Får jag läsa?|읽어 봐도 될까요?
-Sune|B1|Läs högt. Jag har läst det tio gånger, men jag vill höra hur det låter när någon annan säger det.|소리 내서 읽어 줘요. 열 번은 읽었는데, 다른 사람이 말하면 어떻게 들리는지 듣고 싶어서.
+Sune|B1|Läs högt. Jag har läst det tio gånger, men jag vill höra hur det låter när någon annan säger det.|소리 내서 읽어 줘요. 열 번은 읽었는데, 다른 사람이 말하면 어떻게 들리는지 듣고 싶어서요.
 Viktor|B2|”På grund av en kraftig värdenedgång i fondens onoterade innehav sänks återbäringen. Från och med den första juli minskar din månatliga tjänstepension med sexhundrafyrtio kronor.”|"기금의 비상장 보유 자산 가치가 크게 하락함에 따라 적립 배당금이 인하됩니다. 7월 1일부터 귀하의 월 퇴직연금이 640크로나 줄어듭니다."
 Sune|A1|Varje månad. Resten av livet.|매달. 죽을 때까지.
 Viktor|A2|Vad betyder det för dig?|선생님께는 그게 어떤 의미예요?
@@ -26,13 +26,13 @@ Sune|A2|Elsa och Melker, sju och nio. Bilden är från i somras.|엘사랑 멜�
 Viktor|A2|Du körde buss, skrev du.|버스를 운전하셨다고 쓰셨죠.
 Sune|A2|Jag körde buss i fyrtio år. Mest fyran, från Gullmarsplan.|버스를 40년 몰았어요. 주로 4번, 굴마르스플란에서 출발하는 거.
 Viktor|A2|Och pensionen betalades in till Norrsken?|그럼 연금은 노르셴으로 들어갔고요?
-Sune|B1|Arbetsgivaren betalade in varje månad, och jag fick ett kuvert varje år. Jag förstår mig inte på aktier. Jag trodde bara att någon tog hand om pengarna.|회사가 매달 넣었고, 난 해마다 봉투를 받았지. 주식은 몰라요. 그냥 누군가 돈을 잘 맡아 주는 줄 알았지.
+Sune|B1|Arbetsgivaren betalade in varje månad, och jag fick ett kuvert varje år. Jag förstår mig inte på aktier. Jag trodde bara att någon tog hand om pengarna.|회사가 매달 넣었고, 난 해마다 봉투를 받았죠. 주식은 몰라요. 그냥 누군가 돈을 잘 맡아 주는 줄 알았죠.
 Viktor|B1|Fonden förlorade fyra miljarder på ett enda företag – en batterifabrik i Skellefteå som gick i konkurs förra måndagen.|기금은 회사 하나에서 40억 크로나를 잃었어요. 지난주 월요일에 파산한 셸레프테오의 배터리 공장이요.
 Sune|A1|Var är pengarna?|그 돈은 어디 있어요?
 Viktor|A2|Det är det jag försöker ta reda på.|그걸 알아내려는 거예요.
-Sune|A2|Mer kaffe? Du har inte frågat något på en stund.|커피 더? 한참 아무것도 안 묻네.
+Sune|A2|Mer kaffe? Du har inte frågat något på en stund.|커피 더? 한참 아무것도 안 묻네요.
 Viktor|A1|Gärna, tack.|좋죠, 감사합니다.
-Sune|B2|Fyra miljarder i en fabrik som står tom, och ingen har sagt förlåt. Här ligger en hund begraven, som min far brukade säga.|텅 빈 공장 하나에 40억, 그런데 아무도 미안하다는 말을 안 해. 여기 개가 묻혀 있다, 우리 아버지가 늘 하던 말처럼.
+Sune|B2|Fyra miljarder i en fabrik som står tom, och ingen har sagt förlåt. Här ligger en hund begraven, som min far brukade säga.|텅 빈 공장 하나에 40억, 그런데 아무도 미안하다는 말을 안 해요. 여기 개가 묻혀 있다, 우리 아버지가 늘 하던 말처럼.
 Viktor|B1|Vi kan skriva ”en pensionär i Stockholm”, utan namn och utan bild. Många föredrar det.|"스톡홀름의 한 연금 수급자"라고 쓸 수도 있어요. 이름도 사진도 없이. 그걸 더 원하는 분이 많아요.
 Sune|A2|Nej. Jag har sparat hela mitt liv. Jag skäms inte.|아니. 난 평생 저축했어요. 부끄러울 거 없어요.
 Viktor|A1|Är du säker?|확실하세요?

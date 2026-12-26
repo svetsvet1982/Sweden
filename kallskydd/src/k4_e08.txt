@@ -51,9 +51,9 @@ Han|A1|Carl-Johan.|칼요한.
 Rydberg|B1|Ja, ja, inga affärer före varmrätten. Men säg mig, Erik – känner du ministern?|네, 네, 메인 요리 전엔 사업 얘기 안 하죠. 그런데 하나만, 에릭. 장관을 알아요?
 Viktor|B1|Jag har arbetat nära beslutsfattare i många år. Men namn tar jag aldrig upp vid ett middagsbord.|저는 오랫동안 의사 결정자들 가까이에서 일했어요. 하지만 식탁에서 이름은 절대 꺼내지 않습니다.
 Han|B1|Det är klokt. Den som säger namn högt brukar inte ha några dörrar kvar.|현명하십니다. 이름을 크게 말하는 사람에겐 보통 남은 문이 없지요.
-Lindbäck|A2|Hör ni hur han pratar? Weiguo, din svenska är bättre än min!|들었어요, 저 말하는 거? 웨이궈, 당신 스웨덴어가 나보다 낫다니까!
+Lindbäck|A2|Hör ni hur han pratar? Weiguo, din svenska är bättre än min!|들었어요, 저 말하는 거? 웨이궈, 당신 스웨덴어가 나보다 낫다니까요!
 Han|B1|Det var vänligt sagt, Tomas. Jag har märkt att svenskar ofta säger något vänligt precis innan de frågar det de egentligen vill veta.|친절한 말씀이군요, 토마스. 스웨덴 분들은 정말 알고 싶은 걸 묻기 직전에 친절한 말을 하시는 경우가 많더군요.
-Lindbäck|A2|Haha! Avslöjad. Hur lärde du dig?|하하! 들켰네. 어떻게 배웠어요?
+Lindbäck|A2|Haha! Avslöjad. Hur lärde du dig?|하하! 들켰네요. 어떻게 배웠어요?
 Han|B2|Med en grammatikbok och era tidningars ledarsidor, herr Sand. Konjunktiven har jag fortfarande svårt för – ”vore det så väl”.|문법책 한 권과 여러분 신문의 사설란으로요, 산드 씨. 접속법은 아직도 어렵습니다. "그렇다면야 좋으련만."
 Viktor|B2|Ledarsidor? Jag läser bara börssidorna – där finns åtminstone ingen som låtsas veta hur världen borde se ut.|사설요? 저는 증권면만 읽어요. 거기엔 적어도 세상이 어때야 하는지 아는 척하는 사람은 없으니까.
 Han|A2|Då missar ni mycket, herr Sand.|그럼 많은 걸 놓치시는군요, 산드 씨.
@@ -125,7 +125,7 @@ Viktor|B1|Haha! Det säger alla. Jag har ett sådant ansikte som folk tror att d
 Lindbäck|A2|Almedalen kanske? Eller på tv?|알메달렌이었나? 아니면 TV?
 Viktor|A2|På tv? Jag är alldeles för tråkig för tv.|TV요? 저는 TV에 나오기엔 너무 따분한 사람이에요.
 Han|B2|Tomas, så sa ni till mig också första gången vi träffades, och då hade jag aldrig satt min fot i Norrbotten. Ni ser bekanta ansikten överallt – det är därför väljarna tycker om er.|토마스, 처음 만났을 때 저한테도 그렇게 말씀하셨지요. 그땐 제가 노르보텐에 발을 디딘 적도 없었는데요. 어디서나 낯익은 얼굴을 보시니까, 유권자들이 당신을 좋아하는 겁니다.
-Lindbäck|A1|Det är sant. Jag är hopplös.|맞아요. 난 구제불능이야.
+Lindbäck|A1|Det är sant. Jag är hopplös.|맞아요. 난 구제불능이에요.
 Rydberg|B1|Skål för Tomas minne, då! Och för ministern, som snart skriver under.|그럼 토마스의 기억력을 위해 건배! 그리고 곧 서명할 장관을 위해.
 Viktor|A1|Skål!|건배!
 Rydberg|B2|Erik, jag ringer dig på måndag. Ministern åker på semester i början av juli, så vi har ungefär en månad på oss, och den som inte är med på första tee kommer inte med alls.|에릭, 월요일에 전화할게요. 장관이 7월 초에 휴가를 떠나니까 우리한텐 한 달쯤 있어요. 첫 티샷에 함께하지 않는 사람은 아예 못 끼는 거고.
@@ -159,7 +159,7 @@ Viktor|A2|Tjugotre och fyrtio. Rydberg sa ”ministern” elva gånger.|23시 40
 Henrik|A1|Sov.|자라.
 Lindbäck|A2|Erik? Det är Tomas. Förlåt att jag ringer mitt i natten.|에릭? 토마스예요. 한밤중에 전화해서 미안해요.
 Viktor|A2|Ingen fara, Tomas. Det här är Erik Sand.|괜찮아요, 토마스. 에릭 산드입니다.
-Lindbäck|B1|Erik Sand, sa du? Konstigt. Jag kunde ha svurit på att du hette nåt annat.|에릭 산드라고 했죠? 이상하네. 다른 이름이었다고 맹세할 수도 있었는데.
+Lindbäck|B1|Erik Sand, sa du? Konstigt. Jag kunde ha svurit på att du hette nåt annat.|에릭 산드라고 했죠? 이상하네요. 다른 이름이었다고 맹세할 수도 있었는데요.
 @@footer
 ## 이번 화의 표현
 

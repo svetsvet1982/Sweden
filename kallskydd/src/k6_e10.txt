@@ -141,7 +141,7 @@ Viktor|B1|Det var jag som bad om den meningen. Jag hade glömt det.|그 문장 �
 Amira|B2|Det finns mer. Granskningsloggen för oktober 2019 ligger också där. Din text godkändes den åttonde oktober klockan 16.20, sju timmar innan han kom ner till Henrik. Juristen hade redan gått hem.|더 있어. 2019년 10월 검토 기록도 거기 있어. 네 기사는 10월 8일 16시 20분에 승인됐어. 그가 헨릭한테 내려가기 일곱 시간 전에. 변호사는 이미 퇴근했고.
 Viktor|B2|Det bevisar inte att han sålde namnet. Det bevisar bara att han ljög om varför han ville ha det.|그게 그가 이름을 팔았다는 증거는 아니야. 왜 그 이름을 원했는지에 대해 거짓말을 했다는 것만 증명하지.
 Amira|B1|Viktor, det räcker väl för att gå till Sofia?|빅토르, 그거면 소피아한테 가기엔 충분하지 않아?
-Viktor|B2|Inte än. Jag har bläddrat tillbaka i min egen bok, till den andra oktober. Han sa ”bakdörren till fritidsgården” innan du ens hade satt upp tabellen, och jag hade bara sagt det till Henrik.|아직. 내 수첩을 10월 2일로 넘겨 봤어. 그는 네가 표를 띄우기도 전에 "청소년센터 뒷문"이라고 했어. 그리고 난 그걸 헨릭한테만 말했었어.
+Viktor|B2|Inte än. Jag har bläddrat tillbaka i min egen bok, till den andra oktober. Han sa ”bakdörren till fritidsgården” innan du ens hade satt upp tabellen. Polisen hade inte sagt ett ord om dörren, och om bakdörren visste bara vi här nere i Källaren – inte ens Sofia.|아직. 내 수첩을 10월 2일로 넘겨 봤어. 그는 네가 표를 띄우기도 전에 "청소년센터 뒷문"이라고 했어. 경찰은 문에 대해 한마디도 안 했고, 뒷문을 아는 건 여기 지하실의 우리뿐이었어 — 소피아조차 몰랐지.
 Amira|B1|Jag minns. Han sa att det var en detalj och att ingen läsare brydde sig om vilken dörr det var.|기억나. 그건 세부 사항이고, 어느 문인지 신경 쓰는 독자는 없다고 했지.
 Viktor|A2|Det var ingen detalj.|그건 세부 사항이 아니었어.
 Amira|B2|Tre cirklar, en mening i oktober och en lögn från 2019. Fan, Viktor. Varför sitter vi fortfarande i telefon i stället för på Sofias kontor?|원 세 개, 10월의 한 문장, 그리고 2019년의 거짓말 하나. 젠장, 빅토르. 우리 왜 아직 소피아 방이 아니라 전화기 붙들고 있는 거야?

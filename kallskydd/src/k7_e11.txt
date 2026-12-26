@@ -7,30 +7,30 @@
 @intro 빅토르는 일요일을 직접 골랐다 — 3월 1일 전의 마지막 일요일. 목요일에 Ekwall과 Nordhavn에 질문 서른한 개를 서면으로 보냈고, 토요일 저녁 답이 왔다. Ekwall이 아니라 그의 변호사 클라에스 노를링에게서, 여섯 쪽.
 # 장면 1 — 오후 2시, Stockholmsposten 3층 라르스의 방 (휴대폰은 문 옆 상자에, 노란 형광펜, 마흔일곱 문장짜리 기사 초안)
 Lars|B1|Sex sidor från Ekwalls advokat, Claes Norling på Granholm Wester. Jag läser bara de meningar som faktiskt betyder något.|그란홀름 베스테르의 클라에스 노를링, 에크발 변호사가 보낸 여섯 쪽이에요. 정말로 의미 있는 문장만 읽을게요.
-Viktor|A1|Hur många är det?|몇 개야?
+Viktor|A1|Hur många är det?|몇 개예요?
 Lars|A2|Tre. Resten är adjektiv.|세 개요. 나머진 형용사고요.
 Sofia|A2|Läs den första.|첫 번째 거 읽어 주세요.
 Lars|B2|”Varje påstående om att vår klient har medverkat till penningtvätt utgör grovt förtal, och vår klient förbehåller sig rätten att väcka enskilt åtal mot ansvarig utgivare.”|"저희 의뢰인이 자금세탁에 가담했다는 모든 주장은 중대한 명예훼손에 해당하며, 저희 의뢰인은 발행책임자를 상대로 사인 소추를 제기할 권리를 유보합니다."
 Sofia|B1|Mot mig, alltså. Inte mot Viktor och inte mot tidningen.|그러니까 저를 상대로요. 빅토르도, 신문사도 아니고.
 Lars|B2|Ja, så fungerar ensamansvaret. Om han går till domstol blir det sanningsbevisning: vi måste visa att det var försvarligt att publicera, och att det är sant eller att vi hade skälig grund att tro det.|네, 단독 책임이 그렇게 작동하죠. 그가 법원에 가면 진실 입증이 돼요. 보도하는 게 정당했다는 것, 그리고 그게 사실이거나 사실이라고 믿을 합리적 근거가 있었다는 걸 우리가 보여 줘야 해요.
-Viktor|A2|Vi kan visa det. Läs den andra.|보여 줄 수 있어. 두 번째 거 읽어.
+Viktor|A2|Vi kan visa det. Läs den andra.|보여 줄 수 있어요. 두 번째 거 읽어 주세요.
 Lars|B2|”Vår klient har aldrig haft något bestämmande inflytande över Stiftung Lindenhof eller över Valvet Partners.”|"저희 의뢰인은 Stiftung Lindenhof나 Valvet Partners에 대해 지배적 영향력을 가진 적이 결코 없습니다."
 Sofia|B1|Lägg märke till vad som inte står där. Han förnekar inflytande, men inte att han är förmånstagare.|뭐가 안 적혀 있는지 보세요. 영향력은 부인하지만, 수익자라는 건 부인하지 않아요.
 Lars|B1|Precis. En advokat skriver aldrig ett ord för mycket. Och den tredje meningen handlar om dig, Viktor.|바로 그거예요. 변호사는 한 단어도 더 쓰지 않아요. 그리고 세 번째 문장은 당신 얘기예요, 빅토르.
-Viktor|A1|Läs.|읽어.
+Viktor|A1|Läs.|읽어 주세요.
 Lars|B2|”Vi utgår från att reportern inte kommer att spela in middagen i hemlighet, eftersom det skulle strida mot god publicistisk sed.”|"저희는 기자가 만찬을 몰래 녹음하지 않으리라 전제합니다. 그것은 바람직한 언론 관행에 어긋나기 때문입니다."
-Viktor|B1|Är det olagligt att spela in ett samtal som jag själv sitter i?|내가 직접 참여하는 대화를 녹음하는 게 불법이야?
+Viktor|B1|Är det olagligt att spela in ett samtal som jag själv sitter i?|제가 직접 참여하는 대화를 녹음하는 게 불법이에요?
 Lars|B2|Nej. I Sverige får man spela in ett samtal som man själv deltar i. Olovlig avlyssning är när någon i hemlighet lyssnar på andras samtal. Men du har ingen anledning att gömma bandspelaren.|아니요. 스웨덴에선 자기가 참여하는 대화는 녹음해도 돼요. 불법 도청은 남의 대화를 몰래 엿듣는 거고요. 하지만 당신은 녹음기를 숨길 이유가 없잖아요.
-Viktor|B1|Den ska ligga mitt på bordet. Han ska se den hela kvällen.|녹음기는 식탁 한가운데 둘 거야. 저녁 내내 그가 보도록.
+Viktor|B1|Den ska ligga mitt på bordet. Han ska se den hela kvällen.|녹음기는 식탁 한가운데 둘 거예요. 저녁 내내 그가 보도록.
 Sofia|B1|Bra. Då kan ingen säga efteråt att han inte visste att det han sa kunde citeras.|좋아. 그럼 나중에 아무도 자기 말이 인용될 줄 몰랐다고 못 하지.
 Lars|B1|Då tar vi utkastet. Fyrtiosju meningar, och bredvid varje mening ett dokumentnummer.|그럼 초안 봅시다. 마흔일곱 문장, 문장마다 옆에 문서 번호.
 Viktor|A2|Ett är boken. Två är Ineses lista.|1번은 장부. 2번은 이네세의 목록.
 Lars|B1|Nio är domen från Zürich och fjorton är intervjun med ministern. Fyrtiofyra meningar har minst två källor.|9번은 취리히 판결문, 14번은 장관 인터뷰. 마흔네 문장은 근거가 최소 두 개예요.
 Sofia|A2|Och de tre andra?|나머지 셋은요?
 Lars|B2|Mening tolv: att Ekwall köpte vittnen inför Kungens frikännande 2022. Den vilar bara på Kungens ord. Varje mening måste kunna bära sin egen vikt i rätten. Den här klarar inte det. Stryk den.|열두 번째 문장. 에크발이 2022년 Kungen 무죄 판결을 앞두고 증인을 샀다는 것. Kungen의 말에만 기대고 있어요. 모든 문장은 법정에서 스스로 무게를 견딜 수 있어야 해요. 이건 못 견뎌요. 지우세요.
-Viktor|A2|Han sa det till mig i Dubai. Jag tror honom.|두바이에서 나한테 그렇게 말했어. 난 그 말 믿어.
+Viktor|A2|Han sa det till mig i Dubai. Jag tror honom.|두바이에서 저한테 그렇게 말했어요. 저는 그 말 믿어요.
 Lars|B1|Det du tror är inget dokument. Mening tjugo, koranbrännaren och adressen: samma sak. Bara Kungen.|당신이 믿는 건 문서가 아니에요. 스무 번째 문장, 코란 소각자와 주소. 마찬가지예요. Kungen 하나뿐이에요.
-Viktor|A1|Stryk den.|지워.
+Viktor|A1|Stryk den.|지워요.
 Sofia|B2|Och den sista är min: att Märta Ehn själv satt vid middagarna. Vi har två mejl från hennes kansli, inte från henne. Den stryker jag själv.|그리고 마지막 건 제 몫이에요. 메르타 엔 본인이 그 만찬에 앉았다는 것. 우리한텐 장관 비서실에서 나간 메일 두 통이 있죠, 장관 본인이 아니라. 그건 제가 직접 지울게요.
 Lars|B2|Bra. Då återstår en sak innan du skriver under i natt, Sofia. ”Lycka till, Sofia. M.” Jag frågade dig i januari om du hade jäv, och du svarade: inte i dag.|좋아요. 그럼 오늘 밤 서명하기 전에 하나 남았어요, 소피아. "행운을 빌어, 소피아. M." 1월에 이해충돌이 있냐고 물었을 때, 당신은 "오늘은 아니"라고 했죠.
 Sofia|B1|Jag har inget jäv. Inga pengar, inga tjänster, ingen relation. Men det finns en gammal historia som jag inte får berätta.|이해충돌은 없어요. 돈도, 대가도, 관계도 없어요. 하지만 제가 말해선 안 되는 옛날이야기가 하나 있어요.

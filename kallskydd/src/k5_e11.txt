@@ -114,9 +114,9 @@ Ingela|B1|En sista fråga, och den ställer jag själv. Vet du vem som har skriv
 Viktor|B1|Nej. Och jag tänker inte gissa, varken här eller någon annanstans.|아니요. 그리고 추측하지도 않을 겁니다. 여기서든 어디서든.
 Ingela|B2|Då avslutas förhöret klockan 15.41. Försvaret får en kopia av anmälan, där anmälarens uppgifter är maskade.|그럼 15시 41분에 신문을 종료합니다. 변호인 측은 고발인 정보를 가린 고발장 사본을 받게 됩니다.
 # 장면 4 — 저녁 7시 15분, Stockholmsposten 3층 회의실 (4월 10일 밤과 같은 방, 문밖 복도의 3층 프린터, 탁자 위에 엎어 둔 프레드릭의 업무폰, 라르스가 받은 고발장 사본)
-Fredrik|B1|Åklagarmyndigheten bekräftade vid fyra att en förundersökning pågår, utan att säga namn. Kvällsbladet har ringt sju gånger, och TT vill ha en kommentar före åtta.|검찰청이 4시쯤 예비수사가 진행 중이라고 확인했어. 이름은 안 밝히고. Kvällsbladet은 일곱 번 전화했고, TT는 8시 전에 코멘트를 원해.
+Fredrik|B1|Åklagarmyndigheten bekräftade vid fyra att en förundersökning pågår, utan att säga namn. Kvällsbladet har ringt sju gånger, och TT vill ha en kommentar före åtta.|검찰청이 4시쯤 예비수사가 진행 중이라고 확인했어요. 이름은 안 밝히고요. Kvällsbladet은 일곱 번 전화했고, TT는 8시 전에 코멘트를 원해요.
 Sofia|A2|Och organisationerna?|단체들은?
-Fredrik|B2|Journalistförbundet och Utgivarna har gått ut gemensamt: en förundersökning mot en reporter får aldrig bli en genväg till redaktionens källor. Och en internationell pressfrihetsorganisation skriver att Sverige borde vara det sista landet där man behöver påminna om det.|기자협회와 발행인협회가 공동 성명을 냈어. 기자에 대한 예비수사가 편집국 취재원으로 가는 지름길이 돼선 절대 안 된다고. 그리고 한 국제 언론자유 단체는, 스웨덴은 그런 걸 일깨워 줘야 할 마지막 나라여야 한다고 썼어.
+Fredrik|B2|Journalistförbundet och Utgivarna har gått ut gemensamt: en förundersökning mot en reporter får aldrig bli en genväg till redaktionens källor. Och en internationell pressfrihetsorganisation skriver att Sverige borde vara det sista landet där man behöver påminna om det.|기자협회와 발행인협회가 공동 성명을 냈어요. 기자에 대한 예비수사가 편집국 취재원으로 가는 지름길이 돼선 절대 안 된다고요. 그리고 한 국제 언론자유 단체는, 스웨덴은 그런 걸 일깨워 줘야 할 마지막 나라여야 한다고 썼어요.
 Viktor|A2|Fint. Men de vet inte vad som står i anmälan.|좋네. 근데 그 사람들은 고발장에 뭐가 적혔는지 몰라.
 Lars|B1|Inte vi heller, förrän nu. Jag fick kopian för tjugo minuter sedan, så jag läser högt.|우리도 지금까진 몰랐죠. 사본을 20분 전에 받았어요. 소리 내서 읽을게요.
 Amira|A1|Läs.|읽어 주세요.
@@ -130,7 +130,7 @@ Fredrik|B1|Det kan vara skrivarloggen. Allt loggas nuförtiden. Kom igen, jag sk
 Lars|B2|Loggen kan förklara klockslaget och skrivaren, men inte mötet. Och ”kopierade den” är det enda i hela meningen som inte är sant.|로그로 시각이랑 프린터는 설명할 수 있어도 회의는 설명 못 해요. 그리고 '그것을 복사했다'는 게 그 문장 전체에서 유일하게 사실이 아닌 부분이죠.
 Amira|B1|Mötet syns i bokningssystemet, Lars. Alla i huset kan se vem som har bokat ett rum och när.|회의는 예약 시스템에 보여요, 라르스. 이 건물 사람은 누구나 누가 언제 방을 예약했는지 볼 수 있어요.
 Sofia|B1|Jag bokade det själv, i mitt namn. Och städfirman gick genom korridoren medan vi satt här.|내가 직접 내 이름으로 예약했어. 그리고 우리가 여기 앉아 있는 동안 청소 업체가 복도를 지나갔고.
-Fredrik|B1|Där ser ni. Hundra vägar. Vi skriver tre meningar: Viktor förnekar brott, tidningen står bakom honom, inga kommentarer om källor.|봐. 길은 백 개야. 세 문장 쓰자. 빅토르는 범죄를 부인한다, 신문사는 그를 지지한다, 취재원에 대해선 노코멘트.
+Fredrik|B1|Där ser ni. Hundra vägar. Vi skriver tre meningar: Viktor förnekar brott, tidningen står bakom honom, inga kommentarer om källor.|보세요. 길은 백 개예요. 세 문장 쓰죠. 빅토르는 범죄를 부인한다, 신문사는 그를 지지한다, 취재원에 대해선 노코멘트.
 Viktor|A2|Din jacka surrar, Fredrik. Din telefon ligger ju på bordet.|네 재킷이 울려, 프레드릭. 네 폰은 탁자 위에 있는데.
 Fredrik|B1|Den privata. Båtklubben tjatar om höstupptagningen, de har ringt tre gånger i dag. Den kan vänta.|개인 폰이야. 요트 클럽이 가을 육상 보관 때문에 성화야. 오늘만 세 번 전화했어. 기다려도 돼.
 Lars|B1|Jag har två själv, en för klienter och en för barnbarnen. Amira, kan du fråga IT hur länge skrivarloggarna sparas?|저도 두 대 있어요. 의뢰인용 하나, 손주용 하나. 아미라, IT에 프린터 로그를 얼마나 보관하는지 물어봐 줄래요?

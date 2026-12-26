@@ -10,30 +10,30 @@ Amira|B1|Tre plånböcker, tre pilar och tre datum. Titta här innan ni säger n
 Viktor|A1|Börja från början.|처음부터.
 Amira|B2|Till vänster förskottet till killen i Husby, sjuttiofemtusen den tjugonionde september. Jag tappade spåret efter tre plånböcker, men i helgen hittade jag var det fortsatte.|왼쪽은 후스뷔 그 애한테 간 선금. 9월 29일, 7만 5천. 지갑 세 개 지나서 놓쳤는데, 주말에 다시 이어지는 데를 찾았어.
 Sofia|A2|Hur hittade du det?|어떻게 찾았어?
-Amira|B1|Med två olika program, precis som i augusti. Båda visar samma väg, så det är ingen slump.|프로그램 두 개로. 8월이랑 똑같이. 둘 다 같은 경로를 보여 줘. 그러니까 우연이 아니야.
+Amira|B1|Med två olika program, precis som i augusti. Båda visar samma väg, så det är ingen slump.|프로그램 두 개로요. 8월이랑 똑같이. 둘 다 같은 경로를 보여 줘요. 그러니까 우연이 아니에요.
 Viktor|A2|Och den i mitten?|가운데 건?
 Amira|B1|Förskottet till sextonåringen från Örebro. Det betalades tre dagar före granaten i Sundbyberg.|외레브로 열여섯 살한테 간 선금. 순드뷔베리 수류탄 사흘 전에 나갔어.
-Elin|A1|Från samma ställe?|같은 데서요?
+Elin|A1|Från samma ställe?|같은 데서?
 Amira|B2|Jävlar. Båda attackerna betalades från samma mellanhand, och den fylldes på av Zenit förra året.|젠장. 두 공격 다 같은 중개 지갑에서 돈이 나갔고, 그 지갑은 작년에 Zenit이 채웠어.
 Sofia|A1|Långsammare. För mig.|천천히. 나도 알아듣게.
-Amira|B1|Plånboken har tagit emot pengar från samma konto inför båda attackerna. Och det kontot fick sina pengar från Kungens kassa.|그 지갑은 두 공격을 앞두고 같은 계좌에서 돈을 받았어. 그리고 그 계좌는 Kungen의 금고에서 돈을 받았고.
+Amira|B1|Plånboken har tagit emot pengar från samma konto inför båda attackerna. Och det kontot fick sina pengar från Kungens kassa.|그 지갑은 두 공격을 앞두고 같은 계좌에서 돈을 받았어요. 그리고 그 계좌는 Kungen의 금고에서 돈을 받았고요.
 Viktor|A2|Samma adress som i augusti?|8월이랑 같은 주소야?
 Amira|B1|Tecken för tecken. Den som slutar på 0k99t2. I december förra året skickade den pengar till mellanhanden fyra gånger.|한 글자 한 글자 똑같아. 0k99t2로 끝나는 거. 작년 12월에 그 지갑이 중개 지갑으로 네 번 돈을 보냈어.
 Sofia|B2|Det betyder alltså att pengar som en gång tillhörde Kungen nu betalar för våld som Säpo kopplar till en främmande stat.|그러니까 한때 Kungen 것이던 돈이 지금은 Säpo가 외국 국가와 연결 짓는 폭력의 값을 치르고 있다는 거네.
-Amira|B2|Det betyder att plånboken är densamma. Vem som håller i den i dag kan jag inte se, och det är just det som är frågan.|지갑이 같다는 뜻이야. 지금 누가 그걸 쥐고 있는지는 안 보여. 그게 바로 문제고.
+Amira|B2|Det betyder att plånboken är densamma. Vem som håller i den i dag kan jag inte se, och det är just det som är frågan.|지갑이 같다는 뜻이에요. 지금 누가 그걸 쥐고 있는지는 안 보여요. 그게 바로 문제고요.
 Viktor|A2|Och efter december?|12월 이후엔?
 Amira|B1|I september i år kom det nya pengar från en växlingstjänst utomlands som aldrig svarar på frågor. Där tar det stopp.|올해 9월에 해외 환전 서비스에서 새 돈이 들어왔어. 질문엔 절대 답 안 하는 데야. 거기서 막혀.
-Elin|B1|Och Doktorn? Maria sa att han beställde båda jobben.|그럼 박사는요? 마리아가 두 일감 다 그 사람이 주문했다고 했잖아요.
+Elin|B1|Och Doktorn? Maria sa att han beställde båda jobben.|그럼 박사는? 마리아가 두 일감 다 그 사람이 주문했다고 했잖아.
 Amira|A2|Hon lät mig skriva av två meddelanden. Med penna.|두 개를 받아 적게 해 줬어. 펜으로.
 Viktor|A1|Läs.|읽어 봐.
 Amira|B1|”Arbetet ska utföras efter mörkrets inbrott. Betalning sker i två delar. Bekräfta mottagandet.”|"작업은 어두워진 후 수행되어야 함. 지불은 두 번에 나뉘어 이루어짐. 수신을 확인할 것."
 Elin|B2|Ingen som har vuxit upp här skriver ”efter mörkrets inbrott” till en sextonåring. Det låter som en översättning, eller som någon som har lärt sig svenska ur en lärobok.|여기서 자란 사람은 열여섯 살한테 "어둠이 내린 후"라고 안 써요. 번역문 같아요. 아니면 교과서로 스웨덴어를 배운 사람이거나.
 Amira|A2|Och det andra är helt annorlunda. ”Bror, gör det snabbt, para kommer direkt.”|근데 두 번째는 완전 달라. "브로, 빨리 해, 돈 바로 간다."
-Elin|B1|Då är det två röster på samma konto. En som bestämmer, och en som pratar med ungarna.|그럼 한 계정에 목소리가 둘이네요. 결정하는 사람 하나, 애들이랑 말하는 사람 하나.
+Elin|B1|Då är det två röster på samma konto. En som bestämmer, och en som pratar med ungarna.|그럼 한 계정에 목소리가 둘이네. 결정하는 사람 하나, 애들이랑 말하는 사람 하나.
 Viktor|B2|Någon ger uppdraget på stel svenska, och någon här hemma gör om det till förortsslang. En beställare och en underleverantör.|누군가는 딱딱한 스웨덴어로 일을 주고, 여기 누군가가 그걸 교외 슬랭으로 바꾸는 거야. 주문자와 하청업자지.
 Sofia|B1|Och var finns Kungen i det här? Senast vi visste något bodde han i Istanbul.|그럼 여기서 Kungen은 어디 있어? 우리가 마지막으로 안 건 이스탄불에 산다는 거였잖아.
 Viktor|A2|Deniz ringde i fredags. Ingen har sett Kungen sedan september.|데니즈가 금요일에 전화했어. 9월 이후로 Kungen을 본 사람이 없대.
-Amira|B2|Då åker jag. Jag känner Deniz, jag vet vad jag ska leta efter, och om någon ska följa de här pengarna på plats borde det vara den som har ritat kartan.|그럼 내가 갈게. 데니즈도 알고, 뭘 찾아야 하는지도 알아. 이 돈을 현장에서 따라갈 사람이 있다면, 지도를 그린 사람이어야지.
+Amira|B2|Då åker jag. Jag känner Deniz, jag vet vad jag ska leta efter, och om någon ska följa de här pengarna på plats borde det vara den som har ritat kartan.|그럼 제가 갈게요. 데니즈도 알고, 뭘 찾아야 하는지도 알아요. 이 돈을 현장에서 따라갈 사람이 있다면, 지도를 그린 사람이어야죠.
 Sofia|B2|Nej. Din mamma fick ett hotfullt samtal i förra veckan, och förra gången satt du två timmar i ett rum på flygplatsen. Du åker inte.|안 돼. 너희 어머니가 지난주에 협박 전화를 받았고, 지난번엔 공항 방에 두 시간이나 앉아 있었잖아. 넌 안 가.
 Amira|A1|Fan, Sofia.|젠장, 소피아.
 Sofia|B1|Viktor och Elin åker i morgon och kommer hem på torsdag. Du jobbar härifrån och svarar när de ringer.|빅토르랑 엘린이 내일 가서 목요일에 돌아와. 넌 여기서 일하고, 둘이 전화하면 받아.

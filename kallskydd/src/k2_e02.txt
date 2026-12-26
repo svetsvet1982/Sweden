@@ -74,7 +74,7 @@ Viktor|A2|Tack, Gunnar. Nu frågar jag inte mer.|고맙습니다, 군나르 씨.
 Elin|A1|Viktor?|빅토르?
 Viktor|B2|Det han säger kan vi aldrig använda som bevis, och om vi pressar honom är det vi som utnyttjar honom. Resten får papperen visa.|저분 말씀은 절대 증거로 못 써. 그리고 몰아붙이면 그땐 우리가 저분을 이용하는 거야. 나머진 서류가 보여 줘야 해.
 Gunnar|A2|Vad viskar ni om? Är det något fel på vagnen?|뭘 속닥거려? 전차에 무슨 문제라도 있나?
-Elin|B1|Nej, vagnen går fint. Min mormor sjöng alltid en visa när hon stickade. Kan du den här? ”Uti vår hage …”|아뇨, 전차는 잘 가요. 우리 외할머니가 뜨개질하실 때 늘 부르시던 노래가 있어요. 이거 아세요? "우리 목장엔…"
+Elin|B1|Nej, vagnen går fint. Min mormor sjöng alltid en visa när hon stickade. Kan du den här? ”Uti vår hage …”|아뇨, 전차는 잘 가요. 저희 외할머니가 뜨개질하실 때 늘 부르시던 노래가 있어요. 이거 아세요? "우리 목장엔…"
 Gunnar|A2|”… där växa blå bär.” Klart jag kan den!|"…파란 열매가 자라네." 당연히 알지!
 Elin|A1|”Kom hjärtans fröjd!”|"오라, 내 마음의 기쁨이여!"
 Gunnar|A1|Du sjunger fint.|노래 잘하네.
@@ -156,7 +156,7 @@ Amira|B2|Då vet de att något har hänt, Viktor. Om BankID slutar fungera i nat
 Sofia|B2|Det får de göra. Bolagsverkets handlingar försvinner inte för att någon städar en låda, och en artikel som kräver att en gammal man fortsätter att utnyttjas är inte värd att publicera.|치우라지. 누가 서랍을 치운다고 볼라그스베르케트 서류가 사라지진 않아. 그리고 노인이 계속 이용당해야 성립하는 기사라면, 낼 가치가 없어.
 Elin|A1|Vänta.|잠깐만요.
 Amira|A1|Vad?|뭔데?
-Elin|B1|Skylten i entrén. Jag har inte hunnit titta på bilden, men nu zoomar jag in på texten under namnet.|로비 현판이요. 아직 사진을 못 봤는데, 지금 이름 밑 글씨를 확대해 볼게요.
+Elin|B1|Skylten i entrén. Jag har inte hunnit titta på bilden, men nu zoomar jag in på texten under namnet.|로비 현판. 아직 사진을 못 봤는데, 지금 이름 밑 글씨를 확대해 볼게.
 Viktor|A1|Läs.|읽어.
 Elin|A2|Solbacka vård och omsorg — en del av Omsorgia.|솔바카 요양원 — Omsorgia의 일원.
 @@footer

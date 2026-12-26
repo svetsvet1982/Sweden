@@ -87,37 +87,37 @@ Sofia|B2|Från och med nu delas ingenting om det här utanför Källaren. Inga p
 Viktor|A2|Och tavlan där nere?|그럼 아래 화이트보드는?
 Sofia|B1|Den torkar du av själv i kväll. Och din bok sover i mitt kassaskåp, som den har gjort sedan december.|그건 오늘 밤 네가 직접 지워. 그리고 네 수첩은 12월부터 그래 왔듯 내 금고에서 자.
 Lars|A1|Får jag komma in?|들어가도 될까요?
-Sofia|A2|Sätt dig, Lars. Titta på rad elva.|앉아, 라르스. 11번 줄 봐.
+Sofia|A2|Sätt dig, Lars. Titta på rad elva.|앉으세요, 라르스. 11번 줄 보세요.
 Lars|B2|Jaså. Då förstår jag varför du ville att vi skulle träffas utan telefoner, och varför du ringde min fasta telefon i stället för att skicka ett mejl.|아. 왜 휴대폰 없이 만나자고 했는지, 왜 메일 대신 제 사무실 유선 전화로 연락했는지 알겠네요.
-Sofia|B2|Måste jag informera ägaren? Jag sitter i koncernens ledningsgrupp, och man kan säga att jag har en lojalitetsplikt mot bolaget.|사주한테 알려야 해? 난 그룹 경영진에 있고, 회사에 대한 충실 의무가 있다고 볼 수도 있잖아.
+Sofia|B2|Måste jag informera ägaren? Jag sitter i koncernens ledningsgrupp, och man kan säga att jag har en lojalitetsplikt mot bolaget.|사주한테 알려야 하나요? 저는 그룹 경영진에 있고, 회사에 대한 충실 의무가 있다고 볼 수도 있잖아요.
 Lars|B1|Nej. Ägaren har ingen rätt att få veta vad redaktionen arbetar med.|아니요. 사주는 편집국이 무슨 일을 하는지 알 권리가 없어요.
-Viktor|A1|Inte ens styrelsen?|이사회조차도?
+Viktor|A1|Inte ens styrelsen?|이사회조차도요?
 Lars|B2|Allra minst styrelsen. Tryckfrihetsförordningen ger utgivaren ensam rätten att bestämma vad som ska publiceras, och den ger inte ägaren någon rätt att läsa något i förväg.|이사회는 더더욱 아니죠. 출판자유법은 무엇을 실을지 정할 권리를 발행책임자 한 사람에게만 줘요. 사주에게 미리 읽을 권리는 주지 않고요.
-Sofia|B1|Och om jag ändå berättade det, bara för att vara ärlig mot dem?|그래도 내가 말한다면? 그냥 그 사람들한테 정직하려고?
+Sofia|B1|Och om jag ändå berättade det, bara för att vara ärlig mot dem?|그래도 제가 말한다면요? 그냥 그 사람들한테 정직하려고요?
 Lars|B2|Då skulle du berätta det för en av de tolv. I samma ögonblick som Aspelin får veta att boken finns vet Klubben det, och då förstår de också vem som kan ha burit ut den.|그럼 열두 명 중 한 명한테 말하는 셈이에요. 아스펠린이 장부가 있다는 걸 아는 순간 클럽도 알게 되고, 그럼 누가 그걸 들고 나왔을지도 알게 되죠.
-Viktor|B1|Och den som bar ut den lever redan under polisskydd.|그리고 그걸 들고 나온 사람은 이미 경찰 보호 아래 살고 있어.
+Viktor|B1|Och den som bar ut den lever redan under polisskydd.|그리고 그걸 들고 나온 사람은 이미 경찰 보호 아래 살고 있고요.
 Lars|B2|Det finns ett ord för det här, och det är jäv. Ingen som företräder ägarsidan får delta när beslut som rör Aspelin fattas — varken i styrelsen eller i någon intern granskning.|여기 딱 맞는 말이 있어요. jäv예요. 사주 쪽을 대표하는 사람은 아스펠린과 관련된 결정에 끼면 안 돼요 — 이사회에서도, 어떤 내부 조사에서도.
-Sofia|B2|Hedvig Falks slutrapport gick till ägarnas säkerhetschef den elfte december. Jag är glad att det bara stod en enda sak i den: att Noah aldrig har gjort något fel.|헤드비그 팔크의 최종 보고서는 12월 11일에 사주 측 보안 책임자한테 갔어. 거기 딱 한 가지만 적혀 있어서 다행이야. 노아는 아무 잘못도 한 적 없다는 것.
+Sofia|B2|Hedvig Falks slutrapport gick till ägarnas säkerhetschef den elfte december. Jag är glad att det bara stod en enda sak i den: att Noah aldrig har gjort något fel.|헤드비그 팔크의 최종 보고서는 12월 11일에 사주 측 보안 책임자한테 갔어요. 거기 딱 한 가지만 적혀 있어서 다행이에요. 노아는 아무 잘못도 한 적 없다는 것.
 Lars|A2|Ja. Det var klokt gjort.|네. 현명한 처리였어요.
-Viktor|B1|En sak till. Polisen — har de en kopia av disken?|하나 더. 경찰은 — 디스크 사본 갖고 있어?
+Viktor|B1|En sak till. Polisen — har de en kopia av disken?|하나 더요. 경찰은 — 디스크 사본 갖고 있나요?
 Lars|B2|Hans advokat bekräftade skriftligt den femtonde december att polisen fick en egen kopia direkt från honom. Vi gömmer alltså inga bevis, och vi är inte skyldiga att lämna ut något.|그 사람 변호사가 12월 15일에 서면으로 확인해 줬어요. 경찰이 그에게서 직접 자기 사본을 받았다고요. 그러니까 우린 증거를 숨기는 것도 아니고, 뭘 내줄 의무도 없어요.
-Sofia|A2|Bra. Då är det vårt material.|좋아. 그럼 그건 우리 자료야.
+Sofia|A2|Bra. Då är det vårt material.|좋아요. 그럼 그건 우리 자료네요.
 Lars|B2|Men glöm inte att du fortfarande är misstänkt i Ingela Mobergs förundersökning, Viktor. En husrannsakan på en redaktion är nästan otänkbar, men nästan är inte detsamma som aldrig.|하지만 잊지 마세요, 빅토르. 당신은 아직 잉엘라 모베리 검사의 예비수사에서 피의자예요. 편집국 압수수색은 거의 상상할 수 없는 일이지만, "거의"가 "절대"와 같은 건 아니에요.
-Viktor|B1|Staffan Ekström ringde före jul. Jag sa att jag inte kommenterar källor, och sedan lade han på.|스타판 엑스트룀이 크리스마스 전에 전화했었어. 취재원에 대해선 말 안 한다고 했더니 끊더라.
+Viktor|B1|Staffan Ekström ringde före jul. Jag sa att jag inte kommenterar källor, och sedan lade han på.|스타판 엑스트룀이 크리스마스 전에 전화했었어요. 취재원에 대해선 말 안 한다고 했더니 끊더라고요.
 Sofia|B1|Vi måste kontrollera varje fil innan vi skriver en enda rad. Varje datum, varje kod och varje namn.|한 줄이라도 쓰기 전에 파일 하나하나 다 확인해야 해. 날짜 하나, 코드 하나, 이름 하나까지.
 Lars|B2|Och eftersom vi ändå talar om jäv, Sofia: ”Lycka till, Sofia. M.” Det brevet från i våras har jag också läst.|그리고 이왕 jäv 얘기가 나왔으니까요, 소피아. "행운을 빌어, 소피아. M." 작년 봄의 그 편지, 저도 읽었어요.
-Sofia|B2|Om jag skulle ha jäv i den här saken, Lars, får du veta det före någon annan. Men inte i dag.|내가 이 일에서 jäv가 있다면, 라르스, 당신이 누구보다 먼저 알게 될 거야. 하지만 오늘은 아니야.
+Sofia|B2|Om jag skulle ha jäv i den här saken, Lars, får du veta det före någon annan. Men inte i dag.|제가 이 일에서 jäv가 있다면, 라르스, 당신이 누구보다 먼저 알게 될 거예요. 하지만 오늘은 아니에요.
 Viktor|A2|Jag åker till Sundbyberg klockan sex.|난 6시에 순드뷔베리 가.
 Sofia|B1|Säg till honom att vi skyddar det han berättar. Mer än så lovar vi ingenting.|그 사람한테 말해. 우린 그가 하는 말을 지킨다고. 그 이상은 아무것도 약속 안 해.
 # 장면 4 — 저녁 6시 20분, 순드뷔베리의 경찰 보호 아파트 (가구 딸린 원룸, 떨리는 커피잔, 문밖 계단에 선 마리아) → 저녁 7시경, 건물 앞 마리아의 차
-Maria|A2|Telefonen stannar i bilen. Det vet du.|휴대폰은 차에 두고 가요. 아시잖아요.
-Viktor|A2|Den ligger redan i handskfacket.|이미 글러브박스에 있어요.
-Maria|B1|Trettio minuter. Jag står utanför dörren, i trappan, och jag knackar när det är dags.|30분이에요. 전 문밖 계단에 서 있다가 시간 되면 노크할게요.
-Viktor|A1|Utanför?|밖에요?
-Maria|B2|Det han säger till dig vill jag inte höra, och det han säger till mig kommer du aldrig att få höra. Så blir det enklast för oss båda.|그 사람이 당신한테 하는 말은 저는 듣고 싶지 않고, 저한테 하는 말은 당신이 절대 들을 수 없을 거예요. 그게 우리 둘 다한테 제일 간단해요.
-Viktor|A1|Och adressen?|그리고 주소는요?
-Maria|A2|Du har aldrig varit här.|당신은 여기 온 적 없는 거예요.
-Viktor|A2|Jag skriver aldrig ner adresser.|저는 주소는 절대 안 적어요.
+Maria|A2|Telefonen stannar i bilen. Det vet du.|휴대폰은 차에 두고 가. 알잖아.
+Viktor|A2|Den ligger redan i handskfacket.|이미 글러브박스에 있어.
+Maria|B1|Trettio minuter. Jag står utanför dörren, i trappan, och jag knackar när det är dags.|30분이야. 난 문밖 계단에 서 있다가 시간 되면 노크할게.
+Viktor|A1|Utanför?|밖에?
+Maria|B2|Det han säger till dig vill jag inte höra, och det han säger till mig kommer du aldrig att få höra. Så blir det enklast för oss båda.|그 사람이 너한테 하는 말은 난 듣고 싶지 않고, 나한테 하는 말은 네가 절대 들을 수 없을 거야. 그게 우리 둘 다한테 제일 간단해.
+Viktor|A1|Och adressen?|그리고 주소는?
+Maria|A2|Du har aldrig varit här.|넌 여기 온 적 없는 거야.
+Viktor|A2|Jag skriver aldrig ner adresser.|난 주소는 절대 안 적어.
 Fredrik|A1|Viktor. Kom in.|빅토르. 들어와.
 Viktor|A2|Hej, Fredrik. Du har gjort kaffe.|안녕, 프레드릭. 커피 끓였네.
 Fredrik|B1|Det är det enda jag får göra själv här. Polisen handlar mat åt mig på tisdagarna.|여기서 내가 혼자 할 수 있는 건 그것뿐이야. 장은 경찰이 화요일마다 봐 줘.
@@ -149,10 +149,10 @@ Viktor|A2|Du var där? På middagarna?|거기 있었어? 만찬에?
 Fredrik|B2|Tre gånger, för att rapportera, inte för att äta. Längst ner vid bordet stod en stol med ett kort där det bara stod ”M.”, och ingen satte sig någonsin där — inte ens när det var fullt.|세 번. 보고하러 간 거지, 먹으러 간 게 아니야. 식탁 맨 끝에 "M."이라고만 적힌 카드가 놓인 의자가 하나 있었는데, 아무도 거기 앉지 않았어 — 자리가 꽉 찼을 때도.
 Viktor|A1|Och Ekwall?|에크발은?
 Fredrik|B1|Han brukade lyfta glaset mot den tomma stolen, som om någon satt där.|그 빈 의자를 향해 잔을 들곤 했어. 누가 앉아 있는 것처럼.
-Maria|A1|Tiden är slut.|시간 다 됐어요.
+Maria|A1|Tiden är slut.|시간 다 됐어.
 Fredrik|A2|Kommer du tillbaka?|다시 올 거야?
 Viktor|B1|Om du har mer att berätta. Jag skyddar inte dig, Fredrik. Jag skyddar det du berättar.|더 말할 게 있으면. 난 너를 지키는 게 아니야, 프레드릭. 네가 말하는 걸 지키는 거야.
-Maria|A2|Här är din telefon. Den har surrat i handskfacket hela tiden.|휴대폰 여기요. 글러브박스에서 계속 울리던데요.
+Maria|A2|Här är din telefon. Den har surrat i handskfacket hela tiden.|휴대폰 여기. 글러브박스에서 계속 울리던데.
 Viktor|A2|Tre missade samtal från Sofia. Hej, det är jag.|소피아한테서 부재중 전화 세 통. 여보세요, 나야.
 Sofia|A2|Äntligen. Var är du?|드디어. 어디야?
 Viktor|A2|På väg in till stan. Han vet inte vem M är.|시내로 들어가는 중. 그 사람, M이 누군지 몰라.

@@ -34,7 +34,7 @@ Henrik|B2|Myr, fjällbjörk och en mast som ingen här uppe har bett om. Vinden 
 Amira|B1|Det låter som en bildtext, Hesa, men du får inte skriva bildtexter. Det är Viktors jobb.|사진 설명 같네요, 헤사. 근데 사진 설명은 쓰시면 안 돼요. 그건 빅토르 일이에요.
 Viktor|B1|Jag har slutat skriva ingresser i bilen sedan i lördags.|난 지난 토요일 이후로 차 안에서 리드 쓰는 거 그만뒀어.
 Henrik|B2|Bra. Ylva hade sagt att den som skriver ingressen innan han har lyssnat färdigt redan har bestämt sig, och där hade hon haft rätt.|잘했다. 윌바라면 끝까지 듣기도 전에 리드를 쓰는 사람은 이미 결론을 내린 거라고 했을 거야. 그 말이 맞았을 거고.
-Amira|A2|Bertil väntar klockan tio. Vi borde åka nu.|베르틸 씨가 10시에 기다려. 이제 가야 해.
+Amira|A2|Bertil väntar klockan tio. Vi borde åka nu.|베르틸 씨가 10시에 기다려요. 이제 가야 해요.
 Viktor|A1|Okej. Kom.|그래. 가자.
 # 장면 2 — 오전 10시, 베르틸 욘손의 농가 부엌 (장작 난로, 갓 구운 계피빵, 창밖의 산등성이, 서랍 속 명함, 빅토르가 가져온 토지측량청 등기 출력물)
 Bertil|A1|Kom in, kom in. Kaffe?|들어와, 들어와. 커피?
@@ -92,7 +92,7 @@ Viktor|B1|Man kan ha goda skäl att ändra sig på ett år. Vad sa de själva i 
 Marit|B2|De sa att bolaget hade förbättrat erbjudandet om bygdemedel – en procent av intäkterna till en fond för byarna. Men det erbjudandet fanns med redan första gången. Läs bilaga fyra från 2024.|회사가 마을 기금 제안을 개선했다고 했어요. 수익의 1퍼센트를 마을들을 위한 기금으로 낸다고요. 그런데 그 제안은 처음부터 있었어요. 2024년 첨부 4번을 읽어 보세요.
 Amira|B2|Det stämmer. Samma procent och samma formulering, ord för ord, så det skäl som de angav i debatten håller inte.|맞아요. 같은 퍼센트에 문구도 한 글자 안 틀리고 똑같아요. 그러니까 토론에서 내세운 이유는 성립이 안 돼요.
 Viktor|A1|Så inget nytt?|그럼 새로운 건 없었다고요?
-Marit|A2|Ingenting nytt. Bara nya röster.|새로운 건 하나도 없었어요. 표만 새로 나왔지.
+Marit|A2|Ingenting nytt. Bara nya röster.|새로운 건 하나도 없었어요. 표만 새로 나왔죠.
 Henrik|B1|Varför spelar kommunens röst så stor roll? Jag trodde att det var staten som gav tillstånd.|코뮌 표결이 왜 그렇게 중요해요? 허가는 국가가 내주는 줄 알았는데.
 Marit|B2|Länsstyrelsen prövar tillståndet, men enligt miljöbalken får en vindkraftspark inte byggas om kommunen inte har tillstyrkt den. Det kallas det kommunala vetot, och det är det starkaste kort en liten kommun har.|허가 심사는 도청이 해요. 하지만 환경법에 따르면 코뮌이 동의하지 않은 풍력단지는 지을 수 없어요. 그걸 '지자체 거부권'이라고 부르죠. 작은 코뮌이 가진 가장 센 카드예요.
 Viktor|B2|Utan kommunens tillstyrkan kan parken inte få tillstånd, vilket gör enskilda ledamöter till lätta måltavlor.|코뮌의 동의 없이는 단지가 허가를 받을 수 없고, 그래서 의원 개개인이 손쉬운 표적이 되는 거군요.

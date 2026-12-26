@@ -15,7 +15,7 @@ Viktor|A1|Taxi?|택시?
 Amira|B1|Inte den första. Han står för nära dörren, och de som gör det brukar ta dubbelt betalt.|첫 번째 차는 말고. 문에 너무 바짝 붙어 있어. 그런 사람들은 보통 두 배를 받거든.
 Chauffören|A1|Hello! Taxi to city? Forty euro, very good price.|(영어로) 안녕하세요! 시내 가요? 40유로, 아주 좋은 가격.
 Amira|B1|Forty? No, thank you. The app says eighteen, and I can see the price list on your door.|(영어로) 40이요? 아뇨, 됐어요. 앱에는 18이라고 나오고, 차 문에 붙은 요금표도 보이거든요.
-Chauffören|A2|Okay, okay. Thirty. It is cold, my friend. Very cold.|(영어로) 알았어요, 알았어. 30. 추워요, 친구. 아주 추워요.
+Chauffören|A2|Okay, okay. Thirty. It is cold, my friend. Very cold.|(영어로) 알았어요, 알았어요. 30. 추워요, 친구. 아주 추워요.
 Amira|A2|Twenty-two, with the meter on. Or we take the next car.|(영어로) 22유로, 미터기 켜고요. 아니면 다음 차 탈게요.
 Chauffören|A1|Labi. Sit.|(라트비아어로) 좋아요. (영어로) 타요.
 Viktor|A2|Vad sa han? ”Labi”?|뭐라고 한 거야? "라비"?
@@ -24,7 +24,7 @@ Viktor|B1|Du förhandlade bättre än jag har sett någon göra på länge.|너�
 Amira|B2|Pappa prutade på varenda marknad i Angered, och jag skämdes ihjäl varje gång, men tydligen har det fastnat ändå.|우리 아빠는 앙에레드 시장마다 값을 깎았어. 난 매번 창피해 죽는 줄 알았는데, 아무래도 그게 몸에 붙었나 봐.
 Chauffören|A2|First time in Riga? Business?|(영어로) 리가 처음이에요? 출장?
 Viktor|A2|Tourism. We want to see the Old Town.|(영어로) 관광이요. 구시가지를 보고 싶어서요.
-Chauffören|B1|In January? Nobody comes for tourism in January. Only bankers, and people who are lost.|(영어로) 1월에요? 1월에 관광 오는 사람은 없어요. 은행가들이랑, 길 잃은 사람들뿐이지.
+Chauffören|B1|In January? Nobody comes for tourism in January. Only bankers, and people who are lost.|(영어로) 1월에요? 1월에 관광 오는 사람은 없어요. 은행가들이랑, 길 잃은 사람들뿐이죠.
 Amira|A2|Vi är nog lite av båda.|우린 둘 다 조금씩인가 봐.
 Viktor|A2|Säg inget mer i bilen.|차 안에선 더 말하지 마.
 Amira|B1|Han förstår inte svenska, Viktor. Han har lyssnat på rysk radio sedan vi satte oss.|저 사람 스웨덴어 몰라, 빅토르. 우리가 타고부터 계속 러시아어 라디오 듣고 있잖아.

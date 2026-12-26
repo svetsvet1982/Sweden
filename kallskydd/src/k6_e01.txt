@@ -38,13 +38,13 @@ Mirjana|B1|Om du skriver ett enda ord om min bror utan att fråga mig först, s�
 Viktor|A1|Jag skriver ingenting.|아무것도 안 씁니다.
 # 장면 2 — 오전 10시 반, 후스뷔 청소년센터 앞 폴리스 라인 (광장과 건물 뒤편 전체를 두른 테이프, 바깥에 모인 아이들, 건물 뒤 뒷문 앞의 노란 증거 표지)
 Henrik|A2|Du har inte sovit, pojk. Det syns på dig.|한숨도 못 잤구나, 얘야. 얼굴에 다 쓰여 있다.
-Viktor|A2|Två timmar i en stol på Karolinska. Det räcker.|카롤린스카 의자에서 두 시간이요. 그거면 돼요.
+Viktor|A2|Två timmar i en stol på Karolinska. Det räcker.|카롤린스카 의자에서 두 시간. 그거면 돼.
 Henrik|A1|Och Dejan?|데얀은?
-Viktor|B1|Han lever, men de har sövt ner honom. Hans syster jobbar där, och hon vill inte se mig igen.|살아 있어요. 근데 재워 놨대요. 동생이 거기서 일하는데, 절 다시는 보기 싫대요.
+Viktor|B1|Han lever, men de har sövt ner honom. Hans syster jobbar där, och hon vill inte se mig igen.|살아 있어. 근데 재워 놨대. 동생이 거기서 일하는데, 날 다시는 보기 싫대.
 Henrik|B1|Polisen har spärrat av hela torget och baksidan av huset. Jag fotograferar bandet, inte ungarna.|경찰이 광장 전체랑 건물 뒤쪽을 막아 놨다. 난 테이프를 찍는다. 애들 말고.
-Viktor|A1|Bra. Inga ansikten i dag.|좋아요. 오늘은 얼굴 안 돼요.
+Viktor|A1|Bra. Inga ansikten i dag.|좋아. 오늘은 얼굴 안 돼.
 Henrik|A2|Han sköts tre gånger utanför fritidsgården.|저 청소년센터 밖에서 세 발을 맞았지.
-Viktor|A2|Det står inte i polisens pressmeddelande.|경찰 보도자료엔 그 말이 없던데요.
+Viktor|A2|Det står inte i polisens pressmeddelande.|경찰 보도자료엔 그 말이 없던데.
 Henrik|B2|Nej, där står bara ”en man i trettioårsåldern, Husby”. Förundersökningssekretess, kallar de det – och så länge platsen inte är offentlig ser de vem som vet mer än han borde.|그래, 거기엔 "후스뷔, 30대 남성"뿐이다. 수사상 비밀이라고들 하지. 장소가 공개되지 않는 한, 알 리 없는 걸 아는 놈이 누군지 보인단 말이다.
 Nadia|B1|Ungarna kom hit klockan nio fast fritidsgården är stängd. De vet inte var de annars ska ta vägen.|센터 문을 닫았는데도 애들이 9시에 왔어요. 달리 어디로 가야 할지 모르니까.
 Viktor|A2|Jag heter Viktor. Jag känner Dejan.|빅토르라고 합니다. 데얀을 알아요.
@@ -68,22 +68,22 @@ Mehmet|A2|Nej. Bara till snuten. Och till dig nu.|아니. 짭새한테만. 그�
 Viktor|B1|Säg det inte till fler. Inte på Snap, inte i skolan. För din egen skull.|더는 아무한테도 말하지 마. 스냅에도, 학교에서도. 너를 위해서야.
 Nadia|B1|Han har rätt, Mehmet. Alla killar här ligger lågt nu, och det ska du också göra.|그 말이 맞아, 메흐메트. 여기 남자애들 다 지금 몸 사리고 있어. 너도 그래야 해.
 Henrik|B2|Vad skriver du, pojk? Du har stått med pennan i luften så länge att bläcket hinner torka.|뭘 적고 있냐, 얘야? 펜을 공중에 든 채로 하도 오래 서 있어서 잉크가 다 마르겠다.
-Viktor|B1|Numren på brickorna vid bakdörren. Sju, åtta, nio. Och personalen tror att han alltid går ut genom framdörren.|뒷문 앞 증거 표지 번호요. 7, 8, 9. 그리고 직원들은 그 사람이 늘 앞문으로 나간다고 믿고 있어요.
+Viktor|B1|Numren på brickorna vid bakdörren. Sju, åtta, nio. Och personalen tror att han alltid går ut genom framdörren.|뒷문 앞 증거 표지 번호. 7, 8, 9. 그리고 직원들은 그 사람이 늘 앞문으로 나간다고 믿고 있어.
 Henrik|A1|Och?|그래서?
-Viktor|B1|Bara vi i gruppen visste att Dejan träffade oss på torsdagar. Klockan sju, vid bakdörren, så att ingen skulle se honom med en journalist.|목요일마다 데얀이 우릴 만난다는 건 우리 팀만 알았어요. 7시에, 뒷문에서요. 아무도 그 사람이 기자랑 있는 걸 못 보게.
+Viktor|B1|Bara vi i gruppen visste att Dejan träffade oss på torsdagar. Klockan sju, vid bakdörren, så att ingen skulle se honom med en journalist.|목요일마다 데얀이 우릴 만난다는 건 우리 팀만 알았어. 7시에, 뒷문에서. 아무도 그 사람이 기자랑 있는 걸 못 보게.
 Henrik|B2|Skriv inte allt i den där boken, pojk. Papper kan också prata – det sa jag på Gotland i somras.|그 수첩에 다 적지 마라, 얘야. 종이도 말을 한다. 지난여름 고틀란드에서 내가 그랬지.
-Viktor|B1|Boken har legat i min innerficka hela tiden. Den har ingen läst utom jag.|수첩은 계속 제 안주머니에 있었어요. 저 말고는 아무도 안 읽었어요.
+Viktor|B1|Boken har legat i min innerficka hela tiden. Den har ingen läst utom jag.|수첩은 계속 내 안주머니에 있었어. 나 말고는 아무도 안 읽었어.
 # 장면 3 — 오후 1시, Källaren (아미라가 화이트보드에 붙인 두 칸짜리 표, 노아의 노트북에 열린 텔레그램 채널, 경찰 보도자료와 TT 속보 출력물)
-Fredrik|B1|Kvällsbladet har haft Husby överst på sajten sedan sex i morse. Vi har tre rader från TT.|Kvällsbladet은 오늘 아침 6시부터 후스뷔를 사이트 맨 위에 걸어 놨어. 우린 TT 세 줄이 전부고.
+Fredrik|B1|Kvällsbladet har haft Husby överst på sajten sedan sex i morse. Vi har tre rader från TT.|Kvällsbladet은 오늘 아침 6시부터 후스뷔를 사이트 맨 위에 걸어 놨습니다. 우린 TT 세 줄이 전부고요.
 Sofia|B2|Sätt dig, Fredrik. Innan vi pratar om att vara först, vill jag veta vad vi faktiskt kan belägga.|앉아, 프레드릭. 먼저 나가는 얘기를 하기 전에, 우리가 실제로 입증할 수 있는 게 뭔지부터 알고 싶어.
-Fredrik|B2|Vi vet tillräckligt. Vi måste ut före konkurrenterna. Han sköts vid bakdörren till fritidsgården – det här är hämnd efter valet.|알 만큼은 알아. 경쟁지보다 먼저 나가야 해. 청소년센터 뒷문에서 쐈잖아 — 이건 선거 보복이야.
+Fredrik|B2|Vi vet tillräckligt. Vi måste ut före konkurrenterna. Han sköts vid bakdörren till fritidsgården – det här är hämnd efter valet.|알 만큼은 압니다. 경쟁지보다 먼저 나가야 해요. 청소년센터 뒷문에서 쐈잖아요 — 이건 선거 보복이에요.
 Noah|A2|Hämnd för vad, då?|뭐에 대한 보복이요?
 Fredrik|B2|Tre veckor efter valet skjuts en man som har jobbat mot gängen i tolv år, i ett område som fyrahundra konton har hetsat mot hela sommaren. Läsarna drar slutsatsen själva.|선거 3주 뒤에, 12년 동안 갱단과 싸워 온 남자가 총에 맞았어. 그것도 계정 400개가 여름 내내 증오를 부추긴 동네에서. 결론은 독자들이 알아서 내려.
 Viktor|A1|Vem tjänar på det?|그걸로 누가 이득을 보지?
 Fredrik|A1|På vad då?|뭐로?
 Viktor|B2|På att vi skriver att det var valet. Om det är hämnd efter valet, är det ingen som letar efter den som betalade en femtonåring.|선거 때문이었다고 우리가 쓰는 걸로. 선거 보복이라면, 열다섯 살짜리한테 돈을 준 놈을 찾는 사람은 아무도 없겠지.
 Sofia|B1|Ingen skriver något förrän vi vet vad som är offentligt och vad som inte är det. Amira.|뭐가 공개된 거고 뭐가 아닌지 알기 전엔 아무도 아무것도 안 써. 아미라.
-Amira|B2|Två kolumner. Till vänster offentligt, till höger bara vi. Polisens första pressmeddelande kom 19.31: en man skottskadad i Husby, området avspärrat. 23.10: en person i femtonårsåldern gripen. I morse klockan sex: mannen är opererad och svårt skadad. TT har samma sak plus en anonym granne som hörde ”tre smällar”.|두 칸이야. 왼쪽은 공개된 것, 오른쪽은 우리만 아는 것. 경찰 첫 보도자료는 19시 31분. 후스뷔에서 남성 총상, 일대 통제. 23시 10분, 15세 안팎 1명 체포. 오늘 아침 6시, 남성은 수술을 받았고 중상. TT도 같은 내용에, "세 번 펑 소리"를 들었다는 익명 이웃 한 명이 더해졌어.
+Amira|B2|Två kolumner. Till vänster offentligt, till höger bara vi. Polisens första pressmeddelande kom 19.31: en man skottskadad i Husby, området avspärrat. 23.10: en person i femtonårsåldern gripen. I morse klockan sex: mannen är opererad och svårt skadad. TT har samma sak plus en anonym granne som hörde ”tre smällar”.|두 칸이에요. 왼쪽은 공개된 것, 오른쪽은 우리만 아는 것. 경찰 첫 보도자료는 19시 31분. 후스뷔에서 남성 총상, 일대 통제. 23시 10분, 15세 안팎 1명 체포. 오늘 아침 6시, 남성은 수술을 받았고 중상. TT도 같은 내용에, "세 번 펑 소리"를 들었다는 익명 이웃 한 명이 더해졌고요.
 Noah|A2|Inget namn, ingen exakt plats. Inte ens hur gammal han är.|이름 없고, 정확한 장소도 없고. 나이도 없네요.
 Amira|B1|Och till höger: att han var Viktors källa, att han träffade oss varje torsdag, att han gick ut klockan sju och att han tog bakdörren.|그리고 오른쪽. 그가 빅토르의 취재원이었다는 것, 목요일마다 우리를 만났다는 것, 7시에 나왔다는 것, 그리고 뒷문으로 나왔다는 것.
 Noah|A1|Vem visste det?|그걸 누가 알았어요?
@@ -91,10 +91,10 @@ Amira|B1|Vi här nere i Källaren. Ingen annan, så vitt jag vet. Inte ens perso
 Henrik|B2|Hans kollega sa det rakt ut i morse: han går alltid ut genom framdörren, och det har han lärt ungarna i tolv år.|센터 동료가 오늘 아침에 딱 잘라 그러더라. 그 친구는 늘 앞문으로 나가고, 12년 동안 애들한테도 그렇게 가르쳤다고.
 Noah|A2|Och du, Sofia? Visste du?|소피아, 국장님은요? 알고 계셨어요?
 Sofia|B1|Jag visste att han var en källa. Inte vilken dag och inte vilken dörr. Det har jag aldrig velat veta.|취재원이라는 건 알았지. 무슨 요일인지, 어느 문인지는 몰랐어. 알고 싶었던 적도 없고.
-Fredrik|B1|Okej, men det där är detaljer. Ingen läsare bryr sig om vilken dörr det var.|알았어, 근데 그건 세부 사항이야. 어느 문이었는지 신경 쓰는 독자는 없어.
+Fredrik|B1|Okej, men det där är detaljer. Ingen läsare bryr sig om vilken dörr det var.|알겠습니다, 근데 그건 세부 사항이에요. 어느 문이었는지 신경 쓰는 독자는 없어요.
 Viktor|B2|Den som sköt honom brydde sig. Han stod vid rätt dörr en kvart innan och tittade på klockan hela tiden.|쏜 놈은 신경 썼지. 15분 전부터 맞는 문 앞에 서서 계속 시계를 봤으니까.
 Sofia|A2|Vem har sagt det?|누가 그래?
-Viktor|B1|Ett vittne. Han är fjorton och har redan pratat med polisen. Vi använder honom inte.|목격자요. 열네 살이고, 이미 경찰에 진술했어요. 그 애는 안 써요.
+Viktor|B1|Ett vittne. Han är fjorton och har redan pratat med polisen. Vi använder honom inte.|목격자. 열네 살이고, 이미 경찰에 진술했어. 그 애는 안 써.
 Noah|B1|Killarna i området ligger lågt efter skjutningen. Jag har kollat de öppna kanalerna sedan i morse, och från Järva har det inte kommit ett enda inlägg.|동네 애들이 총격 이후로 잠수 탔어요. 아침부터 공개 채널들 봤는데, 야르바 쪽에선 게시물이 하나도 안 올라왔어요.
 Amira|A2|Inte ett enda? Det är ovanligt.|하나도? 그거 이상한데.
 Noah|B2|Men i tisdags lades det ut ett jobb i en av kanalerna – ”norr, torsdag, snabba para” – och det raderades efter två timmar. Någon hann ta en skärmdump, och den har jag.|근데 화요일에 한 채널에 일감이 올라왔었어요. "북쪽, 목요일, 빠른 돈". 두 시간 뒤에 지워졌고요. 누가 그 전에 캡처를 떴는데, 그게 저한테 있어요.
@@ -104,13 +104,13 @@ Fredrik|B1|Det betyder bara att det är den självklara vinkeln. Alla ser den, �
 Viktor|B2|Följ pengarna. Vem tjänar på det? En femtonåring skjuter inte gratis, och den som betalar honom vill att vi tittar åt ett annat håll.|돈을 따라가. 누가 이득을 보지? 열다섯 살짜리는 공짜로 안 쏴. 그리고 그 애한테 돈 댄 놈은 우리가 딴 데를 보길 원하고.
 Amira|B1|Om Noahs skärmdump har ett kontonamn, kan jag börja med plånboken i kväll.|노아 캡처에 계정 이름이 있으면, 오늘 밤에 지갑부터 파 볼게.
 Sofia|B2|Då bestämmer jag nu, innan någon skriver en enda rad. Att Dejan var vår källa står inte i tidningen. Inte i dag, inte om en vecka, inte ens i en bisats.|그럼 지금 결정할게. 누가 한 줄이라도 쓰기 전에. 데얀이 우리 취재원이었다는 건 신문에 안 나가. 오늘도, 일주일 뒤에도, 종속절 하나로도.
-Fredrik|B1|Sofia, han ligger på IVA. Det är ju det som är nyheten.|소피아, 그 사람 중환자실에 있어. 그게 바로 뉴스라고.
+Fredrik|B1|Sofia, han ligger på IVA. Det är ju det som är nyheten.|소피아, 그 사람 중환자실에 있어요. 그게 바로 뉴스라고요.
 Sofia|B2|Källskyddet gäller inte bara hans namn, Fredrik. Det gäller också att han över huvud taget var en källa. Skriver vi det, vet varenda källa i Järva vad det kostar att prata med oss.|취재원 보호는 이름에만 해당하는 게 아니야, 프레드릭. 그가 취재원이었다는 사실 자체에도 해당돼. 그걸 쓰면, 야르바의 모든 취재원이 우리랑 얘기하는 게 무슨 대가를 치르는지 알게 돼.
 Henrik|B2|Och när de väl har förstått det, pratar ingen i hela Järva med oss på tio år. Det har jag sett förut.|그걸 한번 알고 나면, 야르바 전체에서 10년 동안 아무도 우리랑 말 안 한다. 전에도 본 일이다.
 Sofia|B1|Texten håller sig inom polisens pressmeddelande. Ingen dörr, ingen torsdag och ingen tid utöver deras.|기사는 경찰 보도자료 범위 안에서만. 문도, 목요일도, 그쪽이 밝힌 것 말고는 시각도 없어.
-Fredrik|B2|Kvällsbladet kommer att ha mer än vi, och i morgon undrar läsarna varför just vi, som har bevakat Järva i ett år, vet minst av alla.|Kvällsbladet이 우리보다 더 많이 갖게 될 거야. 그럼 내일 독자들은 궁금해하겠지. 1년 동안 야르바를 취재해 온 우리가 왜 제일 모르냐고.
+Fredrik|B2|Kvällsbladet kommer att ha mer än vi, och i morgon undrar läsarna varför just vi, som har bevakat Järva i ett år, vet minst av alla.|Kvällsbladet이 우리보다 더 많이 갖게 될 거예요. 그럼 내일 독자들은 궁금해하겠죠. 1년 동안 야르바를 취재해 온 우리가 왜 제일 모르냐고.
 Sofia|A1|Då får de ha det.|그럼 갖게 둬.
-Viktor|B1|Och jag skriver inte. Jag är vittne, jag gick därifrån fem minuter innan.|그리고 전 안 써요. 전 목격자예요. 5분 전에 거기서 나왔으니까.
+Viktor|B1|Och jag skriver inte. Jag är vittne, jag gick därifrån fem minuter innan.|그리고 난 안 써. 난 목격자야. 5분 전에 거기서 나왔으니까.
 Sofia|B2|Precis. Du skriver inte ett ord om skjutningen, och du ringer Lars innan du svarar på en enda fråga från polisen – vad de än frågar om.|맞아. 총격에 대해선 한 마디도 쓰지 마. 그리고 경찰이 뭘 묻든, 질문 하나에 답하기 전에 라르스한테 먼저 전화해.
 # 장면 4 — 밤 9시, 쿵스홀멘 경찰청 NOA 회의실 (손대지 않은 종이컵 커피 두 잔, 텔레그램 대화 인쇄본, 나중에 들어온 확대 사진 한 장)
 Maria|A2|Du kom. Jag köpte kaffe till dig också.|왔네. 네 커피도 샀어.
@@ -139,15 +139,15 @@ Maria|B1|Den ligger hos våra it-forensiker, de förstorar den just nu. Jag häm
 Viktor|A2|Vad är det för bild?|무슨 사진인데?
 Maria|B1|En handskriven sida. Mer säger jag inte förrän du har sett den med egna ögon. Drick ditt kaffe.|손으로 쓴 페이지 하나. 네 눈으로 직접 보기 전엔 더 말 안 해. 커피 마시고 있어.
 Henrik|A2|Lindgren. Du ringer sent, pojk.|린드그렌이다. 늦게 전화하는구나, 얘야.
-Viktor|B2|Jag sitter på polishuset. Maria har en bild från pojkens telefon, och hon vill att jag ska se den innan hon berättar vad den föreställer.|경찰청이에요. 마리아가 그 애 휴대폰에서 나온 사진을 갖고 있는데, 뭘 찍은 건지 말해 주기 전에 저한테 먼저 보여 주고 싶대요.
+Viktor|B2|Jag sitter på polishuset. Maria har en bild från pojkens telefon, och hon vill att jag ska se den innan hon berättar vad den föreställer.|경찰청이야. 마리아가 그 애 휴대폰에서 나온 사진을 갖고 있는데, 뭘 찍은 건지 말해 주기 전에 나한테 먼저 보여 주고 싶대.
 Henrik|A1|Vad för bild?|무슨 사진?
-Viktor|B1|En handskriven sida. Hon hämtar den nu, så jag har inte sett den än.|손으로 쓴 페이지래요. 지금 가지러 갔어요. 그래서 아직 못 봤어요.
+Viktor|B1|En handskriven sida. Hon hämtar den nu, så jag har inte sett den än.|손으로 쓴 페이지래. 지금 가지러 갔어. 그래서 아직 못 봤어.
 Henrik|B2|Och nu tänker du på boken, fast du inte vill säga det högt i ett hus fullt av poliser.|그래서 지금 수첩 생각을 하는 거구나. 경찰로 가득한 건물 안에서 소리 내어 말하고 싶진 않겠지만.
-Viktor|B2|Om bilden kommer från min anteckningsbok har jag själv visat mördarna vägen till honom.|그 사진이 제 수첩에서 나온 거라면, 제가 직접 살인자들한테 그 사람한테 가는 길을 알려 준 거예요.
+Viktor|B2|Om bilden kommer från min anteckningsbok har jag själv visat mördarna vägen till honom.|그 사진이 내 수첩에서 나온 거라면, 내가 직접 살인자들한테 그 사람한테 가는 길을 알려 준 거야.
 Henrik|B1|Du sa i morse att boken har legat i din innerficka hela tiden.|오늘 아침에 수첩은 줄곧 안주머니에 있었다고 했잖냐.
-Viktor|A1|Ja. Hela tiden.|네. 줄곧.
+Viktor|A1|Ja. Hela tiden.|응. 줄곧.
 Henrik|B2|Då väntar du tills du har sett den med egna ögon, och du säger ingenting som du inte kan ta tillbaka. Jag sitter vid telefonen i natt.|그럼 네 눈으로 볼 때까지 기다려라. 그리고 되돌릴 수 없는 말은 하지 마라. 난 오늘 밤 전화기 옆에 있으마.
-Viktor|A2|Hon kommer nu. Jag ringer sedan.|지금 와요. 나중에 전화할게요.
+Viktor|A2|Hon kommer nu. Jag ringer sedan.|지금 와. 나중에 전화할게.
 Maria|A2|Här. De har förstorat den två gånger.|여기. 두 번 확대한 거야.
 Viktor|A2|”D. – tors. 19.00, fritidsg., bakdörren.”|"D. — 목. 19:00, 청소년센터, 뒷문."
 Maria|A2|Ingen adress. Bara den här sidan. Han behövde inget mer.|주소는 없어. 이 페이지뿐이야. 그 애한텐 그거면 충분했지.
@@ -167,8 +167,8 @@ Maria|A2|Känner du igen handstilen, Viktor?|이 글씨체, 알아보겠어, 빅
 | `A1` | **Lever han?** | 살아 있어요? | 동사 *leva*(살다)의 현재형 *lever*로 시작하는 의문문 — 스웨덴어 예/아니오 의문문은 동사가 맨 앞에 온다(*Lever han? / Har du sovit?*). 대답도 동사로: *Han lever.*(살아 있어.) 병원 복도에서 가장 짧고 가장 무거운 질문 |
 | `A2` | **Han sköts tre gånger utanför fritidsgården.** | 저 청소년센터 밖에서 세 발을 맞았지. | *sköts*는 *skjuta*(쏘다)의 과거 수동형 — *skjuta – sköt – skjutit*, 수동 *skjuts – sköts*. "총에 맞았다"는 늘 수동형으로 쓴다(*Han blev skjuten*도 같은 뜻). *fritidsgård*는 지자체가 운영하는 청소년 여가 센터 |
 | `A2` | **Ingen adress. Bara den här sidan. Han behövde inget mer.** | 주소는 없어. 이 페이지뿐이야. 그 애한텐 그거면 충분했지. | *ingen*(공성) / *inget*(중성) / *inga*(복수) — *ingen adress*, *inget mer*. *den här sidan* = 이 페이지(지시어 *den här* 뒤엔 명사의 정관사형이 온다). 동사 없는 짧은 명사구가 경찰의 건조한 말투를 만든다 |
-| `B1` | **Bara vi i gruppen visste att Dejan träffade oss på torsdagar.** | 목요일마다 데얀이 우릴 만난다는 건 우리 팀만 알았어요. | *på torsdagar* = 목요일마다(복수형 + *på*). *på torsdag* = 이번 목요일, *i torsdags* = 지난 목요일. *bara vi … visste* — '우리만'이라는 한정이 이 화 전체의 추리를 연다 |
-| `B2` | **Om bilden kommer från min anteckningsbok har jag själv visat mördarna vägen till honom.** | 그 사진이 제 수첩에서 나온 거라면, 제가 직접 살인자들한테 그 사람한테 가는 길을 알려 준 거예요. | *om*으로 시작하는 조건절이 앞에 오면 주절은 동사부터(*har jag*) — V2 어순. *visa någon vägen* = ~에게 길을 알려 주다(간접목적어 + 직접목적어). *själv*(직접, 스스로)는 책임을 자기에게로 끌어당기는 말 |
+| `B1` | **Bara vi i gruppen visste att Dejan träffade oss på torsdagar.** | 목요일마다 데얀이 우릴 만난다는 건 우리 팀만 알았어. | *på torsdagar* = 목요일마다(복수형 + *på*). *på torsdag* = 이번 목요일, *i torsdags* = 지난 목요일. *bara vi … visste* — '우리만'이라는 한정이 이 화 전체의 추리를 연다 |
+| `B2` | **Om bilden kommer från min anteckningsbok har jag själv visat mördarna vägen till honom.** | 그 사진이 내 수첩에서 나온 거라면, 내가 직접 살인자들한테 그 사람한테 가는 길을 알려 준 거야. | *om*으로 시작하는 조건절이 앞에 오면 주절은 동사부터(*har jag*) — V2 어순. *visa någon vägen* = ~에게 길을 알려 주다(간접목적어 + 직접목적어). *själv*(직접, 스스로)는 책임을 자기에게로 끌어당기는 말 |
 | `B2` | **Källskyddet gäller inte bara hans namn. Det gäller också att han över huvud taget var en källa.** | 취재원 보호는 이름에만 해당하는 게 아니야. 그가 취재원이었다는 사실 자체에도 해당돼. | *gälla*(적용되다, 해당하다) + 명사 또는 *att*절. *inte bara … också* = ~뿐 아니라 …도. *över huvud taget* = 도대체, 애초에(부정·의문·조건에서 강조) |
 | 구어 | **ligga lågt** | 몸을 사리다, 잠수 타다 | 직역 '낮게 누워 있다'. *Killarna i området ligger lågt efter skjutningen.* — 총격 뒤 동네 아이들이 말도, 게시물도 멈춘 상태. 교외 슬랭 *len*(형, 친구), *walla*(맹세코, 진짜), *snuten*(짭새, 경찰), *para*(돈)도 함께 익혀 두자 |
 | 보안·법 | **förundersökningssekretess** | 수사상 비밀 | *förundersökning*(예비수사) + *sekretess*(비밀 유지). 경찰과 검찰이 수사 중인 정보를 공개하지 않아도 되는 근거 — 이번 화에서 경찰이 정확한 장소를 아직 밝히지 않은 이유이자, "알 리 없는 걸 아는 사람"을 가려내는 체로 쓰인다 |

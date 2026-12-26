@@ -96,7 +96,7 @@ Sandell|A1|Vad är det?|그게 뭡니까?
 Linus|A1|Peter …|페테르…
 Viktor|B1|Split, den nionde juli förra året. Båten heter Morska Vila. Mannen i vit skjorta är Kenneth Örn, och mannen bredvid honom är du.|작년 7월 9일, 스플리트. 배 이름은 모르스카 빌라. 흰 셔츠 입은 남자가 케네스 외른이고, 그 옆 남자가 당신이에요.
 Sandell|A2|Var har ni fått den här ifrån?|이거 어디서 났어요?
-Viktor|B1|Det säger vi aldrig. Det är en av de få saker som vi aldrig säger.|그건 절대 말 안 합니다. 우리가 절대 말하지 않는 몇 안 되는 것 중 하나죠.
+Viktor|B1|Det säger vi aldrig. Det är en av de få saker som vi aldrig säger.|그건 절대 말 안 합니다. 저희가 절대 말하지 않는 몇 안 되는 것 중 하나죠.
 Sandell|B1|Det var en privat semester. Kenneth bjöd några gamla vänner, och jag betalade min del.|사적인 휴가였어요. 케네스가 옛 친구 몇 명을 초대했고, 제 몫은 제가 냈어요.
 Viktor|A1|Hur då?|어떻게요?
 Sandell|A2|Hur då? Jag betalade, bara.|어떻게라니요? 그냥 냈죠.

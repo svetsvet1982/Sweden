@@ -20,7 +20,7 @@ Rasmus|B2|Lördag den femtonde, klockan två. Jag har sökt tillstånd, och poli
 Noah|A2|Och vad ska hända där?|거기서 뭘 하실 건데요?
 Rasmus|A2|Jag ska bränna boken. Framför kameran.|그 책을 태울 거요. 카메라 앞에서.
 Noah|A1|Varför?|왜요?
-Rasmus|B2|För att någon måste visa att ingen bok, ingen religion och ingen främmande regering bestämmer vad en svensk får göra på svensk mark! Jag är den sista fria rösten i det här landet! Filmar du? Du måste filma det här!|누군가는 보여 줘야 하니까. 어떤 책도, 어떤 종교도, 어떤 외국 정부도 스웨덴 땅에서 스웨덴 사람이 뭘 할지 정하지 못한다는 걸! 나는 이 나라의 마지막 자유로운 목소리요! 찍고 있소? 이건 꼭 찍어야 해!
+Rasmus|B2|För att någon måste visa att ingen bok, ingen religion och ingen främmande regering bestämmer vad en svensk får göra på svensk mark! Jag är den sista fria rösten i det här landet! Filmar du? Du måste filma det här!|누군가는 보여 줘야 하니까. 어떤 책도, 어떤 종교도, 어떤 외국 정부도 스웨덴 땅에서 스웨덴 사람이 뭘 할지 정하지 못한다는 걸! 나는 이 나라의 마지막 자유로운 목소리요! 찍고 있소? 이건 꼭 찍어야 하오!
 Noah|A2|Nej. Jag skriver bara.|아뇨. 받아 적기만 해요.
 Rasmus|B1|Skriv då att alla fyra partierna har tagit avstånd från mig. Alla! Det säger väl allt om hur rädda de är.|그럼 이렇게 쓰시오. 네 정당이 전부 나와 선을 그었다고. 전부! 그들이 얼마나 겁먹었는지 그걸로 다 설명되지.
 Noah|A1|Viktor?|빅토르?

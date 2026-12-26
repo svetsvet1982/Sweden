@@ -25,7 +25,7 @@ Lars|A1|Där ringer det.|저기 전화 와요.
 Sofia|B2|Alla samtal om artikeln går till mig. Ingen av er kommenterar källor, material eller hur vi har arbetat – inte ens ”off the record”, och inte ens till en vän.|기사에 관한 전화는 전부 나한테 돌려. 너희 누구도 취재원이나 자료, 우리가 어떻게 일했는지 말하지 마. "오프 더 레코드"라도, 친구한테라도.
 Viktor|A2|TT, radion och Kvällsbladet. Och ett nummer som jag inte känner igen.|TT, 라디오, Kvällsbladet. 그리고 모르는 번호 하나.
 Lars|B2|Klockan tolv över sex kom ett pressmeddelande från Claes Norling: hans klient ”förnekar all brottslig gärning och överväger rättsliga åtgärder”. Det betyder förtal – och det betyder att de stämmer Sofia, inte någon av er.|6시 12분에 클라에스 노를링이 보도자료를 냈어요. 의뢰인은 "모든 범죄 행위를 부인하며 법적 조치를 검토 중"이래요. 명예훼손이란 뜻이죠. 그리고 그럼 소송 상대는 여러분 누구도 아니고 소피아예요.
-Amira|A1|Bara Sofia?|소피아만?
+Amira|A1|Bara Sofia?|소피아만요?
 Lars|B1|Så är grundlagen byggd. En utgivare, ett ansvar. Ni andra står skyddade bakom hennes namn.|기본법이 그렇게 짜여 있어요. 발행책임자 하나, 책임 하나. 나머지는 그녀 이름 뒤에서 보호받죠.
 Sofia|B1|Det var Säpo. Staffan Ekström. De höjer inte hotnivån, men polisen ställer en bil utanför entrén hela veckan.|Säpo였어. 스타판 엑스트룀. 위협 수준을 올리진 않는데, 경찰이 이번 주 내내 출입구 앞에 차를 한 대 세워 둔대.
 Noah|B2|Förra gången vi publicerade något sånt här stod det en väska vid entrén, och vi fick sitta här nere tills hundarna hade gått igenom hela huset. November 2025 – jag hade jobbat här i fem veckor.|지난번에 이런 걸 보도했을 땐 출입구에 가방이 놓여 있었고, 탐지견들이 건물을 다 훑을 때까지 우린 여기 지하에 앉아 있어야 했죠. 2025년 11월 — 제가 여기서 일한 지 5주 됐을 때예요.
@@ -116,7 +116,7 @@ Jonas|A2|Så du förnekar det inte.|그럼 부인하지 않는 거네.
 Viktor|B2|Jag förnekar ingenting och bekräftar ingenting, eftersom båda delarna skulle peka ut någon. Det är vad källskydd betyder, Jonas – det var du själv som sa det till mig en gång, i november 2025.|난 아무것도 부인하지 않고 아무것도 확인하지 않아. 둘 다 누군가를 가리키게 되니까. 그게 취재원 보호야, 요나스. 2025년 11월에 네가 직접 나한테 한 말이잖아.
 Noah|B1|Det har slagit ner som en bomb. Fyrahundratusen läsare före lunch, och halva riksdagen delar länken.|폭탄처럼 터졌어요. 점심 전에 독자 40만, 국회의원 절반이 링크를 공유하고 있어요.
 Amira|B1|Åklagaren håller pressträff. Det är Helena Wikström – samma kvinna som ville ha dig i vittnesbåset.|검사가 기자회견 한다. 헬레나 비크스트룀이야. 너를 증인석에 세우고 싶어 했던 그 사람.
-Helena|B2|En man i sextioårsåldern greps i förmiddags på Arlanda och är nu anhållen, på sannolika skäl misstänkt för grovt penningtvättsbrott och grovt givande av muta.|60대 남성이 오늘 오전 아를란다에서 체포되었고, 현재 중대 자금세탁과 중대 증뢰의 상당한 혐의로 체포 구금 상태입니다.
+Helena|B2|En man i sextioårsåldern greps i förmiddags på Arlanda och är nu anhållen, på sannolika skäl misstänkt för grovt penningtvättsbrott och grovt givande av muta.|60세 전후의 남성이 오늘 오전 아를란다에서 체포되었고, 현재 중대 자금세탁과 중대 증뢰의 상당한 혐의로 체포 구금 상태입니다.
 Viktor|A2|Anhållen. Nu är det åklagarens beslut, inte bara polisens.|체포 구금. 이제 경찰만이 아니라 검사의 결정이야.
 Helena|B2|I morse genomförde polisen, med stöd av Ekobrottsmyndigheten, husrannsakan på sju adresser, och ett stort antal handlingar och datorer har tagits i beslag. Mer än så kan jag inte säga om en pågående förundersökning.|오늘 아침 경찰은 경제범죄청의 지원을 받아 일곱 곳을 압수수색했고, 다수의 문서와 컴퓨터를 압수했습니다. 진행 중인 예비수사에 대해서는 그 이상 말씀드릴 수 없습니다.
 Amira|A2|Sju adresser. Djurgården är en av dem, säger Kanal Sverige.|일곱 곳. Kanal Sverige 말로는 유르고르덴도 그중 하나래.

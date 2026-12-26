@@ -82,9 +82,9 @@ Inese|B1|Därför tog jag inte med rapporterna. Bara en lista som jag har skrivi
 Viktor|B2|Det räcker. Vi kontrollerar varje rad mot offentliga register, så att artikeln aldrig behöver vila på bankens papper – och så att ingen kan spåra uppgifterna tillbaka till just dina ärenden.|그거면 돼요. 한 줄 한 줄 공개 등기부와 대조할게요. 기사가 은행 서류에 기댈 필요가 없도록 — 그리고 아무도 그 정보를 당신 담당 사건까지 거슬러 추적할 수 없도록.
 Inese|A2|Alla rader? Det är trehundratolv.|전부 다요? 312줄이에요.
 Viktor|B1|Vi börjar med tjugo. Elin, säg tjugo nummer mellan ett och trehundratolv, utan att titta på listan.|스무 줄부터요. 엘린, 목록 보지 말고 1에서 312 사이 숫자 스무 개만 불러 줘.
-Elin|A2|Sju. Fyrtiotvå. Hundraett. Resten skriver jag på en lapp.|7. 42. 101. 나머진 쪽지에 적을게.
+Elin|A2|Sju. Fyrtiotvå. Hundraett. Resten skriver jag på en lapp.|7. 42. 101. 나머진 쪽지에 적을게요.
 Sofia|B2|Bra. Om Inese, Lars eller du själv hade valt, skulle någon senare kunna påstå att vi plockade ut de rader som passade oss.|좋아. 이네세나 라르스나 네가 골랐다면, 나중에 누가 우리 입맛에 맞는 줄만 골랐다고 주장할 수 있었을 거야.
-Viktor|B1|Kristaps tar de lettiska bolagen, jag tar Bolagsverket och datumen från Nordfast. Vi ses om två timmar.|라트비아 회사들은 크리스탑스가, 볼락스베르케트랑 Nordfast 날짜들은 내가. 두 시간 뒤에 봐요.
+Viktor|B1|Kristaps tar de lettiska bolagen, jag tar Bolagsverket och datumen från Nordfast. Vi ses om två timmar.|라트비아 회사들은 크리스탑스가, 볼락스베르케트랑 Nordfast 날짜들은 제가. 두 시간 뒤에 봬요.
 Lars|B1|Under tiden skriver jag en överenskommelse om villkoren: att du är anonym, vad vi får citera och vad vi delar med Atklāti.|그동안 저는 조건에 관한 합의서를 쓰겠습니다. 당신의 익명, 무엇을 인용해도 되는지, Atklāti와 무엇을 공유할지.
 # 장면 3 — 오후 2시, 같은 방 (빅토르의 휴대폰 화면 속 리가의 아파트, 크리스탑스의 휴대폰 불빛)
 Viktor|A2|Tjugo av tjugo.|스무 개 중 스무 개.
@@ -96,7 +96,7 @@ Lars|B2|Här är överenskommelsen. Läs den i lugn och ro, och stryk gärna all
 Inese|A2|Jag har läst den. Var ska jag skriva?|읽었어요. 어디에 서명하면 돼요?
 Lars|A1|Längst ner.|맨 아래요.
 Viktor|A1|Vänta. Kristaps ringer.|잠깐만요. 크리스탑스 전화예요.
-Kristaps|A2|Viktor? Är Inese där? Jag är i hennes lägenhet nu.|빅토르? 이네세 거기 있어요? 나 지금 그녀 아파트예요.
+Kristaps|A2|Viktor? Är Inese där? Jag är i hennes lägenhet nu.|빅토르? 이네세 거기 있어요? 저 지금 그녀 아파트예요.
 Inese|B1|Jag bad honom mata katten medan jag är borta. Han heter Runcis.|제가 없는 동안 고양이 밥 좀 주라고 부탁했어요. 이름은 룬치스예요.
 Kristaps|A2|Dörren är … broken. Sorry — trasig. Allt ligger på golvet.|문이… 부서졌어요. 미안 — 망가졌어요. 다 바닥에 있어요.
 Viktor|A1|Är du ensam där?|거기 혼자예요?
@@ -129,9 +129,9 @@ Viktor|A2|Vem visste att du var borta i dag?|오늘 당신이 집에 없다는 �
 Inese|B1|Min mamma, ni och Kristaps. Och min chef – jag bad om ledigt i går, och han skrev ”Trevlig helg”.|우리 엄마, 당신들이랑 크리스탑스. 그리고 제 상사요 — 어제 휴가를 냈는데, "즐거운 주말 보내요"라고 썼더라고요.
 Viktor|B1|Och bilen utanför banken i tisdags. Jag har registreringsnumret i boken, men jag vet fortfarande inte vems bil det var.|그리고 화요일 은행 앞의 그 차. 번호판은 수첩에 있는데, 누구 차인지는 아직 몰라요.
 Inese|A1|Är du rädd?|당신은 무서워요?
-Viktor|B1|Ja. Varje gång någon litar på mig blir jag rädd.|네. 누가 날 믿을 때마다 무서워져요.
+Viktor|B1|Ja. Varje gång någon litar på mig blir jag rädd.|네. 누가 저를 믿을 때마다 무서워져요.
 Inese|B2|Varför bryr du dig så mycket? Du hade kunnat ta listan och åka hem, och ingen hade klandrat dig.|왜 그렇게까지 신경 써요? 목록만 받아서 집에 갈 수도 있었고, 아무도 당신을 탓하지 않았을 거예요.
-Viktor|B2|Det har hänt förut att någon litade på mig, och att jag inte kunde skydda den personen. Det tänker jag inte låta hända igen.|전에도 누가 날 믿었는데, 내가 그 사람을 지키지 못한 일이 있었어요. 그런 일이 다시 일어나게 두지 않을 거예요.
+Viktor|B2|Det har hänt förut att någon litade på mig, och att jag inte kunde skydda den personen. Det tänker jag inte låta hända igen.|전에도 누가 저를 믿었는데, 제가 그 사람을 지키지 못한 일이 있었어요. 그런 일이 다시 일어나게 두지 않을 거예요.
 Inese|B1|I Riga frågade du varför jag pratar med er. Jag svarade inte hela sanningen.|리가에서 왜 당신들한테 말하느냐고 물었죠. 전부 다 대답하진 않았어요.
 Viktor|A1|Nej.|그랬죠.
 Inese|B2|Det är dags att lägga korten på bordet. Rapporterna och mejlen – det är mitt jobb. Men det är inte därför jag sitter i ett hotellrum i Stockholm med en trasig dörr hemma.|이제 패를 다 보여 줄 때예요. 보고서랑 메일 — 그건 제 일이에요. 하지만 그것 때문에 집 문이 부서진 채로 스톡홀름 호텔 방에 앉아 있는 건 아니에요.
@@ -151,7 +151,7 @@ Viktor|B1|Minns du vad mottagaren hette? Eller gatan?|받은 사람 이름 기�
 Inese|B2|Inte namnet. Gatan kanske, om jag fick se den igen. Jag skrev den på en gul lapp som jag sedan slängde, och det har jag ångrat i sju år.|이름은 아니요. 거리는 다시 보면 아마도요. 노란 메모지에 적었다가 버렸는데, 7년 동안 그걸 후회했어요.
 Viktor|B1|Säg det inte till någon annan. Inte ens till Kristaps, inte än.|이 얘긴 다른 사람한테 하지 마요. 크리스탑스한테도, 아직은.
 Inese|B1|Du skrev något i boken nyss. Vad skrev du?|방금 수첩에 뭘 적었잖아요. 뭐라고 적었어요?
-Viktor|B2|Bara ett årtal. Det är ett år som jag själv har skäl att minnas, men det är min historia och inte din, och jag vill inte att den färgar det du berättar.|연도 하나만요. 나 스스로 기억할 이유가 있는 해예요. 하지만 그건 내 이야기지 당신 이야기가 아니고, 그게 당신이 하는 말에 물들지 않았으면 해요.
+Viktor|B2|Bara ett årtal. Det är ett år som jag själv har skäl att minnas, men det är min historia och inte din, och jag vill inte att den färgar det du berättar.|연도 하나만요. 저 스스로 기억할 이유가 있는 해예요. 하지만 그건 제 이야기지 당신 이야기가 아니고, 그게 당신이 하는 말에 물들지 않았으면 해요.
 Inese|B2|Okej. Då frågar jag inte, även om jag misstänker att vi har mer gemensamt än du vill erkänna.|알겠어요. 그럼 안 물을게요. 우리한테 당신이 인정하고 싶은 것보다 공통점이 더 많은 것 같긴 하지만요.
 Viktor|B2|Och överenskommelsen behöver du inte skriva under i kväll. Även om du åker hem på söndag och aldrig hör av dig igen, skyddar vi dig ändå.|그리고 합의서는 오늘 밤 서명 안 해도 돼요. 일요일에 돌아가서 다시는 연락하지 않더라도, 우린 그래도 당신을 보호해요.
 Inese|B2|I eftermiddags tänkte jag att jag skulle åka hem och försöka glömma alltihop. Men när jag såg Runcis under sängen förstod jag att det redan var för sent att glömma.|오후엔 집에 가서 다 잊어 보자고 생각했어요. 근데 침대 밑의 룬치스를 보고, 잊기엔 이미 늦었다는 걸 알았어요.

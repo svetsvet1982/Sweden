@@ -117,7 +117,7 @@ Viktor|A1|Noll ett ett sju. Till noll ett två åtta.|공일일칠. 공일이팔
 Henrik|B2|Du har just gett oss något som går att kontrollera, Ji-ho. Ett serienummer ljuger int, även när människor gör det.|지호 씨, 방금 확인할 수 있는 걸 준 거예요. 사람은 거짓말을 해도 일련번호는 안 하죠.
 Ji-ho|B1|Jag är ingenjör. 진짜 – siffror ska vara sanna, annars är de inga siffror.|전 엔지니어예요. (한국어로) 진짜로요. 숫자는 진짜여야 해요. 아니면 숫자가 아니에요.
 # 장면 4 — 밤 10시 반, 셸레프테오 시내 호텔 방 (Signal 화상회의: 쿵스홀멘의 아미라·노아·소피아, 지지 않는 듯한 하늘, 빅토르의 수첩) → 밤 10시 50분, 지호에게 건 전화
-Amira|A2|Hör ni mig? Henrik, flytta kameran. Jag ser bara ditt öra.|들려? 헨릭, 카메라 좀 옮겨. 귀만 보여.
+Amira|A2|Hör ni mig? Henrik, flytta kameran. Jag ser bara ditt öra.|들려요? 헨릭, 카메라 좀 옮겨 주세요. 귀만 보여요.
 Henrik|B1|Ursäkta. Klockan är halv elva och himlen är fortfarande ljus, så jag kan läsa här utan lampa.|미안. 10시 반인데 하늘이 아직 밝아. 여기선 불 안 켜고도 글을 읽겠어.
 Sofia|A2|Bra. Amira, du börjar. Vad har tingsrätten skickat?|좋아. 아미라, 네가 먼저. 법원에서 뭘 보냈어?
 Amira|B1|Konkursansökan, tjugotvå sidor. Styrelsen lämnade in den klockan 07.30 i morse, och längst bak finns en lista över avtal som bolaget har ingått det senaste året.|파산 신청서, 22쪽이에요. 이사회가 오늘 아침 7시 반에 냈고, 맨 뒤에 회사가 지난 1년 동안 맺은 계약 목록이 있어요.
@@ -145,7 +145,7 @@ Viktor|A2|Hon sa: ”Inte en dag innan.”|그 사람이 그랬어. "하루도 �
 Sofia|B2|Då ger vi henne en dag. Skicka frågorna skriftligt i morgon bitti och hänvisa till sidnumren i ansökan, så att hon förstår att vi redan har läst den.|그럼 하루 주자. 내일 아침 일찍 서면으로 질문 보내. 신청서 쪽수를 달아서. 우리가 이미 읽었다는 걸 알게.
 Noah|B1|Och Arktis? På deras hemsida står bara ”kritiska mineraler för Europas gröna omställning”. Ingen presskontakt, bara ett formulär.|Arktis는요? 홈페이지엔 "유럽 녹색 전환을 위한 핵심 광물"이라는 말뿐이에요. 언론 담당자도 없고 문의 양식만 있어요.
 Viktor|B2|Arktis får också frågor, men inte förrän vi vet vem som skrev under för Nordcell. Den som tjänar mest på en affär är sällan den som sätter sitt namn på papperet.|Arktis한테도 질문할 거야. 하지만 노르셀 쪽에서 누가 서명했는지 알기 전엔 아니야. 거래로 제일 이득 보는 사람이 서류에 자기 이름을 쓰는 일은 드물거든.
-Amira|B2|Det kan jag ta reda på. Vilka som var firmatecknare i januari och i april står i registret, och om de byttes ut strax före köpet vore det inte första gången jag ser just det tricket.|그건 제가 알아낼 수 있어요. 1월이랑 4월에 누가 서명권자였는지 등기에 나와요. 매매 직전에 바뀌었다면, 그 수법을 본 게 처음은 아닐 거예요.
+Amira|B2|Det kan jag ta reda på. Vilka som var firmatecknare i januari och i april står i registret, och om de byttes ut strax före köpet vore det inte första gången jag ser just det tricket.|그건 내가 알아낼 수 있어. 1월이랑 4월에 누가 서명권자였는지 등기에 나와. 매매 직전에 바뀌었다면, 그 수법을 본 게 처음은 아닐 거야.
 Sofia|B1|En sak till innan vi lägger på. Var finns ingenjörens namn just nu?|끊기 전에 하나 더. 엔지니어 이름은 지금 어디 있어?
 Viktor|B2|I min bok och ingen annanstans. Från och med nu säger vi bara ”ingenjören”, även här, för ett namn som sägs högt tillräckligt många gånger hittar alltid ut.|내 수첩에만, 다른 데는 없어. 지금부터는 여기서도 "엔지니어"라고만 하자. 소리 내서 여러 번 말한 이름은 언젠가 밖으로 새거든.
 Sofia|A2|Bra. Och i morgon, då?|좋아. 그럼 내일은?

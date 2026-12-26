@@ -8,18 +8,18 @@
 # 장면 1 — 오전 9시 40분, 스톡홀름메산 전시홀 (출입증 목걸이, 공짜 커피와 시나몬 롤, 돌봄 로봇 시연, 벽마다 걸린 홍보 문구)
 Amira|A1|Kolla. Gratis kaffe.|봐. 공짜 커피.
 Henrik|A2|Och gratis kanelbullar. Det här är ingen fattig bransch.|공짜 시나몬 롤도 있구먼. 가난한 업계는 아니네.
-Amira|B1|Det står ”Välfärdsdagarna 2026” på bandet. Jag har aldrig sett så många kavajer på ett ställe som påstår att det handlar om omsorg.|목줄에 'Välfärdsdagarna 2026'이라고 써 있어. 돌봄 얘기를 한다는 데서 정장 재킷을 이렇게 많이 본 건 처음이야.
+Amira|B1|Det står ”Välfärdsdagarna 2026” på bandet. Jag har aldrig sett så många kavajer på ett ställe som påstår att det handlar om omsorg.|목줄에 'Välfärdsdagarna 2026'이라고 써 있어요. 돌봄 얘기를 한다는 데서 정장 재킷을 이렇게 많이 본 건 처음이에요.
 Henrik|B1|Hallen är full av folk som säljer omsorg till kommunerna, men en enda gammal människa har jag inte sett än.|홀이 지자체에 돌봄을 파는 사람들로 꽉 찼는데, 정작 노인은 아직 한 명도 못 봤어.
 Oskar|A1|Hej! Vill ni testa?|안녕하세요! 시연해 보실래요?
 Amira|A1|Vad är det?|그게 뭐예요?
 Oskar|A2|Det här är Hugo. Han dammsuger och påminner om medicinen. Han kan prata också.|얘는 휴고예요. 청소도 하고 약 드실 시간도 알려 줘요. 말도 할 줄 알아요.
 Henrik|A1|Pratar han gotländska?|고틀란드 말도 하나?
 Oskar|A2|Nej, men han kan tjugo språk. Kommunerna köper honom i paket om hundra.|아뇨, 그래도 스무 개 언어를 해요. 지자체에서 백 대씩 묶음으로 사 가요.
-Amira|A2|Gratis kaffe och en robot som dammsuger. Göttigt. Men var är pengarna?|공짜 커피에 청소 로봇이라. 좋네. 근데 돈은 어디 있어?
+Amira|A2|Gratis kaffe och en robot som dammsuger. Göttigt. Men var är pengarna?|공짜 커피에 청소 로봇이라. 좋네요. 근데 돈은 어디 있어요?
 Oskar|A2|Pengarna? Ni kan få en broschyr om finansieringen.|돈이요? 자금 지원 브로슈어 드릴 수 있어요.
 Viktor|A1|Tack. Vi går vidare.|고마워요. 저흰 좀 더 둘러볼게요.
 Henrik|B1|Titta på väggarna. Varje monter har en mening som låter som en psalm.|벽 좀 봐. 부스마다 찬송가 같은 문구가 하나씩 걸려 있어.
-Amira|A2|”Kvalitet i varje möte.” Den är Omsorgias. Den stora montern där borta.|'모든 만남에 품질을.' 저게 Omsorgia 거야. 저기 큰 부스.
+Amira|A2|”Kvalitet i varje möte.” Den är Omsorgias. Den stora montern där borta.|'모든 만남에 품질을.' 저게 Omsorgia 거예요. 저기 큰 부스.
 Viktor|B1|Fält håller sitt tal klockan tio i sal C, så vi har tjugo minuter på oss att se oss omkring.|펠트는 10시에 C홀에서 연설해. 그러니까 둘러볼 시간이 20분 있어.
 Henrik|A2|Har du fått något svar från dem?|그쪽에서 답은 받았어?
 Viktor|B2|I går eftermiddag kom två meningar från presstjänsten: ”Ulrika Fält har tyvärr inte möjlighet att ställa upp på en intervju på grund av ett fullspäckat schema. Omsorgia välkomnar all granskning, men vi förbehåller oss rätten att bemöta felaktigheter.”|어제 오후에 공보실에서 두 문장이 왔어. "울리카 펠트는 빽빽한 일정 때문에 안타깝게도 인터뷰에 응할 수 없습니다. Omsorgia는 모든 검증을 환영하지만, 잘못된 내용에 대해서는 반박할 권리를 유보합니다."
@@ -27,7 +27,7 @@ Henrik|A2|Fullspäckat schema. Men hon har tid att tala här.|일정이 꽉 찼�
 Viktor|B1|Därför står vi här. Om hon inte vill svara i telefon, får hon svara inför publik.|그래서 우리가 여기 서 있는 거지. 전화로 답하기 싫다면, 청중 앞에서 답하면 돼.
 Amira|B1|Solbacka skickade bara vidare våra frågor till Omsorgias presstjänst. Kommunen har i alla fall lovat att svara på fredag.|솔바카는 우리 질문을 Omsorgia 공보실로 넘기기만 했어. 그래도 시는 금요일에 답하겠다고 약속했고.
 Henrik|A2|Och bolagen? Har det hänt något där?|회사들은? 거기선 무슨 일 있었어?
-Amira|B2|I går klockan fyra, dagen efter Viktors frågor, kom en ändringsanmälan till Bolagsverket: Gunnar har lämnat posten som vd i Nordic Omsorgspartner, och den nya vd:n är kvinnan från Botkyrka som redan sitter i sex styrelser.|어제 4시, 빅토르가 질문을 보낸 다음 날, 볼라그스베르케트에 변경 신고가 들어왔어. 군나르가 Nordic Omsorgspartner 대표 자리에서 물러났고, 새 대표는 벌써 이사회 여섯 곳에 앉아 있는 보트실카 여자야.
+Amira|B2|I går klockan fyra, dagen efter Viktors frågor, kom en ändringsanmälan till Bolagsverket: Gunnar har lämnat posten som vd i Nordic Omsorgspartner, och den nya vd:n är kvinnan från Botkyrka som redan sitter i sex styrelser.|어제 4시, 빅토르가 질문을 보낸 다음 날, 볼라그스베르케트에 변경 신고가 들어왔어요. 군나르가 Nordic Omsorgspartner 대표 자리에서 물러났고, 새 대표는 벌써 이사회 여섯 곳에 앉아 있는 보트실카 여자예요.
 Viktor|A1|Så de städar.|그러니까 치우기 시작했군.
 Amira|B1|Ja, och den här gången signerade hon med sitt eget BankID. Gunnars fungerar ju inte längre, eftersom Lena spärrade det i fredags.|응. 이번엔 그 여자가 자기 BankID로 서명했어. 군나르 할아버지 건 이제 안 되니까. 레나 씨가 금요일에 정지시켰잖아.
 Henrik|A2|Fort gick det.|빠르기도 하지.
@@ -39,7 +39,7 @@ Henrik|A2|Håll nageln där. Jag tar en bild.|손톱 거기 그대로 대고 있
 Pernilla|B1|Välkomna till panelen ”Kvalitet i välfärden”. Vi börjar med ett anförande av Ulrika Fält, vd för Omsorgia.|'복지의 질' 패널에 오신 걸 환영합니다. 먼저 Omsorgia 대표 울리카 펠트 님의 발표로 시작하겠습니다.
 Ulrika|B2|Tack, Pernilla. När jag började i branschen för tjugo år sedan mätte vi framgång i kronor. I dag mäter vi den i möten — i varje leende och i varje hand som någon håller.|고마워요, 페르닐라. 20년 전 제가 이 업계에 들어왔을 때 우리는 성공을 크로나로 쟀습니다. 오늘 우리는 그것을 만남으로 잽니다. 모든 미소, 누군가 잡아 주는 모든 손으로요.
 Henrik|A1|Hon har bra ljus.|조명 좋네.
-Amira|A2|Hon har säkert övat i en vecka.|일주일은 연습했겠지.
+Amira|A2|Hon har säkert övat i en vecka.|일주일은 연습했겠죠.
 Ulrika|B1|Nittiofyra procent av våra brukare säger att de är nöjda eller mycket nöjda. Det är siffror som vi är stolta över.|저희 이용자의 94퍼센트가 만족 또는 매우 만족한다고 답합니다. 저희가 자랑스러워하는 숫자입니다.
 Viktor|A2|Vem har gjort mätningen?|그 조사 누가 했어?
 Amira|B1|Det står längst ner på bilden: ”Egen enkät, 2025.” De har alltså frågat sig själva.|슬라이드 맨 아래 써 있어. '자체 설문, 2025.' 그러니까 자기들한테 물어본 거야.
@@ -55,7 +55,7 @@ Henrik|A1|Nu blev det tyst.|이제야 조용해졌네.
 Pernilla|B1|Vi har tyvärr ont om tid, och det här är inte en presskonferens. Nästa fråga, kanske någon från kommunerna?|죄송하지만 시간이 부족하고, 여긴 기자회견장이 아닙니다. 다음 질문, 지자체에서 오신 분 계실까요?
 Viktor|A2|Hon kan svara med en mening.|한 문장으로 답하실 수 있잖아요.
 Ulrika|B2|Jag svarar gärna. Omsorgia välkomnar all granskning, men vi förbehåller oss rätten att bemöta felaktigheter. Vi har inga avtal med de bolag som ni syftar på.|기꺼이 답하죠. Omsorgia는 모든 검증을 환영하지만, 잘못된 내용에 대해서는 반박할 권리를 유보합니다. 저희는 말씀하신 회사들과 아무 계약도 맺고 있지 않습니다.
-Amira|B1|Exakt samma mening som i mejlet, ord för ord. Hon kan den utantill.|메일이랑 똑같은 문장이야, 토씨 하나 안 틀리고. 외우고 있어.
+Amira|B1|Exakt samma mening som i mejlet, ord för ord. Hon kan den utantill.|메일이랑 똑같은 문장이에요, 토씨 하나 안 틀리고. 외우고 있어요.
 Viktor|B1|Det var inte min fråga. Jag frågade varför han står där, inte vem ni har avtal med.|제 질문은 그게 아니었습니다. 왜 그분 이름이 거기 있는지 물었지, 누구와 계약했는지 묻지 않았습니다.
 Pernilla|A2|Tack. Nu går vi vidare. Ja, du med den röda halsduken.|감사합니다. 이제 넘어가죠. 네, 빨간 목도리 하신 분.
 Amira|B2|Hon log hela tiden, men hon svarade på en fråga som ingen hade ställt. Det är också ett svar, om man vet hur man ska läsa det.|계속 웃었지만, 아무도 안 한 질문에 답했어. 읽을 줄만 알면 그것도 답이야.
@@ -111,13 +111,13 @@ Viktor|B1|Han vet var Alva går i skolan. Han sa det som om han frågade om väd
 Amira|A1|Fan.|젠장.
 # 장면 4 — 오후 1시 반, Källaren (어제 떼어 낸 크리스마스 전구 상자, 헨릭의 카메라 속 번호판 사진 세 장, 아미라의 노트북 속 차량 조회 화면)
 Henrik|A2|Här är nummerplåten. Svart Audi, mörka rutor. Och värmen i Volvon är fortfarande trasig.|여기 번호판. 검은 아우디, 짙은 선팅. 그리고 볼보 히터는 아직도 고장이야.
-Amira|B1|Jag kör den i Transportstyrelsens fordonsupplysning. Ägaren är ett leasingbolag, men som brukare står Nordhavn Strategi AB.|교통청 차량 조회에 넣어 볼게. 소유자는 리스 회사인데, 사용자로 Nordhavn Strategi AB가 올라 있어.
+Amira|B1|Jag kör den i Transportstyrelsens fordonsupplysning. Ägaren är ett leasingbolag, men som brukare står Nordhavn Strategi AB.|교통청 차량 조회에 넣어 볼게요. 소유자는 리스 회사인데, 사용자로 Nordhavn Strategi AB가 올라 있어요.
 Viktor|A1|Nordhavn?|노르드하븐?
 Amira|B2|En strategi- och PR-byrå. Grundare och ordförande: Magnus Ekwall, född 1967. Han var statssekreterare på Socialdepartementet i fyra år och slutade i maj 2018, bara några veckor innan de nya karensreglerna för höga tjänstemän trädde i kraft. I augusti samma år registrerades Nordhavn.|전략·PR 회사야. 창업자 겸 의장: 마그누스 에크발, 1967년생. 사회부 차관을 4년 하다가 2018년 5월에 그만뒀어. 고위 공직자 이직 심사 규정이 시행되기 딱 몇 주 전이야. 그리고 같은 해 8월에 Nordhavn이 등록됐고.
 Viktor|B1|Så han var med och skrev reglerna för välfärden, och nu säljer han PR till dem som tjänar pengar på den.|그러니까 복지 규칙을 만드는 데 참여했던 사람이, 이제는 그걸로 돈 버는 사람들한테 홍보를 파는 거네.
 Amira|B1|Det kallas svängdörr. Man går ut genom en dörr på departementet och kommer tillbaka genom en annan, som konsult.|그걸 회전문이라고 해. 부처에서 한 문으로 나갔다가, 다른 문으로 컨설턴트가 돼서 돌아오는 거지.
 Henrik|A1|Och kunderna?|고객은?
-Amira|B2|Kundlistan är inte offentlig. Sverige har inget lobbyregister, så en byrå som Nordhavn behöver inte berätta för någon vem den arbetar åt.|고객 명단은 공개 안 돼. 스웨덴엔 로비 등록부가 없어서, Nordhavn 같은 회사는 누구를 위해 일하는지 아무한테도 밝힐 필요가 없어.
+Amira|B2|Kundlistan är inte offentlig. Sverige har inget lobbyregister, så en byrå som Nordhavn behöver inte berätta för någon vem den arbetar åt.|고객 명단은 공개 안 돼요. 스웨덴엔 로비 등록부가 없어서, Nordhavn 같은 회사는 누구를 위해 일하는지 아무한테도 밝힐 필요가 없어요.
 Viktor|A1|Adressen?|주소는?
 Amira|A2|Strandvägen. Ett hus med utsikt över båtarna.|스트란드베겐. 배들이 내려다보이는 건물.
 Viktor|A1|Strandvägen.|스트란드베겐이라.
@@ -125,7 +125,7 @@ Henrik|B1|Du tänker på Tobias Krons sambo, hon som jobbar på en PR-byrå på 
 Amira|B2|Det finns minst trettio byråer på Strandvägen, Viktor. Vi fick aldrig fram vilken byrå Josefin jobbar på, och en gatuadress är inget samband.|스트란드베겐엔 PR 회사가 적어도 서른 개는 있어, 빅토르. 요세핀이 어디서 일하는지는 끝내 못 찾았고, 길 주소 하나로는 연결이 안 돼.
 Viktor|A2|Nej. Men jag skriver upp det.|그래. 그래도 적어 둘게.
 Henrik|B2|Jag har sett honom förut, nu när jag tänker efter. Pressträffar på Rosenbad för tio, femton år sedan: han stod alltid längst bak vid dörren och sa aldrig något i mikrofonen, men efteråt visste alla reportrar precis vad ministern hade menat.|생각해 보니 전에 본 적 있어. 10년, 15년 전 로센바드 기자회견들. 늘 맨 뒤 문가에 서서 마이크엔 한마디도 안 했는데, 끝나고 나면 기자들이 다들 장관이 무슨 뜻으로 한 말인지 정확히 알고 있었지.
-Amira|A2|Det finns nästan inga bilder på honom på nätet. Tre stycken, och alla är gamla.|인터넷에 그 사람 사진이 거의 없어. 세 장인데, 다 오래된 거야.
+Amira|A2|Det finns nästan inga bilder på honom på nätet. Tre stycken, och alla är gamla.|인터넷에 그 사람 사진이 거의 없어요. 세 장인데, 다 오래된 거예요.
 Henrik|B2|Han är som sjörök, han där. Syns överallt, men går int att ta på.|저 사람은 바다 안개 같아. 어디서나 보이는데 손에 잡히질 않아.
 Viktor|B1|Och han visste vad jag frågade Solbacka om i måndags. Han visste om lådan.|그리고 내가 월요일에 솔바카에 뭘 물었는지도 알았어. 서랍 얘기까지.
 Amira|B1|Frågorna har han fått av Omsorgia, det är inget konstigt. Och Alvas Instagram var öppen fram till oktober, med skolan taggad. Vem som helst kan ha sparat det.|질문은 Omsorgia한테서 받은 거니까 이상할 거 없어. 그리고 알바 인스타그램은 10월까지 공개였잖아, 학교 태그까지. 누구든 저장해 뒀을 수 있어.

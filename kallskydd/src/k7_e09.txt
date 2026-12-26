@@ -111,15 +111,15 @@ Sofia|B2|Jag är ansvarig utgivare. Jag bekräftar inte att det finns någon kä
 Märta|A2|Det var inget hot. Jag beskrev en risk.|협박이 아니었어요. 위험을 설명한 거죠.
 Viktor|B1|Ni sade ”bränner”. Det ordet kom från er, inte från oss.|'태운다'고 하셨습니다. 그 단어는 저희가 아니라 장관님 입에서 나왔습니다.
 Märta|A1|Vi är klara här.|여기까지 하죠.
-Sofia|B1|Lars, du är på högtalare. Vi står vid vattnet utanför Rosenbad, och det är ingen här.|라르스, 스피커폰이야. 로센바드 앞 물가에 서 있고, 주변엔 아무도 없어.
+Sofia|B1|Lars, du är på högtalare. Vi står vid vattnet utanför Rosenbad, och det är ingen här.|라르스, 스피커폰이에요. 로센바드 앞 물가에 서 있고, 주변엔 아무도 없어요.
 Lars|A2|Hur gick det? Ni låter frusna.|어떻게 됐어요? 둘 다 얼어 있는 목소리네요.
-Viktor|B1|Hon sa att de redan vet vem det är, och att jag bränner källan om vi publicerar. På två inspelningar, hennes egen också.|이미 누군지 안대. 그리고 우리가 보도하면 내가 취재원을 태우는 거래. 녹음 두 개에 다 들어 있어. 장관 쪽 것까지.
+Viktor|B1|Hon sa att de redan vet vem det är, och att jag bränner källan om vi publicerar. På två inspelningar, hennes egen också.|이미 누군지 안대요. 그리고 우리가 보도하면 제가 취재원을 태우는 거래요. 녹음 두 개에 다 들어 있어요. 장관 쪽 것까지.
 Lars|B2|Lyssna noga nu. Tredje kapitlet i tryckfrihetsförordningen förbjuder en myndighet att efterforska vem som har lämnat uppgifter till medier. Det kallas efterforskningsförbud, och Regeringskansliet är en myndighet som alla andra. Har de redan letat kan själva utredningen vara ett brott, och den som uppsåtligen bryter mot förbudet kan dömas till böter eller fängelse i upp till ett år.|이제 잘 들으세요. 출판자유법 3장은 공공기관이 누가 언론에 정보를 줬는지 캐는 걸 금지해요. 그게 efterforskningsförbud, 취재원 색출 금지예요. 정부청사도 다른 기관과 똑같은 공공기관이고요. 이미 찾아봤다면 조사 자체가 범죄일 수 있어요. 고의로 그 금지를 어긴 사람은 벌금이나 최대 1년 징역형을 받을 수 있고요.
-Sofia|B1|Hon kallar det en utredning av en läcka, inte ett sökande efter en källa.|장관은 그걸 취재원 찾기가 아니라 유출 조사라고 불러.
+Sofia|B1|Hon kallar det en utredning av en läcka, inte ett sökande efter en källa.|장관은 그걸 취재원 찾기가 아니라 유출 조사라고 불러요.
 Lars|B2|Det finns ett smalt undantag, om läckan i sig är ett av de allvarliga brott som lagen räknar upp, till exempel att någon har lämnat ut hemliga handlingar. Men då är det polis och åklagare som utreder, inte statsrådets kansli. Och loggarna lämnade departementet ut till er själva i fredags.|좁은 예외가 하나 있긴 해요. 유출 자체가 법이 열거한 중대 범죄일 때, 예를 들어 누가 비밀문서를 넘겼을 때요. 하지만 그럼 조사하는 건 경찰과 검사지, 장관 비서실이 아니에요. 게다가 그 접속 기록은 부처가 금요일에 두 분한테 직접 내줬잖아요.
-Viktor|A2|Och ”bränna”? Vad är det?|그럼 '태운다'는 건? 그건 뭐야?
+Viktor|A2|Och ”bränna”? Vad är det?|그럼 '태운다'는 건요? 그건 뭐예요?
 Lars|B2|Det är den andra halvan: repressalieförbudet. Myndigheten får inte straffa någon för att hen har pratat med pressen, varken med uppsägning, omplacering eller varning. Att släppa ett namn för att stoppa en artikel är precis vad lagen förbjuder.|그게 나머지 절반이에요. repressalieförbud, 보복 금지. 기관은 언론과 이야기했다는 이유로 누구도 벌할 수 없어요. 해고도, 전보도, 경고도 안 돼요. 기사를 막으려고 이름을 흘리는 건 법이 금지하는 바로 그 행위고요.
-Sofia|B1|Jag skriver till departementets rättschef i kväll och påminner om lagen. Skriftligt, med datum och klockslag.|오늘 밤 부처 법무 책임자한테 편지 써서 법을 상기시킬게. 서면으로, 날짜와 시각까지 넣어서.
+Sofia|B1|Jag skriver till departementets rättschef i kväll och påminner om lagen. Skriftligt, med datum och klockslag.|오늘 밤 부처 법무 책임자한테 편지 써서 법을 상기시킬게요. 서면으로, 날짜와 시각까지 넣어서.
 Lars|B2|Bra. En anmälan till JK kan vi göra senare, utan ett enda ord om vem källan är. Men Viktor: ingen kontakt på det vanliga sättet i dag, inte ens ett hej.|좋아요. 법무감찰관 신고는 나중에 할 수 있어요. 취재원이 누군지 한 마디도 없이요. 하지만 빅토르, 오늘은 늘 하던 방식으로 연락하지 마세요. 인사 한 마디도요.
 Viktor|B2|Hon gick som katten kring het gröt i en kvart, och sedan sade hon den enda mening som hon aldrig borde ha sagt.|15분 동안 뜨거운 죽 주위를 도는 고양이처럼 빙빙 돌더니, 결국 절대 해서는 안 될 단 한 문장을 말했어.
 Sofia|B2|Den inspelningen är större än artikeln, Viktor. Hon har just bevisat det vi själva aldrig hade kunnat bevisa.|그 녹음이 기사보다 더 커, 빅토르. 우리 힘으로는 절대 증명 못 했을 걸 장관이 방금 증명해 줬어.
@@ -132,7 +132,7 @@ Anna-Lena|B1|This morning at Bahnhofstrasse they did not even open the door. Her
 Amira|B1|Förvaltningsbolaget hade en brevlåda och en kamera. Ingen människa.|그 자산관리 회사엔 우편함이랑 카메라뿐이었어요. 사람은 하나도 없고.
 Anna-Lena|B2|That is why we come here. A foundation can hide its beneficiaries from the register, but it cannot hide them from a judge.|그래서 여기 온 거예요. 재단은 등기부에선 수익자를 숨길 수 있어도, 판사 앞에선 못 숨기거든요.
 Amira|B1|På nätet är domen anonymiserad. Där står bara ”Stiftung L.” och ”M.E., Stockholm”.|온라인 판결문은 익명 처리돼 있잖아요. 'Stiftung L.'이랑 'M.E., 스톡홀름'만 나와요.
-Anna-Lena|B1|And M.E. could be anybody. So I asked to see the original. I have been accredited at this court for eighteen years.|그리고 M.E.는 누구든 될 수 있죠. 그래서 원본 열람을 신청했어요. 난 18년째 이 법원 출입 기자예요.
+Anna-Lena|B1|And M.E. could be anybody. So I asked to see the original. I have been accredited at this court for eighteen years.|그리고 M.E.는 누구든 될 수 있죠. 그래서 원본 열람을 신청했어요. 저는 18년째 이 법원 출입 기자예요.
 Amira|A2|Och det här är originalet?|그럼 이게 원본이에요?
 Anna-Lena|B1|District court 2023, high court 2024. Rechtskräftig. Final.|2023년 지방법원, 2024년 고등법원. 확정. 끝난 거예요.
 Amira|B1|En lagakraftvunnen dom. Ingen kan överklaga den längre, och ingen kan kalla den ett rykte.|확정 판결이네요. 더는 누구도 항소할 수 없고, 누구도 소문이라고 못 하죠.

@@ -79,9 +79,9 @@ Viktor|A1|Vad skriver han?|뭐래?
 Sofia|B2|”Styrelsen sammanträder klockan åtta. Punkt ett: förändringar i redaktionsledningen inför tillträdet. Din närvaro önskas.” De tänker byta ut mig innan bläcket har torkat.|"이사회는 여덟 시에 소집됨. 1번 안건: 인수에 앞선 편집국 지도부 변경. 참석 바람." 서명 잉크가 마르기도 전에 날 갈아치우겠다는 거지.
 # 장면 3 — 새벽 2시, Källaren 회의 탁자
 Lars|B2|God morgon, eller vad man nu ska kalla det. Jag har med mig ett papper som någon uppenbarligen ville att jag skulle läsa före frukost.|좋은 아침이에요, 이 시각을 뭐라고 불러야 할지 모르겠지만요. 누군가 제가 아침 먹기 전에 꼭 읽기를 바랐던 모양인 종이를 한 장 가져왔어요.
-Sofia|A1|Från vem?|누구한테서?
+Sofia|A1|Från vem?|누구한테서요?
 Lars|B1|Från Claes Norling, Ekwalls advokat. Han lämnade in det till Stockholms tingsrätt klockan halv två och skickade en kopia till mig fem minuter senare.|Ekwall의 변호사 클라에스 노를링이요. 한 시 반에 스톡홀름 지방법원에 냈고, 5분 뒤에 저한테 사본을 보냈어요.
-Viktor|A2|Vad vill han?|뭘 원하는데?
+Viktor|A2|Vad vill han?|뭘 원하는데요?
 Lars|B2|Han begär ett interimistiskt beslut: att domstolen omedelbart ska förbjuda Stockholmsposten att publicera uppgifter som rör hans klient, tills saken har prövats.|가처분을 신청했어요. 사건이 심리될 때까지 Stockholmsposten이 자기 의뢰인에 관한 내용을 싣지 못하게 법원이 당장 금지해 달라는 거죠.
 Amira|A1|Kan de göra det?|그게 돼요?
 Lars|A2|Nej. Förlåt att jag skrattar.|아니요. 웃어서 미안해요.
@@ -89,18 +89,18 @@ Elin|B1|Varför skrattar du? Det låter ju allvarligt, om en domstol faktiskt ka
 Lars|B2|De får ansöka om vad de vill. Det finns ingen domstol i det här landet som får läsa texten före läsarna.|뭐든 신청할 수는 있죠. 이 나라엔 독자보다 먼저 기사를 읽을 수 있는 법원은 없어요.
 Noah|A1|Ingen alls?|하나도요?
 Lars|B2|Det kallas censurförbud, och det står i första kapitlet i både tryckfrihetsförordningen och yttrandefrihetsgrundlagen. Ingen myndighet och ingen domstol får granska en text innan den publiceras, eller hindra den på grund av vad den säger.|그걸 사전검열 금지라고 해요. 출판자유법과 표현자유기본법 둘 다 1장에 있어요. 어떤 공공기관도, 어떤 법원도 기사가 나가기 전에 그걸 심사하거나, 내용을 이유로 막을 수 없어요.
-Dejan|A2|Inte ens om den är falsk?|거짓이어도?
+Dejan|A2|Inte ens om den är falsk?|거짓이어도요?
 Lars|B2|Inte ens då. Har vi fel prövas det efteråt, i ett tryckfrihetsmål med jury, och då är det vi som får betala. Ansvaret kommer efter publiceringen, aldrig före.|그래도 안 돼요. 우리가 틀렸다면 나중에 배심원이 있는 출판자유 재판에서 가려지고, 그땐 우리가 대가를 치르죠. 책임은 보도 뒤에 오는 거예요, 절대 앞이 아니라.
-Viktor|B1|Varför lämnar han in den, då? Norling slösar inte bort sin tid.|그럼 왜 낸 거야? 노를링은 시간 낭비 안 하는 사람이야.
+Viktor|B1|Varför lämnar han in den, då? Norling slösar inte bort sin tid.|그럼 왜 낸 거예요? 노를링은 시간 낭비 안 하는 사람이에요.
 Lars|B2|För att den ska synas. I morgon kan han säga att han varnade oss, och han kan visa ansökan för partnerna, för annonsörerna och för de nya ägarna.|눈에 띄라고요. 내일이면 자기가 경고했다고 말할 수 있고, 그 신청서를 파트너들, 광고주들, 그리고 새 주인들한테 보여 줄 수 있으니까요.
 Amira|A2|Anna-Lena ringer. Jag tar henne på skärmen.|안나레나 전화야. 화면에 띄울게.
 Anna-Lena|B1|Sorry, it is late. Reto Imhof filed an application in Zürich tonight — against my paper.|미안해요, 늦었죠. 레토 임호프가 오늘 밤 취리히에서 신청서를 냈어요 — 우리 신문을 상대로요.
-Sofia|A2|Imhof? Stiftelsens advokat?|임호프? 재단 변호사?
+Sofia|A2|Imhof? Stiftelsens advokat?|임호프요? 재단 변호사요?
 Anna-Lena|B2|The same. In Switzerland a judge can actually stop an article before it is published, if the harm would be very serious. It is rare, but it is possible — even without hearing us.|바로 그 사람이요. 스위스에선 피해가 아주 심각할 경우 판사가 기사를 보도 전에 실제로 멈출 수 있어요. 드물지만 가능해요 — 우리 말을 듣지도 않고요.
 Lars|B2|Där ser ni skillnaden. Ingen domstol i Sverige kan förbjuda en text innan den har publicerats – det är själva grunden i tryckfriheten.|거기서 차이가 보이죠. 스웨덴에선 어떤 법원도 보도되기 전의 글을 금지할 수 없어요 – 그게 출판 자유의 바탕 그 자체예요.
 Viktor|A2|Hinner domstolen i Zürich besluta före sex?|취리히 법원이 여섯 시 전에 결정할 수 있어요?
 Anna-Lena|B1|Not before eight, says our lawyer. And at eight the text has been online for two hours — in five countries. That is why we do this together.|우리 변호사 말로는 여덟 시 전엔 안 된대요. 그리고 여덟 시면 기사는 이미 두 시간째 나가 있죠 — 다섯 나라에서. 그래서 우리가 이걸 함께 하는 거예요.
-Sofia|B2|Då är det inte Norling jag oroar mig för, utan klockan åtta. Lars, säg det högt, så att alla hör det.|그럼 내가 걱정하는 건 노를링이 아니라 여덟 시야. 라르스, 크게 말해 줘. 다들 듣게.
+Sofia|B2|Då är det inte Norling jag oroar mig för, utan klockan åtta. Lars, säg det högt, så att alla hör det.|그럼 내가 걱정하는 건 노를링이 아니라 여덟 시야. 라르스, 크게 말해 주세요. 다들 듣게요.
 Lars|B2|Ägaren kan inte stoppa en artikel, men ägaren kan byta ut den som har rätt att publicera den. Utser styrelsen en ny ansvarig utgivare i morgon och anmäler det till Mediemyndigheten, är det klart på en eftermiddag.|사주는 기사를 막을 수 없어요. 하지만 그걸 실을 권한이 있는 사람은 갈아치울 수 있죠. 이사회가 내일 새 발행책임자를 임명해서 미디어청에 신고하면, 오후 한나절이면 끝나요.
 Noah|B1|Och vad händer med artiklarna som inte har publicerats än?|그럼 아직 안 나간 기사들은 어떻게 돼요?
 Lars|B1|Det som redan är publicerat svarar Sofia för. Det som inte är publicerat bestämmer den nya utgivaren över.|이미 나간 건 소피아가 책임지고, 아직 안 나간 건 새 발행책임자가 결정하죠.

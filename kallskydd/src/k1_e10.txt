@@ -73,20 +73,20 @@ Henrik|A1|Viktor. Gör det inte.|빅토르. 하지 마.
 # 장면 3 — 저녁 7시 24분, 1203호 원룸 안 (부엌의 형광등, 은박 테이프를 붙인 방)
 Viktor|A1|Hallå? Liam?|저기요? 리암?
 Mattias|A1|Vem fan är du?|씨발 누구야?
-Viktor|B1|Jag heter Viktor. Jag har inga vapen, titta på mina händer.|빅토르라고 해. 무기 없어, 내 손 봐.
+Viktor|B1|Jag heter Viktor. Jag har inga vapen, titta på mina händer.|빅토르라고 해요. 무기 없어요, 제 손 보세요.
 Mattias|A1|Gå härifrån!|나가!
-Viktor|B1|Du kan behålla telefonen, jag rör den inte. Jag letar efter en pojke.|폰은 그냥 들고 있어, 안 건드려. 난 남자애 하나 찾고 있어.
+Viktor|B1|Du kan behålla telefonen, jag rör den inte. Jag letar efter en pojke.|폰은 그냥 들고 있어요, 안 건드릴게요. 저는 남자애 하나 찾고 있어요.
 Mattias|B1|Det finns ingen pojke här. Jag hyr lägenheten, det är allt.|여기 남자애 없어요. 난 이 집 세 든 것뿐이에요.
-Viktor|A2|Vem är det som hostar, då?|그럼 기침하는 건 누군데?
+Viktor|A2|Vem är det som hostar, då?|그럼 기침하는 건 누구예요?
 Liam|A1|Vem är det?|누구예요?
 Viktor|A2|Det är Viktor. Från pizzerian i Vällingby.|빅토르야. 베링뷔 피자집.
 Liam|A1|Viktor? På riktigt?|빅토르 형? 진짜요?
 Mattias|B2|Du fattar inte. Om han försvinner härifrån är det jag som får betala, och de har redan skickat en bild på min mammas port så att jag ska förstå vad som händer om jag sviker.|형은 몰라요. 걔가 여기서 사라지면 대가는 내가 치러요. 그놈들이 벌써 우리 엄마네 현관 사진까지 보냈어요. 배신하면 어떻게 되는지 알라고.
-Viktor|B2|Jag vet hur de jobbar, Mattias. Polisen står nere på gården och kommer hit vad du än gör, så det enda du kan välja är hur det ser ut när de kliver in.|그놈들 어떻게 일하는지 알아, 마티아스. 경찰이 아래 마당에 있고 네가 뭘 하든 여기로 올 거야. 네가 고를 수 있는 건 그 사람들이 들어올 때 어떤 모습이냐는 것뿐이야.
+Viktor|B2|Jag vet hur de jobbar, Mattias. Polisen står nere på gården och kommer hit vad du än gör, så det enda du kan välja är hur det ser ut när de kliver in.|그놈들 어떻게 일하는지 알아요, 마티아스. 경찰이 아래 마당에 있고, 뭘 하든 여기로 올 거예요. 고를 수 있는 건 그 사람들이 들어올 때 어떤 모습이냐는 것뿐이에요.
 Mattias|A2|Polisen? Har du tagit hit polisen?|경찰이요? 경찰을 데려왔어요?
-Viktor|A2|Sätt dig. Ingen ska skada dig.|앉아. 아무도 널 해치지 않아.
+Viktor|A2|Sätt dig. Ingen ska skada dig.|앉아요. 아무도 해치지 않아요.
 Mattias|A2|Jag… jag bara vaktar väskorna. Jag vet ingenting.|저… 저는 그냥 가방만 지켜요. 아무것도 몰라요.
-Viktor|A2|Jag tror dig. Stanna i köket.|믿어. 부엌에 그대로 있어.
+Viktor|A2|Jag tror dig. Stanna i köket.|믿어요. 부엌에 그대로 있어요.
 Liam|A2|Dörren är låst. Nyckeln sitter på utsidan.|문 잠겼어요. 열쇠가 밖에 꽂혀 있어요.
 Viktor|B1|Nu är den öppen. Jag kommer inte in förrän du säger att jag får.|이제 열렸어. 네가 들어와도 된다고 하기 전엔 안 들어갈게.
 Liam|A1|Kom in, då.|들어와요, 그럼.
@@ -115,7 +115,7 @@ Henrik|A1|En kniv.|칼이라니.
 Mikael|B1|Och i väskorna låg två pistoler och flera kilo narkotika. Det var därför vi väntade på beslutet.|가방엔 권총 두 자루하고 마약이 몇 킬로 들어 있었어요. 그래서 결정을 기다린 겁니다.
 Viktor|B2|Jag hörde ett barn hosta, och dörren stod öppen. Hade jag gått ner för att ringa er, hade han kanske redan varit borta.|애가 기침하는 소리를 들었고, 문이 열려 있었어요. 전화하러 내려갔으면 애는 이미 사라졌을지도 몰라요.
 Mikael|B2|Om det var nödrätt eller hemfridsbrott får en åklagare bedöma, inte du och inte jag. Du kommer att höras, och din kollega också.|그게 긴급피난인지 주거침입인지는 검사가 판단할 일이에요. 당신도 나도 아니고요. 당신은 조사를 받게 될 거고, 동료분도요.
-Henrik|B1|Jag stod kvar i trappan och tog inte en enda bild, varken av pojken eller av lägenheten.|난 계단에 그대로 있었고 사진은 한 장도 안 찍었어요. 아이도, 집 안도요.
+Henrik|B1|Jag stod kvar i trappan och tog inte en enda bild, varken av pojken eller av lägenheten.|저는 계단에 그대로 있었고 사진은 한 장도 안 찍었어요. 아이도, 집 안도요.
 Mikael|A2|Det står också i rapporten.|그것도 보고서에 들어갑니다.
 Dejan|A2|Var är Mattias? Vad händer med honom?|마티아스는 어디 있어요? 걔 어떻게 돼요?
 Mikael|B1|Han sitter i bilen där borta. Han är gripen, misstänkt för vapenbrott och narkotikabrott. Mer kan jag inte säga.|저기 차 안에 있어요. 체포됐고, 무기 범죄랑 마약 범죄 혐의예요. 그 이상은 말 못 합니다.

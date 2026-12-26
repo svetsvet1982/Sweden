@@ -32,9 +32,9 @@ Viktor|A2|Var möter vi henne?|그 사람은 어디서 만나?
 Amira|B1|Vid gamla hamnen, vid fiskebåtarna. Hon valde platsen i går kväll, och hon föreslår aldrig samma tid två gånger.|옛 항구, 고깃배 있는 데. 어젯밤에 그 사람이 장소를 정했어. 같은 시간을 두 번 제안하는 법이 없어.
 Viktor|A1|Där. Gul jacka?|저기. 노란 재킷?
 Eleni|B1|Välkomna! Jag lärde mig svenska i Lund, så förlåt om jag låter som en student.|환영해요! 룬드에서 스웨덴어를 배워서, 학생처럼 들려도 이해해 줘요.
-Amira|A2|Du låter bättre än min kusin i Hammarkullen.|우리 하마르쿨렌 사촌보다 잘하시는데요.
+Amira|A2|Du låter bättre än min kusin i Hammarkullen.|제 하마르쿨렌 사촌보다 잘하시는데요.
 Eleni|B1|Ett år i Lund, 2010. Jag har aldrig frusit så mycket, och jag har aldrig ätit så många kanelbullar.|룬드에서 1년, 2010년이요. 그렇게 추웠던 적도, 시나몬롤을 그렇게 많이 먹은 적도 없어요.
-Viktor|B1|Tack för att du ville träffa oss, trots att du inte vet vad vi är för några.|우리가 어떤 사람들인지도 모르면서 만나 줘서 고마워요.
+Viktor|B1|Tack för att du ville träffa oss, trots att du inte vet vad vi är för några.|저희가 어떤 사람들인지도 모르면서 만나 줘서 고마워요.
 Eleni|A2|Kom. Siga siga – i dag dricker vi kaffe, och i morgon klockan tio står vi framför huset.|가요. 시가 시가, 천천히요 — 오늘은 커피 마시고, 내일 10시에 그 건물 앞에 서는 거예요.
 # 장면 2 — 3월 5일 목요일 오전 10시, 리마솔 시내의 5층 사무 건물 로비 (바닥부터 천장까지 우편함으로 덮인 벽, 미소 짓는 리셉션 직원, 5층에 멈춰 있는 엘리베이터)
 Viktor|A2|Är det här? Fem våningar och ingen skylt utanför.|여기예요? 5층짜리에 밖엔 간판 하나 없네요.
@@ -104,13 +104,13 @@ Viktor|B2|Eleni, när vi publicerar kommer ditt namn inte att stå någonstans, 
 Eleni|B2|Tack. Byråerna här har stämt mig två gånger, och båda gångerna handlade det mindre om att vinna än om att få mig att sitta i en rättssal i stället för att skriva.|고마워요. 여기 사무소들이 저를 두 번 고소했어요. 두 번 다 이기는 것보다는, 제가 기사를 쓰는 대신 법정에 앉아 있게 만드는 게 목적이었죠.
 Amira|A2|Vann du?|이겼어요?
 Eleni|A2|Ja, båda gångerna. Det tog tre år.|네, 두 번 다요. 3년 걸렸어요.
-Viktor|B2|Hemma har jag grundlagen i ryggen. Ingen myndighet får efterforska vem som har pratat med mig, och jag har tystnadsplikt om mina källor.|본국에선 헌법이 뒤를 받쳐 줘요. 어떤 기관도 누가 나랑 얘기했는지 캐낼 수 없고, 나는 취재원에 대해 침묵할 의무가 있어요.
+Viktor|B2|Hemma har jag grundlagen i ryggen. Ingen myndighet får efterforska vem som har pratat med mig, och jag har tystnadsplikt om mina källor.|본국에선 헌법이 뒤를 받쳐 줘요. 어떤 기관도 누가 저랑 얘기했는지 캐낼 수 없고, 저는 취재원에 대해 침묵할 의무가 있어요.
 Eleni|B1|Och här är du bara en utlänning med ett anteckningsblock, som polisen kan ta ifrån dig om den vill.|그리고 여기선 그냥 수첩 든 외국인이죠. 경찰이 마음먹으면 뺏어 갈 수도 있는 수첩이요.
-Viktor|B2|Utanför Sverige skyddar grundlagen inte våra källor, så vi får skydda dem med metod i stället.|스웨덴 밖에서는 헌법이 우리 취재원을 지켜 주지 않아요. 그러니 대신 방법으로 지켜야죠.
+Viktor|B2|Utanför Sverige skyddar grundlagen inte våra källor, så vi får skydda dem med metod i stället.|스웨덴 밖에서는 헌법이 저희 취재원을 지켜 주지 않아요. 그러니 대신 방법으로 지켜야죠.
 Amira|B2|Därför är telefonerna avstängda och därför väljer du appen och platsen, vilket också är skälet till att ditt namn inte ens står i hans block.|그래서 폰은 꺼 뒀고, 그래서 앱이랑 장소는 당신이 고르는 거예요. 빅토르 수첩에 당신 이름조차 없는 것도 그 때문이고요.
 Eleni|A2|Inte ens i blocket? Får jag se?|수첩에도요? 봐도 돼요?
 Viktor|A2|”Apelsinträdet, torsdag.” Det är allt.|"오렌지 나무, 목요일." 그게 다예요.
-Eleni|B1|Du är mer paranoid än vi, och vi bor ändå på en ö där alla känner allas kusiner.|우리보다 더 편집증이네요. 우린 모두가 서로의 사촌을 아는 섬에 사는데도요.
+Eleni|B1|Du är mer paranoid än vi, och vi bor ändå på en ö där alla känner allas kusiner.|저희보다 더 편집증이네요. 저흰 모두가 서로의 사촌을 아는 섬에 사는데도요.
 Amira|A1|Han har sina skäl.|그럴 만한 이유가 있어요.
 Eleni|B2|Då förstår jag. Men ni har inte slutat jobba sedan ni landade, så ta igen er en stund innan vi ses i kväll – solen går ner vid sex.|그럼 이해해요. 근데 두 분 내리고 나서 한 번도 일을 멈춘 적이 없잖아요. 저녁에 만나기 전에 좀 숨 돌려요 — 해는 6시에 져요.
 Amira|A2|Ta igen mig? Jag vet inte ens hur man gör.|숨을 돌리라고요? 어떻게 하는 건지도 모르는데요.

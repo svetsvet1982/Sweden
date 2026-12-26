@@ -47,9 +47,9 @@ Tuul|A1|Så här?|이렇게요?
 Amira|A2|Ja! Nu har du grädde på näsan. Jag också, titta.|네! 이제 코에 크림 묻었어요. 저도요, 봐요.
 Tuul|A2|Det är gott. Väldigt sött. … Förlåt. Jag gråter.|맛있어요. 아주 달아요. … 미안해요. 울어서.
 Amira|A2|Du behöver inte säga förlåt.|미안하다고 안 하셔도 돼요.
-Tuul|B1|Min dotter Anu älskar sött. Hon är åtta år och bor hos min mamma i Ulaanbaatar. Jag har inte sett henne sedan april.|제 딸 아누는 단 걸 엄청 좋아해요. 여덟 살이고 울란바토르에서 우리 엄마랑 살아요. 4월 이후로 못 봤어요.
-Amira|B1|Xem mexo, gyan. Det är kurdiska och betyder ungefär ”oroa dig inte, min själ”. Min mamma sa så varje gång något var svårt.|"헴 메호, 갼." 쿠르드어예요. 대충 "걱정 마, 내 영혼아"라는 뜻이에요. 우리 엄마는 힘든 일이 있을 때마다 그렇게 말했어요.
-Tuul|A2|Min mamma säger ”zügeer”. Det betyder nästan samma sak.|우리 엄마는 "주게르"라고 해요. 거의 같은 뜻이에요.
+Tuul|B1|Min dotter Anu älskar sött. Hon är åtta år och bor hos min mamma i Ulaanbaatar. Jag har inte sett henne sedan april.|제 딸 아누는 단 걸 엄청 좋아해요. 여덟 살이고 울란바토르에서 저희 엄마랑 살아요. 4월 이후로 못 봤어요.
+Amira|B1|Xem mexo, gyan. Det är kurdiska och betyder ungefär ”oroa dig inte, min själ”. Min mamma sa så varje gång något var svårt.|"헴 메호, 갼." 쿠르드어예요. 대충 "걱정 마, 내 영혼아"라는 뜻이에요. 저희 엄마는 힘든 일이 있을 때마다 그렇게 말했어요.
+Tuul|A2|Min mamma säger ”zügeer”. Det betyder nästan samma sak.|저희 엄마는 "주게르"라고 해요. 거의 같은 뜻이에요.
 Amira|B1|Min kollega Viktor sitter vid fönstret. Han satt i bilen i morse, och han är inte polis. Får han komma hit?|제 동료 빅토르가 창가에 앉아 있어요. 아침에 차에 있던 사람이고, 경찰 아니에요. 이리 와도 될까요?
 Tuul|A1|Okej. Han får komma.|네. 와도 돼요.
 Viktor|B1|Tack. Jag heter Viktor. Du bestämmer vad du vill berätta, och du kan sluta när du vill.|고맙습니다. 빅토르예요. 무슨 얘기를 할지는 당신이 정하고, 원할 때 언제든 그만둘 수 있어요.
@@ -77,7 +77,7 @@ Tuul|B1|Då ringer han Migrationsverket och säger att jag inte har jobbet läng
 Viktor|B2|Jag måste vara ärlig mot dig. Om vi skriver om Glans kan Migrationsverket börja granska alla tillstånd där, även ditt, och det kan jag inte stoppa.|솔직하게 말씀드려야겠어요. 저희가 Glans에 대해 쓰면 이주청이 거기 허가를 전부 들여다보기 시작할 수 있어요. 당신 것도요. 그건 제가 막을 수 없어요.
 Tuul|A1|Jag är rädd.|무서워요.
 Amira|B1|Vi publicerar ingenting i dag, och aldrig något utan att du har fått veta det först.|오늘은 아무것도 안 내요. 그리고 당신이 먼저 알기 전엔 절대 아무것도 안 내요.
-Tuul|B1|Pengarna för februari ligger i väskan. Jag tog ut dem i morse, och i morgon klockan sex står vi i kö på hans kontor.|2월 돈이 가방에 있어요. 오늘 아침에 뽑았어요. 내일 6시에 우리는 그 사람 사무실에서 줄 서요.
+Tuul|B1|Pengarna för februari ligger i väskan. Jag tog ut dem i morse, och i morgon klockan sex står vi i kö på hans kontor.|2월 돈이 가방에 있어요. 오늘 아침에 뽑았어요. 내일 6시에 저희는 그 사람 사무실에서 줄 서요.
 Viktor|B1|Får vi stå på gatan i morgon och titta? Vi fotograferar inga ansikten.|내일 길에 서서 봐도 될까요? 얼굴은 안 찍어요.
 Tuul|A2|Mitt ansikte, nej. Hans händer … ja.|제 얼굴은 안 돼요. 그 사람 손은… 돼요.
 Amira|A2|Var bor du, Tuul? Bara så att vi vet.|어디 사세요, 투울? 그냥 알고 있으려고요.
@@ -92,13 +92,13 @@ Noah|A1|Varm mjölk? Nej.|따뜻한 우유요? 싫어요.
 Sofia|B2|Ta varsin och sätt er. Amira har varit i Norrvik sedan fem i morse utan att äta lunch, så låt henne prata innan sockret tar slut.|하나씩 들고 앉아. 아미라는 새벽 5시부터 점심도 못 먹고 노르비크에 있었어. 당 떨어지기 전에 얘기하게 해 줘.
 Amira|B1|Jag har ätit en semla, det räknas. Glans Städservice AB i Norrvik, ägare Kenneth Örn, femtiotvå år, hundra procent. Thorsell har skrivit under deras revisionsberättelse varje år sedan 2020.|셈라 하나 먹었어요, 그것도 쳐요. Glans Städservice AB, 노르비크. 소유주 케네스 외른, 52세, 지분 100퍼센트. 토르셀이 2020년부터 매년 이 회사 감사보고서에 서명했어요.
 Viktor|A1|Siffrorna?|숫자는?
-Amira|B2|Årsredovisningen för 2024 säger fyrtiofyra anställda och tjugo miljoner i personalkostnader. Men kommunen publicerar sina leverantörsbetalningar, och i fjol fick Glans elva miljoner därifrån. Hela omsättningen är tolv.|2024년 연차보고서엔 직원 44명, 인건비 2천만. 그런데 시가 업체 지급 내역을 공개하거든요. 작년에 Glans가 시에서 받은 게 1,100만이에요. 전체 매출은 1,200만이고요.
+Amira|B2|Årsredovisningen för 2024 säger fyrtiofyra anställda och tjugo miljoner i personalkostnader. Men kommunen publicerar sina leverantörsbetalningar, och i fjol fick Glans elva miljoner därifrån. Hela omsättningen är tolv.|2024년 연차보고서엔 직원 44명, 인건비 2천만. 그런데 시가 업체 지급 내역을 공개하거든. 작년에 Glans가 시에서 받은 게 1,100만이야. 전체 매출은 1,200만이고.
 Noah|A2|Så de betalar mer i lön än de tjänar?|그러니까 버는 것보다 월급을 더 준다고요?
 Amira|B1|Varje år. Och varje år täcks hålet av ett lån, men långivaren står inte med namn.|매년. 그리고 매년 그 구멍을 대출로 메워. 근데 빌려준 쪽 이름은 안 나와.
 Fredrik|B2|Ett bolag som går back år efter år, som ingen bank skulle drömma om att låna ut en krona till, och ändå dör det aldrig.|해마다 적자에, 어느 은행도 한 푼 빌려줄 꿈도 안 꿀 회사인데, 그런데도 절대 안 죽는다니.
 Amira|B2|Sedan Platsbanken. Glans har lagt ut fyrtio annonser på två år, alla på engelska, och varje annons ligger ute i exakt tio dagar. Det är precis den tid som Migrationsverket kräver innan man får anställa någon utanför EU.|그리고 플랏스방켄이요. Glans는 2년 동안 채용 공고를 40개 올렸어요. 전부 영어로, 공고마다 딱 열흘씩 게시됐고요. EU 밖에서 사람을 채용하기 전에 이주청이 요구하는 기간이 정확히 그거예요.
 Viktor|A2|Och lönen i annonserna?|공고에 나온 월급은?
-Amira|B2|Tjugoniotusen niohundra, samma som i hennes anställningserbjudande. Det ligger strax över försörjningskravet, inte en krona mer än vad som behövs för att tillståndet ska gå igenom.|2만 9,900. 그 사람 고용 제안서랑 같아요. 소득 요건 바로 위예요. 허가가 나는 데 필요한 것보다 한 푼도 더 많지 않아요.
+Amira|B2|Tjugoniotusen niohundra, samma som i hennes anställningserbjudande. Det ligger strax över försörjningskravet, inte en krona mer än vad som behövs för att tillståndet ska gå igenom.|2만 9,900. 그 사람 고용 제안서랑 같아. 소득 요건 바로 위야. 허가가 나는 데 필요한 것보다 한 푼도 더 많지 않아.
 Viktor|B2|Ett bolag som följer reglerna så exakt har oftast läst dem för att hitta kanterna, inte för att följa dem.|규칙을 저렇게 정확히 지키는 회사는 대개 규칙을 따르려고가 아니라 빈틈을 찾으려고 읽은 거야.
 Fredrik|B2|Snyggt. Men det är hon som är historien, inte bokföringen. En bild på henne, så har vi förstasidan i morgon. Läsarna behöver ett ansikte, inte en årsredovisning.|깔끔하네. 근데 이야기는 장부가 아니라 그 사람이야. 그 사람 사진 한 장이면 내일 1면이야. 독자한테 필요한 건 연차보고서가 아니라 얼굴이라고.
 Amira|B1|En bild på henne och hon sitter på ett plan till Ulaanbaatar. Fan heller.|그 사람 사진 한 장이면 울란바토르행 비행기야. 절대 안 돼.
@@ -114,7 +114,7 @@ Fredrik|B1|Händer kan bära en etta, om det är rätt händer. Okej, jag ger mi
 Sofia|B2|En sak till, innan vi publicerar ett enda ord. Jag ringer en förbundsjurist på facket i kväll, så att hon har en egen jurist innan Migrationsverket ens vet att hon finns.|하나 더. 한 마디라도 내보내기 전에. 오늘 밤 노조 법률가한테 전화할게. 이주청이 그 사람 존재를 알기도 전에 자기 법률가가 있도록.
 Viktor|B2|Men vi lovar henne inte att det löser sig. Hellre ett litet löfte som håller än ett stort som spricker när hon behöver det som mest.|그래도 잘 풀린다고 약속하진 않아. 제일 필요할 때 깨지는 큰 약속보다 지켜지는 작은 약속이 나아.
 Sofia|B1|Precis. Och Amira, jag måste fråga eftersom det är mitt ansvar: står du för nära den här gången?|바로 그거야. 그리고 아미라, 내 책임이니까 물어야겠어. 이번엔 너무 가까이 서 있는 거 아니니?
-Amira|B2|Ja. Min mamma städade kontor i Angered på nätterna när jag var liten, och hon sparade också varje papper. Men siffrorna är desamma, hur nära jag än står.|네. 우리 엄마도 저 어릴 때 앙에레드에서 밤마다 사무실 청소를 했고, 엄마도 서류를 한 장도 안 버렸어요. 그래도 제가 얼마나 가까이 서 있든 숫자는 똑같아요.
+Amira|B2|Ja. Min mamma städade kontor i Angered på nätterna när jag var liten, och hon sparade också varje papper. Men siffrorna är desamma, hur nära jag än står.|네. 저희 엄마도 저 어릴 때 앙에레드에서 밤마다 사무실 청소를 했고, 엄마도 서류를 한 장도 안 버렸어요. 그래도 제가 얼마나 가까이 서 있든 숫자는 똑같아요.
 Sofia|B1|Bra svar. Säg till den dagen det slutar vara sant.|좋은 대답이야. 그게 사실이 아니게 되는 날엔 말해.
 Henrik|B2|I morgon klockan sex står jag utanför hans kontor. Den som vill ha pengarna i handen före gryningen brukar int bry sig om vem som står på andra sidan gatan.|내일 6시에 그 사람 사무실 밖에 있을게. 동트기 전에 돈을 손에 쥐고 싶은 놈은 길 건너에 누가 서 있는지 신경 안 쓰는 법이지.
 Fredrik|A2|Ta en semla till, Amira. Kapten bjuder fortfarande.|셈라 하나 더 먹어, 아미라. 캡틴이 아직 쏘는 중이야.

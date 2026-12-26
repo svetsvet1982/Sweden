@@ -100,7 +100,7 @@ Elin|B1|Erik får svar ändå. Han säger ”Precis” och ”Absolut”, och s�
 Viktor|A1|Precis. Absolut.|그렇죠. 물론이죠.
 Elin|A2|Och le! Du ser ut som om du ska till tandläkaren.|그리고 웃어요! 치과 가는 사람 같잖아요.
 Viktor|B1|Att le är det svåraste. Jag kan tiga i en timme, men jag kan inte le på kommando.|웃는 게 제일 어려워. 한 시간 동안 입 다물고 있는 건 해도, 시킨다고 웃는 건 못 해.
-Elin|B2|Då ska du veta en sak till: du andas som en journalist. Du håller andan varje gång någon säger något viktigt, och det ser alla som har något att dölja.|그럼 하나 더 알아 둬요. 당신은 기자처럼 숨을 쉬어요. 누가 중요한 말을 할 때마다 숨을 참는데, 숨길 게 있는 사람은 다 그걸 봐요.
+Elin|B2|Då ska du veta en sak till: du andas som en journalist. Du håller andan varje gång någon säger något viktigt, och det ser alla som har något att dölja.|그럼 하나 더 알아 둬요. 빅토르는 기자처럼 숨을 쉬어요. 누가 중요한 말을 할 때마다 숨을 참는데, 숨길 게 있는 사람은 다 그걸 봐요.
 Amira|B1|Hej, det är bara jag. Webbsidan är uppe. Får jag ta en bild på Erik och köra den i en ansiktssökning?|안녕, 나야. 웹페이지 올렸어. 에릭 사진 한 장 찍어서 얼굴 검색에 돌려 봐도 돼?
 Viktor|A1|Varför då?|왜?
 Amira|B1|Jag vill se hur fort tv-klippen dyker upp. Först utan glasögon, sedan med.|TV 클립이 얼마나 빨리 뜨는지 보고 싶어서. 먼저 안경 없이, 그다음 쓰고.
@@ -153,7 +153,7 @@ Elin|B2|De svarade på en timme och tjugo minuter. Så snabbt svarar bara den so
 Viktor|B1|Eller den som vill hinna före någon annan.|아니면 누구보다 먼저 손을 쓰고 싶은 사람이거나.
 Elin|A2|Står det vilka som kommer?|누가 오는지 적혀 있어요?
 Viktor|B1|Bara ”i liten krets”. Inget namn utom Rydbergs.|'소수만'이라고만. 뤼드베리 말고는 이름이 하나도 없어.
-Elin|B2|Det är bra för dig. Ju färre namn de skriver i en inbjudan, desto färre gäster har de tänkt kontrollera i förväg.|그건 당신한테 좋은 거예요. 초대장에 이름을 적게 쓸수록, 미리 뒷조사할 생각인 손님도 적다는 뜻이니까.
+Elin|B2|Det är bra för dig. Ju färre namn de skriver i en inbjudan, desto färre gäster har de tänkt kontrollera i förväg.|그건 빅토르한테 좋은 거예요. 초대장에 이름을 적게 쓸수록, 미리 뒷조사할 생각인 손님도 적다는 뜻이니까.
 Fredrik|A2|Då går jag upp och bokar. Lycka till, Erik!|그럼 올라가서 예약할게. 행운을 빌어, 에릭!
 Viktor|A1|Tack!|고마워!
 Elin|B1|Han sa Erik, och du svarade direkt. Säg ditt riktiga namn i bilen på vägen hem.|에릭이라고 불렀는데 바로 대답했어요. 집에 가는 차 안에서 진짜 이름 말해요.

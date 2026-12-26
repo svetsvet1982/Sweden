@@ -84,7 +84,7 @@ Amira|A2|Vilka dagar? Minns du det första?|어떤 날들이요? 첫 건 기억�
 Hanna|B2|En fredag i slutet av januari, två veckor efter pengarna, och bolaget hette Trygga Händer. Sedan blev det nästan alltid fredagar efter två, när de flesta på enheten har gått hem och ingen ber om att få se ett ärende en gång till före helgen.|1월 말 어느 금요일이요. 돈 받고 2주 뒤였고, 업체 이름은 Trygga Händer였어요. 그 뒤로는 거의 늘 금요일 2시 이후였어요. 부서 사람들 대부분이 퇴근하고, 주말 전에 사건을 한 번 더 보자고 하는 사람도 없을 때요.
 Amira|A2|Fredag eftermiddag. Jag skriver upp det.|금요일 오후. 적어 둘게요.
 Hanna|A2|Visste ni redan om mig? Ni låter inte förvånade.|저에 대해 이미 알고 계셨어요? 별로 놀라지 않으시네요.
-Viktor|B1|Vad vi visste och hur vi fick veta det svarar jag aldrig på. Det gäller alla, även dig.|우리가 뭘 알았는지, 어떻게 알았는지는 절대 답하지 않아요. 누구한테나 그래요. 당신한테도요.
+Viktor|B1|Vad vi visste och hur vi fick veta det svarar jag aldrig på. Det gäller alla, även dig.|저희가 뭘 알았는지, 어떻게 알았는지는 절대 답하지 않아요. 누구한테나 그래요. 당신한테도요.
 Hanna|A2|Någon på enheten, alltså.|부서 사람이군요, 그러니까.
 Viktor|B1|Gissa inte, och fråga ingen. Det är lika viktigt för dig som för oss.|짐작하지 말고, 아무한테도 묻지 마세요. 그건 저희만큼 당신한테도 중요해요.
 # 장면 3 — 오후 2시 30분, Källaren (닫힌 문, 화이트보드에 그은 타임라인 한 줄, 아미라의 낡은 오프라인 노트북, 소피아가 반으로 접은 A4 한 장)
@@ -95,7 +95,7 @@ Amira|B1|På hennes egen telefon, i bankappen och på Kronofogdens sida. Jag fot
 Sofia|A1|Och den andra?|두 번째는?
 Amira|B2|Det som hon säger att Sebastian skrev samma kväll. Det har vi inte sett än, eftersom hans telefon har varit avstängd sedan i fredags, så den raden är streckad tills i kväll.|세바스티안이 같은 날 밤에 썼다고 그녀가 말하는 메시지요. 그건 아직 못 봤어요. 그 폰이 금요일부터 꺼져 있었거든요. 그러니 그 줄은 오늘 밤까지 점선이에요.
 Viktor|A2|Och den tredje är tipset.|세 번째는 제보고.
-Amira|B2|Ja. I tabellen från Brevlådan förra månaden finns en kolumn med beslutsmånad, som vi inte tittade på då. I januari 2025 har H.L. tre beslut, i februari elva, och sedan ligger hon på ungefär tio i månaden resten av året.|네. 지난달 제보함으로 온 표에 결정 월 칼럼이 있는데, 그때는 안 봤어요. 2025년 1월 H.L.의 결정은 3건, 2월은 11건, 그 뒤로는 연말까지 매달 10건 안팎이에요.
+Amira|B2|Ja. I tabellen från Brevlådan förra månaden finns en kolumn med beslutsmånad, som vi inte tittade på då. I januari 2025 har H.L. tre beslut, i februari elva, och sedan ligger hon på ungefär tio i månaden resten av året.|응. 지난달 제보함으로 온 표에 결정 월 칼럼이 있는데, 그때는 안 봤어. 2025년 1월 H.L.의 결정은 3건, 2월은 11건, 그 뒤로는 연말까지 매달 10건 안팎이야.
 Lars|A1|Två veckor efter pengarna.|돈 받고 2주 뒤군요.
 Sofia|B2|Tre datum som stämmer är inget bevis på muta, men det är ett mönster som hon inte kan ha hittat på själv, eftersom hon aldrig har sett tabellen.|날짜 셋이 맞는다고 뇌물의 증거가 되는 건 아니야. 하지만 그녀가 혼자 지어낼 수 없었던 패턴이지. 그 표를 본 적이 없으니까.
 Viktor|B2|Hon vet inte ens att tabellen finns. Hon frågade hur vi kunde veta något om henne, och hade jag svarat hade jag pekat ut någon på hennes enhet.|그 표가 있는 줄도 몰라. 우리가 자기에 대해 어떻게 알았냐고 묻더라. 내가 대답했다면 그 부서의 누군가를 지목하는 셈이었을 거야.
@@ -105,7 +105,7 @@ Viktor|A1|Båda.|둘 다.
 Sofia|B2|Då ska vi komma ihåg att hon har allt att vinna på att peka uppåt. En handläggare som blev lurad av en mäktig konsult är en mycket mildare historia än en handläggare som tog pengar.|그럼 그녀가 위를 가리킬수록 얻을 게 많다는 걸 잊지 말자. 힘 있는 컨설턴트한테 속은 심사관은 돈 받은 심사관보다 훨씬 부드러운 이야기니까.
 Amira|B1|Hon nämnde Strandvägen. Lunch en gång i månaden, nära hans kontor på Strandvägen.|스트란드베겐을 말했어요. 한 달에 한 번 점심, 스트란드베겐의 그 사람 사무실 근처에서요.
 Viktor|B1|Nordhavns kontor ligger på Strandvägen. Det skrev jag i mitt block i januari, efter mässan.|Nordhavn 사무실이 스트란드베겐에 있어. 1월에 박람회 끝나고 수첩에 적어 뒀지.
-Amira|B2|Och jag sa då att det finns minst trettio byråer på Strandvägen, vilket fortfarande gäller. Hon har inte sagt Nordhavn, och vi kan inte hitta någon Sebastian Rehn hos dem, eftersom de inte publicerar några namn.|그리고 그때 제가 스트란드베겐에 대행사가 최소 서른 개라고 했죠. 그건 지금도 마찬가지예요. 그녀는 Nordhavn이라고 한 적 없고, 그쪽에서 세바스티안 렌을 찾을 수도 없어요. 직원 이름을 하나도 안 올리니까요.
+Amira|B2|Och jag sa då att det finns minst trettio byråer på Strandvägen, vilket fortfarande gäller. Hon har inte sagt Nordhavn, och vi kan inte hitta någon Sebastian Rehn hos dem, eftersom de inte publicerar några namn.|그리고 그때 내가 스트란드베겐에 대행사가 최소 서른 개라고 했잖아. 그건 지금도 마찬가지야. 그녀는 Nordhavn이라고 한 적 없고, 그쪽에서 세바스티안 렌을 찾을 수도 없어. 직원 이름을 하나도 안 올리니까.
 Lars|B2|Låt oss ändå anta att det leder dit. Vi kan skydda det hon berättar om Nordhavn. Vi kan inte skydda henne från det hon själv har gjort.|그래도 그쪽으로 이어진다고 가정해 봅시다. 그녀가 Nordhavn에 대해 말한 건 보호할 수 있어요. 그녀가 직접 한 일로부터 그녀를 보호할 순 없습니다.
 Sofia|A2|Förklara skillnaden. Långsamt.|차이를 설명해 줘. 천천히.
 Lars|B2|Det hon berättar för oss omfattas av meddelarfriheten, och Försäkringskassan får inte straffa henne för att hon har pratat med en tidning. Men meddelarskyddet är inget frikort: om hon har tagit emot pengar för att fatta vissa beslut i tjänsten är det tagande av muta, och det brottet försvinner inte för att hon berättar om det för oss.|그녀가 우리에게 말하는 건 제보의 자유에 해당하고, 사회보험청은 그녀가 신문과 얘기했다는 이유로 처벌할 수 없습니다. 하지만 제보자 보호는 면죄부가 아니에요. 직무상 특정한 결정을 내리는 대가로 돈을 받았다면 그건 뇌물 수수죄고, 그 죄는 그녀가 우리에게 털어놓는다고 사라지지 않습니다.
@@ -152,7 +152,7 @@ Viktor|B1|Hanna, innan vi går vill jag läsa upp vad vi har bestämt på redakt
 Hanna|A1|Läs.|읽어 주세요.
 Viktor|B2|Allt du berättar om Sebastian och den han arbetar för skyddar vi som källa: ditt namn kopplas aldrig till de uppgifterna, varken i texten, inför polisen eller i en domstol. Men dina beslut, pengarna och datumen granskar vi precis som vi skulle granska vilken handläggare som helst, och du får svara skriftligt innan vi publicerar.|세바스티안과 그가 일해 주는 상대에 대해 말씀하신 건 전부 취재원으로 보호합니다. 그 정보에 당신 이름이 연결되는 일은 없어요. 기사에서도, 경찰 앞에서도, 법정에서도요. 하지만 당신의 결정, 돈, 날짜는 다른 어떤 심사관과 똑같이 검증하고, 보도 전에 서면으로 답하실 수 있어요.
 Hanna|A2|Kan de ta reda på att jag har pratat med er?|그쪽에서 제가 기자님들이랑 얘기한 걸 알아낼 수 있나요?
-Viktor|B2|Myndigheten får inte efterforska vem som har lämnat uppgifter till oss, men den får utreda vad du själv har gjort.|기관은 누가 우리에게 정보를 줬는지 캐서는 안 돼요. 하지만 당신이 직접 한 일은 조사할 수 있어요.
+Viktor|B2|Myndigheten får inte efterforska vem som har lämnat uppgifter till oss, men den får utreda vad du själv har gjort.|기관은 누가 저희에게 정보를 줬는지 캐서는 안 돼요. 하지만 당신이 직접 한 일은 조사할 수 있어요.
 Hanna|A2|Och mitt namn i tidningen?|그럼 신문에 제 이름은요?
 Viktor|B2|Inte nu. Skulle du bli åtalad tar vi upp den frågan igen, och jag ville att du skulle höra det från mig i dag, snarare än läsa det någon annanstans.|지금은 아니에요. 만약 기소되시면 그 문제를 다시 다룰 거예요. 그 얘기를 다른 데서 읽기보다 오늘 저한테서 직접 들으셨으면 했어요.
 Hanna|A2|Det är ärligt, i alla fall.|그래도 솔직하시네요.
@@ -168,7 +168,7 @@ Hanna|B1|Han som tog hand om mig kom från Nordhavn. Han sa alltid att Magnus h�
 | `A2` | **Den här telefonen fick jag av honom. Den andra är min.** | 이 폰은 그 사람한테 받은 거예요. 다른 건 제 거고요. | *få något av någon* = 누구에게서 무엇을 받다. 목적어(*Den här telefonen*)를 문장 맨 앞에 두면 동사가 두 번째 자리를 지켜 주어가 뒤로 간다(*fick jag*) — 강조하고 싶은 것을 앞에 세우는 스웨덴어의 V2 어순 |
 | `A2` | **Han betalade mina skulder i fjol.** | 작년에 그 사람이 제 빚을 갚아 줬어요. | *i fjol* = 작년(*förra året*과 같은 뜻, 조금 더 구어적). *skuld*(빚)의 복수는 *skulder*. *betala* + 목적어 = ~을 갚다/지불하다 — 규칙 동사라 과거형은 *-ade* |
 | `B1` | **Jag godkände ärenden som jag visste var fel, eftersom han bad mig om det.** | 잘못된 줄 알면서 사건들을 승인했어요. 그 사람이 부탁했으니까요. | *som jag visste var fel*: 관계사 *som*이 안쪽 절(*var fel*)의 주어 역할을 하므로 *att*도, 두 번째 *som*도 넣지 않는다. *be någon om något* = 누구에게 무엇을 부탁하다(과거 *bad*) |
-| `B2` | **Myndigheten får inte efterforska vem som har lämnat uppgifter till oss, men den får utreda vad du själv har gjort.** | 기관은 누가 우리에게 정보를 줬는지 캐서는 안 되지만, 당신이 직접 한 일은 조사할 수 있어요. | *får inte* = ~해서는 안 된다(금지), *får* = ~해도 된다(허용) — 같은 조동사로 법의 선을 긋는다. 간접 의문문에서 *vem*이 주어면 *som*이 붙는다(*vem som har lämnat*). *efterforska*(캐다, 색출하다)와 *utreda*(조사하다)의 차이가 이 화의 핵심 |
+| `B2` | **Myndigheten får inte efterforska vem som har lämnat uppgifter till oss, men den får utreda vad du själv har gjort.** | 기관은 누가 저희에게 정보를 줬는지 캐서는 안 되지만, 당신이 직접 한 일은 조사할 수 있어요. | *får inte* = ~해서는 안 된다(금지), *får* = ~해도 된다(허용) — 같은 조동사로 법의 선을 긋는다. 간접 의문문에서 *vem*이 주어면 *som*이 붙는다(*vem som har lämnat*). *efterforska*(캐다, 색출하다)와 *utreda*(조사하다)의 차이가 이 화의 핵심 |
 | `B2` | **Vi kan skydda det hon berättar om Nordhavn. Vi kan inte skydda henne från det hon själv har gjort.** | 그녀가 Nordhavn에 대해 말한 건 보호할 수 있어. 그녀가 직접 한 일로부터 그녀를 보호할 순 없어. | *det (som) hon berättar* = 그녀가 말하는 것 — 목적어 관계절에서 *som*은 생략할 수 있다. 같은 동사 *skydda*를 두 번 써서 '정보'와 '사람'을 대비시킨다. *själv* = 스스로, 직접 |
 | 구어 | **Jag var helt slut.** | 완전히 바닥이었어요 / 녹초였어요. | *slut* = 끝난, 다 떨어진(*Mjölken är slut* 우유가 떨어졌다). 사람에게 쓰면 몸과 마음이 다 소진됐다는 뜻. *helt* 대신 *alldeles*, 더 세게는 *totalslut* |
 | 용어 | **tagande av muta** | 뇌물 수수죄 | 형법(*brottsbalken*) 10장 5a조. 직무와 관련해 부당한 이익을 받거나, 받기로 약속하거나, 요구하면 성립한다 — 돈뿐 아니라 갚지 않아도 되는 무이자 대출 같은 '이익'도 포함될 수 있다. 주는 쪽의 죄는 *givande av muta*(뇌물 공여죄, 5b조) |

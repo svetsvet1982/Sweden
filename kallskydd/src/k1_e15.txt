@@ -30,9 +30,9 @@ Petra|B1|Är det farligt, Liam? Svara bara ja eller nej, så slipper du säga re
 Liam|A2|Det blir farligt om jag behåller den.|갖고 있으면 위험해져.
 Petra|A1|Ring honom. Nu.|전화해. 지금.
 Dejan|A2|Liam? Klockan är halv nio på en söndag, bror.|리암? 일요일 아침 여덟 시 반이야, 동생.
-Liam|A2|Förlåt. Det gäller telefonen. Den andra.|미안해, 형. 그 폰 때문이야. 두 번째 거.
+Liam|A2|Förlåt. Det gäller telefonen. Den andra.|미안해요, 형. 그 폰 때문이에요. 두 번째 거요.
 Dejan|B1|Okej. Säg inget mer i telefon. Kom till gården klockan ett. Den är stängd på söndagar, så det är bara vi.|알았어. 전화로는 더 말하지 마. 한 시에 센터로 와. 일요일엔 문 닫으니까 우리뿐이야.
-Liam|A1|Och Viktor?|빅토르 형은?
+Liam|A1|Och Viktor?|빅토르 형은요?
 Dejan|A2|Jag ringer len. Han kommer. Han kommer alltid, walla.|내가 그 형한테 전화할게. 올 거야. 그 형은 언제나 와, 진짜로.
 Petra|B1|Dejan, det är Petra, hans mamma. Jag måste sova nu, men jag vill veta allt när jag vaknar.|데얀 씨, 리암 엄마 페트라예요. 지금은 자야 하는데, 깨면 전부 알고 싶어요.
 Dejan|B2|Du får veta allt innan du åker till jobbet i kväll, och ingenting händer med det som Liam ger oss utan att du har sagt ja. Det lovar jag. Ebba, följ med honom till tunnelbanan.|오늘 밤 출근하시기 전에 다 아시게 될 거예요. 그리고 리암이 저희한테 주는 건 페트라 씨가 허락하기 전엔 아무것도 안 해요. 약속해요. 에바, 지하철역까지 같이 가 줘.
@@ -50,7 +50,7 @@ Liam|A1|Här. Ta den.|여기요. 가져가요.
 Viktor|A2|Du tog den ur strumpan.|양말에서 꺼냈구나.
 Liam|A2|Jag har gömt den i en strumpa sedan oktober.|10월부터 양말 속에 숨겨 놨어요.
 Dejan|A1|Hela tiden?|계속?
-Liam|B1|Överallt. När jag duschade låg den i skon. På natten laddade jag den under täcket, så att mamma inte skulle se ljuset.|어디서나. 샤워할 땐 신발 속에 뒀고. 밤엔 엄마가 불빛 못 보게 이불 속에서 충전했어.
+Liam|B1|Överallt. När jag duschade låg den i skon. På natten laddade jag den under täcket, så att mamma inte skulle se ljuset.|어디서나요. 샤워할 땐 신발 속에 뒀고요. 밤엔 엄마가 불빛 못 보게 이불 속에서 충전했어요.
 Viktor|A1|Varför laddade du den?|왜 충전했어?
 Liam|B1|N sa att den alltid måste vara på. Om den var avstängd skulle de komma och kolla varför.|N이 항상 켜 놔야 한다고 했어요. 꺼져 있으면 왜 그런지 확인하러 온다고.
 Viktor|A2|Och varför ger du den till mig i dag?|그럼 왜 오늘 나한테 주는 거야?
@@ -72,7 +72,7 @@ Viktor|A2|Liam. Du är min källa. Ingen kommer att veta ditt namn.|리암. 너�
 Liam|A1|Lovar du?|약속해요?
 Viktor|A1|Jag lovar.|약속해.
 Dejan|B1|En sak till, bror. Din mamma ska få veta. Klockan fyra sitter vi i ert kök och berättar alltihop, innan hon åker till jobbet.|하나 더, 동생. 엄마도 알아야 해. 네 시에 너희 부엌에 앉아서 다 얘기하자. 엄마 출근하기 전에.
-Liam|A2|Hon kommer att bli arg.|엄마 화낼 거야.
+Liam|A2|Hon kommer att bli arg.|엄마 화낼 거예요.
 Viktor|B2|Kanske. Men det vore värre för henne om hon fick höra det av någon annan. Och telefonen ska inte ligga hemma hos er en natt till.|그럴지도. 하지만 다른 사람한테서 듣게 되면 엄마한텐 더 힘들 거야. 그리고 이 폰은 하룻밤도 더 너희 집에 있으면 안 돼.
 Dejan|B1|Men den är på, len. Om N kan se var den är, så ser han att den ligger här hos mig.|근데 그거 켜져 있잖아, 형. N이 위치를 볼 수 있으면 여기 나한테 있는 것도 보겠지.
 Viktor|B1|Amira sa åt mig att lägga den i den här påsen. Den stoppar alla signaler, men den stänger inte av något.|아미라가 이 주머니에 넣으라고 했어. 신호는 다 막는데, 아무것도 끄지는 않아.

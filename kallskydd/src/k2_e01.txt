@@ -115,7 +115,7 @@ Henrik|A1|Vilken bil?|무슨 차요?
 Kjell|B1|En vit Volkswagen Caddy med en buckla i bakluckan. Jag har erbjudit mig att laga den två gånger, men han ville inte.|뒷문이 찌그러진 흰색 폭스바겐 캐디요. 고쳐 주겠다고 두 번이나 했는데, 싫다더라고요.
 Henrik|A2|Kommer du ihåg registreringsnumret?|번호판은 기억해요?
 Kjell|B1|Jag är mekaniker, inte polis. Men om ni vill kan jag titta lite noggrannare på fredag.|난 정비사지 경찰이 아니에요. 근데 원하면 금요일에 좀 더 자세히 봐 줄 수는 있어요.
-Viktor|B2|Tack, men det vill jag inte att du gör. Om han märker att någon håller koll på honom, är det du som står här nästa fredag, inte vi.|고맙지만, 그건 안 하셨으면 해요. 누가 자기를 지켜본다는 걸 그 사람이 눈치채면, 다음 금요일에 여기 서 있는 건 우리가 아니라 사장님이니까요.
+Viktor|B2|Tack, men det vill jag inte att du gör. Om han märker att någon håller koll på honom, är det du som står här nästa fredag, inte vi.|고맙지만, 그건 안 하셨으면 해요. 누가 자기를 지켜본다는 걸 그 사람이 눈치채면, 다음 금요일에 여기 서 있는 건 저희가 아니라 사장님이니까요.
 Kjell|A2|Okej. Men ni är ju journalister. Hamnar jag i tidningen nu?|알았어요. 근데 기자들이잖아요. 나 이제 신문에 나와요?
 Viktor|B1|Inte med namn, om du inte vill. Jag skriver ”en granne” och ingenting om verkstaden.|원하지 않으시면 이름은 안 나가요. '이웃 한 명'이라고만 쓰고, 정비소 얘기는 안 써요.
 Kjell|B1|Bra. Och om ni hittar honom, så säg åt honom att han får laga bucklan själv.|좋아요. 그리고 그 사람 찾으면, 찌그러진 건 알아서 고치라고 전해 줘요.
@@ -148,7 +148,7 @@ Henrik|B2|Femhundra kronor till pojkarna och tre komma sex miljoner genom brevl�
 Amira|A1|Vänta.|잠깐.
 Elin|A1|Vad är det?|뭔데?
 Amira|B1|Nordic Omsorgspartner AB, ett av bolagen i huset. Vd:ns personnummer börjar på nitton trettiotre.|노르딕 옴소리스파르트네르 AB. 그 건물 회사 중 하나야. 대표 개인번호가 1933으로 시작해.
-Noah|A2|Vänta, 1933? Det är ju typ min gammelfarfars årgång.|잠깐, 1933년? 그거 거의 우리 증조할아버지 연배잖아요.
+Noah|A2|Vänta, 1933? Det är ju typ min gammelfarfars årgång.|잠깐, 1933년? 그거 거의 저희 증조할아버지 연배잖아요.
 Henrik|A2|Folk som är födda 1933 brukar inte starta bolag.|1933년생은 보통 회사를 차리지 않지.
 Viktor|B1|Kan det vara ett skrivfel? Det händer att någon slår fel på en siffra.|오타일 수도 있어? 숫자 하나 잘못 치는 일도 있잖아.
 Amira|B1|Jag har kollat två gånger. Kontrollsiffran stämmer, och samma nummer har stått i registret sedan bolaget bildades 2023.|두 번 확인했어. 검증 숫자 맞고, 2023년에 회사가 설립된 뒤로 등기에 계속 같은 번호가 있었어.

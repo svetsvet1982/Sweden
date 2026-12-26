@@ -68,19 +68,19 @@ Viktor|B1|Finns det någon som inte gillar zonen? Bland dina kunder, till exempe
 Gabriel|B2|Min brorson säger att han blir stoppad för att han har mörkt hår och träningsjacka. Han kanske har rätt, men jag har också rätt att inte vara rädd i min egen butik.|제 조카는 머리가 검고 운동복 재킷을 입어서 붙잡힌대요. 걔 말이 맞을지도 모르죠. 근데 저도 제 가게에서 무섭지 않을 권리가 있잖아요.
 Viktor|A2|Tack. Jag skriver båda delarna.|고맙습니다. 두 쪽 다 적을게요.
 Adam|A2|Är ni poliser? Ska ni kolla mig också?|경찰이에요? 저도 검사하려고요?
-Viktor|A2|Nej, journalister. Han där är polis, men inte i dag.|아니, 기자야. 저분은 경찰이긴 한데, 오늘은 아니고.
+Viktor|A2|Nej, journalister. Han där är polis, men inte i dag.|아니요, 기자예요. 저분은 경찰이긴 한데, 오늘은 아니고요.
 Adam|A1|Säkert.|퍽이나요.
-Viktor|A2|Du har en skolväska. Det är väl lov nu?|책가방 메고 있네. 지금 방학 아니야?
+Viktor|A2|Du har en skolväska. Det är väl lov nu?|책가방 메고 있네요. 지금 방학 아니에요?
 Adam|B1|Lovskola. Jag missade för många mattelektioner i våras, så nu sitter jag där hela veckan.|방학 보충수업이요. 지난봄에 수학 수업을 너무 많이 빠져서 이번 주 내내 거기 앉아 있어야 돼요.
-Viktor|A2|Har du blivit visiterad?|몸수색 당한 적 있어?
+Viktor|A2|Har du blivit visiterad?|몸수색 당한 적 있어요?
 Adam|A2|Tre gånger den här veckan. Jag ska ju bara till skolan.|이번 주에만 세 번이요. 전 그냥 학교 가는 거라고요.
-Viktor|A1|Det är måndag.|오늘 월요일인데.
+Viktor|A1|Det är måndag.|오늘 월요일인데요.
 Adam|B1|Sju dagar, då. I fredags, i lördags och i morse vid busshållplatsen. Händerna upp, så här, och sen väskan.|그럼 7일로 쳐요. 금요일, 토요일, 그리고 오늘 아침 버스 정류장에서요. 손 이렇게 들고, 그다음엔 가방.
 Henrik|A2|Stå kvar så. Bara händerna, inget ansikte.|그대로 있어. 손만, 얼굴은 안 나와.
 Adam|B1|Ta bilden, men skriv att de aldrig har hittat något. Inte en enda gång.|찍어요. 근데 한 번도 뭘 찾은 적 없다고 써 줘요. 단 한 번도요.
-Viktor|B2|Jag skriver det bagaren sa och det du sa, lika långt, så att läsarna ser att båda kan vara sanna samtidigt.|빵집 사장님 말이랑 네 말을 똑같은 길이로 쓸 거야. 그래야 독자들이 둘 다 동시에 사실일 수 있다는 걸 알지.
+Viktor|B2|Jag skriver det bagaren sa och det du sa, lika långt, så att läsarna ser att båda kan vara sanna samtidigt.|빵집 사장님 말이랑 학생 말을 똑같은 길이로 쓸게요. 그래야 독자들이 둘 다 동시에 사실일 수 있다는 걸 알죠.
 Adam|A1|Lika långt? Lova det.|같은 길이로요? 약속해요.
-Viktor|A1|Jag lovar.|약속할게.
+Viktor|A1|Jag lovar.|약속할게요.
 # 장면 3 — 정오, 쇠데르텔리에 운하 옆 벤치 (군나르, 헨릭, 빅토르)
 Gunnar|B1|Pojken med väskan kommer att minnas varje visitation. Det gör int' vi.|가방 멘 그 애는 몸수색 하나하나 다 기억할 거야. 우린 기억 못 하지.
 Viktor|A2|Fungerar zonerna? Ärligt.|구역이 효과가 있어요? 솔직히요.

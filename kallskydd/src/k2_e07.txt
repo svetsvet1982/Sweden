@@ -19,7 +19,7 @@ Viktor|A1|Jag lovar.|약속해.
 Dejan|A1|Kevin! Yonas! Kom hit, han biter inte.|케빈! 요나스! 이리 와, 안 물어.
 Kevin|A1|Är det han från tidningen?|그 신문사 사람이에요?
 Viktor|A1|Ja. Jag heter Viktor.|응. 난 빅토르야.
-Yonas|A2|Bra. Min mamma läser Stockholmsposten varje morgon, så skriv inte mitt namn.|다행이다. 우리 엄마가 매일 아침 스톡홀름스포스텐 읽거든요. 그러니까 제 이름은 쓰지 마세요.
+Yonas|A2|Bra. Min mamma läser Stockholmsposten varje morgon, så skriv inte mitt namn.|다행이다. 저희 엄마가 매일 아침 스톡홀름스포스텐 읽거든요. 그러니까 제 이름은 쓰지 마세요.
 Viktor|A2|Hur fick ni datorerna?|노트북은 어떻게 받았어?
 Kevin|B1|En kille kom hit i augusti, i en svart Golf. Han sa att vi kunde få en dator och två lax i månaden om vi bytte skola.|8월에 어떤 남자가 검은 골프를 타고 왔어요. 학교를 옮기면 노트북이랑 한 달에 2천 크로나를 받을 수 있다고 했어요.
 Viktor|A1|Vilken skola?|어느 학교?

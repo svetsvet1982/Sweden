@@ -15,7 +15,7 @@ Lars|B2|Och i säkerhetssalen finns ytterligare en kontroll. Där sitter åhöra
 Viktor|A2|Ni får lyssna åt mig. Jag får inte ens gå in.|나 대신 다들 잘 들어 둬. 난 들어가지도 못하니까.
 Amira|A1|Va? Varför inte?|뭐? 왜?
 Lars|B2|Därför att Norling i fredags lämnade in en bevisuppgift: Viktor ska höras som vittne för försvaret. Ett vittne får inte sitta i salen innan han har hörts, så att ingen kan påstå att han har anpassat sitt vittnesmål efter de andras.|노를링이 지난 금요일에 증거 신청서를 냈거든요. 빅토르를 변호인 측 증인으로 신문하겠다고요. 증인은 자기가 신문받기 전에는 법정에 앉아 있으면 안 돼요. 다른 사람들 증언에 맞춰 자기 증언을 바꿨다고 아무도 주장하지 못하게요.
-Amira|A1|Fyra dagar? Jävlar.|나흘이나? 젠장.
+Amira|A1|Fyra dagar? Jävlar.|나흘이나요? 젠장.
 Viktor|B1|Wikström strök mig från sin egen lista i mars. Hon sa att hon hellre bygger åtalet utan mig.|비크스트룀은 3월에 자기 명단에서 날 뺐어. 차라리 나 없이 기소를 세우겠다고 했지.
 Sofia|B2|Och just därför vill försvaret ha dig i vittnesbåset. Varje fråga som du vägrar att svara på ska få det att se ut som om tidningen har något att dölja.|바로 그래서 변호인이 널 증인석에 세우려는 거야. 네가 답을 거부하는 질문 하나하나가 신문사가 뭔가 숨기는 것처럼 보이게 하려는 거지.
 Lars|B1|Bevistemat är ”hårddiskens ursprung och hantering”. På hanteringen får du svara. På ursprunget får du inte.|증명 주제는 "하드디스크의 출처와 취급"이에요. 취급에 대해선 답해도 돼요. 출처에 대해선 안 되고요.

@@ -86,26 +86,26 @@ Viktor|B1|Till Zürich. Och till två namn som Lars borde höra innan vi säger 
 Sofia|B1|Kom då. Lars har läst avtalet två gånger och har redan hittat det som jag var rädd för.|그럼 와. 라르스가 계약서를 두 번 읽었는데, 내가 걱정하던 걸 벌써 찾아냈어.
 # 장면 3 — 오후 4시 30분, 라르스의 방 (의향서 사본 12쪽, 7조에 연필 동그라미, 책상 위 출판자유법 소책자)
 Lars|B2|Sätt er. Jag börjar med det som är tryggt, eftersom resten tyvärr inte är det.|앉으세요. 안전한 것부터 시작하죠. 나머지는 유감스럽게도 안전하지 않으니까.
-Viktor|A1|Kör.|말해 봐.
+Viktor|A1|Kör.|말씀하세요.
 Lars|B2|Tryckfrihetsförordningen säger att utgivaren ska bestämma över innehållet, så att ingenting förekommer i tidningen mot hans eller hennes vilja. Det gäller oavsett vem som äger huset.|출판자유법은 발행책임자가 내용을 결정하고, 그 사람의 뜻에 반하는 것은 신문에 하나도 실리지 않게 한다고 정하고 있습니다. 건물 주인이 누구든 상관없어요.
 Amira|A2|Så ägaren kan inte stoppa en text?|그럼 사주는 기사를 못 막는 거예요?
 Lars|B1|Nej. Inte myndigheter, inte annonsörer och inte ägare. Censurförbudet gäller staten, men utgivarens makt skyddar er mot alla andra.|못 막아요. 관청도, 광고주도, 사주도요. 검열 금지는 국가를 상대로 한 거지만, 발행책임자의 권한이 나머지 모두로부터 여러분을 지켜 줍니다.
 Sofia|A2|Och utgivaren är jag. Än så länge.|그리고 발행책임자는 저죠. 아직까지는.
 Lars|B2|Just det. Ägaren kan inte stoppa en artikel, men han kan byta ut den som har rätt att publicera den.|바로 그겁니다. 사주는 기사를 막을 순 없지만, 그걸 낼 권한이 있는 사람을 갈아치울 순 있어요.
-Viktor|A1|Hur snabbt?|얼마나 빨리?
+Viktor|A1|Hur snabbt?|얼마나 빨리요?
 Lars|B1|Det är ägaren som utser utgivaren. Ett byte anmäls till Mediemyndigheten, och det tar ungefär en eftermiddag.|발행책임자를 임명하는 건 사주예요. 교체는 미디어청에 신고하면 되고, 대략 오후 한나절이면 끝납니다.
 Amira|A1|En eftermiddag?|오후 한나절이요?
 Lars|B2|Och klausulen hon var så stolt över, punkt sju, säger att köparen ska ”respektera redaktionens oberoende och utgivarens ställning enligt grundlagarna”. Det låter vackert, men det betyder bara att de lovar att följa lagen – vilket de är skyldiga att göra ändå.|그리고 그분이 그렇게 자랑한 조항, 7조는 인수자가 "기본법에 따른 편집국의 독립과 발행책임자의 지위를 존중한다"고 돼 있어요. 아름답게 들리지만, 법을 지키겠다는 약속일 뿐이에요. 어차피 지켜야 하는 법을요.
 Sofia|B1|Står det något om vem som får utse eller avsätta utgivaren?|발행책임자를 누가 임명하거나 해임할 수 있는지는 뭐라고 돼 있어요?
 Lars|B1|Ingen paragraf i avtalet hindrar styrelsen från att byta ut dig, Sofia.|계약서 어느 조항도 이사회가 당신을 갈아치우는 걸 막지 못합니다, 소피아.
-Viktor|A2|Det är ju hela poängen.|그게 바로 핵심이네.
+Viktor|A2|Det är ju hela poängen.|그게 바로 핵심이네요.
 Lars|B2|Och det finns en sak till. Om köparen bryter mot klausulen, vem ska då stämma dem? Bara säljaren kan göra det, och säljaren har ingen anledning att bry sig efter den första mars.|그리고 하나 더 있어요. 인수자가 그 조항을 어기면 누가 소송을 걸죠? 매도인만 할 수 있는데, 매도인은 3월 1일 이후엔 신경 쓸 이유가 없어요.
 Amira|A1|Fan.|젠장.
 Sofia|B2|Och min anställning? Jag har ett fast avtal, och jag trodde ärligt talat att det skulle skydda mig mot precis sådant här.|그럼 제 고용은요? 정규직 계약이 있고, 솔직히 바로 이런 일로부터 저를 지켜 줄 거라고 생각했는데요.
 Lars|B2|Som chefredaktör har du företagsledande ställning, och då gäller inte anställningsskyddslagen. De behöver ingen saklig grund. De behöver bara betala ditt avgångsvederlag.|편집국장은 경영진 지위라서 고용보호법이 적용되지 않아요. 정당한 사유가 필요 없습니다. 퇴직금만 지급하면 되죠.
-Viktor|B1|Så de köper tidningen, betalar Sofia för att gå och sätter in en egen utgivare.|그러니까 신문을 사고, 소피아한테 돈 줘서 내보내고, 자기네 발행책임자를 앉힌다.
+Viktor|B1|Så de köper tidningen, betalar Sofia för att gå och sätter in en egen utgivare.|그러니까 신문을 사고, 소피아한테 돈 줘서 내보내고, 자기네 발행책임자를 앉힌다는 거네요.
 Lars|B2|Jag säger inte att det är planen. Jag säger att ingenting på de här tolv sidorna gör den omöjlig. Du sitter löst, Sofia.|그게 계획이라고 말하는 건 아닙니다. 이 12쪽 어디에도 그걸 불가능하게 만드는 게 없다는 거죠. 당신 자리가 위태로워요, 소피아.
-Sofia|B2|Det har jag gjort förut, Lars. Skillnaden är att jag tidigare visste vem jag satt löst hos.|전에도 그랬어요, 라르스. 차이는, 전에는 내 자리를 쥔 사람이 누군지 알았다는 거죠.
+Sofia|B2|Det har jag gjort förut, Lars. Skillnaden är att jag tidigare visste vem jag satt löst hos.|전에도 그랬어요, 라르스. 차이는, 전에는 제 자리를 쥔 사람이 누군지 알았다는 거죠.
 Amira|B1|Men varför betalar en fond niohundra miljoner för en koncern som går med förlust? Det står på sidan tre.|근데 펀드가 왜 적자 나는 그룹에 9억을 내? 3쪽에 나와 있어.
 Viktor|B2|För att en tidning inte bara är en affär. Den som äger den utser utgivaren, och den som utser utgivaren kan se till att vissa saker aldrig blir publicerade.|신문은 그냥 사업이 아니니까. 신문을 가진 사람이 발행책임자를 정하고, 발행책임자를 정하는 사람은 어떤 것들이 절대 실리지 않게 할 수 있지.
 Lars|B2|Det är en hypotes, Viktor, och den får inte bli en rubrik. Två styrelseuppdrag och en stiftelse i Zürich bevisar ingenting.|그건 가설이에요, 빅토르. 헤드라인이 되면 안 됩니다. 이사직 두 개와 취리히 재단 하나는 아무것도 증명하지 않아요.

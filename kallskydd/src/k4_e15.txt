@@ -9,23 +9,23 @@
 Noah|A1|Fem över fyra. Kaffet är kallt igen.|4시 5분이에요. 커피 또 식었어요.
 Amira|A2|Drick det ändå. Vi har en rad kvar i tabellen.|그래도 마셔. 표에 한 줄 남았어.
 Sofia|B1|Läs hela tabellen högt en sista gång. Varje påstående, och vilka källor som bär det.|표 전체를 마지막으로 한 번 소리 내 읽어. 주장 하나하나, 그리고 그걸 받치는 출처가 뭔지.
-Amira|B1|Ett: utbytet. Nordcell rapporterade tolv procents kassation till investerarna, men konkursansökan säger trettioåtta. Ett dokument och en ingenjör utan namn.|하나: 수율. Nordcell은 투자자들한테 폐기율 12퍼센트라고 보고했는데, 파산 신청서엔 38퍼센트라고 돼 있어. 문서 하나, 그리고 이름 없는 엔지니어 한 명.
+Amira|B1|Ett: utbytet. Nordcell rapporterade tolv procents kassation till investerarna, men konkursansökan säger trettioåtta. Ett dokument och en ingenjör utan namn.|하나: 수율. Nordcell은 투자자들한테 폐기율 12퍼센트라고 보고했는데, 파산 신청서엔 38퍼센트라고 돼 있어요. 문서 하나, 그리고 이름 없는 엔지니어 한 명.
 Viktor|A1|Två källor. Nästa.|출처 둘. 다음.
 Amira|B1|Två: Norrsken. Niohundra miljoner i november och sjuhundra i februari, båda gångerna åtta dagar efter de tillrättalagda rapporterna. Norrskens egen kvartalsrapport och Nordcells utskick.|둘: 노르셴. 11월에 9억, 2월에 7억. 두 번 다 손본 보고서가 나가고 여드레 뒤. 노르셴 자체 분기 보고서랑 Nordcell이 보낸 자료.
 Lars|B2|Och formuleringen är fortfarande ”borde ha vetat”, inte ”visste”. Den skillnaden har vi hållit fast vid sedan maj, och jag vill att den står kvar ända till sista versionen.|그리고 표현은 여전히 "알았어야 했다"지, "알았다"가 아니에요. 5월부터 그 차이를 지켜 왔으니, 마지막 버전까지 그대로 남아 있었으면 해요.
 Sofia|A1|Den står kvar.|그대로 둘 거야.
 Amira|B1|Tre: Ekwalls arvode, sju komma en miljon på tre år, i not fjorton. Tre årsredovisningar och hans eget svar i telefon.|셋: 에크발 자문료, 3년 동안 710만, 각주 14. 연차보고서 세 개, 그리고 전화로 한 본인 답변.
 Henrik|A2|Han sa ju att han var stolt över det.|그 사람, 그게 자랑스럽다고 했잖아.
-Amira|B2|Fyra: middagen. Kalendern är svärtad mellan sju och halv elva den tredje februari, Nordhavns nyhetsbrev skriver att Ekwall talade med företrädare för regeringen den kvällen, och garantin beviljades den tionde.|넷: 만찬. 2월 3일 7시부터 10시 반까지 일정표가 검게 가려져 있고, Nordhavn 뉴스레터엔 그날 저녁 에크발이 정부 측 인사들과 이야기를 나눴다고 돼 있고, 보증은 10일에 승인됐어.
+Amira|B2|Fyra: middagen. Kalendern är svärtad mellan sju och halv elva den tredje februari, Nordhavns nyhetsbrev skriver att Ekwall talade med företrädare för regeringen den kvällen, och garantin beviljades den tionde.|넷: 만찬. 2월 3일 7시부터 10시 반까지 일정표가 검게 가려져 있고, Nordhavn 뉴스레터엔 그날 저녁 에크발이 정부 측 인사들과 이야기를 나눴다고 돼 있고, 보증은 10일에 승인됐어요.
 Sofia|B1|Och meningen om att ministern själv satt vid bordet?|그럼 장관 본인이 그 자리에 앉아 있었다는 문장은?
-Amira|B1|Den har bara en källa: Han Weiguo på inspelningen. Och han säger inte ens ordet ”minister”.|그건 출처가 하나뿐이야. 녹음 속 한웨이궈. 그것도 "장관"이라는 단어는 말하지도 않아.
+Amira|B1|Den har bara en källa: Han Weiguo på inspelningen. Och han säger inte ens ordet ”minister”.|그건 출처가 하나뿐이에요. 녹음 속 한웨이궈요. 그것도 "장관"이라는 단어는 말하지도 않아요.
 Sofia|B2|Då stryker vi den. Vi skriver det som dokumenten visar, och att ministern inte har velat svara på vem som var där. Resten får han förklara själv.|그럼 빼. 문서가 보여 주는 것만 쓰고, 누가 그 자리에 있었는지 장관이 답하려 하지 않았다는 걸 써. 나머지는 본인이 설명하게 둬.
 Viktor|A2|Okej. Jag tar bort den nu.|알았어. 지금 뺄게.
-Amira|B2|Fem till sju: protokollet från Jokkmokk, Görans lån av originalet och Höglandet Konsult. GPS-halsbanden, satellitsändaren, diarieutdraget, skärmbilderna av N:s meddelanden och Fjällvinds not sju – alla har minst två.|다섯부터 일곱: 요크모크 의사록, 예란의 원본 대출, 그리고 Höglandet Konsult. GPS 목걸이, 위성 송신기, 등록부 발췌본, N의 메시지 화면 사진, Fjällvind 각주 7 — 전부 최소 두 개씩이야.
+Amira|B2|Fem till sju: protokollet från Jokkmokk, Görans lån av originalet och Höglandet Konsult. GPS-halsbanden, satellitsändaren, diarieutdraget, skärmbilderna av N:s meddelanden och Fjällvinds not sju – alla har minst två.|다섯부터 일곱: 요크모크 의사록, 예란의 원본 대출, 그리고 Höglandet Konsult. GPS 목걸이, 위성 송신기, 등록부 발췌본, N의 메시지 화면 사진, Fjällvind 각주 7 — 전부 최소 두 개씩이에요.
 Noah|A2|Och sist: inspelningen från Strandvägen. Två miljoner.|그리고 마지막: 스트란드베겐 녹음. 2백만.
 Lars|B2|Ljudfilen med tidskoder, plus Viktors logg som skrevs samma eftermiddag. Det är två källor, och det framgår tydligt att erbjudandet kom innan Viktor frågade om summan.|타임코드가 붙은 음성 파일, 그리고 같은 날 오후에 쓴 빅토르의 일지. 출처 둘이에요. 그리고 빅토르가 금액을 묻기 전에 제안이 먼저 나왔다는 게 분명히 드러나요.
 Amira|A1|Sista rutan. Klar.|마지막 칸. 끝.
-Fredrik|B1|Pushnotisen är skriven och ettan är låst. Webben går ut klockan fem och e-tidningen tio minuter senare.|푸시 알림 다 써 놨고 1면도 잠갔어. 웹은 5시에 나가고, 전자판은 10분 뒤야.
+Fredrik|B1|Pushnotisen är skriven och ettan är låst. Webben går ut klockan fem och e-tidningen tio minuter senare.|푸시 알림 다 써 놨고 1면도 잠갔어요. 웹은 5시에 나가고, 전자판은 10분 뒤예요.
 Noah|A2|Ett mejl. Från Nordhavns advokat. Klockan är tolv över fyra.|메일 왔어요. Nordhavn 변호사한테서요. 4시 12분이에요.
 Sofia|A1|Lars, läs det. Hela.|라르스, 읽어 줘. 전부.
 Lars|B2|”Vi kräver att Stockholmsposten avstår från publicering till dess att vår klient har getts möjlighet att granska de påståenden som rör honom. I annat fall förbehåller vi oss rätten att vidta rättsliga åtgärder.”|"저희는 의뢰인이 자신과 관련된 주장을 검토할 기회를 얻을 때까지 Stockholmsposten이 보도를 보류할 것을 요구합니다. 그렇지 않을 경우 법적 조치를 취할 권리를 유보합니다."
@@ -34,7 +34,7 @@ Viktor|B1|De har haft frågorna i en vecka. Nu vill de läsa texten innan den en
 Lars|B2|Det får de inte, och det vet de. Ingen domstol och ingen myndighet i Sverige kan stoppa en artikel innan den har publicerats. Ansvaret kommer efteråt, och det bär Sofia.|그건 안 되고, 그쪽도 알아요. 스웨덴에서는 어떤 법원도, 어떤 기관도 기사가 나가기 전에 막을 수 없어요. 책임은 그 뒤에 오고, 그건 소피아가 져요.
 Sofia|A1|Svara dem. Kort.|답장해. 짧게.
 Lars|B1|Fjorton över fyra. Jag skriver en enda mening: ”I Sverige finns ingen förhandsgranskning.” Skickat.|4시 14분. 딱 한 문장만 써요. "스웨덴에는 사전 검열이 없습니다." 보냈어요.
-Fredrik|A2|Tio sekunder kvar. Alla sidor är gröna, Sofia.|10초 남았어. 모든 지면 준비 완료야, 소피아.
+Fredrik|A2|Tio sekunder kvar. Alla sidor är gröna, Sofia.|10초 남았어요. 모든 지면 준비 완료예요, 소피아.
 Sofia|A2|Klockan är fem. Jag trycker.|다섯 시야. 누를게.
 
 # 장면 2 — 오전 7시~11시, Källaren (울리는 독자 전화 두 대, 노아의 화면에 뜬 국회 속보, 아미라의 메일함)
@@ -130,7 +130,7 @@ Viktor|B2|”Gamla middagar.” Det sa han själv, i direktsändning, som om mid
 Lars|B2|Han erkänner ingenting, men han förnekar inte heller. Det är samma mening som han sa till dig i maj, bara med en kamera på.|인정은 하나도 안 하지만 부인하지도 않아요. 5월에 당신한테 했던 바로 그 말이에요. 카메라만 켜져 있을 뿐.
 Noah|B1|Kan han verkligen gå från en pensionsstyrelse till en valkampanj på en dag? Finns det ingen regel?|정말 하루 만에 연금 이사회에서 선거 캠프로 옮길 수 있어요? 무슨 규칙 없어요?
 Lars|B2|Lagen om karenstid gäller statsråd och statssekreterare som lämnar Regeringskansliet nu. Kjellgren måste anmäla sina nya uppdrag under ett år, och en nämnd kan stänga vissa dörrar för honom en tid. Ekwall slutade några veckor innan lagen trädde i kraft.|이직 제한 기간 법은 지금 정부청사를 떠나는 장관과 차관에게 적용돼요. 셸그렌은 1년 동안 새 직책을 신고해야 하고, 위원회가 한동안 그에게 몇몇 문을 닫을 수 있어요. 에크발은 그 법이 시행되기 몇 주 전에 그만뒀고요.
-Amira|B1|Så lagen fångar den som föll, men inte den som redan hade gått ut genom dörren.|그러니까 법은 넘어진 사람은 잡는데, 이미 문 밖으로 나간 사람은 못 잡는다는 거네.
+Amira|B1|Så lagen fångar den som föll, men inte den som redan hade gått ut genom dörren.|그러니까 법은 넘어진 사람은 잡는데, 이미 문 밖으로 나간 사람은 못 잡는다는 거네요.
 Sofia|B2|Svängdörren mellan makten och lobbyn snurrar så fort att ingen hinner se vem som går in och vem som kommer ut.|권력과 로비 사이의 회전문은 너무 빨리 돌아서, 누가 들어가고 누가 나오는지 아무도 볼 틈이 없어.
 Viktor|B1|Han lämnade regeringen, men ingen av hans vänner förlorade något.|그 사람은 정부를 떠났지만, 그의 친구들 중 누구도 잃은 게 없어.
 Fredrik|B1|Okej, stäng av honom en stund. Jag har köpt två flaskor, och ingen av er har ätit sedan i morse.|자, 잠깐 꺼 두자. 두 병 사 왔어. 다들 아침 이후로 아무것도 안 먹었잖아.

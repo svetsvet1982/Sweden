@@ -80,7 +80,7 @@ Viktor|A2|Vi är från Stockholmsposten. Bor ni här?|스톡홀름스포스텐�
 Inga|A2|Jo, på tredje våningen. Kom upp, så får ni kaffe. Gunnar har bakat.|네, 3층에요. 올라와요, 커피 줄게요. 군나르가 빵 구웠어요.
 Gunnar|A2|Inga, du kan int bjuda in vem som helst.|잉가, 아무나 집에 들이면 안 돼.
 Henrik|A1|Vi stannar kort. Lovar.|잠깐만 있을게요. 약속해요.
-Gunnar|B1|Vi sålde huset i Kåge för två år sedan. Vi ville ha hiss, och vi trodde att det skulle bli liv här, med alla barnfamiljer.|2년 전에 코게에 있던 집을 팔았어요. 엘리베이터 있는 데가 필요했고, 애 있는 집이 많으니 여기 활기가 넘칠 줄 알았지.
+Gunnar|B1|Vi sålde huset i Kåge för två år sedan. Vi ville ha hiss, och vi trodde att det skulle bli liv här, med alla barnfamiljer.|2년 전에 코게에 있던 집을 팔았어요. 엘리베이터 있는 데가 필요했고, 애 있는 집이 많으니 여기 활기가 넘칠 줄 알았죠.
 Viktor|A1|Och nu?|지금은요?
 Gunnar|A2|Många familjer flyttade härifrån i vintras.|많은 가족이 지난겨울에 여기서 이사 나갔어요.
 Viktor|A2|Vem bodde bredvid er?|옆집엔 누가 살았어요?

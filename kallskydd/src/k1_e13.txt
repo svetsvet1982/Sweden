@@ -127,7 +127,7 @@ Elin|A1|Och sen?|그래서요?
 Henrik|A1|Sen åt vi upp den.|그래서 먹어 버렸지.
 Fredrik|A2|Skål för gåsen. Ni har till och med tänt ljus här nere. Det är nästan mysigt.|거위를 위하여. 여기 지하에 초까지 켰네. 거의 아늑한데.
 Viktor|A1|Nästan.|거의.
-Amira|A2|Kapten, det är din andra telefon som surrar.|캡틴, 두 번째 폰 울려요.
+Amira|A2|Kapten, det är din andra telefon som surrar.|캡틴, 두 번째 폰 울려.
 Fredrik|B1|Förlåt, det är båtmekanikern. Han ringer alltid när man äter.|미안, 보트 정비사야. 꼭 밥 먹을 때 전화하더라.
 Noah|A2|Ringer båtmekaniker i november?|11월에도 보트 정비사가 전화해요?
 Henrik|B2|I november ligger båtarna på land, grabben, och då har mekanikerna mer att göra än under hela sommaren.|11월엔 배들이 뭍에 올라와 있어, 이 녀석아. 그땐 정비사들이 여름 내내보다 할 일이 더 많아.

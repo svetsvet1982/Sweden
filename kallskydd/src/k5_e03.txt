@@ -61,9 +61,9 @@ Elin|A1|Jag vet. Tack, Noah.|알아. 고마워, 노아.
 Noah|A2|Jag måste tillbaka till Källaren. Lycka till klockan tre.|저 지하실로 돌아가야 돼요. 3시에 행운을 빌어요.
 Henrik|B1|Nu kör vi. Jag har int läst nåt om Moa, så jag frågar som en främling som int litar på dig.|자, 해 보자. 난 모아에 대해 아무것도 안 읽었으니까, 널 안 믿는 낯선 사람처럼 묻겠다.
 Elin|A1|Kör.|하세요.
-Henrik|A1|Vad heter du?|이름이 뭐요?
+Henrik|A1|Vad heter du?|이름이 뭐냐?
 Moa|A2|Moa! Moa Lind. Typ tjugotre, asså tjugotre på riktigt.|모아요! 모아 린드. 스물셋쯤, 아니 진짜 스물셋이요.
-Henrik|A1|Var kommer du ifrån?|어디 출신이오?
+Henrik|A1|Var kommer du ifrån?|어디 출신이냐?
 Moa|B1|Norrtälje, liksom. Fast jag bor i andra hand i Liljeholmen nu, för man måste typ bo i stan om man ska göra content.|노르텔리에요, 뭐. 근데 지금은 릴리에홀멘에서 전대로 살아요. 콘텐츠 하려면 그냥 시내에 살아야 하잖아요.
 Henrik|B1|Var bor din mormor? Svara fort, flicka. Den som tvekar har redan ljugit.|네 외할머니 어디 사냐? 빨리 대답해, 아가씨. 머뭇거리는 놈은 이미 거짓말한 거다.
 Moa|A2|Grisslehamn! Typ där Ålandsfärjan går, asså.|그리슬레함이요! 그 올란드 가는 페리 다니는 데요.
@@ -164,7 +164,7 @@ Theo|B1|Välkommen till familjen, Moa. Här säger vi aldrig ”troll”. Vi sä
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A1` | **Vad heter du?** | 이름이 뭐예요? | 가장 기본적인 질문. 의문사 *vad* 뒤에 바로 동사 *heter*(~라고 불리다)가 온다 — 의문문도 V2 어순. 헨릭이 리허설 첫 질문으로 쓰고, 이다는 같은 내용을 더 차갑게 *Namn, ålder, stad.*(이름, 나이, 도시)로 묻는다 |
+| `A1` | **Vad heter du?** | 이름이 뭐냐? | 가장 기본적인 질문. 의문사 *vad* 뒤에 바로 동사 *heter*(~라고 불리다)가 온다 — 의문문도 V2 어순. 헨릭이 리허설 첫 질문으로 쓰고, 이다는 같은 내용을 더 차갑게 *Namn, ålder, stad.*(이름, 나이, 도시)로 묻는다 |
 | `A2` | **Jag har jobbat med sociala medier i två år.** | 소셜미디어 일을 2년 했어요. | *har jobbat*는 현재완료 — *i två år*와 함께 쓰면 "2년째 해 오고 있다/2년 동안 해 왔다". 과거의 끝난 일이면 *jobbade*(과거형)를 쓴다. *jobba med något* = ~와 관련된 일을 하다 |
 | `B1` | **Asså, jag vill typ göra content som folk faktiskt känner igen sig i, liksom.** | 그러니까, 사람들이 진짜로 자기 얘기 같다고 느끼는 콘텐츠를 만들고 싶어요, 뭐랄까. | *känna igen sig i något* = ~에서 자기 모습을 알아보다, 공감하다. 관계절 *som folk … känner igen sig i*에서 전치사 *i*가 맨 끝에 남는다. *asså*(= *alltså*), *typ*, *liksom*은 뜻을 더하지 않는 군말(*utfyllnadsord*) — 모아 말투의 핵심이다 |
 | `B1` | **Den som tvekar har redan ljugit.** | 머뭇거리는 놈은 이미 거짓말한 거다. | *den som* + 동사 = ~하는 사람(일반적인 사람을 가리키는 속담식 주어). *ljuga – ljög – ljugit*는 불규칙 동사. 헨릭의 옛 관용구 말투 — 1화의 *Den som pratar mest har minst att säga*와 같은 틀이다 |

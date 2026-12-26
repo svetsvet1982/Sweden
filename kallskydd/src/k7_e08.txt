@@ -152,7 +152,7 @@ Viktor|A2|Även ett departement?|부처도요?
 Lars|B2|Särskilt ett departement. Efterforskningsförbudet gäller just det allmänna – staten, kommunerna och regionerna. En privat bank i Riga kan fråga sina anställda om mycket, men Regeringskansliet får inte ens försöka.|특히 부처는요. 취재원 색출 금지는 바로 공공 부문에 적용됩니다 — 국가, 지자체, 광역자치단체. 리가의 민간 은행은 직원에게 많은 걸 물을 수 있지만, 정부청사는 시도조차 해선 안 됩니다.
 Sofia|B1|Och om de säger att de bara utreder informationssäkerheten?|정보 보안만 조사하는 거라고 하면요?
 Lars|B2|Då får de hålla sig till det. Men i samma stund som någon frågar ”har du pratat med en journalist?” har utredningen gått över gränsen, och det kan anmälas till JK. Personen har dessutom rätt att tiga, och tystnaden får inte straffas – varken med en varning eller som tjänstefel.|그럼 거기에만 머물러야죠. 하지만 누군가 "기자랑 얘기했습니까?"라고 묻는 순간 조사는 선을 넘은 거고, 법무감찰관에게 신고할 수 있습니다. 게다가 그 사람은 침묵할 권리가 있고, 침묵은 처벌받을 수 없어요 — 경고로도, 직무상 과오로도.
-Viktor|B1|Det finns ett undantag. Om källan har lämnat ut en hemlig handling.|예외가 하나 있잖아. 취재원이 비밀문서를 내준 경우.
+Viktor|B1|Det finns ett undantag. Om källan har lämnat ut en hemlig handling.|예외가 하나 있잖아요. 취재원이 비밀문서를 내준 경우요.
 Lars|B2|Ja. Den som uppsåtligen lämnar ut vissa hemliga handlingar skyddas inte, och då får myndigheten utreda. Därför är det viktigaste du har gjort i dag att du inte tog med dig ett enda papper.|네. 일부 비밀문서를 고의로 내준 사람은 보호받지 못하고, 그땐 기관이 조사할 수 있어요. 그래서 오늘 당신이 한 가장 중요한 일은 종이 한 장도 가져오지 않은 겁니다.
 Sofia|B1|Begäran går i morgon bitti. Och intervjuförfrågan till Märta Ehn skickar vi skriftligt, med alla frågor.|청구는 내일 아침 일찍 보낼게요. 그리고 메르타 엔 장관에게 인터뷰 요청을 서면으로 보낼 거예요. 질문을 전부 담아서.
 Viktor|A2|Vänta. Det surrar i lådan.|잠깐. 상자에서 진동이 와.
@@ -167,7 +167,7 @@ Birgitta|B1|På fredag ska utredningen höra mig. Jag tänker inte ljuga. Men ja
 | `A1` | **Är det du?** | 당신이에요? | 아홉 달 동안 화면 속 문장으로만 존재하던 사람에게 빅토르가 처음 던지는 질문. *det*는 아직 정체를 모르는 대상을 가리킨다 — 대답 *Ja. Det är jag.*(네, 접니다)에서도 *det*가 그대로 쓰인다 |
 | `A2` | **Jag har jobbat på departementet i trettio år.** | 부처에서 30년 일했습니다. | 현재완료 + *i* + 기간 = (지금까지) ~동안 해 왔다. 과거형 *jobbade i trettio år*라면 이미 끝난 일. *departementet*는 정부 부처(여기선 법무부)를 직원들끼리 부르는 말 |
 | `B1` | **Någon på ministerns kansli skickade informationen vidare till Ekwall.** | 장관 비서실의 누군가가 그 정보를 에크발에게 넘겼다. | *skicka vidare* = 넘기다, 전달하다(*vidarebefordra*의 구어). *kansli* = 사무국·비서실 — 장관 곁의 정무직 보좌진(*politiskt sakkunniga*)이 일하는 곳 |
-| `B1` | **M står inte för Magnus. M står för ministern.** | M은 마그누스가 아니에요. M은 장관이에요. | *stå för* = (약자가) ~을 뜻하다. 비르기타의 해독: 이름이 아니라 직함 — *Ministrar kommer och går. Stolen står kvar.*(장관은 오고 간다. 의자는 남는다) |
+| `B1` | **M står inte för Magnus. M står för ministern.** | M은 마그누스가 아닙니다. M은 장관입니다. | *stå för* = (약자가) ~을 뜻하다. 비르기타의 해독: 이름이 아니라 직함 — *Ministrar kommer och går. Stolen står kvar.*(장관은 오고 간다. 의자는 남는다) |
 | `B2` | **En myndighet som försöker ta reda på vem som har läckt till pressen begår själv ett brott.** | 누가 언론에 흘렸는지 알아내려는 기관은 그 자체로 범죄를 저지르는 것이다. | 주어 *en myndighet*에 *som*-관계절이 붙고, 그 안에 다시 간접의문문 *vem som har läckt*가 들어간 이중 구조. 간접의문문에서 의문사가 주어면 *som*이 필요하다(*vem som*). *själv* = 그 자체가, 스스로 |
 | `B2` | **Vi begär ut samma loggar själva. Då behöver ingen fråga var vi fick dem ifrån.** | 같은 기록을 우리가 직접 청구하자. 그러면 아무도 어디서 났는지 물을 필요가 없다. | *begära ut* = (공문서를) 청구하다 — 공문서 공개 원칙의 핵심 동사. *var … ifrån*처럼 전치사가 절 끝으로 간다(5화의 *vilket land hon kommer ifrån*과 같은 틀) |
 | 구어 | **ha rent mjöl i påsen** | 떳떳하다, 구린 데가 없다 | 직역 "자루에 깨끗한 밀가루가 들어 있다" — 방앗간 주인이 밀가루에 섞음질을 하지 않았다는 데서 나온 말. 부정형 *inte ha rent mjöl i påsen* = 뭔가 켕기는 게 있다 |

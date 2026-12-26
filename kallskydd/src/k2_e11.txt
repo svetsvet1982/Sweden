@@ -124,9 +124,9 @@ Maria|A1|Tid? Hur många? Såg du bilen?|시간? 몇 명? 차 봤어요?
 Elin|A2|Fyra minuter över ett. En man. Ingen bil, ja såg bara trappan.|1시 4분이요. 남자 한 명. 차는 못 봤어요. 계단만 봤어요.
 Maria|A1|Vad sa han?|뭐라고 했어요?
 Elin|B1|Först sa han att han hette Ahmed. Sedan ropade han mitt namn, och till sist sa han att nästa gång är det inte en dörr.|처음엔 자기가 아흐메드래요. 그다음엔 제 이름을 불렀고, 마지막엔 다음엔 문 하나로 안 끝난다고 했어요.
-Maria|B2|Det räcker för en anmälan om olaga hot, och handleden kan bli misshandel, men det avgör åklagaren. Henrik, du har bilder, har jag hört.|불법 협박으로 신고하기엔 충분해요. 손목은 폭행이 될 수도 있는데, 그건 검사가 판단하고요. 헨릭, 사진이 있다면서요.
+Maria|B2|Det räcker för en anmälan om olaga hot, och handleden kan bli misshandel, men det avgör åklagaren. Henrik, du har bilder, har jag hört.|불법 협박으로 신고하기엔 충분해요. 손목은 폭행이 될 수도 있는데, 그건 검사가 판단하고요. 헨릭, 사진이 있다며.
 Henrik|A2|Fem. En är skarp. Halva ansiktet och halsen.|다섯 장. 한 장은 선명해. 얼굴 반쪽이랑 목.
-Maria|A2|Tatueringen. Visa den en gång till.|문신. 한 번 더 보여 줘요.
+Maria|A2|Tatueringen. Visa den en gång till.|문신. 한 번 더 보여 줘.
 Viktor|A1|Känner du igen honom?|알아보겠어?
 Maria|B1|Jag säger bara så här: det där är Zenits sida. En underleverantör. Mer får du inte, Viktor.|이것만 말할게. 저건 Zenit 쪽이야. 하청. 그 이상은 안 돼, 빅토르.
 Viktor|B2|Zenit tar alltså uppdrag från någon som vill skrämma en reporter som granskar välfärdsbolag. Det säger en hel del om vem som beställer.|그러니까 Zenit이 복지 업체를 취재하는 기자를 겁주고 싶은 누군가의 일감을 받는다는 거네. 누가 주문하는지 꽤 많은 걸 말해 주는군.

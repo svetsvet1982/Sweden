@@ -44,7 +44,7 @@ Staffan|B2|Han lyssnade i alla fall. Det gör inte alla – en del tror att de k
 # 장면 2 — 오전 9시, Källaren (식은 커피, 빅토르 책상 위의 도수 없는 안경, 포장도 안 뜯은 암호화 외장 디스크 두 개)
 Viktor|A2|Eriks glasögon ligger på bordet. Berätta nu.|에릭 안경은 책상 위에 뒀어. 이제 말해 줘.
 Sofia|B1|Säpo säger att det inte längre är säkert för dig att fortsätta. De vet vad Erik heter, och de säger att andra också vet det.|Säpo 말로는 네가 계속하는 건 더 이상 안전하지 않대. 에릭 이름을 알고 있고, 다른 사람들도 안다고 했어.
-Amira|A1|Vilka andra?|다른 사람들 누구?
+Amira|A1|Vilka andra?|다른 사람들이 누구예요?
 Sofia|B2|Han sa inga namn och ingen myndighet, bara att det finns personer kring Han Weiguo som arbetar för ett annat lands myndigheter. Resten var halva meningar.|이름도 기관도 말 안 했어. 한웨이궈 주변에 다른 나라 기관을 위해 일하는 사람들이 있다는 것만. 나머진 반쪽짜리 문장이었어.
 Henrik|B2|Säpofolk avslutar aldrig sina meningar. Den som bara säger halva saken kan aldrig citeras på hela, och det lär de sig första dagen.|Säpo 사람들은 문장을 끝내는 법이 없어. 반만 말한 사람은 나머지 반으로 인용될 일이 없거든. 그걸 첫날 배우지.
 Viktor|B1|Han väntar på ett svar i dag. Han sa ”tänk till måndag”, och nu är det måndag.|한은 오늘 답을 기다려. "월요일까지 생각해 보라"고 했는데 이제 월요일이야.
@@ -55,25 +55,25 @@ Lars|B1|Nej, låt den vara på, men svara inte. Om någon hör av sig vill vi ve
 Sofia|B1|Noah har telefonen från och med nu. Varje meddelande skrivs in i loggen med klockslag, och ingen svarar.|지금부터 휴대폰은 노아가 맡아. 메시지는 하나하나 시각과 함께 일지에 적고, 아무도 답하지 않아.
 Noah|A1|Okej. Jag tar den.|네. 제가 맡을게요.
 Sofia|B2|Sedan inspelningarna. Originalen från Luleå och från sviten på Strandvägen kopieras i dag till två krypterade diskar som aldrig har varit anslutna till något nätverk.|다음은 녹음. 룰레오와 스트란드베겐 스위트의 원본을 오늘, 한 번도 네트워크에 연결된 적 없는 암호화 디스크 두 개에 복사해.
-Amira|A2|Med kontrollsummor på papper?|체크섬은 종이에?
+Amira|A2|Med kontrollsummor på papper?|체크섬은 종이에 적어요?
 Sofia|B1|På papper, som Viktor gjorde i Luleå. Den ena disken låses in i Lars kassaskåp, och den andra bär jag själv.|종이에. 빅토르가 룰레오에서 한 것처럼. 하나는 라르스 금고에 넣고, 다른 하나는 내가 직접 갖고 다녀.
 Lars|B1|Mitt kassaskåp är äldre än Noah, men ingen annan än jag har någonsin vetat koden.|제 금고는 노아보다 나이가 많지만, 저 말고 비밀번호를 아는 사람은 한 번도 없었어요.
-Amira|B2|Jag tycker att vi borde ge en kopia till Säpo. Inga källor, bara inspelningen från sviten. De sa själva att det handlar om en främmande stat, och vi är en tidning med en källare.|난 Säpo에 사본 하나를 줘야 한다고 생각해. 취재원은 빼고, 스위트 녹음만. 외국 국가 얘기라고 자기들 입으로 말했잖아. 우리는 지하실 하나 있는 신문사고.
+Amira|B2|Jag tycker att vi borde ge en kopia till Säpo. Inga källor, bara inspelningen från sviten. De sa själva att det handlar om en främmande stat, och vi är en tidning med en källare.|전 Säpo에 사본 하나를 줘야 한다고 생각해요. 취재원은 빼고, 스위트 녹음만요. 외국 국가 얘기라고 자기들 입으로 말했잖아요. 우리는 지하실 하나 있는 신문사고요.
 Sofia|A1|Nej.|안 돼.
-Amira|B1|Varför inte? I våras delade vi ju med Säpo det som Katja hade gjort.|왜? 올봄엔 카탸가 한 일을 Säpo랑 공유했잖아.
+Amira|B1|Varför inte? I våras delade vi ju med Säpo det som Katja hade gjort.|왜요? 올봄엔 카탸가 한 일을 Säpo랑 공유했잖아요.
 Sofia|B2|Vi delade fakta om vad hon hade gjort mot oss – inte vårt material och inga källor. Det är en skillnad som jag tänker hålla fast vid även när den känns obekväm.|우리가 공유한 건 그 사람이 우리한테 한 일에 대한 사실이지, 우리 자료나 취재원이 아니었어. 불편하게 느껴질 때도 그 차이는 붙잡고 있을 거야.
-Amira|B1|Men det här görs också mot oss! Någon vet vem Erik är. Om det har läckt inifrån igen, så…|그런데 이것도 우리한테 하는 짓이야! 누군가 에릭이 누군지 알아. 만약 또 안에서 샌 거라면…
+Amira|B1|Men det här görs också mot oss! Någon vet vem Erik är. Om det har läckt inifrån igen, så…|그런데 이것도 우리한테 하는 짓이에요! 누군가 에릭이 누군지 알아요. 만약 또 안에서 샌 거라면…
 Henrik|A1|Amira.|아미라.
-Amira|A2|Glöm det. Jag sa ingenting.|잊어. 아무 말도 안 했어.
+Amira|A2|Glöm det. Jag sa ingenting.|잊어 주세요. 아무 말도 안 했어요.
 Sofia|B2|Vi är inte en förlängning av Säpo. Den dagen vi blir det slutar källorna att prata med oss.|우리는 Säpo의 연장선이 아니야. 그렇게 되는 날, 취재원들은 입을 닫아.
 Lars|B2|Och det finns ett juridiskt skäl också. Viktors logg nämner en källa i finansvärlden som vi har lovat anonymitet, och där har vi tystnadsplikt – den gäller mot Säpo precis som mot alla andra.|법적인 이유도 있어요. 빅토르 일지에는 우리가 익명을 약속한 금융권 취재원이 나와요. 거기엔 비밀유지 의무가 있고, 그건 Säpo에도 다른 모두에게와 똑같이 적용돼요.
-Amira|B1|Vi kan ju ta bort allt som rör källan och ge dem bara ljudet från sviten, så att ingen kan pekas ut.|취재원에 관한 건 다 빼고 스위트 녹음 소리만 주면 되잖아. 아무도 특정되지 않게.
+Amira|B1|Vi kan ju ta bort allt som rör källan och ge dem bara ljudet från sviten, så att ingen kan pekas ut.|취재원에 관한 건 다 빼고 스위트 녹음 소리만 주면 되잖아요. 아무도 특정되지 않게요.
 Lars|B2|Och sedan? En myndighet som har fått en del vill ha resten, och nästa gång frågar den kanske inte på en parkbänk. Varje kopia vi lämnar ifrån oss är en kopia som vi inte längre kontrollerar.|그다음엔요? 일부를 받은 기관은 나머지를 원하고, 다음번엔 공원 벤치에서 묻지 않을지도 몰라요. 우리가 내준 사본은 하나하나가 더는 우리가 통제하지 못하는 사본이에요.
 Viktor|B2|Säpo kan läsa tidningen som alla andra när vi har publicerat. Det enda sättet vi lämnar ut något på är att trycka det, och då får alla det samtidigt.|Säpo도 우리가 보도하고 나면 남들처럼 신문을 읽으면 돼. 우리가 뭔가를 내놓는 유일한 방법은 찍어 내는 거고, 그때는 모두가 동시에 받아.
 Amira|B1|Och om människorna kring Han bestämmer sig för att göra något före dess? Mot dig?|그 전에 한 주변 사람들이 뭔가 하기로 마음먹으면? 너한테?
 Viktor|A2|Då har vi blivit varnade. Och vi har lyssnat.|그럼 우린 경고를 받았고, 귀 기울인 거지.
 Sofia|B2|Vi lyssnar på deras varning, men vårt material lämnar vi inte ut till någon myndighet. Det står i loggen från och med i dag, med min underskrift.|우리는 그들의 경고를 듣지만, 우리 자료는 어떤 기관에도 넘기지 않아. 오늘부터 일지에 그렇게 적혀 있어. 내 서명과 함께.
-Amira|A1|Okej. Okej.|알았어. 알았다고.
+Amira|A1|Okej. Okej.|알았어요. 알았다고요.
 Henrik|B1|Om det lugnar dig, Amira, så kör jag hem Viktor i kväll och kollar trapphuset innan han går in.|그게 좀 위안이 된다면, 아미라, 오늘 밤 내가 빅토르를 집에 태워다 주고 들어가기 전에 계단까지 확인할게.
 Viktor|A2|Jag är fyrtiosju, Hesa. Jag hittar hem.|나 마흔일곱이야, 헤사. 집은 알아서 찾아가.
 Henrik|A2|Det gjorde Erik också. Till Östermalm.|에릭도 그랬지. 외스테르말름으로.
@@ -85,9 +85,9 @@ Viktor|A1|Det är okej.|괜찮아.
 Fredrik|B1|Jag stänger resebyråkontot i eftermiddag och säger upp kontantkortet på fredag, så att ingenting nytt hamnar på Eriks namn.|여행사 계정은 오늘 오후에 닫고, 선불 유심은 금요일에 해지할게. 에릭 이름으로 새로 뭐가 잡히지 않게.
 Sofia|B1|Först vill jag veta vad som har hänt sedan i fredags. Sedan pratar vi datum.|먼저 금요일 이후로 무슨 일이 있었는지 알고 싶어. 날짜 얘기는 그다음에.
 Noah|B1|Länsstyrelsen i Jämtland beslutade i morse att lämna ut Göran Nilssons mejl, men vissa delar är maskade. Göran själv har inte svarat på en enda av våra frågor.|옘틀란드 도청이 오늘 아침 예란 닐손 메일을 공개하기로 결정했어요. 일부는 가려졌고요. 예란 본인은 우리 질문에 하나도 답하지 않았어요.
-Fredrik|B2|Då föreslår jag att vi går ut före midsommar. Om Erik är bränd vet de redan att vi kommer, och varje dag vi väntar ger Nordhavn en dag till att förbereda sig.|그럼 미드섬머 전에 내보내자고 제안할게. 에릭이 들통났으면 우리가 온다는 걸 그쪽도 이미 알아. 우리가 하루 기다릴 때마다 Nordhavn한테 준비할 하루를 더 주는 거야.
+Fredrik|B2|Då föreslår jag att vi går ut före midsommar. Om Erik är bränd vet de redan att vi kommer, och varje dag vi väntar ger Nordhavn en dag till att förbereda sig.|그럼 미드섬머 전에 내보내자고 제안할게요. 에릭이 들통났으면 우리가 온다는 걸 그쪽도 이미 알아요. 우리가 하루 기다릴 때마다 Nordhavn한테 준비할 하루를 더 주는 거예요.
 Sofia|B2|Nej. Varje påstående ska ha minst två källor, och alla som pekas ut ska få tid att svara. Jag vill hellre ha en bra artikel på måndag än en snabb på torsdag.|아니. 모든 주장엔 출처가 최소 두 개 있어야 하고, 지목되는 사람은 모두 답할 시간을 받아야 해. 목요일의 빠른 기사보다 월요일의 좋은 기사가 나아.
-Fredrik|A2|Måndag den tjugoandra, alltså?|그럼 22일 월요일?
+Fredrik|A2|Måndag den tjugoandra, alltså?|그럼 22일 월요일이요?
 Sofia|B1|Om inget ändras. Jag bestämmer det slutgiltigt när jag har sett vilka som har svarat.|아무것도 안 바뀌면. 누가 답했는지 보고 나서 최종 결정할게.
 Noah|A1|Vänta. Den plingar.|잠깐만요. 울려요.
 Viktor|A1|Vem är det?|누구야?
@@ -104,7 +104,7 @@ Amira|A2|Hur visste de rumsnumret?|방 번호는 어떻게 알았지?
 Noah|B1|Jag skriver upp alla som kan ha känt till numret, så att vi ser hur lång listan blir. Hesa?|방 번호를 알았을 만한 사람을 다 적어 볼게요. 목록이 얼마나 길어지나 보게요. 헤사?
 Henrik|B1|Jag bokade rummet per telefon, på Erik Sands namn. Så receptionen visste, och alla som jobbade där det dygnet.|내가 전화로 에릭 산드 이름으로 방을 잡았어. 그러니까 프런트는 알았지. 그날 거기서 일한 사람은 전부.
 Fredrik|B1|Och resebyrån skickade betalningen till hotellet med namn och rumsnummer. Det är en hel kedja av människor som har sett det.|그리고 여행사가 이름이랑 방 번호를 넣어서 호텔에 결제를 보냈어. 그걸 본 사람이 줄줄이 있는 거야.
-Amira|B2|Och Lindbäck ringde Erik samma natt och sa att han kunde ha svurit på att Erik hette något annat. En man som samlar visitkort kan lika gärna fråga receptionen vem som bor i vilket rum.|그리고 린드베크가 그날 밤 에릭한테 전화해서 이름이 딴 거였다고 맹세할 수도 있었다고 했잖아. 명함 모으는 사람이면 프런트에 누가 몇 호에 묵는지도 얼마든지 물어볼 수 있지.
+Amira|B2|Och Lindbäck ringde Erik samma natt och sa att han kunde ha svurit på att Erik hette något annat. En man som samlar visitkort kan lika gärna fråga receptionen vem som bor i vilket rum.|그리고 린드베크가 그날 밤 에릭한테 전화해서 이름이 딴 거였다고 맹세할 수도 있었다고 했잖아요. 명함 모으는 사람이면 프런트에 누가 몇 호에 묵는지도 얼마든지 물어볼 수 있죠.
 Viktor|B2|Lindbäck förklarar ansiktet. Han hade sett mig i tv, och fyra timmar vid samma bord räcker för att en man som aldrig glömmer ett handslag ska komma ihåg.|린드베크로 얼굴은 설명돼. TV에서 날 봤고, 악수 한 번도 안 잊는 사람이면 한 식탁에서 네 시간이면 기억해 내고도 남지.
 Noah|A2|Men rummet? Han var ju aldrig i rummet.|그럼 방은요? 그 사람은 방에 온 적이 없잖아요.
 Fredrik|A2|Hotellpersonal. Det är alltid så. Okej, nästa punkt – publiceringsplanen.|호텔 직원이야. 늘 그래. 자, 다음 안건 — 보도 계획.

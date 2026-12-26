@@ -52,18 +52,18 @@ Noah|B1|För att jag skrev rapporten! Forumet var öppet i en annan flik. Det ä
 Hedvig|B2|Fyra. Upplåsningen den andra november, 23.52: av trehundra gigabyte valde du den enda mappen som handlar om oss. Fem. Behörighetslistan, där du har haft desk-admin på tipsservern sedan augusti.|넷. 11월 2일 23시 52분의 해제 기록 — 300기가바이트 중에서 우리에 관한 유일한 폴더를 고르셨습니다. 다섯. 권한 목록. 8월부터 제보 서버의 desk-admin 권한을 갖고 계셨습니다.
 Noah|B1|Jag fick det för valtipsen, för att rensa skräppost. Det var inte jag som bad om det.|선거 제보 때문에 받은 거예요, 스팸 거르려고. 제가 달라고 한 거 아니에요.
 Hedvig|A1|Av vem?|누구한테요?
-Fredrik|B1|Av mig. Det var rätt beslut i augusti, när vi drunknade i tips. Det är fel beslut i dag.|나한테. 제보에 빠져 죽을 것 같던 8월엔 맞는 결정이었어. 오늘은 틀린 결정이고.
+Fredrik|B1|Av mig. Det var rätt beslut i augusti, när vi drunknade i tips. Det är fel beslut i dag.|나한테요. 제보에 빠져 죽을 것 같던 8월엔 맞는 결정이었어요. 오늘은 틀린 결정이고요.
 Noah|B2|Men inloggningen den 22.58 kom väl från en sladd i väggen? Min laptop har inte ens en nätverksport, den är för tunn. Kolla själva.|근데 22시 58분 로그인은 벽에 꽂힌 랜선에서 온 거잖아요? 제 노트북엔 랜 포트도 없어요, 너무 얇아서. 직접 확인해 보세요.
 Hedvig|B1|Adaptrar kostar nittio kronor, och jag har en i väskan. En tunn dator bevisar ingenting.|어댑터는 90크로나고, 제 가방에도 하나 있습니다. 얇은 컴퓨터는 아무것도 증명하지 못해요.
 Noah|B1|Varför skulle jag sitta och läsa ett forum i en flik samtidigt som jag bryter mig in i Viktors moln i en annan?|제가 왜 한 탭으로는 포럼을 읽으면서 다른 탭으로 빅토르 클라우드에 침입하겠어요?
 Hedvig|B2|Det är inte min fråga. Jag beskriver vad loggarna visar, och de visar en person som var på plats, hade behörigheten och inte berättade allt.|그건 제 질문이 아닙니다. 전 로그가 보여 주는 걸 말할 뿐이고, 로그는 현장에 있었고, 권한이 있었고, 다 말하지 않은 한 사람을 보여 줍니다.
-Sofia|B1|Och Agnes? Hon har också behörigheten, så jag vill veta vad du har hittat om henne.|그럼 아그네스는? 그 사람도 권한이 있으니까, 그쪽에서 뭘 찾았는지 알고 싶어요.
+Sofia|B1|Och Agnes? Hon har också behörigheten, så jag vill veta vad du har hittat om henne.|그럼 아그네스는요? 그 사람도 권한이 있으니까, 그쪽에서 뭘 찾았는지 알고 싶어요.
 Hedvig|B2|Hon har haft den i sex år, och jag har inte hittat någon avvikelse eller något forumkonto. Det betyder inte att hon är fri. Det betyder bara att jag inte har hittat något.|6년째 갖고 있고, 이상 징후도 포럼 계정도 찾지 못했습니다. 그게 결백하다는 뜻은 아닙니다. 아직 아무것도 찾지 못했다는 뜻일 뿐이죠.
-Fredrik|B2|Vi kan inte ha en misstänkt med admin-behörighet kvar i huset. Inte en dag till. Ta kortet i dag och låt IT spegla hans laptop och telefon under helgen, så vet vi på måndag.|admin 권한 가진 용의자를 회사에 둘 순 없어. 하루도 더. 오늘 출입증 회수하고, 주말 동안 IT가 노트북이랑 휴대폰을 통째로 복사하게 해. 그럼 월요일엔 알 수 있어.
+Fredrik|B2|Vi kan inte ha en misstänkt med admin-behörighet kvar i huset. Inte en dag till. Ta kortet i dag och låt IT spegla hans laptop och telefon under helgen, så vet vi på måndag.|admin 권한 가진 용의자를 회사에 둘 순 없어요. 하루도 더. 오늘 출입증 회수하고, 주말 동안 IT가 노트북이랑 휴대폰을 통째로 복사하게 하세요. 그럼 월요일엔 알 수 있어요.
 Lars|B2|Där måste jag stoppa dig, Fredrik. Att utreda en anställd är tillåtet, men den datorn innehåller hans samtal med de tonåringar han har haft kontakt med sedan förra hösten.|거기서 멈춰야겠습니다, 프레드릭. 직원을 조사하는 건 허용돼요. 하지만 그 컴퓨터엔 작년 가을부터 그가 접촉해 온 10대들과의 대화가 들어 있어요.
-Fredrik|B1|Kapten. KaptenKrok. Sofia sa att det var för uppenbart. Ibland är det uppenbara bara sant.|캡틴. KaptenKrok. 소피아는 너무 뻔하다고 했지. 때로는 뻔한 게 그냥 진실이야.
+Fredrik|B1|Kapten. KaptenKrok. Sofia sa att det var för uppenbart. Ibland är det uppenbara bara sant.|캡틴. KaptenKrok. 소피아는 너무 뻔하다고 했죠. 때로는 뻔한 게 그냥 진실이에요.
 Lars|B2|Efterforskningsförbudet gäller i första hand det allmänna, men vår tystnadsplikt om källor gäller fullt ut även när vi utreder oss själva.|색출 금지는 기본적으로 공공 부문에 적용됩니다. 하지만 취재원에 대한 우리의 비밀유지 의무는 우리가 우리 자신을 조사할 때도 온전히 적용돼요.
-Fredrik|A2|Så vi får leta, men inte titta?|그러니까 찾되 보진 말라고?
+Fredrik|A2|Så vi får leta, men inte titta?|그러니까 찾되 보진 말라는 거예요?
 Lars|B2|Ni får leta på ett sätt som inte bränner någon. Hedvig är dessutom inte en del av redaktionen, och varje namn hon ser i den datorn är ett namn som har lämnat huset.|취재원을 태우지 않는 방법으로 찾으라는 겁니다. 게다가 헤드비그는 편집국 사람이 아니에요. 그녀가 그 컴퓨터에서 보는 이름 하나하나가 이 건물을 떠난 이름이 됩니다.
 Viktor|B1|Och om Noah har lämnat uppgifter till Zenit? Skyddar lagen det också?|만약 노아가 Zenit에 정보를 넘겼다면요? 법이 그것도 보호해요?
 Lars|B2|Nej. Den som lämnar uppgifter till ett kriminellt nätverk är ingen meddelare, och det skyddet finns inte. Mullvadsjakten är laglig, Viktor – det är bara metoden som inte får kosta oss våra källor.|아니요. 범죄 조직에 정보를 넘기는 사람은 제보자가 아니고, 그런 보호는 없습니다. 두더지 사냥은 합법이에요, 빅토르 — 다만 그 방법이 우리 취재원을 대가로 치러선 안 될 뿐이죠.
@@ -81,7 +81,7 @@ Fredrik|B1|Till mig, menar du. Jag är faktiskt din chef, Noah, vare sig du gill
 Sofia|A2|Till Viktor. Före midnatt.|빅토르한테. 자정 전까지.
 Hedvig|A2|Kortet slutar fungera klockan fem i alla fall.|어차피 출입증은 5시에 작동을 멈춥니다.
 Noah|A1|Som jag, alltså.|저처럼요, 그러니까.
-Fredrik|B2|Då vill jag att det står i protokollet att jag ville gå längre. Om det visar sig att vi lät en läcka sitta kvar en helg för att vi var artiga, vill jag inte att det ska hänga på mig.|그럼 내가 더 강하게 가자고 했다는 걸 회의록에 남겨 줘. 우리가 예의 차리느라 유출범을 주말 내내 남겨 둔 걸로 밝혀지면, 그게 내 책임이 되긴 싫으니까.
+Fredrik|B2|Då vill jag att det står i protokollet att jag ville gå längre. Om det visar sig att vi lät en läcka sitta kvar en helg för att vi var artiga, vill jag inte att det ska hänga på mig.|그럼 내가 더 강하게 가자고 했다는 걸 회의록에 남겨 주세요. 우리가 예의 차리느라 유출범을 주말 내내 남겨 둔 걸로 밝혀지면, 그게 내 책임이 되긴 싫으니까요.
 Sofia|B2|Det står där. Och för ordningens skull: Staffan Ekström på Säpo ringde i går och frågade om vi har ordning i huset. Jag svarade att vi städar själva – så låt oss göra det ordentligt.|적혀 있어. 그리고 기록 삼아 말하자면, 어제 Säpo의 스타판 에크스트룀이 전화해서 우리 집안 정리가 돼 있냐고 묻더라. 우리 집 청소는 우리가 한다고 했어 — 그러니까 제대로 하자.
 # 장면 3 — 저녁 7시 반, 회그달렌 노아의 하숙방 (집주인 부부의 2층, 좁은 침대, 모니터 세 대 중 두 대만 켜져 있다, 책상 위 식은 컵라면, 벽에 붙은 손글씨 메모들)
 Elin|A2|Hej. Din hyresvärd släppte in mig. Hon sa att du inte har ätit sedan i morse.|안녕. 집주인 아주머니가 들여보내 주셨어. 너 아침부터 아무것도 안 먹었다던데.

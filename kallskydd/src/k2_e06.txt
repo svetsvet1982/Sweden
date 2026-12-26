@@ -11,7 +11,7 @@ Elin|B2|Tack för att du väntade. Jag behövde de dagarna, eftersom det jag ska
 Benny|A1|Din chef?|네 상사?
 Elin|B1|Jag heter Elin Sjöqvist och är reporter på Stockholmsposten. Jag bor i Hornstull och har aldrig bott i Värnamo.|제 이름은 엘린 셰크비스트고, 스톡홀름스포스텐 기자예요. 호른스툴에 살고, 베르나모엔 살아 본 적도 없어요.
 Benny|A2|Där är den. Söderrösten. Fortsätt.|그거네. 쇠데르 목소리. 계속해.
-Elin|B2|Jenny är mitt riktiga mellannamn, men resten var en roll. Vi tror att Trygga Händer tar betalt för timmar som ingen arbetar, och jag sökte jobbet för att se det inifrån.|제니는 진짜 제 중간 이름인데, 나머진 배역이었어요. 우리는 Trygga Händer가 아무도 일하지 않은 시간에 돈을 받는다고 보고 있고, 그걸 안에서 보려고 지원했어요.
+Elin|B2|Jenny är mitt riktiga mellannamn, men resten var en roll. Vi tror att Trygga Händer tar betalt för timmar som ingen arbetar, och jag sökte jobbet för att se det inifrån.|제니는 진짜 제 중간 이름인데, 나머진 배역이었어요. 저희는 Trygga Händer가 아무도 일하지 않은 시간에 돈을 받는다고 보고 있고, 그걸 안에서 보려고 지원했어요.
 Benny|A2|Så skrattet var också teater?|그럼 그 웃음도 다 연기였어?
 Elin|B1|Nej. Jag skrattade för att du var rolig. Det är det enda jag aldrig har behövt spela.|아뇨. 베니 씨가 웃겨서 웃은 거예요. 그것만은 한 번도 연기할 필요가 없었어요.
 Benny|B1|Bra svar. Fast det är precis vad en duktig skådespelare skulle säga. Vem mer vet?|좋은 대답이네. 근데 딱 실력 좋은 배우가 할 법한 말이기도 하지. 또 누가 알아?
@@ -33,9 +33,9 @@ Elin|A2|Får jag ta med dem till redaktionen?|편집국에 가져가도 돼요?
 Benny|B1|Det här är min historia också. Jag vill läsa vad du skriver om mig innan nån annan gör det.|이건 내 이야기이기도 해. 남들보다 먼저 네가 나에 대해 쓴 걸 읽고 싶어.
 Elin|B2|Det kan jag inte lova på egen hand, eftersom det inte är jag som bestämmer vad som publiceras. Men hon som bestämmer har lovat att svara i telefon klockan åtta.|그건 저 혼자 약속할 수 없어요. 뭘 보도할지 정하는 사람은 제가 아니니까요. 근데 정하는 사람이 8시에 전화 받겠다고 약속했어요.
 Benny|A1|Ring henne. Nu.|전화해. 지금.
-Sofia|B2|God morgon, Benny. Sofia Brandt, ansvarig utgivare. Ingen utanför redaktionen får läsa en text före publicering, inte ens den som texten handlar om, för då är det inte längre vi som står för den.|안녕하세요, 베니 씨. 발행책임자 소피아 브란트입니다. 편집국 밖의 사람은 누구도 보도 전에 기사를 읽을 수 없어요. 기사의 주인공이라도요. 그러면 그 기사를 책임지는 게 더는 우리가 아니게 되니까요.
+Sofia|B2|God morgon, Benny. Sofia Brandt, ansvarig utgivare. Ingen utanför redaktionen får läsa en text före publicering, inte ens den som texten handlar om, för då är det inte längre vi som står för den.|안녕하세요, 베니 씨. 발행책임자 소피아 브란트입니다. 편집국 밖의 사람은 누구도 보도 전에 기사를 읽을 수 없어요. 기사의 주인공이라도요. 그러면 그 기사를 책임지는 게 더는 저희가 아니게 되니까요.
 Benny|A2|Då blir det ingen artikel.|그럼 기사는 없어요.
-Sofia|B2|Men det här kan jag lova: du får se varje citat från dig och varje uppgift om dig innan vi publicerar, och du får rätta det som är fel. Om ditt namn och ditt ansikte syns bestämmer du, inte vi.|대신 이건 약속할 수 있어요. 보도 전에 베니 씨가 한 말의 인용 하나하나, 베니 씨에 관한 사실 하나하나를 보여 드리고, 틀린 건 고치시게 할게요. 그리고 이름과 얼굴을 드러낼지는 우리가 아니라 베니 씨가 정해요.
+Sofia|B2|Men det här kan jag lova: du får se varje citat från dig och varje uppgift om dig innan vi publicerar, och du får rätta det som är fel. Om ditt namn och ditt ansikte syns bestämmer du, inte vi.|대신 이건 약속할 수 있어요. 보도 전에 베니 씨가 한 말의 인용 하나하나, 베니 씨에 관한 사실 하나하나를 보여 드리고, 틀린 건 고치시게 할게요. 그리고 이름과 얼굴을 드러낼지는 저희가 아니라 베니 씨가 정해요.
 Benny|A2|När måste jag bestämma det?|그건 언제까지 정해야 해요?
 Sofia|A1|Inte i dag.|오늘은 아니에요.
 Benny|B1|Nu snackar vi! Elin, skriv till din fotograf. Han får hämta kuvertet, och ni lämnar tillbaka originalet i morgon.|이제야 말이 통하네! 엘린, 사진기자한테 문자해. 봉투는 그 사람이 가져가고, 원본은 내일 돌려줘.
@@ -128,7 +128,7 @@ Sofia|A2|Jag kom ner för att läsa loggboken. Vad har vi?|업무일지 읽으�
 Amira|B1|Ett meddelande och två skärmbilder, tjugo över sju. Texten först: ”Jag arbetar på Försäkringskassan. Ni frågade oss om Trygga Händer i januari. Titta på handläggare H.L. Hennes siffror stämmer inte.”|메시지 하나랑 스크린샷 두 장이요, 7시 20분에 왔어요. 글부터요. "저는 사회보험청에서 일합니다. 1월에 Trygga Händer에 대해 문의하셨죠. 심사관 H.L.을 보세요. 그 사람 숫자가 맞지 않아요."
 Noah|A1|H.L.? Vem är det?|H.L.? 누구예요?
 Viktor|A2|Vi vet inte. Än. Bilderna, Amira.|몰라. 아직은. 사진, 아미라.
-Amira|B2|Innan jag öppnar dem: jag ser att det finns ett användar-id och en klocka i hörnet på den första. Jag läser det inte. Jag klipper bort hörnet nu, innan någon av oss har tittat, och originalet raderas.|열기 전에요. 첫 번째 사진 구석에 사용자 ID랑 시계가 있는 게 보여요. 읽지는 않을게요. 우리 중 누가 보기 전에 지금 그 구석을 잘라 내고, 원본은 지울게요.
+Amira|B2|Innan jag öppnar dem: jag ser att det finns ett användar-id och en klocka i hörnet på den första. Jag läser det inte. Jag klipper bort hörnet nu, innan någon av oss har tittat, och originalet raderas.|열기 전에. 첫 번째 사진 구석에 사용자 ID랑 시계가 있는 게 보여. 읽지는 않을게. 우리 중 누가 보기 전에 지금 그 구석을 잘라 내고, 원본은 지울게.
 Noah|B1|Men id:t skulle kunna visa att det är äkta. Man kunde kolla att personen verkligen jobbar där.|근데 그 ID로 진짜라는 걸 증명할 수도 있잖아요. 그 사람이 정말 거기서 일하는지 확인할 수 있고요.
 Sofia|B2|Nej. Myndigheten får inte efterforska vem som har pratat med oss, det skyddas av grundlagen. Men om vi själva börjar leta efter källan gör vi precis det som myndigheten är förbjuden att göra, och då kan ingen på Försäkringskassan någonsin lita på oss igen.|안 돼. 기관은 누가 우리랑 얘기했는지 캐면 안 돼, 그건 헌법이 보호해. 근데 우리가 직접 취재원을 찾기 시작하면, 기관한테 금지된 바로 그 짓을 우리가 하는 거고, 그럼 사회보험청 누구도 다시는 우릴 못 믿어.
 Noah|A2|Okej. Jag fattar.|알겠어요. 이해했어요.
@@ -136,7 +136,7 @@ Elin|A2|Det är en tabell. Beviljade ärenden per handläggare.|표네요. 심�
 Amira|B1|År 2024 beviljade H.L. trettioåtta nya ärenden om assistans. År 2025 hundrafjorton. Resten av enheten ligger runt fyrtio var, båda åren.|2024년에 H.L.은 개인보조 신규 건 38건을 승인했어요. 2025년엔 114건. 부서 나머지는 두 해 다 각자 40건 안팎이고요.
 Noah|A1|Tre gånger mer!|세 배예요!
 Viktor|A2|Och den andra bilden?|두 번째 사진은?
-Amira|B2|Samma ärenden, sorterade efter anordnare. Av hennes hundrafjorton har trettioett en anordnare som ägs av Omsorgia, och arton av dem har Trygga Händer.|같은 건들을 운영 업체별로 정렬한 거예요. 그 사람 114건 중 31건이 Omsorgia 소유 업체고, 그중 18건이 Trygga Händer예요.
+Amira|B2|Samma ärenden, sorterade efter anordnare. Av hennes hundrafjorton har trettioett en anordnare som ägs av Omsorgia, och arton av dem har Trygga Händer.|같은 건들을 운영 업체별로 정렬한 거야. 그 사람 114건 중 31건이 Omsorgia 소유 업체고, 그중 18건이 Trygga Händer야.
 Elin|A2|Är Benny ett av dem?|베니 씨도 그중 하나예요?
 Amira|A2|Nej. Hans beslut är från 2019. Någon annan skrev under.|아니. 베니 결정문은 2019년 거야. 다른 사람이 서명했어.
 Sofia|B2|Att antalet beviljade ärenden har tredubblats på ett år kan förklaras på många sätt, men inte alla är lika oskyldiga.|승인 건수가 1년 만에 세 배가 된 건 여러 가지로 설명할 수 있어. 하지만 그 설명들이 다 똑같이 무고하진 않지.
@@ -145,9 +145,9 @@ Viktor|B2|Rätt. H.L. är den vi granskar, och den som skrev är den vi skyddar.
 Sofia|B1|Och vi svarar bara i Brevlådan. Ingen ringer Försäkringskassans växel och frågar om tabeller, och ingen skriver till någon där från sin vanliga mejl.|그리고 답은 제보함 안에서만 해. 아무도 사회보험청 대표번호에 전화해서 표에 대해 묻지 않고, 아무도 거기 누구한테 평소 쓰는 메일로 연락하지 않아.
 Amira|B1|Bilderna lägger jag på den gamla datorn, bredvid kopian av Liams telefon. De kommer aldrig ut på nätet, och vi publicerar dem aldrig som de är.|사진은 낡은 노트북에, 리암 폰 사본 옆에 둘게요. 절대 인터넷에 안 나가고, 있는 그대로 보도하는 일도 절대 없어요.
 Elin|A2|Vad svarar vi, då?|그럼 뭐라고 답해요?
-Viktor|B1|”Tack. Vi frågar inte vem du är. Vi frågar vad du kan visa.”|"고맙습니다. 우리는 당신이 누구인지 묻지 않아요. 무엇을 보여 줄 수 있는지만 묻죠."
+Viktor|B1|”Tack. Vi frågar inte vem du är. Vi frågar vad du kan visa.”|"고맙습니다. 저희는 당신이 누구인지 묻지 않아요. 무엇을 보여 줄 수 있는지만 묻죠."
 Sofia|B2|Lägg till att hen aldrig ska ta med sig något från jobbet som kan spåras, och att vi hellre väntar en månad än ser hen avslöjad.|한 줄 더 넣어. 직장에서 추적될 수 있는 건 절대 가지고 나오지 말라고. 그리고 그 사람이 드러나는 걸 보느니 우린 한 달이라도 기다리겠다고.
-Viktor|A2|”Ta inga risker för vår skull. Vi kan vänta.”|"우리 때문에 위험을 감수하지 마세요. 우린 기다릴 수 있어요."
+Viktor|A2|”Ta inga risker för vår skull. Vi kan vänta.”|"저희 때문에 위험을 감수하지 마세요. 저흰 기다릴 수 있어요."
 Sofia|A1|Bra. Skicka.|좋아. 보내.
 Amira|A1|Skickat. Halv åtta.|보냈어요. 7시 반.
 Noah|A2|Och nu? Vi bara väntar?|이제요? 그냥 기다려요?
@@ -156,7 +156,7 @@ Sofia|B2|Elin, i kväll berättar Benny för sin mamma vad du är. Ring mig om h
 Elin|A2|Jag vet. I morgon klockan sju är jag Jenny igen.|알아요. 내일 아침 7시엔 다시 제니예요.
 Amira|A1|Vänta. Det plingar.|잠깐만요. 알림 와요.
 Viktor|A1|Redan?|벌써?
-Amira|A2|Ett nytt meddelande. Bara två meningar.|새 메시지예요. 딱 두 문장.
+Amira|A2|Ett nytt meddelande. Bara två meningar.|새 메시지야. 딱 두 문장.
 Sofia|A1|Läs.|읽어.
 Amira|B1|”Hanna stänger alltid dörren när hon pratar i telefon. Och det är aldrig hennes egen telefon.”|"한나는 통화할 때 늘 문을 닫아요. 그리고 그건 한 번도 자기 전화였던 적이 없어요."
 @@footer
