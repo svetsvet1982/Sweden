@@ -80,15 +80,15 @@ Benny|B2|Skriv om de andra hundratrettionio. Inte som en sorglig historia om sta
 Elin|A2|Det kan jag göra. Med Noah.|그건 할 수 있어요. 노아랑요.
 Benny|A2|Bra. Och diska nu. Vänster hand först.|좋아. 이제 설거지해. 왼손 먼저.
 Elin|A2|Det finns ingen vänster hand först när man diskar.|설거지엔 왼손 먼저 같은 거 없어요.
-Benny|A2|Där. Inget ”dä”. Nu pratar du som Elin.|거봐. "데"도 없고. 이제 엘린처럼 말하네.
+Benny|A2|Där. Inget ”dä”. Nu pratar du som Elin.|거봐. "대"도 없고. 이제 엘린처럼 말하네.
 # 장면 3 — 3월 17일 화요일 오후 2시, Källaren (솔나 지방법원 기소장 사본, 사회보험청 회신 출력본, 아미라 휴대폰의 투울 문자, 벽의 돈의 지도)
 Amira|B1|Stämningsansökan kom från Solna tingsrätt klockan nio i morse. Hanna Lövgren är åtalad för tagande av muta och medhjälp till grovt bedrägeri.|솔나 지방법원에서 오늘 아침 9시에 기소장이 왔어요. 한나 뢰브그렌이 뇌물 수수와 중대 사기 방조로 기소됐어요.
 Noah|A2|Så snabbt? Hon blev avstängd för tre veckor sedan.|이렇게 빨리요? 직무 정지된 게 3주 전인데.
 Amira|B2|Hon erkände allt i första förhöret och lämnade över telefonen, och resten är papper: Utbetalningsmyndighetens kontroll, kontoutdragen och hennes egna beslut. Ett åtal går fort när ingen bestrider något.|첫 신문에서 다 자백하고 휴대폰을 넘겼거든. 나머진 다 서류야. 지급감독청 대조 기록, 계좌 내역, 본인이 내린 결정들. 아무도 다투지 않으면 기소는 빨라.
 Sofia|A2|Och mannen med pengarna?|그럼 돈 준 남자는?
 Amira|B1|Sebastian Rehn står med namn i stämningsansökan som den som gav henne pengarna. Han är anhållen i sin frånvaro, och ingen vet var han är.|세바스티안 렌이 돈을 건넨 사람으로 기소장에 이름이 올라 있어요. 궐석으로 체포 결정이 났고, 어디 있는지는 아무도 몰라요.
-Viktor|A1|Står Nordhavn där?|노르드하운도 거기 나와?
-Amira|A2|Nej. Inte ett ord om Nordhavn.|아니. 노르드하운 얘긴 한 마디도 없어.
+Viktor|A1|Står Nordhavn där?|Nordhavn도 거기 나와?
+Amira|A2|Nej. Inte ett ord om Nordhavn.|아니. Nordhavn 얘긴 한 마디도 없어.
 Sofia|B2|Då är frågan vi måste avgöra i dag inte om vi får skriva om henne, utan om vi ska skriva hennes namn. Viktor, har du ringt henne?|그럼 오늘 정해야 할 건 그녀에 대해 써도 되느냐가 아니라 그녀의 이름을 쓰느냐야. 빅토르, 전화는 했어?
 Viktor|B1|I lunchas. Jag lovade för två veckor sedan att hon skulle få höra det från mig först, inte från en löpsedel.|점심때. 2주 전에 약속했거든. 가판 제목이 아니라 나한테서 먼저 듣게 하겠다고.
 Sofia|A1|Och?|그래서?
@@ -97,15 +97,15 @@ Noah|A2|Så vi väntar till kvällen?|그럼 저녁까지 기다려요?
 Sofia|B2|Ja. Några timmar kostar oss ingenting, men för en åttaåring kan de betyda allt.|그래. 몇 시간은 우리한텐 아무것도 아니지만, 여덟 살 아이한텐 전부일 수 있어.
 Viktor|B2|Men jag är inte säker på att namnet ska ut alls. Hon blir ansiktet för hela härvan, medan de som betalade henne inte har några ansikten alls.|근데 난 이름이 나가야 하는지부터 확신이 없어. 그 사람이 이 엉킨 사건 전체의 얼굴이 되는데, 돈을 준 쪽은 얼굴이 아예 없잖아.
 Sofia|B2|Hon är åtalad, och hon var tjänsteman på en myndighet. Nu väger allmänintresset tyngre.|그녀는 기소됐고, 공공기관 공무원이었어. 이제는 공익이 더 무거워.
-Viktor|B1|Hon var också vår källa. Det hon sa om Nordhavn sa hon i förtroende.|그 사람은 우리 취재원이기도 했어. 노르드하운에 대해 한 말은 우릴 믿고 한 말이고.
+Viktor|B1|Hon var också vår källa. Det hon sa om Nordhavn sa hon i förtroende.|그 사람은 우리 취재원이기도 했어. Nordhavn에 대해 한 말은 우릴 믿고 한 말이고.
 Sofia|B2|Och det skyddet gäller fortfarande, fullt ut. Men det skyddar det hon berättade för oss, inte det hon gjorde som handläggare. Det var de två kolumnerna på mitt papper.|그 보호는 지금도 그대로야, 온전히. 하지만 보호하는 건 그녀가 우리한테 말한 것이지, 심사관으로서 한 일이 아니야. 그게 내 종이에 그었던 두 칸이잖아.
-Amira|B1|Och det är därför jag letade i går kväll. Rehns koppling till Nordhavn ska inte hänga på Hannas ord.|그래서 어젯밤에 찾아봤어요. 렌이 노르드하운과 엮인 걸 한나의 말에 걸어 두면 안 되니까요.
+Amira|B1|Och det är därför jag letade i går kväll. Rehns koppling till Nordhavn ska inte hänga på Hannas ord.|그래서 어젯밤에 찾아봤어요. 렌이 Nordhavn과 엮인 걸 한나의 말에 걸어 두면 안 되니까요.
 Viktor|A1|Hittade du något?|뭐 찾았어?
 Amira|B2|Deltagarlistan från assistanskonferensen i Göteborg i oktober 2023 ligger fortfarande som pdf på arrangörens webbplats. Rad fyrtiosex: ”Sebastian Rehn, Nordhavn Strategi AB”. Den kan vem som helst hitta.|2023년 10월 예테보리 개인보조 콘퍼런스 참가자 명단이 주최 측 웹사이트에 아직 PDF로 올라 있어. 46번째 줄. "세바스티안 렌, Nordhavn Strategi AB." 누구나 찾을 수 있는 거야.
-Sofia|A2|Har Nordhavn svarat?|노르드하운은 답했어?
+Sofia|A2|Har Nordhavn svarat?|Nordhavn은 답했어?
 Amira|B1|Klockan 13.40, två rader: ”Sebastian Rehn är inte längre anställd hos Nordhavn Strategi. Vi kommenterar inte personalfrågor.”|1시 40분에 두 줄이요. "세바스티안 렌은 더 이상 Nordhavn Strategi 직원이 아닙니다. 인사 문제는 논평하지 않습니다."
 Noah|A2|”Inte längre.” Så han var det.|"더 이상." 그러니까 전엔 직원이었다는 거네요.
-Sofia|B2|Då skriver vi det som går att belägga: namnet ur stämningsansökan, deltagarlistan och Nordhavns eget svar. Det Hanna sa om Nordhavn står inte i texten, varken med hennes namn eller utan.|그럼 증명할 수 있는 것만 쓴다. 기소장의 이름, 참가자 명단, 노르드하운 자신의 답변. 한나가 노르드하운에 대해 한 말은 기사에 안 들어가. 그녀 이름을 붙여서도, 떼어서도.
+Sofia|B2|Då skriver vi det som går att belägga: namnet ur stämningsansökan, deltagarlistan och Nordhavns eget svar. Det Hanna sa om Nordhavn står inte i texten, varken med hennes namn eller utan.|그럼 증명할 수 있는 것만 쓴다. 기소장의 이름, 참가자 명단, Nordhavn 자신의 답변. 한나가 Nordhavn에 대해 한 말은 기사에 안 들어가. 그녀 이름을 붙여서도, 떼어서도.
 Viktor|B1|Då är jag med. Hennes namn i kväll, och hon får veta tiden av mig innan vi publicerar.|그럼 나도 동의해. 오늘 밤 실명으로. 몇 시에 나가는지는 내보내기 전에 내가 알려 줄 거고.
 Elin|B1|Jag kommer direkt från Benny. Trygga Händer är stoppat, och han har ingen alls nu, bara Monika.|저 베니 씨 집에서 바로 왔어요. Trygga Händer는 멈췄고, 베니 씨한텐 이제 아무도 없어요. 모니카 씨뿐이에요.
 Amira|B1|Försäkringskassan svarade på vår fråga i morse. Ett nytt bolag kan ta ”upp till några veckor”, samma ord som de gav Benny.|사회보험청이 오늘 아침 우리 질의에 답했어요. 새 업체는 "최대 몇 주" 걸릴 수 있대요. 베니 씨한테 한 말이랑 똑같아요.

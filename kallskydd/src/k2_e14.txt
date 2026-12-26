@@ -4,7 +4,7 @@
 @meta 장소|Kanal Sverige 편집실, 유리벽 회의실 (3월 10일 오전 9시) → Stockholmsposten, 소피아의 사무실 (오후 3시 10분 ~ 밤) → 쿵스홀름스 스트란드, Omsorgia 본사 로비와 5층 회의실 (3월 11일 오전 9시 50분) → Kanal Sverige 대기실과 생방송 스튜디오 (저녁 8시 40분 ~ 9시 20분) → Omsorgia 본사 기자회견실과 뒤 복도 (3월 12일 오전 9시)
 @meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Johanna** (조안나 베리, 45, Kanal Sverige 탐사 프로듀서) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장) · **Lars** (라르스 몰린, 62, 법률고문) · **Annika** (아니카 산델, 53, 시의회 의장 산델의 아내, Omsorgia Hemtjänst Norr AB 이사) · **Tove** (토베, 30대, Omsorgia 공보 담당) · **Ulrika** (울리카 펠트, 49, Omsorgia CEO) · **Elin** (엘린 셰크비스트, 28, 잠입 기자 — 왼쪽 손목에 부목) · **Benny** (베니 란츠, 34, Trygga Händer 이용자 — 방송 출연) · **Petra** (페트라, 40대, Kanal Sverige 진행자) · **Ekwall** (마그누스 에크발, 58, Nordhavn Strategi 창업자, Omsorgia 홍보 고문)
 @intro **지난 이야기** — 리마솔에서 빅토르와 아미라는 Steget Vidare의 돈이 흘러간 Eventide Holdings의 이사가 회사 300개의 명의 이사 안드레아스 미하일이라는 것을 확인했다. 마지막 밤, 현지 기자 엘레니가 가져온 등기 사본 3쪽에는 같은 이름이 선박관리 회사에도 올라 있었고, 그 회사가 관리하는 유조선 하나의 이름은 Eventide Star였다.
-@intro 나흘 뒤, 3월 10일 화요일 아침. 미하일은 월요일 12시 답변 기한을 한마디 없이 넘겼다. Stockholmsposten과 방송사 Kanal Sverige는 수요일 밤 9시 동시 보도를 앞두고 첫 공동 편집 회의를 연다. 오늘 오전 10시, Omsorgia에 질문 스물세 개가 나간다.
+@intro 닷새 뒤, 3월 10일 화요일 아침. 미하일은 월요일 12시 답변 기한을 한마디 없이 넘겼다. Stockholmsposten과 방송사 Kanal Sverige는 수요일 밤 9시 동시 보도를 앞두고 첫 공동 편집 회의를 연다. 오늘 오전 10시, Omsorgia에 질문 스물세 개가 나간다.
 # 장면 1 — 3월 10일 화요일 오전 9시, Kanal Sverige 편집실의 유리벽 회의실 (두 편집국의 화이트보드 — 신문 기사 세 꼭지와 방송 7분, 벽시계, 종이컵 커피, 질문 스물세 개의 인쇄본)
 Johanna|A2|Välkomna till Kanal Sverige. Kaffet är dåligt, men det är varmt.|Kanal Sverige에 오신 걸 환영해요. 커피는 별로지만 따뜻해요.
 Viktor|A1|Det duger.|그거면 돼.
@@ -38,7 +38,7 @@ Johanna|A1|Och Cypern?|키프로스는요?
 Amira|B2|Inte med den här gången. Direktören i Limassol lät fristen i måndags gå ut utan ett ord, och att ett fartyg råkar ha ett liknande namn är en fråga som vi ställer, inte något som vi kan påstå.|이번엔 빠져요. 리마솔의 그 이사는 월요일 기한을 한마디 없이 넘겼고, 배 한 척이 우연히 비슷한 이름을 가졌다는 건 우리가 던지는 질문이지, 주장할 수 있는 게 아니에요.
 Johanna|B1|Synd. Det hade blivit en snygg slutbild.|아깝다. 멋진 마지막 장면이 됐을 텐데.
 Viktor|A2|Det blir en annan historia. Senare.|그건 다른 이야기가 될 거야. 나중에.
-Sofia|B1|Frågorna skickas klockan tio, med kopia till mig. Ingen ringer Omsorgia innan dess.|질문은 10시에 나가요. 나한테 참조로. 그 전엔 아무도 Omsorgia에 전화하지 마.
+Sofia|B1|Frågorna skickas klockan tio, med kopia till mig. Ingen ringer Omsorgia innan dess.|질문은 10시에 나가요, 저한테 참조로. 그 전엔 아무도 Omsorgia에 전화하지 않기로 해요.
 Viktor|B1|Och Fält får dem samtidigt som presstjänsten, så att ingen kan säga att de aldrig kom fram.|그리고 펠트한테도 공보실이랑 동시에 보내. 아무도 못 받았다고 말할 수 없게.
 Johanna|A1|Nu är det skarpt läge.|이제 실전이야.
 # 장면 2 — 3월 10일 화요일 오후 3시 10분, Stockholmsposten 편집국장실 (소피아의 책상 위 Omsorgia 보도자료 출력본, 법무법인 레터헤드의 경고장, 밤 11시가 넘도록 라르스가 넘기는 "각주 원고")
@@ -125,8 +125,8 @@ Johanna|A1|Vi sänder i kväll.|오늘 밤 방송이야.
 Elin|A2|Sitt still. Slipsen sitter snett.|가만히 있어요. 넥타이가 삐뚤어졌어요.
 Benny|A2|Jag har aldrig haft slips förut. Mamma köpte den i går, på rea.|넥타이는 처음 매 봐. 엄마가 어제 세일할 때 샀어.
 Elin|B1|Vänta, jag har bara en och en halv hand. Skenan åker av först på fredag.|잠깐만요, 저 손이 하나 반밖에 없어요. 부목은 금요일에야 풀어요.
-Benny|A1|Inget ”dä” i dag?|오늘은 "데" 안 해?
-Elin|B2|Nej. I dag finns det ingen Jenny, bara jag, och jag är jättedålig på slipsar. Men du får fortfarande ändra dig: ända tills den röda lampan lyser är det ditt beslut.|네. 오늘은 제니 없어요. 그냥 저예요. 그리고 저 넥타이 진짜 못 매요. 그래도 아직 마음 바꿔도 돼요. 빨간 불이 켜질 때까지는 베니가 정하는 거예요.
+Benny|A1|Inget ”dä” i dag?|오늘은 "대" 안 해?
+Elin|B2|Nej. I dag finns det ingen Jenny, bara jag, och jag är jättedålig på slipsar. Men du får fortfarande ändra dig: ända tills den röda lampan lyser är det ditt beslut.|네. 오늘은 제니 없어요. 그냥 저예요. 그리고 저 넥타이 진짜 못 매요. 그래도 아직 마음 바꿔도 돼요. 빨간 불이 켜질 때까지는 베니 씨가 정하는 거예요.
 Benny|B2|Jag bestämde mig i söndags, när jag läste citaten för tredje gången. Om jag gömmer mig blir jag ett ärendenummer igen, och det är precis det som de har tjänat pengar på.|일요일에 정했어. 인용문을 세 번째 읽었을 때. 내가 숨으면 또 사건 번호가 되는 거고, 저놈들이 돈을 번 게 딱 그거야.
 Elin|A2|Och Monika? Hon syns ju också.|모니카 씨는요? 그분도 드러나잖아요.
 Benny|B1|Mamma sa att om jag visar mitt ansikte så visar hon sina timmar. Hon sitter hemma framför tv:n med två väninnor från köket.|엄마가 그랬어. 내가 얼굴을 보이면 자기는 자기 시간을 보이겠다고. 지금 식당 주방 친구 둘이랑 집에서 TV 앞에 앉아 있어.
@@ -134,12 +134,12 @@ Johanna|B1|Fem minuter. Omsorgias svar kom 11.58, en enda sida, och om BankID st
 Benny|A1|Elin. Hur ser jag ut?|엘린. 나 어때 보여?
 Elin|A1|Som Benny.|베니 같아요.
 Benny|A2|Bra svar. Du får stanna.|좋은 대답. 넌 남아도 돼.
-Petra|B1|Godkväll. I kväll granskar Kanal Sverige och Stockholmsposten ett av landets största omsorgsföretag. Hos mig i studion sitter Benny Lantz.|안녕하십니까. 오늘 밤 Kanal Sverige와 스톡홀름스포스텐은 국내 최대 돌봄 기업 중 하나를 검증합니다. 스튜디오에 베니 란츠 씨가 나와 계십니다.
-Benny|A1|Godkväll.|안녕하세요.
+Petra|B1|God kväll. I kväll granskar Kanal Sverige och Stockholmsposten ett av landets största omsorgsföretag. Hos mig i studion sitter Benny Lantz.|안녕하십니까. 오늘 밤 Kanal Sverige와 스톡홀름스포스텐은 국내 최대 돌봄 기업 중 하나를 검증합니다. 스튜디오에 베니 란츠 씨가 나와 계십니다.
+Benny|A1|God kväll.|안녕하세요.
 Petra|B1|Enligt bolagets egna papper hade du assistans dygnet runt. Hur ofta kom det någon på natten?|회사 자체 서류에 따르면 24시간 보조를 받으셨습니다. 밤에는 얼마나 자주 누가 왔습니까?
 Benny|A2|Nästan aldrig. Mamma sov på soffan, men ingen var vaken med mig.|거의 안 왔어요. 엄마가 소파에서 잤지만, 저랑 같이 깨어 있는 사람은 없었어요.
 Petra|A2|Varför visar du ditt ansikte i kväll?|오늘 밤 왜 얼굴을 공개하시나요?
-Benny|B1|Jag är inte ett ärende. Jag är Benny. Och jag har varit ensam på nätterna i tre år.|나는 사건 번호가 아니에요. 베니예요. 그리고 3년 동안 밤마다 혼자였어요.
+Benny|B1|Jag är inte ett ärende. Jag är Benny. Och jag har varit ensam på nätterna i tre år.|저는 사건 번호가 아니에요. 베니예요. 그리고 3년 동안 밤마다 혼자였어요.
 Petra|B2|Omsorgia skriver i sitt svar till oss att de har polisanmält en extern leverantör och att varje krona ska gå till människan. Vad tänker du när du hör det?|Omsorgia는 저희에게 보낸 답변에서 외부 업체를 경찰에 고발했으며 모든 크로나는 사람에게 가야 한다고 밝혔습니다. 그 말을 들으면 어떤 생각이 드십니까?
 Benny|B2|Att jag har läst nationalekonomi i två år och vet exakt var deras kronor hamnade. Inte hos människan, i alla fall inte hos den här.|경제학을 2년째 공부하고 있으니 그 크로나가 정확히 어디로 갔는지 안다는 거요. 사람한테는 아니었어요. 적어도 이 사람한테는요.
 Petra|A2|Tack, Benny Lantz.|감사합니다, 베니 란츠 씨.
@@ -175,7 +175,7 @@ Ekwall|B1|Man offrar en löpare för att vinna partiet, Viktor. Det kallas schac
 | 용어 | **genmäle** | 반론문 | 보도 대상이 같은 매체에 싣는 반박 글. 스웨덴 언론윤리 규칙(*publicitetsregler*)은 사실관계 오류의 정정과 함께 정당한 반론의 기회를 주도록 요구한다. 보도 *전*의 반론 기회(*bemötande*, 답변 기한)와 보도 *후*의 반론문은 서로 다른 단계다 |
 
 ## 저널리즘·법 메모
-명예훼손(*förtal*)은 형법 5장에 있지만, 신문·방송에 실린 말은 출판자유법(TF)과 표현자유법(YGL)의 절차를 따른다. 보도 내용이 누군가를 깎아내리더라도, 그것을 알리는 것이 공익상 정당했고(*försvarligt*) 내용이 사실이거나 그렇게 믿을 상당한 근거(*skälig grund*)가 있었다면 처벌되지 않는다 — 기획에서 "합리적 근거(*försvarlig grund*)"라고 묶어 부른 두 단계이며, 라르스의 "각주 원고"는 이 두 번째 요건을 문장 하나하나에 미리 증명해 두는 작업이다. 또 형법상 명예훼손의 피해자는 사람이어서 회사인 Omsorgia는 고소인이 될 수 없고, 펠트나 에크발 같은 개인이 직접 사인소추(*enskilt åtal*)를 할 수 있다. 그때 피고가 되는 것은 기자도 취재원도 아닌 발행책임자(*ansvarig utgivare*) 한 사람이다 — 헌법의 단독책임(*ensamansvar*) 원칙이 기자와 취재원을 법정 밖에 두기 위해 있는 것이다. 공동 보도에서는 신문과 방송이 각자의 발행책임자를 두고, 반론 기한을 함께 지키며, 같은 시각 엠바고로 서로의 보도를 보호한다. 보도 전에 읽지도 않은 기사를 겨냥해 날아오는 소송 경고장은 법정이 아니라 편집국의 자기검열을 노리는 경우가 많아 *SLAPP*(공공 참여를 막기 위한 전략적 소송)이라 불린다.
+명예훼손(*förtal*)은 형법 5장에 있지만, 신문·방송에 실린 말은 출판자유법(TF)과 표현자유법(YGL)의 절차를 따른다. 보도 내용이 누군가를 깎아내리더라도, 그것을 알리는 것이 공익상 정당했고(*försvarligt*) 내용이 사실이거나 그렇게 믿을 상당한 근거(*skälig grund*)가 있었다면 처벌되지 않는다 — 라르스의 "각주 원고"는 이 두 번째 요건을 문장 하나하나에 미리 증명해 두는 작업이다. 또 형법상 명예훼손의 피해자는 사람이어서 회사인 Omsorgia는 고소인이 될 수 없고, 펠트나 에크발 같은 개인이 직접 사인소추(*enskilt åtal*)를 할 수 있다. 그때 피고가 되는 것은 기자도 취재원도 아닌 발행책임자(*ansvarig utgivare*) 한 사람이다 — 헌법의 단독책임(*ensamansvar*) 원칙이 기자와 취재원을 법정 밖에 두기 위해 있는 것이다. 공동 보도에서는 신문과 방송이 각자의 발행책임자를 두고, 반론 기한을 함께 지키며, 같은 시각 엠바고로 서로의 보도를 보호한다. 보도 전에 읽지도 않은 기사를 겨냥해 날아오는 소송 경고장은 법정이 아니라 편집국의 자기검열을 노리는 경우가 많아 *SLAPP*(공공 참여를 막기 위한 전략적 소송)이라 불린다.
 
 ## 문화·현안 메모
 - **위기 PR의 "썩은 사과" 프레임** — 의혹이 터지기 직전 기업이 먼저 하청 업체나 하급 관리자 한 명을 고발·정직시키고 "소수 개인의 일탈"로 규정하는 대응은 복지 업계 스캔들에서 반복돼 왔다. 기자들은 그래서 보도에 *질문을 보낸 시각과 고발 시각*을 나란히 적는다.

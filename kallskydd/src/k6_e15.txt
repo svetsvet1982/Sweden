@@ -6,7 +6,7 @@
 @intro **지난 이야기** — 영하 5도의 살트셰바덴 요트 보관소에서 프레드릭은 무너졌다. 2018년 나카의 음주 뺑소니, 블랙박스 영상을 들고 온 Nordhavn의 남자, 2019년 엘리아스의 이름, 그리고 9월 14일 밤의 데스크 내선. 그는 Klubben에 대해 모든 것을 말하겠다고 했다 — 단, 자신을 취재원으로 보호해 달라고. 사흘 뒤 노아는 결백을 인정받고 돌아왔고, 데얀은 중환자실에서 깨어났다. 그리고 그날 밤 11시, 마리아의 전화. "리딩외 다리에서 그의 차를 찾았어요. 문이 열려 있고, 휴대폰은 좌석 위에 있어요."
 @intro 사흘 뒤, 12월 13일 일요일 아침 7시. 바깥은 아직 캄캄하다. 한트베르카르가탄의 편집국에서 누군가 천장 불을 끄고, 계단 아래에서 노랫소리가 올라오기 시작한다.
 # 장면 1 — 일요일 아침 7시, Stockholmsposten 뉴스룸 (불 끈 데스크 층, 건전지 촛불, 사프란 번과 커피, 아무도 앉지 않는 데스크장 의자)
-Sofia|A2|Släck taklamporna, Agnes. Nu börjar vi.|천장 불 꺼 줘요, 아그네스. 이제 시작해요.
+Sofia|A2|Släck taklamporna, Agnes. Nu börjar vi.|천장 불 꺼 줘, 아그네스. 이제 시작하자.
 Agnes|B2|Jag har suttit under det där lysröret hela natten och läst andras misstag, och nu tar ni ifrån mig det enda ljus jag hade.|밤새 저 형광등 아래서 남들 실수만 읽었는데요. 이젠 하나 있던 불빛마저 뺏어 가시네요.
 Sofia|A1|Tänd ljusen, tärnor.|촛불 켜, 시녀들.
 Alva|A1|Pappa! Sitter den rakt?|아빠! 이거 똑바로 있어?
@@ -33,7 +33,7 @@ Elin|B1|Alla tittar på hans stol, Viktor. Ingen säger något, men alla tittar.
 Viktor|A2|Jag ser det. Ingen har suttit där sedan i torsdags.|보여. 목요일 이후로 아무도 거기 안 앉았어.
 Noah|B1|Någon har lagt en lussekatt på hans tangentbord. Jag vet inte om det är fint eller jättekonstigt.|누가 그 사람 키보드 위에 사프란 번을 하나 올려놨어요. 다정한 건지 엄청 이상한 건지 모르겠어요.
 Amira|B2|Det är både och. Folk vet inte hur man sörjer en chef som kanske ligger i havet, och jag vet inte ens om jag vill sörja honom.|둘 다야. 다들 바다에 있을지도 모르는 상사를 어떻게 애도해야 하는지 몰라. 그리고 난 그 사람을 애도하고 싶은지조차 모르겠어.
-Sofia|B2|Inte här, Amira. I dag sjunger vi, och det vi känner för honom får vänta till klockan två, när vi sitter i Källaren med dörren stängd.|여기선 안 돼요, 아미라. 오늘은 노래해요. 그 사람에 대해 느끼는 건 두 시까지 기다려요. Källaren에서 문 닫고 앉을 때까지.
+Sofia|B2|Inte här, Amira. I dag sjunger vi, och det vi känner för honom får vänta till klockan två, när vi sitter i Källaren med dörren stängd.|여기선 안 돼, 아미라. 오늘은 노래하자. 그 사람에 대해 느끼는 건 두 시까지 기다려. Källaren에서 문 닫고 앉을 때까지.
 Alva|A2|Pappa, såg du? Jag snubblade nästan i trappan.|아빠, 봤어? 계단에서 넘어질 뻔했어.
 Viktor|B1|Jag såg dig. Jag såg ingenting annat på hela morgonen.|봤어. 아침 내내 너 말고는 아무것도 안 봤어.
 Alva|B1|Liam skrev i natt. Jag berättar det för dig och mamma samtidigt i kväll, som vi lovade.|리암이 어젯밤에 연락했어. 오늘 저녁에 아빠랑 엄마한테 동시에 말할게. 약속한 대로.
@@ -78,9 +78,9 @@ Staffan|B1|Det tänker jag göra. Och ni ställer fortfarande rätt frågor, Hol
 Maria|B1|Om han hör av sig till dig, Viktor, så ringer du mig först. Före Sofia och före Säpo.|그가 너한테 연락하면, 빅토르, 나한테 먼저 전화해. 소피아보다, Säpo보다 먼저.
 Viktor|A1|Jag ringer dig.|전화할게.
 # 장면 3 — 오후 2시, Källaren (화이트보드에 빅토르의 글씨 두 줄, 종이 수첩만 허용, 노트북은 모두 닫힘)
-Sofia|B1|Kvällsbladet skrev i morse ”Chef på Stockholmsposten saknas efter bilfynd på Lidingöbron”. Med namn.|크벨스블라데트가 오늘 아침에 "스톡홀름스포스텐 간부, 리딩외 다리 차량 발견 뒤 실종"이라고 썼어요. 실명으로.
+Sofia|B1|Kvällsbladet skrev i morse ”Chef på Stockholmsposten saknas efter bilfynd på Lidingöbron”. Med namn.|크벨스블라데트가 오늘 아침에 "Stockholmsposten 간부, 리딩외 다리 차량 발견 뒤 실종"이라고 썼어. 실명으로.
 Elin|A2|Och vi? Vad skriver vi?|그럼 우리는요? 우린 뭐라고 써요?
-Sofia|B2|Vi skriver det som polisen bekräftar och inte ett ord mer. Inget namn innan familjen har sagt ja, och ingen spekulation om hur han försvann – allra minst när det gäller en av våra egna.|경찰이 확인한 것만 써요. 한 마디도 더 안 써요. 가족이 동의하기 전엔 이름도 없고, 어떻게 사라졌는지 추측도 없어요. 우리 사람 일이면 더더욱요.
+Sofia|B2|Vi skriver det som polisen bekräftar och inte ett ord mer. Inget namn innan familjen har sagt ja, och ingen spekulation om hur han försvann – allra minst när det gäller en av våra egna.|경찰이 확인한 것만 써. 한 마디도 더 안 써. 가족이 동의하기 전엔 이름도 없고, 어떻게 사라졌는지 추측도 없어. 우리 사람 일이면 더더욱.
 Noah|B2|Folk på nätet har redan bestämt sig för att han hoppade, och vissa skriver som om de hade stått bredvid och tittat.|인터넷에선 벌써 뛰어내렸다고 다들 정해 버렸어요. 어떤 사람들은 옆에 서서 보기라도 한 것처럼 써요.
 Lars|B2|Pressetiken säger att vi ska vara mycket försiktiga när det kan handla om självmord. Vi beskriver inga metoder, och vi gör ingen gåta av en människas död för att få klick.|언론윤리는 자살일 수도 있는 사안에선 아주 신중하라고 해요. 방법을 묘사하지 않고, 클릭 수를 위해 한 사람의 죽음을 수수께끼로 만들지 않습니다.
 Elin|B1|Du har skrivit något på tavlan, Viktor. Läs det högt, så att vi slipper låtsas att vi inte ser det.|화이트보드에 뭔가 쓰셨네요, 빅토르. 소리 내서 읽어 주세요. 안 보이는 척 안 해도 되게요.
@@ -99,18 +99,18 @@ Elin|A2|Vart tog pengarna vägen?|돈은 어디로 갔대요?
 Amira|B1|En enda överföring, till ett konto som Maria inte ville prata om. Mer fick jag inte.|송금 딱 한 건. 마리아가 말하고 싶어 하지 않은 계좌로. 거기까지밖에 못 들었어.
 Viktor|B2|Den som ska dö på en bro behöver inga pengar. Den som ska försvinna behöver allt han har, och den som vill att vi ska tro att han är död behöver ett konto som ser tomt ut.|다리에서 죽을 사람은 돈이 필요 없어. 사라질 사람은 가진 걸 전부 필요로 하지. 그리고 우리가 그가 죽었다고 믿기를 바라는 사람한테는 텅 비어 보이는 계좌가 필요하고.
 Noah|A2|Får jag? Jag har också en grej.|저도 돼요? 저도 하나 있어요.
-Sofia|A1|Varsågod, Noah.|말해요, 노아.
+Sofia|A1|Varsågod, Noah.|말해 봐, 노아.
 Noah|B1|Hans jobbtelefon finns i vårt system för borttappade telefoner. Hedvig gav mig läsrätt i två timmar i morse, och hon satt bredvid mig hela tiden.|그 사람 업무폰이 우리 분실폰 관리 시스템에 등록돼 있어요. 헤드비그 씨가 오늘 아침에 두 시간 읽기 권한을 줬고, 내내 제 옆에 앉아 있었어요.
 Amira|A1|Och?|그래서?
-Noah|B1|Telefonen pingar systemet var femte minut när den är på. Sista pingen kom 22.20, från Hammarby sjöstad. Enligt samtalet till 112 stod bilen på bron 22.55.|폰이 켜져 있으면 5분마다 시스템에 신호를 보내요. 마지막 신호가 22시 14분, 함마르뷔 셰스타드에서요. 112 신고 전화 기준으로 차가 다리에 서 있던 건 22시 55분이고요.
+Noah|B1|Telefonen pingar systemet var femte minut när den är på. Sista pingen kom 22.20, från Hammarby sjöstad. Enligt samtalet till 112 stod bilen på bron 23.05.|폰이 켜져 있으면 5분마다 시스템에 신호를 보내요. 마지막 신호가 22시 20분, 함마르뷔 셰스타드에서요. 112 신고 전화 기준으로 차가 다리에 서 있던 건 23시 5분이고요.
 Elin|B1|Så den var redan avstängd när bilen körde ut på bron.|그럼 차가 다리로 들어설 때 이미 꺼져 있었네요.
 Noah|A2|Hans telefon dog innan han ens kom fram till bron. Typ fyrtio minuter innan.|그 폰은 다리에 도착하기도 전에 꺼졌어요. 한 40분 전쯤.
 Amira|B1|Och ändå låg den mitt på sätet, som om han hade lagt ifrån sig den i sista sekunden.|그런데도 좌석 한가운데 있었지. 마지막 순간에 내려놓은 것처럼.
 Elin|B2|Varningsblinkers på, dörren öppen, telefonen mitt på sätet. Det är en scen, inte en olycka. Någon har tänkt på vad den som hittar bilen ska se först.|비상등 켜 놓고, 문 열어 두고, 폰은 좌석 한가운데. 이건 사고가 아니라 무대예요. 차를 발견할 사람이 맨 먼저 뭘 볼지 누군가 생각해 둔 거예요.
 Lars|B2|Eller en man som ville bli hittad snabbt, så att hans son inte skulle behöva vänta i veckor. Båda läsningarna ryms i samma bil.|아니면 아들이 몇 주씩 기다리지 않아도 되게 빨리 발견되고 싶었던 남자거나요. 두 해석이 같은 차 안에 다 들어갑니다.
 Viktor|B1|Därför skriver vi ingenting. Varken att han lever eller att han är död.|그래서 우린 아무것도 안 써. 살아 있다고도, 죽었다고도.
-Sofia|B2|Och ingenting av det här lämnar rummet. Inte till Kvällsbladet, inte till desken, inte till Hedvigs rapport. Om han lever kan varje rad vi skriver tala om för fel människor var de ska leta.|그리고 이 중 어떤 것도 이 방을 나가지 않아요. 크벨스블라데트에도, 데스크에도, 헤드비그 보고서에도. 그가 살아 있다면 우리가 쓰는 한 줄 한 줄이 엉뚱한 사람들한테 어디를 찾아야 할지 알려 줄 수 있어요.
-Amira|B1|Ni två vet något som vi andra inte vet. Du och Lars. Det syns på er.|두 분, 우리가 모르는 걸 알고 계시죠. 국장님이랑 라르스 씨. 얼굴에 다 보여요.
+Sofia|B2|Och ingenting av det här lämnar rummet. Inte till Kvällsbladet, inte till desken, inte till Hedvigs rapport. Om han lever kan varje rad vi skriver tala om för fel människor var de ska leta.|그리고 이 중 어떤 것도 이 방을 나가지 않아. 크벨스블라데트에도, 데스크에도, 헤드비그 보고서에도. 그가 살아 있다면 우리가 쓰는 한 줄 한 줄이 엉뚱한 사람들한테 어디를 찾아야 할지 알려 줄 수 있어.
+Amira|B1|Ni två vet något som vi andra inte vet. Du och Lars. Det syns på er.|두 사람, 우리가 모르는 걸 알고 있죠. 소피아랑 라르스 씨. 얼굴에 다 보여요.
 Lars|B2|Jag har tystnadsplikt, Amira, även mot människor som jag litar på. Och tystnadsplikten dör inte med människan.|저는 비밀유지 의무가 있어요, 아미라. 제가 믿는 사람들 앞에서도요. 그리고 비밀유지 의무는 사람과 함께 죽지 않습니다.
 Amira|A2|Varför säger du det just nu?|왜 하필 지금 그 말을 하세요?
 Lars|A1|Rent allmänt.|그냥 일반론이에요.
@@ -142,7 +142,7 @@ Viktor|B2|Han dog för sju år sedan, eftersom någon som jag litade på gav han
 Alva|A2|Litar du på någon, pappa?|아빠, 믿는 사람 있어?
 Viktor|A2|Jag litar på dig. Och på mamma. Det får räcka just nu.|난 너를 믿어. 엄마도. 지금은 그걸로 충분해.
 Karin|B1|Det är första gången på länge som du säger något sådant högt. Jag tänker inte göra en stor sak av det.|그런 말을 소리 내서 하는 거, 정말 오랜만이네. 크게 의미 두진 않을게.
-Alva|A2|Det gör jag. Jag skriver upp det.|난 둘 거야. 적어 놔야지.
+Alva|A2|Det gör jag. Jag skriver upp det.|난 크게 의미 둘 거야. 적어 놔야지.
 Karin|B1|Hon sover här i natt, så du kör henne till skolan i morgon. Klockan är halv elva, och jag har en tidig förhandling.|얘 오늘 밤엔 여기서 자. 그러니까 내일 학교엔 네가 데려다줘. 벌써 10시 반이고, 난 아침 일찍 재판이 있어.
 Viktor|A1|Kör försiktigt. Det är halt.|조심해서 운전해. 미끄러워.
 Karin|B2|Lås efter mig, och om någon ringer på i natt öppnar du inte förrän du vet vem det är. Jag menar det.|나 나가면 문 잠가. 그리고 오늘 밤 누가 초인종 누르면, 누군지 알기 전엔 열지 마. 진심이야.
@@ -168,7 +168,7 @@ Fredrik|A2|Klubbens bok. Allt finns här. Nu är jag din källa, Viktor.|클럽�
 | `A2` | **Alva går först med ljuskronan.** | 알바가 촛불 관을 쓰고 맨 앞에 서요. | *gå först*(맨 앞에서 걷다) ↔ *gå sist*(맨 뒤). *med* + 물건 = '~을 지니고·쓰고'. *ljuskrona*는 원래 '샹들리에'라는 뜻인데, 루시아의 머리 위 촛불 관도 같은 말로 부른다 |
 | `A2` | **Litar du på någon, pappa? — Jag litar på dig.** | 아빠, 믿는 사람 있어? — 난 너를 믿어. | *lita på* + 사람 = '~를 믿다·신뢰하다'(전치사 *på* 필수). 명사형은 6부의 핵심어 *förtroende*. *tro på*는 '존재·가능성을 믿다'(*tro på Gud*), *lita på*는 '기대도 된다고 믿다' |
 | `B1` | **Om Fredrik är död är det Klubben som tjänar mest på det.** | 프레드릭이 죽었다면, 그걸로 제일 이득을 보는 건 클럽이야. | *om*-절이 앞에 오면 주절은 동사가 먼저(*är det…*). *det är X som…* 강조 구문(utbrytning)으로 '바로 X가'를 부각한다. *tjäna på något* = '~로 이득을 보다' — 시리즈의 질문 *Vem tjänar på det?*의 평서문 버전 |
-| `B1` | **Vi letar en dag till. Sedan blir det en efterlysning.** | 하루 더 찾아요. 그다음엔 실종 수배예요. | 시간 + *till* = '~ 더'(*en dag till, fem minuter till, en kopp till*). *det blir* + 명사 = '~가 된다, ~로 넘어간다'. *efterlysning*은 경찰의 공개 수배이자 실종자 공개 수색 |
+| `B1` | **Vi letar en dag till. Sedan blir det en efterlysning, inte en räddningsinsats.** | 하루 더 찾아. 그다음엔 구조가 아니라 실종 수배야. | 시간 + *till* = '~ 더'(*en dag till, fem minuter till, en kopp till*). *det blir* + 명사 = '~가 된다, ~로 넘어간다'. *efterlysning*은 경찰의 공개 수배이자 실종자 공개 수색 |
 | `B2` | **Ingen hittar en kropp i decembervattnet, och det är kanske precis därför någon valde den bron.** | 12월의 바닷물에선 아무도 시신을 못 찾아. 어쩌면 바로 그래서 누군가 그 다리를 골랐는지도 몰라. | *precis därför* = '바로 그 때문에'. 부사 *kanske*가 *det är* 뒤에 붙어 단정을 누그러뜨린다. *ingen*(아무도 ~않다)이 주어인 문장 — 부정어가 문장 맨 앞에 서는 것도 가능하다 |
 | 구어 | **för prydligt för att vara sant** | 너무 깔끔해서 믿기지 않는 | 관용구 *för bra för att vara sant*(너무 좋아서 믿기지 않는다)의 변형. *för* + 형용사 + *för att* + 부정사 = '~하기엔 너무 …한'. 빅토르: *"Ett försvinnande utan ett enda spår? För prydligt för att vara sant."* |
 | 보안·법 | **särskilt personsäkerhetsarbete** | 특별 신변보호 | 스웨덴 경찰이 심각한 위협을 받는 증인·피해자 등에게 제공하는 보호 제도. 거처 이전, 경호, 신원 정보 보호, 경우에 따라 새로운 신원까지 포함된다. 마리아의 말처럼 전제는 하나 — 그 사람이 먼저 경찰에게 와야 한다 |

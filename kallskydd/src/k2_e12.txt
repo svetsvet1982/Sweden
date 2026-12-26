@@ -110,7 +110,7 @@ Lars|B2|Låt oss ändå anta att det leder dit. Vi kan skydda det hon berättar 
 Sofia|A2|Förklara skillnaden. Långsamt.|차이를 설명해 줘. 천천히.
 Lars|B2|Det hon berättar för oss omfattas av meddelarfriheten, och Försäkringskassan får inte straffa henne för att hon har pratat med en tidning. Men meddelarskyddet är inget frikort: om hon har tagit emot pengar för att fatta vissa beslut i tjänsten är det tagande av muta, och det brottet försvinner inte för att hon berättar om det för oss.|그녀가 우리에게 말하는 건 제보의 자유에 해당하고, 사회보험청은 그녀가 신문과 얘기했다는 이유로 처벌할 수 없습니다. 하지만 제보자 보호는 면죄부가 아니에요. 직무상 특정한 결정을 내리는 대가로 돈을 받았다면 그건 뇌물 수수죄고, 그 죄는 그녀가 우리에게 털어놓는다고 사라지지 않습니다.
 Viktor|B1|Hon kallar det ett lån. Det står ”Lån” på överföringen, och han har aldrig bett om pengarna tillbaka.|그녀는 대출이라고 해. 이체 메모에 "대출"이라고 적혀 있고, 그 남자는 한 번도 돈을 돌려 달라고 안 했어.
-Lars|B2|Ett räntefritt lån som ingen kräver tillbaka är också en förmån. Frågan är om förmånen hänger ihop med hennes tjänst, och det är precis dit dina tre datum pekar.|아무도 갚으라 하지 않는 무이자 대출도 이익입니다. 문제는 그 이익이 그녀의 직무와 연결돼 있느냐인데, 당신의 세 날짜가 가리키는 곳이 바로 거기죠.
+Lars|B2|Ett räntefritt lån som ingen kräver tillbaka är också en förmån. Frågan är om förmånen hänger ihop med hennes tjänst, och det är precis dit dina tre datum pekar.|아무도 갚으라 하지 않는 무이자 대출도 이익입니다. 문제는 그 이익이 그녀의 직무와 연결돼 있느냐인데, 그 세 날짜가 가리키는 곳이 바로 거기죠.
 Sofia|A1|Och handlingarna?|그리고 문서들은?
 Lars|B2|Ta inte emot några ärendeakter från henne. Det hon säger muntligt är skyddat, men den som lämnar ut en hemlig allmän handling är inte skyddad, och de akterna är fulla av människors diagnoser.|그녀한테서 사건 서류는 하나도 받지 마세요. 말로 하는 건 보호되지만, 비밀로 분류된 공문서를 내주는 사람은 보호받지 못합니다. 게다가 그 서류들엔 사람들의 진단명이 가득하고요.
 Amira|A2|Hon har inte erbjudit några. Bara hans telefon.|아무것도 주겠다고 안 했어요. 그 사람 폰뿐이에요.
@@ -141,7 +141,7 @@ Viktor|A2|Samma kväll som pengarna kom.|돈 들어온 바로 그날 밤이네.
 Amira|B1|Då är den streckade raden hel. Och här, torsdagen den trettionde: ”I morgon. Tre stycken. Listan kommer i kväll. M hälsar.”|그럼 점선이 실선이 됐어. 그리고 여기, 30일 목요일. "내일. 세 건. 목록은 오늘 밤 감. M이 안부 전해."
 Hanna|B1|Listan kom en timme senare. Tre personnummer, ingenting annat, och på fredagen efter två godkände jag dem.|목록은 한 시간 뒤에 왔어요. 개인번호 세 개, 그것 말고는 아무것도. 그리고 금요일 2시 넘어서 승인했어요.
 Viktor|A2|”M hälsar.” Står det i alla?|"M이 안부 전해." 전부 그렇게 써 있어요?
-Amira|B1|I nästan vartenda meddelande sedan våren 2024. Ibland bara ”M hälsar”, ibland ”M är nöjd”.|2024년 봄부터 거의 모든 메시지에요. 어떤 땐 "M이 안부 전해", 어떤 땐 "M이 만족해".
+Amira|B1|I nästan vartenda meddelande sedan våren 2024. Ibland bara ”M hälsar”, ibland ”M är nöjd”.|2024년 봄부터 거의 모든 메시지에 있어. 어떤 땐 "M이 안부 전해", 어떤 땐 "M이 만족해".
 Hanna|B1|Först trodde jag att M var hans sambo. Sedan slutade jag fråga.|처음엔 M이 그 사람 동거인인 줄 알았어요. 그러다 묻는 걸 그만뒀죠.
 Viktor|A2|Och det sista meddelandet?|마지막 메시지는요?
 Amira|B1|Torsdagen den tjugosjätte februari, kvart över fyra: ”Säg ingenting till någon. Vi löser det.”|2월 26일 목요일, 4시 15분. "아무한테도 아무 말 하지 마. 우리가 해결할게."
@@ -158,7 +158,7 @@ Viktor|B2|Inte nu. Skulle du bli åtalad tar vi upp den frågan igen, och jag vi
 Hanna|A2|Det är ärligt, i alla fall.|그래도 솔직하시네요.
 Viktor|B1|Jag lovar att skydda dig som källa. Jag kan inte lova att du slipper rubrikerna.|취재원으로서는 지키겠다고 약속해요. 헤드라인을 피하게 해 준다고는 약속 못 해요.
 Amira|A1|Vem är M, Hanna?|M이 누구예요, 한나 씨?
-Hanna|B1|Han som tog hand om mig kom från Nordhavn. Han sa alltid att Magnus hälsade.|날 관리한 사람은 Nordhavn에서 왔어요. 늘 마그누스가 안부 전한다고 했죠.
+Hanna|B1|Han som tog hand om mig kom från Nordhavn. Han sa alltid att Magnus hälsade.|절 관리한 사람은 Nordhavn에서 왔어요. 늘 마그누스가 안부 전한다고 했죠.
 @@footer
 ## 이번 화의 표현
 

@@ -2,7 +2,7 @@
 @subtitle (정체 노출)
 @meta 날짜|2026년 2월 27일 금요일 오후 2시 ~ 2월 28일 토요일 아침 6시경
 @meta 장소|Källaren (오후 2시, 보안 회의) → 노르비크, 베니의 아파트 거실 (밤 10시 45분 ~ 새벽 1시) → 베니의 현관과 계단 (새벽 1시 4분) → 쇠데르말름, 쇠데르 병원 응급실 (새벽 2시 40분) → Källaren (새벽 5시) → 헨릭의 볼보 안 (아침 6시)
-@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Elin** (엘린 셰크비스트, 28, 잠입 기자 — 위장 신분 "제니 칼손") · **Benny** (베니 란츠, 34, Trygga Händer 이용자) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 인턴) · **Lars** (라르스 몰린, 62, 법률고문) · **Alex** (알렉스, 27, 문을 두드리는 남자 — 극 중에서 이름이 불리지 않는다) · **Maria** (마리아 벤베리, 50, 경찰 국가작전국 경감) · *Mattias* (매티아스 브링크, 41, Trygga Händer 지역 관리자 — 문자로만)
+@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Elin** (엘린 셰크비스트, 28, 잠입 기자 — 위장 신분 "제니 칼손") · **Benny** (베니 란츠, 34, Trygga Händer 이용자) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 인턴) · **Lars** (라르스 몰린, 62, 법률고문) · **Alex** (알렉스, 27, 문을 두드리는 남자 — 극 중에서 이름이 불리지 않는다) · **Maria** (마리아 벤베리, 50, 경찰 국가작전국 경감) · *Mattias* (마티아스 브링크, 41, Trygga Händer 지역 관리자 — 문자로만)
 @intro **지난 이야기** — 빅토르는 노르비크 시청에 공문서를 청구해, 시의회 의장 페테르 산델이 청소 하청 사장 케네스 외른이 빌린 요트를 타고 스플리트에서 휴가를 보냈다는 사실을 확인했다. 산델의 아내는 시 재가 돌봄 조달을 따낸 Omsorgia 자회사의 이사였고, 세 번의 입찰은 모두 1점 차로 갈렸다. 그날 밤 빈 의장실에서 산델은 누군가와 통화하며 물었다. "무슨 여자? 베니네 집이라니?"
 @intro 사흘 뒤, 2월 27일 금요일 오후 2시. Källaren의 문이 닫혀 있다. 오늘 밤은 "제니"가 베니의 집에서 보내는 마지막 밤이고, 탁자 위에는 그 밤의 모든 것 — 시간, 위치, 신호 — 이 적힌 종이 한 장이 놓여 있다.
 # 장면 1 — 오후 2시, Källaren 보안 회의 (닫힌 문, 화이트보드에 그린 베니네 건물과 주차장, 탁자 위의 근무 계획서 한 장, 참석자 여덟 명)
@@ -10,10 +10,10 @@ Sofia|A2|Dörren är stängd. Är alla här?|문 닫았어. 다 왔지?
 Noah|A1|Åtta stycken. Jag räknade.|여덟 명이요. 세어 봤어요.
 Sofia|B2|Bra. Det här mötet handlar om en enda sak: att Elin kommer ut ur Trygga Händer i morgon bitti, utan att någon där hinner förstå varför. Viktor, tavlan.|좋아. 이 회의는 딱 하나 때문이야. 엘린이 내일 아침 일찍, 거기 누구도 이유를 알아채기 전에 Trygga Händer에서 빠져나오는 것. 빅토르, 칠판.
 Viktor|B1|I kväll har Elin sitt sista pass hos Benny. Det står inte på Mattias schema, eftersom Monika själv bad henne att ta natten.|오늘 밤이 엘린의 베니네 마지막 근무야. 마티아스 근무표엔 없어. 모니카가 직접 밤을 맡아 달라고 부탁했거든.
-Elin|B1|Hennes syster fyller sextio i Eskilstuna. Monika åker vid halv tio och kommer tillbaka i morgon förmiddag.|모니카 씨 언니가 에스킬스투나에서 환갑이에요. 9시 반에 출발해서 내일 오전에 돌아와요.
+Elin|B1|Hennes syster fyller sextio i Eskilstuna. Monika åker vid halv tio och kommer tillbaka i morgon förmiddag.|모니카 씨 동생이 에스킬스투나에서 환갑이에요. 9시 반에 출발해서 내일 오전에 돌아와요.
 Viktor|B1|Passet är från tio i kväll till sju i morgon, och allt som Henrik behöver veta står på det här papperet.|근무는 오늘 밤 10시부터 내일 아침 7시까지. 헨릭이 알아야 할 건 전부 이 종이에 적혀 있어.
 Henrik|B2|Jag står på parkeringen från kvart i tio, med fri sikt mot porten, och ingen går in i det huset utan att jag ser det, om det så är grannens katt.|난 9시 45분부터 주차장에 있을게. 현관이 훤히 보이는 데. 내가 못 보고 그 건물에 들어가는 건 아무도 없어. 이웃집 고양이라도.
-Amira|B1|Och baksidan? Det finns en dörr mot soprummet, som jag såg på ritningarna i bygglovet.|뒤쪽은? 쓰레기 보관실 쪽에 문이 하나 있잖아. 건축 허가 도면에서 봤어.
+Amira|B1|Och baksidan? Det finns en dörr mot soprummet, som jag såg på ritningarna i bygglovet.|뒤쪽은요? 쓰레기 보관실 쪽에 문이 하나 있잖아요. 건축 허가 도면에서 봤어요.
 Henrik|A2|Den är låst på natten. Jag kollade i tisdags.|그건 밤엔 잠겨. 화요일에 확인했어.
 Sofia|B2|Varje timme skickar du en rad från Jennys telefon till Henrik, inte bara när passet är slut. Ett pass som inte står på något schema är också ett pass som ingen annan håller koll på, så i natt vill jag ha det tätare.|매시간 제니 폰으로 헨릭한테 한 줄씩 보내. 근무 끝날 때만이 아니라. 어느 근무표에도 없는 근무는 아무도 챙겨 주지 않는 근무이기도 하니까, 오늘 밤은 더 촘촘하게 하고 싶어.
 Elin|A2|Varje timme. Jag ställer ett alarm på telefonen.|매시간. 폰에 알람 맞춰 둘게요.
@@ -88,7 +88,7 @@ Benny|A1|Dra ut den! Nu!|빼! 지금!
 Alex|A1|Öppna dörren!|문 열어!
 Benny|A2|Nu är den stängd. Stå bakom mig.|이제 닫혔어. 내 뒤에 서.
 Alex|A2|Öppna! Elin, jag vet att du är där.|열어! 엘린, 거기 있는 거 알아.
-Elin|A2|Benny. Han vet vad jag heter.|베니 씨. 저 사람이 내 이름을 알아요.
+Elin|A2|Benny. Han vet vad jag heter.|베니 씨. 저 사람이 제 이름을 알아요.
 Benny|A1|Larmet. Jag trycker.|알람. 누를게.
 Elin|A2|Och jag skriver till Henrik. Det snöar i Värnamo.|그리고 전 헨릭한테 쓸게요. 베르나모에 눈 온다.
 Alex|A1|Öppna, sa jag!|열라고 했지!
@@ -181,7 +181,7 @@ Henrik|A2|Int ett ord till nån. Int ens till folk på redaktionen.|아무한테
 - **안심 알람(*trygghetslarm*)** — 혼자 있는 시간이 있는 장애인·노인이 손목이나 목에 거는 비상 버튼. 누르면 지자체나 위탁 업체의 알람 센터(*larmcentral*)와 바로 통화가 연결되고, 센터가 직원이나 경찰을 보낸다.
 - **쇠데르 병원(*Södersjukhuset*, 줄여서 *SÖS*)** — 스톡홀름 남부 쇠데르말름에 있는 큰 응급 병원. 금요일 밤과 토요일 새벽은 응급실이 가장 붐비는 시간이다.
 - **스몰란드 말투** — 엘린의 "제니"는 *det är*를 *dä e*로, *jag*를 *ja*로 줄여 말한다. 두려움이나 충격 속에서 사람은 가장 오래 연습한 목소리로 돌아가곤 한다 — 엘린에게 그건 이제 자기 목소리가 아니라 제니의 목소리다.
-- ⚠️ Trygga Händer Assistans, Omsorgia, 노르비크 시, Zenit, 베니와 모니카 란츠, "알렉스", 매티아스 브링크는 모두 허구다. 실제 기관(경찰, 쇠데르 병원)은 배경으로만 등장한다.
+- ⚠️ Trygga Händer Assistans, Omsorgia, 노르비크 시, Zenit, 베니와 모니카 란츠, "알렉스", 마티아스 브링크는 모두 허구다. 실제 기관(경찰, 쇠데르 병원)은 배경으로만 등장한다.
 
 ## 다음 화 예고
 > 3월 2일 월요일, 순드뷔베리의 카페. 사회보험청 심사관 한나가 휴대폰 두 대 중 한 대를 엎어 두고, 다른 한 대를 빅토르 앞에 올려놓는다.
