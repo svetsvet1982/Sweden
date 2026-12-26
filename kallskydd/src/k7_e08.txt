@@ -3,8 +3,8 @@
 @meta 날짜|2027년 2월 10일 수요일 오전 7시 30분 ~ 저녁 6시 40분경 (Kungen이 아를란다에 송환된 다음 날, 영하 11도)
 @meta 장소|얼어붙은 리다르홀멘 강변, 물가에서 가장 가까운 벤치 — 세 개 가운데 하나 (오전 7시 30분) → 감라스탄 골목의 작은 카페, 창가 구석 자리 — 블랙커피 두 잔과 서류 봉투 하나 (오전 8시 5분) → 같은 카페, 출근 시각을 넘긴 시계 (오전 8시 35분) → Källaren 오프라인실 — 휴대폰은 문 옆 상자에 (오후 3시) → 같은 방, 상자에서 울리는 빅토르의 휴대폰 (저녁 6시 40분)
 @meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Gråsparven** (참새, 3부 14화부터 Signal로만 연락해 온 정부청사 내부의 익명 취재원 — 이번 화에서 처음 얼굴을 드러낸다) · **Servitrisen** (카페 종업원) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Lars** (라르스 몰린, 62, 법률고문 — 전화)
-@intro **지난 이야기** — 두바이의 빈 아파트에서 Kungen은 녹음기 앞에 앉았다. 돈은 한 푼도 받지 않았고, 처음으로 Ekwall의 이름을 자기 입으로 말했다. "Ekwall은 우리를 하청업자로 썼어. 국가들한테, 회사들한테." 사흘 뒤 그는 두바이에서 체포됐고, 어제 화요일 아를란다에 내렸다. 장부의 열두 번째 줄 "M."은 여전히 이름이 없다.
-@intro 일요일 밤, 아홉 달 동안 침묵하던 Signal 계정이 한 줄을 보냈다. 작은 회색 새의 프로필 사진, 마침표, 질문 없음. "Onsdag. 07.30. Ni väljer platsen. Skriv den inte." 빅토르는 수첩 한 장을 찢어 장소를 손으로 쓰고, 한 번만 볼 수 있는 사진으로 보냈다. 수요일 아침, 리다르홀멘의 물은 얼어 있다.
+@intro **지난 이야기** — 두바이의 빈 아파트에서 Kungen은 녹음기 앞에 앉았다. 돈은 한 푼도 받지 않았고, 처음으로 Ekwall의 이름을 자기 입으로 말했다. "Ekwall은 우리를 하청업자로 썼어. 국가들한테, 회사들한테." 이틀 뒤 그는 두바이에서 체포됐고, 어제 화요일 아를란다에 내렸다. 장부의 열두 번째 줄 "M."은 여전히 이름이 없다.
+@intro 그가 체포된 토요일 밤, 아홉 달 동안 침묵하던 Signal 계정이 한 줄을 보냈다. 작은 회색 새의 프로필 사진, 마침표, 질문 없음. "Onsdag. 07.30. Ni väljer platsen. Skriv den inte." 빅토르는 수첩 한 장을 찢어 장소를 손으로 쓰고, 한 번만 볼 수 있는 사진으로 보냈다. 수요일 아침, 리다르홀멘의 물은 얼어 있다.
 # 장면 1 — 오전 7시 30분, 리다르홀멘 강변 (얼어붙은 멜라렌 호수, 물가의 벤치 세 개, 눈 위를 뛰어다니는 참새들)
 Gråsparven|A2|Ni sitter på fel bänk.|엉뚱한 벤치에 앉아 계십니다.
 Viktor|A1|Förlåt?|네?
@@ -31,8 +31,8 @@ Viktor|B1|Hur fick du mitt nummer? Det frågade jag redan i maj, men du svarade 
 Gråsparven|B1|Det står på er tidnings webbplats, under ”Kontakta reportern”. Ni borde ta bort det.|당신네 신문 웹사이트 '기자에게 연락하기' 아래 있습니다. 지우시는 게 좋겠습니다.
 Viktor|A2|Var det så enkelt?|그렇게 간단했어요?
 Gråsparven|A2|Det mesta är enkelt. Därför missar folk det.|대부분은 간단합니다. 그래서 사람들이 놓칩니다.
-Viktor|A2|Du skrev i söndags. Efter nio månaders tystnad.|일요일에 쓰셨죠. 아홉 달 침묵 끝에.
-Gråsparven|B1|I söndags greps en man i Dubai. Då förstod jag att jag inte hade mycket tid kvar.|일요일에 두바이에서 한 남자가 체포됐습니다. 그때 제게 남은 시간이 많지 않다는 걸 알았습니다.
+Viktor|A2|Du skrev i lördags. Efter nio månaders tystnad.|토요일에 쓰셨죠. 아홉 달 침묵 끝에.
+Gråsparven|B1|I lördags greps en man i Dubai. Då förstod jag att jag inte hade mycket tid kvar.|토요일에 두바이에서 한 남자가 체포됐습니다. 그때 제게 남은 시간이 많지 않다는 걸 알았습니다.
 Viktor|A1|Tid för vad?|무슨 시간이요?
 Gråsparven|B2|Innan någon annan berättar för er vem jag är. Det vill jag hellre göra själv, på en bänk, med fåglarna som vittnen.|다른 누군가가 당신에게 제가 누군지 말해 버리기 전의 시간입니다. 그건 차라리 제가 직접 하겠습니다. 벤치에서, 새들을 증인 삼아.
 Viktor|A2|Du behöver inte säga ditt namn.|이름 말 안 하셔도 돼요.
@@ -120,7 +120,7 @@ Birgitta|B2|Skriv det som går att bevisa utan mig. Jag har rent mjöl i påsen,
 Viktor|B1|Jag vet vad en läcka kan kosta. Inte i papper, utan i människor.|유출이 뭘 대가로 치르게 하는지 알아요. 종이가 아니라 사람으로요.
 Birgitta|B1|Ja. Det är därför jag skrev till er och inte till någon annan.|네. 그래서 다른 누구도 아닌 당신에게 썼습니다.
 Viktor|A2|Vet någon hemma om det här?|집에 이 일을 아는 사람이 있어요?
-Birgitta|B1|Ingen. Min man dog för fyra år sedan. Han läste er tidning varje morgon och svor över korsordet, eftersom det var för lätt.|아무도 없습니다. 남편은 4년 전에 죽었습니다. 매일 아침 당신네 신문을 읽으면서 십자말풀이 욕을 했습니다. 너무 쉽다고.
+Birgitta|B1|Ingen. Min man dog för fyra år sedan. Han läste er tidning varje morgon och svor över korsordet, eftersom det var för lätt.|아무도 없습니다. 남편은 4년 전에 세상을 떠났습니다. 매일 아침 당신네 신문을 읽으면서 십자말풀이 욕을 했습니다. 너무 쉽다고.
 Viktor|A2|Klockan är nio. Du kommer för sent.|9시예요. 늦으시겠어요.
 Birgitta|B2|Jag har inte kommit för sent en enda gång på trettio år. I dag gör jag det med flit. Ge mig er hand.|30년 동안 한 번도 늦은 적이 없습니다. 오늘은 일부러 늦겠습니다. 손을 주십시오.
 Viktor|B1|Du tar av dig handsken, fast det är minus elva.|장갑을 벗으시네요, 영하 11도인데.
