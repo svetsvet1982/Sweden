@@ -5,19 +5,19 @@
 @meta 등장인물|**Elin Bergqvist** (엘린 베리크비스트, 36, Klarsyn 공동대표 — 감사 총괄) · **Jonas Ekholm** (요나스 에크홀름, 43, Klarsyn 공동대표 — 대외·조사) · **Amir Nouri** (아미르 누리, 29, Klarsyn 데이터·포렌식 분석가) · **Sofia Mäkinen** (소피아 매키넨, 32, Klarsyn 인터뷰·내부고발자 보호) · **Isabelle Nordvik** (이자벨 노르드비크, 38, Nordvik Fashion 지속가능성 책임자, 창업자의 딸, 보로스 대학 섬유공학 전공) · **Ewa Lindholm** (에바 린드홀름, 61, Nordvik Fashion 이사회 감사위원회 위원장, 전 제조업 CFO) · **Carl-Axel Hamrin** (칼-악셀 함린, 66, Nordvik Fashion 이사·감사위원, 은행가 출신, 창업자의 오랜 친구) · **Jukka Heikkinen** (유카 헤이킨넨, 58, 보로스 섬유 분류 공장장, 카야니 출신)
 @meta 이번 화의 도구|제한적 확신 vs 합리적 확신(begränsad / rimlig säkerhet) — 검증의 깊이가 보고 문구를 정한다. ① 합리적 확신: 충분한 증거를 모아 "모든 중요한 측면에서 맞다"고 적극적으로(positivt) 말한다. 재무제표 감사의 수준 ② 제한적 확신: 질문·분석·일부 대조만 한다. 그래서 "틀렸다고 볼 만한 사항이 발견되지 않았다"고 소극적으로(negativt) 말하거나, 발견된 사항을 밝힌다 ③ 문구는 수행한 작업보다 강해서는 안 된다 — '증명한다(visar)'와 '시사한다(tyder på)'는 다른 약속이다 ④ 범위·방법·한계를 보고서에 함께 적어, 읽는 사람이 확신의 수준을 오해하지 않게 한다
 @meta 스웨덴 현안|CSRD·EU 옴니버스와 그린워싱, 섬유 재활용 — EU 기업 지속가능성 보고 지침(CSRD)에 따라 대기업의 지속가능성 보고와 감사인 검토(제한적 확신)가 시작됐다. 그러나 EU 집행위원회는 2025년 2월 '옴니버스' 간소화 패키지를 제안했고, 4월에는 아직 보고를 시작하지 않은 기업들의 적용 시기를 2년 늦추는 이른바 'stop-the-clock' 지침이 채택됐다. 적용 범위와 보고 내용의 축소는 2025년 가을 현재 아직 협상 중이다. 한편 스웨덴에서는 2025년 1월부터 지자체가 섬유 폐기물의 분리수거를 맡게 되었지만, 수거된 옷 가운데 다시 옷이 되는 비율은 매우 낮다
-@intro **지난 이야기** — Region Mälarvik 정형외과의 대기열은 서류상 지역에서 가장 깔끔했다. 그러나 아미르는 수술 기한 직전, 85~89일째에 환자들이 '환자 본인 선택 대기'로 옮겨지는 패턴을 찾아냈다. 표본 조사에서 연락이 닿은 환자 대부분은 기다리겠다고 요청한 적이 없었다. 행정과장 라르스 뉘크비스트는 접근성 보너스와 지역 사무국의 메일을 털어놓았고, 팀은 오래 다툰 끝에 보고서의 결론을 정했다. "구조는 설명하지만 면죄하지 않는다." 보고서가 나간 뒤 지역 집행위원장이 사임했고, 1,340명의 환자에게 편지가 나갔다. 퍼-울로프는 말했다. "지금은 당신들이 인기네요. 보통 오래가진 않지만."
-@intro 그 다음 날, 11월 4일 화요일. 이번 의뢰인은 지자체가 아니라 상장 기업이다. 스톡홀름 증시에 상장된 패션 기업 Nordvik Fashion — 북유럽 매장 140곳, 직원 약 2,100명, 매출 약 42억 크로나. 1979년 보로스 장터의 좌판에서 시작한 회사다. 이사회 감사위원회가 검토를 맡기려는 것은 보고서 전체가 아니라 단 한 문장이다. 그 문장은 지금 스톡홀름의 모든 버스 정류장 포스터에도 붙어 있다.
+@intro **지난 이야기** — Region Mälarvik 정형외과의 대기열은 서류상 지역에서 가장 깔끔했다. 그러나 아미르는 수술 기한 직전, 85~89일째에 환자들이 '환자 선택 대기'로 옮겨지는 패턴을 찾아냈다. 표본 조사에서 연락이 닿은 환자 대부분은 기다리겠다고 요청한 적이 없었다. 행정과장 라르스 뉘크비스트는 접근성 보너스와 지역 사무국의 메일을 털어놓았고, 팀은 오래 다툰 끝에 보고서의 결론을 정했다. "구조는 설명하지만 면죄하지 않는다." 보고서가 나간 뒤 지역 집행위원장이 사임했고, 1,340명의 환자에게 편지가 나갔다. 퍼-울로프는 말했다. "지금은 당신들이 인기네요. 보통 오래가진 않지만."
+@intro 그다음 날, 11월 4일 화요일. 이번 의뢰인은 지자체가 아니라 상장 기업이다. 스톡홀름 증시에 상장된 패션 기업 Nordvik Fashion — 북유럽 매장 140곳, 직원 약 2,100명, 매출 약 42억 크로나. 1979년 보로스 장터의 좌판에서 시작한 회사다. 이사회 감사위원회가 검토를 맡기려는 것은 보고서 전체가 아니라 단 한 문장이다. 그 문장은 지금 스톡홀름의 모든 버스 정류장 포스터에도 붙어 있다.
 # 장면 1 — 노르말름, Nordvik Fashion AB 본사 7층 회의실, 11월 4일 화요일 오전 9시
 Ewa|B1|Tack för att ni kunde komma med så kort varsel. Kaffe? Det är ekologiskt – det kan jag i alla fall garantera.|이렇게 급하게 와 주셔서 고마워요. 커피 드릴래요? 유기농이에요. 그것만큼은 제가 보장할 수 있어요. (11월 4일 화요일 오전 9시. Nordvik Fashion 본사 7층 회의실. 유리벽 너머로 쇼룸의 겨울 컬렉션이 보인다. 벽에는 대형 캠페인 포스터. 매장 회수함에 낡은 스웨터를 넣는 손, 그리고 커다란 글씨 "30 % ANDRA CHANSEN". 감사위원회 위원장 에바 린드홀름이 컵을 내민다)
 Elin|A2|Ja tack, gärna. Svart.|네, 감사합니다. 블랙으로요.
 Ewa|B2|Då börjar vi. Jag har bett Isabelle att sitta med, eftersom det är hennes avdelning som har tagit fram siffran. Men uppdraget kommer från revisionsutskottet, inte från henne.|그럼 시작하죠. 이자벨에게 함께 앉아 달라고 했어요. 그 숫자를 만든 게 이자벨 부서니까요. 하지만 의뢰는 이자벨이 아니라 감사위원회에서 나가는 거예요.
 Isabelle|B1|Och jag vill gärna att ni granskar den. Jag är helt säker på att den håller.|그리고 저도 꼭 검증받고 싶어요. 그 숫자가 맞다고 확신하거든요. (재활용 울 소재라고 적힌 진녹색 카디건 차림. 노트북을 열어 둔 채 똑바로 앉아 있다)
 Jonas|B1|Bra. Då börjar vi med själva meningen. Exakt vad står det i hållbarhetsrapporten?|좋습니다. 그럼 문장 자체부터 시작하죠. 지속가능성 보고서에 정확히 뭐라고 쓰여 있나요?
-Isabelle|B1|”30 procent av materialet i våra plagg är återvunnet.” Det står på sidan 14 och i hela vårkampanjen.|"저희 의류 소재의 30%는 재활용 소재입니다." 14쪽에 있고, 봄 캠페인 전체에도 들어가 있어요. ('14쪽'이라는 말에 엘린의 볼펜이 잠깐 멈춘다)
+Isabelle|B1|”30 procent av materialet i våra plagg är återvunnet.” Det står på sidan 14 och i hela kampanjen.|"저희 의류 소재의 30%는 재활용 소재입니다." 14쪽에 있고, 캠페인 전체에도 들어가 있어요. ('14쪽'이라는 말에 엘린의 볼펜이 잠깐 멈춘다)
 Amir|B2|Trettio procent av vad? Av vikten, av antalet plagg eller av inköpsvärdet? Det ger tre helt olika siffror.|무엇의 30%죠? 무게, 의류 개수, 아니면 구매 금액? 셋은 완전히 다른 숫자가 나와요.
 Isabelle|B2|Av vikten. Förra året köpte vi in ungefär 5 800 ton fiber, och 1 740 ton av det var återvunnet. Det är trettio procent jämnt.|무게요. 작년에 섬유를 약 5,800톤 구매했고, 그중 1,740톤이 재활용 소재였어요. 딱 30%예요.
 Elin|C1|Jämnt. Verkligheten brukar sällan vara så tillmötesgående.|딱이라. 현실은 보통 그렇게까지 친절하지 않은데요. (노란 노트에 1740 ÷ 5800이라고 적는다)
-Ewa|C1|Låt mig förklara varför vi har bett om det här. I september publicerade en forskare vid Högskolan i Borås en debattartikel om modebranschens återvinningslöften, och vi nämndes – inte som värst, men vi nämndes. Styrelsen ska besluta om att förlänga kampanjen den 13 november.|왜 이걸 의뢰했는지 설명드릴게요. 9월에 보로스 대학의 한 연구자가 패션업계의 재활용 약속에 관한 기고문을 냈는데, 저희가 언급됐어요. 최악의 사례로는 아니었지만, 언급은 됐죠. 이사회는 11월 13일에 캠페인 연장을 결정해요.
+Ewa|C1|Låt mig förklara varför vi har bett om det här. I september publicerade en forskare vid Högskolan i Borås en debattartikel om modebranschens återvinningslöften, och vi nämndes – inte bland de värsta, men vi nämndes. Styrelsen ska besluta om att förlänga kampanjen den 13 november.|왜 이걸 의뢰했는지 설명드릴게요. 9월에 보로스 대학의 한 연구자가 패션업계의 재활용 약속에 관한 기고문을 냈는데, 저희가 언급됐어요. 최악의 사례로는 아니었지만, 언급은 됐죠. 이사회는 11월 13일에 캠페인 연장을 결정해요.
 Jonas|B2|Och i vår kommer er första hållbarhetsrapport enligt EU:s nya regler, CSRD. Den ska också granskas av er revisor.|그리고 내년 봄엔 EU 새 규정, CSRD에 따른 귀사의 첫 지속가능성 보고서가 나오죠. 그것도 귀사 회계감사인이 검토하게 되고요.
 Ewa|B2|Precis. Vår revisor granskar rapporten som helhet. Men den här enskilda meningen står också på varenda affisch, och där granskar ingen någonting.|맞아요. 저희 감사인은 보고서를 전체로서 검토하죠. 하지만 이 한 문장은 모든 포스터에도 붙어 있고, 거기서는 아무도 아무것도 검토하지 않아요.
 Jonas|B1|Så vad är frågan bakom frågan? Vill ni veta om siffran är sann, eller om ni kan fortsätta säga den?|그럼 질문 뒤의 질문은 뭘까요? 숫자가 사실인지 알고 싶으신 건가요, 아니면 그 말을 계속해도 되는지 알고 싶으신 건가요?
@@ -72,12 +72,12 @@ Sofia|A2|Jag vet. Jag åker. Termosen är redan packad.|알아요. 제가 갈게
 # 장면 3 — 보로스 비아레드 산업단지, 섬유 분류 공장 Sjuhärads Textilsortering, 11월 6일 목요일 오전 10시
 Jukka|A2|Välkomna till Viared. Ta på er västarna, det kör truckar här hela tiden.|비아레드에 오신 걸 환영해요. 조끼 입으세요. 여기는 지게차가 쉴 새 없이 다녀요. (11월 6일 목요일 오전 10시. 보로스 외곽 비아레드 산업단지의 섬유 분류 공장. 천장까지 쌓인 흰 자루들. 컨베이어 벨트 옆에서 작업자 열댓 명이 옷을 한 벌씩 집어 칸마다 던진다. 공장장 유카는 굵은 핀란드어 억양으로 말한다)
 Sofia|A2|Mistä päin Suomea olet kotoisin? Förlåt – jag hörde det direkt.|(핀란드어로) 핀란드 어디 출신이세요? 죄송해요, 바로 들려서요.
-Jukka|B1|Kajaanista! Men jag har bott i Borås sedan 1989. Jag kom hit för textilindustrins skull, och när den försvann blev jag kvar med kläderna.|(핀란드어로) 카야니요! 그래도 1989년부터 보로스에 살았어요. 섬유 산업 때문에 왔는데, 산업이 사라지고 나니 옷이랑 같이 남게 됐죠. (크게 웃는다)
+Jukka|B1|Kajaanista! Men jag har bott i Borås sedan 1989. Jag kom hit för textilindustrins skull, och när den försvann blev jag kvar med kläderna.|(핀란드어로) 카야니요! (다시 스웨덴어로) 그래도 1989년부터 보로스에 살았어요. 섬유 산업 때문에 왔는데, 산업이 사라지고 나니 옷이랑 같이 남게 됐죠. (크게 웃는다)
 Isabelle|B1|Min pappa började också här. Han sålde kläder på Stora torget innan han öppnade sin första butik.|저희 아버지도 여기서 시작하셨어요. 첫 매장을 열기 전에 대광장에서 옷을 파셨죠.
 Jukka|A2|Nordvik? Då är det era lådor. Kom, jag visar.|Nordvik이요? 그럼 그쪽 회수함이네요. 오세요, 보여 드릴게요.
 Jonas|B1|Hur mycket kom från Nordvik förra året?|작년에 Nordvik에서 온 게 얼마나 돼요?
 Jukka|B1|Ungefär 410 ton. Och sedan kommunerna började samla in textil i januari får vi mycket mer från alla håll – men inte fler köpare.|약 410톤이요. 그리고 1월에 지자체들이 섬유를 수거하기 시작한 뒤로는 사방에서 훨씬 많이 들어와요. 사 갈 사람은 늘지 않았는데요.
-Isabelle|A2|Vad händer med kläderna sen?|그 다음에 옷은 어떻게 돼요?
+Isabelle|A2|Vad händer med kläderna sen?|그다음에 옷은 어떻게 돼요?
 Jukka|B2|Ungefär 58 procent är tillräckligt hela för att säljas som second hand. Det mesta går på export – till Polen, Litauen och en del till Kenya.|약 58%는 중고로 팔 수 있을 만큼 멀쩡해요. 대부분은 수출돼요. 폴란드, 리투아니아, 일부는 케냐로요.
 Amir|A2|Och resten?|나머지는요?
 Jukka|B1|27 procent blir trasor, isolering och fyllning. Tolv procent bränns. Och tre procent blir ny fiber.|27%는 걸레, 단열재, 충전재가 돼요. 12%는 태우고요. 그리고 3%가 새 섬유가 돼요.
@@ -136,7 +136,7 @@ Jonas|A2|Svara ja. Och lägg på – klockan är 21.59.|좋다고 답해. 그리
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A2` | **Vad händer med kläderna sen?** | 그 다음에 옷은 어떻게 돼요? | *Vad händer med …?* = ~은 어떻게 되나요? *sen* 은 *sedan*(그 다음에)의 구어형. 과정의 다음 단계를 물을 때 가장 쉬운 질문 |
+| `A2` | **Vad händer med kläderna sen?** | 그다음에 옷은 어떻게 돼요? | *Vad händer med …?* = ~은 어떻게 되나요? *sen* 은 *sedan*(그다음에)의 구어형. 과정의 다음 단계를 물을 때 가장 쉬운 질문 |
 | `A2` | **Ta på er västarna.** | 조끼 입으세요. | *ta på sig* = (옷을) 입다. 여러 사람에게 말하니 재귀대명사가 *er*. 반대말은 *ta av sig*(벗다) |
 | `B1` | **Certifikatet säger att materialet är återvunnet, men ingen har kontrollerat det.** | 인증서엔 재활용 소재라고 돼 있지만 아무도 확인하지 않았어요. | 서류가 주어가 되는 *säger* (= ~라고 쓰여 있다). *återvunnen* 은 *återvinna*(재활용하다)의 과거분사: *återvunnet material*, *återvunna fibrer* |
 | `B1` | **Vart tar kläderna vägen?** | 옷들은 어디로 가나요? | *ta vägen* = (사람·물건이) 어디로 가 버리다. 방향을 묻는 *vart* 와 함께 쓴다(*var* 가 아님) |
@@ -158,4 +158,4 @@ Jonas|A2|Svara ja. Och lägg på – klockan är 21.59.|좋다고 답해. 그리
 - **분모와 정의부터** — "30%"를 들으면 먼저 "무엇의 30%인가"를 묻는다(무게·개수·금액). 그다음 분자를 이루는 근거(거래 인증서)를 출처까지 거슬러 올라가 확인하고, 검증할 수 없는 부분은 '사기'로 단정하지 말고 **빼고 다시 계산**해 범위로 보여 준다(30% → 25.5%). 그리고 숫자가 맞더라도 그림과 맥락이 주는 인상이 사실과 같은지를 따로 본다.
 
 ## 다음 화 예고 — Tunneln
-**3부 12화.** 11월 12일, 지하철 연장 공사 *Östra länken*의 현장 사무소. 3년 지연, 예산 40억 초과. 사업단장 안데르스 홀름은 숨기지 않는다. "처음 예산이 틀렸다는 건 누구나 알았어요." 문제는 틀린 숫자가 아니라, 의회에 보고된 숫자가 내부 추정과 2년 동안 달랐다는 것이다. 엘린과 아미르는 예산의 이력을 시점별로 쌓아 '누가 언제 알았나'를 찾는다. 터널 안, 젖은 바위벽 앞에서 요나스는 키루나 광산의 아버지를 떠올린다. 그리고 그날 밤 알뷔의 이층 침대 방에서, 아미르는 다니얄의 휴대전화에 뜬 메시지를 본다. "쉬운 돈. 주소 하나에 물건 하나."
+**3부 12화.** 11월 12일, 지하철 연장 공사 *Östra länken*의 현장 사무소. 3년 지연, 예산 40억 초과. 사업단장 올라 브링크는 숨기지 않는다. "첫 예산이 너무 낮다는 건 다 알았어요." 문제는 틀린 숫자가 아니라, 의회에 보고된 숫자가 내부 추정과 2년 동안 달랐다는 것이다. 엘린과 아미르는 예산의 이력을 시점별로 쌓아 '누가 언제 알았나'를 찾는다. 터널 안, 젖은 바위벽 앞에서 요나스는 키루나 광산의 아버지를 떠올린다. 그리고 그날 밤 알뷔의 이층 침대 방에서, 아미르는 다니얄의 휴대전화에 뜬 메시지를 본다. "쉬운 돈. 주소 하나에 물건 하나."

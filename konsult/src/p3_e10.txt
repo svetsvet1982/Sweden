@@ -14,7 +14,7 @@ Elin|B1|Tio dagar för ett helt nytt kapitel. Vi gör det, men vi skriver tydlig
 Jonas|A2|Hur gick det i Solna?|솔나는 어떻게 됐어?
 Elin|A2|Bra. Charlotte läste rapporten högt. Ingen avbröt.|좋았어. 샤를로테가 보고서를 소리 내서 읽었어. 아무도 끼어들지 않았고.
 Per-Olof|B1|Tilläggsuppdraget är på 120 000 kronor, med ett tak på 140 000. Det står i dagens protokoll, så att ingen kan säga att vi bestämde det i korridoren.|추가 의뢰는 12만 크로나, 상한은 14만이에요. 오늘 회의록에 적혀 있으니, 아무도 우리가 복도에서 정했다고 말하지 못할 겁니다.
-Sofia|B1|Innan vi börjar med köerna – hur gick intervjuerna förra veckan? Jag var ju bara med på den första.|대기열 시작하기 전에요. 지난주 인터뷰는 어떻게 됐어요? 저는 첫 번째만 같이 갔잖아요.
+Sofia|B1|Innan vi börjar med köerna – hur gick intervjuerna? Jag var ju bara med på den första.|대기열 시작하기 전에요. 인터뷰는 어떻게 됐어요? 저는 첫 번째만 같이 갔잖아요.
 Jonas|B2|Johan Wester sa i går att han skickade Brännströms brev vidare till riskgruppen och utgick från att det hanterades. Monica Strid säger att hon aldrig har sett loggen. Alla skickade vidare, ingen tog emot.|요한 베스테르는 어제, 브렌스트룀의 편지를 위험 관리 그룹에 넘겼고 처리되는 줄 알았다고 했어. 모니카 스트리드는 로그를 본 적이 한 번도 없대. 다들 넘기기만 했고, 받은 사람은 없어.
 Amir|B2|Och versionshistoriken som kom i fredags visar att alla tre statusändringarna gjordes från samma dator i programkontorets projektrum. En dator som fem personer delar.|그리고 지난 금요일에 온 변경 이력을 보면, 상태 변경 세 번이 전부 사업단 프로젝트룸의 같은 컴퓨터에서 이뤄졌어요. 다섯 명이 같이 쓰는 컴퓨터요.
 Elin|C1|Då får det kapitlet vila tills vi har fått skriftliga svar från alla fem. Nu till köerna – visa oss det som fick dig att ringa mig klockan sju i morse.|그럼 그 장은 다섯 명 모두에게서 서면 답변을 받을 때까지 묵혀 두자. 이제 대기열. 오늘 아침 7시에 나한테 전화하게 만든 걸 보여 줘.
@@ -43,7 +43,7 @@ Per-Olof|B1|Och samtalen? Patientuppgifterna får inte lämna regionen.|그럼 �
 Jonas|B1|Då ringer vi härifrån. Har ni ett rum med en telefon och en dörr som går att stänga?|그럼 여기서 전화하죠. 전화 있고 문 닫히는 방 있어요?
 Per-Olof|A2|I källaren. Det är inte vackert, men det finns kaffe.|지하에 있어요. 예쁘진 않지만 커피는 있어요.
 # 장면 2 — Region Mälarvik 청사 지하 기록실, 10월 23일 목요일 오전 10시
-Sofia|B1|Linus artikel låg ute i går morse. Har någon på regionen sagt något om den?|리누스 기사 어제 아침에 나왔잖아. 지역 쪽에서 누가 뭐라고 했어? (10월 23일 목요일 오전 10시. 청사 지하 기록실. 회색 서류철이 가득한 철제 선반, 깜빡이는 형광등, 탁상 전화 두 대와 보온병 커피. 지역은 어제 표본으로 뽑힌 환자 100명에게 '감사인이 전화할 수 있다'는 편지를 보냈다. 두 사람은 아침 8시부터 전화를 돌리고 있다)
+Sofia|B1|Linus artikel låg ute i går morse. Har någon på regionen sagt något om den?|리누스 기사 어제 아침에 나왔잖아. 지역 쪽에서 누가 뭐라고 했어? (10월 23일 목요일 오전 10시. 청사 지하 기록실. 회색 서류철이 가득한 철제 선반, 깜빡이는 형광등, 탁상 전화 두 대와 보온병 커피. 지역은 그저께 표본으로 뽑힌 환자 100명에게 '감사인이 전화할 수 있다'는 편지를 보냈다. 두 사람은 아침 8시부터 전화를 돌리고 있다)
 Amir|B2|Presstjänsten svarade att riskerna ”hanterades enligt gällande rutiner”, men ingen har påstått att han har fel i sak. Nästa på listan: slump 23, en kvinna på 74, knä.|공보실은 위험이 "현행 절차에 따라 관리되었다"고 답했어. 그런데 기사 내용이 틀렸다고 한 사람은 아무도 없어. 다음은 무작위 23번, 74세 여성, 무릎.
 Sofia|B1|Hej, jag heter Sofia Mäkinen och ringer på uppdrag av Region Mälarviks revisorer. Har du fått vårt brev?|안녕하세요, 저는 소피아 매키넨이고, Region Mälarvik 감사인들의 의뢰로 전화드렸어요. 저희 편지 받으셨어요? (수화기를 든다)
 Ulla|A2|Ja, det kom i går. Men jag förstod inte riktigt vad det gällde.|네, 어제 왔어요. 그런데 무슨 얘긴지 잘 모르겠더라고요.
@@ -55,8 +55,8 @@ Sofia|B1|I journalen står det att du själv ville vänta. Har någon från sjuk
 Ulla|B1|Nej, ingen har ringt. I juni fick jag ett brev om att jag stod kvar i kön. Det var allt.|아뇨, 아무도 전화 안 했어요. 6월에 아직 대기열에 있다는 편지를 받았어요. 그게 다예요.
 Sofia|B2|Tack, Ulla. Jag kan inte lova dig någon tid i dag, men jag kan lova att det du har berättat kommer med i underlaget som revisorerna får läsa.|고마워요, 울라. 오늘 수술 날짜를 약속드릴 순 없지만, 지금 해 주신 이야기가 감사인들이 읽을 자료에 들어간다는 건 약속드릴 수 있어요.
 Ulla|A2|Det är ju något. Tack för att du ringde.|그래도 그게 어디예요. 전화 줘서 고마워요.
-Amir|B1|Hon är den sjunde av tio i dag som säger nästan samma sak: ”Ingen har ringt.”|오늘 열 명 중에 일곱 번째야. 거의 같은 말을 하는 사람. "아무도 전화 안 했어요." (소피아가 수화기를 내려놓자 화면에서 눈을 떼지 않고)
-Sofia|B2|Skriv ner exakt vad hon sa, inte vår sammanfattning. Och kom ihåg att hon inte minns något samtal – det är inte samma sak som att inget samtal ägde rum.|울라가 한 말을 그대로 적어. 우리 요약 말고. 그리고 기억해. 울라가 통화를 기억 못 한다는 거지, 통화가 없었다는 것과 같은 게 아니야.
+Amir|B1|Hon är den sjunde av tio i dag som säger nästan samma sak: ”Ingen har ringt.”|오늘 거의 같은 말을 한 사람이 열 명 중에 벌써 일곱 번째야. "아무도 전화 안 했어요." (소피아가 수화기를 내려놓자 화면에서 눈을 떼지 않고)
+Sofia|B2|Skriv ner exakt vad hon sa, inte vår sammanfattning. Och kom ihåg att hon inte minns något samtal – det är inte samma sak som att inget samtal ägde rum.|울라가 한 말을 그대로 적어. 우리 요약 말고. 그리고 기억해. 울라가 통화를 기억 못 한다는 건, 통화가 없었다는 것과 같은 게 아니야.
 Amir|B2|Jag vet. Därför jämför jag med planeringsenhetens telefonlogg. Från mars till juli finns det inte ett enda utgående samtal till hennes nummer.|알아. 그래서 수술 계획팀 통화 기록이랑 맞춰 보는 거야. 3월부터 7월까지 울라 번호로 건 전화는 단 한 통도 없어.
 Sofia|A2|Bra. Nästa.|좋아. 다음.
 Amir|B1|Risk 07. En man på 58 som väntar på en ny höft. Jag tar honom, du har pratat i två timmar.|위험 7번. 고관절 수술 기다리는 58세 남성. 이번엔 내가 할게. 너 두 시간째 통화했잖아.
@@ -82,7 +82,7 @@ Lars|C1|Vi började helt enkelt registrera korrekt. Tidigare var vi slarviga: pa
 Elin|C1|Vi har frågat. Ögonkliniken och öron-näsa-hals här på sjukhuset ligger på sex till åtta procent, och de lyder under exakt samma regler. Ingen av dem har en topp tre dagar före gränsen.|물어봤어요. 이 병원 안과와 이비인후과는 6에서 8% 사이고, 똑같은 규정을 따라요. 그리고 기한 사흘 전에 급증하는 곳은 하나도 없어요.
 Lars|B2|Ortopedi är inte ögon. Våra patienter är äldre, de har barnbarn som ska passas och sommarstugor som ska öppnas. Många vill faktiskt vänta.|정형외과는 안과가 아니에요. 우리 환자들은 나이가 더 많고, 돌봐야 할 손주가 있고, 열어야 할 여름 별장이 있어요. 정말로 기다리고 싶어 하는 사람이 많아요.
 Sofia|B1|Vi har ringt patienter i ett slumpmässigt urval. Av de 41 som vi nådde säger 33 att de aldrig har bett om att få vänta.|저희가 무작위 표본으로 환자들에게 전화를 했어요. 연락이 닿은 41명 중 33명이 기다리겠다고 요청한 적이 없다고 해요.
-Lars|B2|Folk minns inte vad de har sagt i telefon för fyra månader sedan. Det vet du lika väl som jag.|사람들은 넉 달 전에 전화로 뭐라고 했는지 기억 못 해요. 그건 당신도 나만큼 잘 알잖아요.
+Lars|B2|Folk minns inte vad de har sagt i telefon för fyra månader sedan. Det vet du lika väl som jag.|사람들은 넉 달 전에 전화로 뭐라고 했는지 기억 못 해요. 그건 당신도 저만큼 잘 알잖아요.
 Sofia|B2|Det stämmer, och därför har vi också gått igenom planeringsenhetens telefonlogg. För de flesta av dem finns det inget samtal alls före omregistreringen.|맞아요. 그래서 수술 계획팀 통화 기록도 함께 살펴봤어요. 그중 대부분은 재분류 전에 통화 자체가 없었어요.
 Lars|A2|Inget samtal alls?|통화가… 아예 없었다고요? (커피 컵을 내려놓는다)
 Jonas|B2|Lars, vi är inte här för att sätta dit någon. Vi vill förstå hur en klinik som kämpade blev bäst i regionen på ett år. Vad hände våren 2024?|라르스, 저희는 누굴 잡으러 온 게 아니에요. 고전하던 병원이 어떻게 1년 만에 지역 최고가 됐는지 이해하고 싶은 거예요. 2024년 봄에 무슨 일이 있었나요?
@@ -122,7 +122,7 @@ Elin|B2|Tre stycken. Att alla som registrerats med patientvald väntan kontaktas
 Amir|C1|Och en fjärde: att uppföljningsenheten varje månad jämför andelen patientvald väntan mellan klinikerna. En fyrdubbling borde ha fått någon att reagera redan hösten 2024.|그리고 네 번째요. 성과관리과가 매달 병원별 환자 선택 대기 비율을 비교할 것. 네 배로 뛰었으면 2024년 가을에 이미 누군가 반응했어야 해요.
 Elin|C1|Fyra, då. Och om stickprovet skriver vi att 33 av 41 nådda patienter i slumpurvalet förnekar att de har bett om att vänta – vilket, med de osäkerheter som redovisas, motsvarar ungefär två tredjedelar till nio av tio av alla omregistrerade. Om riskurvalet säger vi bara att mönstret vid gränsen är tydligt. Inte en procentsats till.|그럼 네 개. 그리고 표본에 대해선 이렇게 써. 무작위 표본에서 연락이 닿은 41명 중 33명이 기다리겠다고 요청한 사실을 부인한다. 이는 함께 밝힌 불확실성을 고려하면, 재분류된 전체의 대략 3분의 2에서 10명 중 9명에 해당한다. 위험 기반 표본에 대해선 기한 직전의 패턴이 뚜렷하다는 것만 말해. 퍼센트는 하나도 더 붙이지 말고.
 Jonas|B1|Linus kommer att vilja ha en procentsats.|리누스는 퍼센트를 원할 텐데.
-Elin|B2|Den får han inte. Men … du hade rätt om honom förra veckan. Han väntade, och artikeln höll. Det betyder inte att jag tycker att du gjorde rätt – bara att det gick bra.|그건 못 줘. 그런데… 지난주 그 사람에 대해선 당신 말이 맞았어. 기다려 줬고, 기사도 버텼어. 그렇다고 당신이 옳았다는 건 아니야. 결과가 좋았다는 것뿐이지. (요나스를 보지 않고 노란 노트를 넘긴다)
+Elin|B2|Den får han inte. Men … du hade rätt om honom. Han väntade, och artikeln höll. Det betyder inte att jag tycker att du gjorde rätt – bara att det gick bra.|그건 못 줘. 그런데… 그 사람에 대해선 당신 말이 맞았어. 기다려 줬고, 기사도 버텼어. 그렇다고 당신이 옳았다는 건 아니야. 결과가 좋았다는 것뿐이지. (요나스를 보지 않고 노란 노트를 넘긴다)
 Jonas|B1|Jag tar det. Det är nästan en komplimang.|그 정도면 받을게. 거의 칭찬이네.
 Per-Olof|B1|God morgon. Jag gick förbi och såg att ni hade tänt. Har ni hört?|좋은 아침이에요. 지나가다 불이 켜져 있길래요. 소식 들으셨어요? (엿새 뒤, 11월 3일 월요일 아침 8시 반. 보고서는 10월 30일 목요일, 엘린의 휴무일 밤 9시 58분에 발송됐다. 밤 10시 2분 전. 퍼-울로프가 『Stockholms-Kuriren』을 접어 들고 문 앞에 서 있다)
 Amir|A2|Nej. Vad har hänt?|아뇨. 무슨 일인데요?
@@ -136,7 +136,7 @@ Per-Olof|B1|Ni är populära nu. Det brukar inte vara länge.|지금은 당신�
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A2` | **Har du bett om att få vänta?** | 기다리겠다고 요청하셨어요? | *be om* + 명사/*att* 부정사 = ~을 부탁하다, 요청하다. *bett* 는 *be*(부탁하다)의 완료분사. *få vänta* = 기다리게 되다(허락·결과의 *få*) |
+| `A2` | **Har du bett om att få vänta?** | 기다리겠다고 요청하셨어요? | *be om* + 명사/*att* 부정사 = ~을 부탁하다, 요청하다. *bett* 는 *be*(부탁하다)의 supinum(완료형에 쓰는 형태). *få vänta* = 기다리게 되다(허락·결과의 *få*) |
 | `A2` | **Det gör ont när jag går i trappan.** | 계단을 오르면 아파요. | *göra ont* = 아프다(주어는 *det* 또는 신체 부위: *Knät gör ont.*). '계단에서'는 *i trappan* — 전치사 *i* 에 주의 |
 | `B1` | **Patienterna flyttades till en annan kö precis innan gränsen.** | 환자들이 기한 직전에 다른 대기열로 옮겨졌어요. | *-s* 수동태 과거 *flyttades*. *precis innan* = 바로 직전에. *gräns* = 경계, 기한 |
 | `B1` | **Valde och valde.** | 선택은 무슨 선택이요. | 동사(또는 명사)를 *och* 로 반복해 상대의 표현을 반박하는 구어 표현 (*Snabbt och snabbt …* = 빠르긴 뭐가 빨라) |
