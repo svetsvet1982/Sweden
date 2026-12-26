@@ -13,7 +13,7 @@ Jonas|A2|Två trappor upp. Det står på lappen.|계단 두 층 위래. 쪽지�
 Sofia|B1|Det luktar källare redan i trapphuset. Har ingen vädrat här sedan förra valet?|계단에서부터 지하실 냄새가 나요. 지난 선거 이후로 아무도 환기를 안 했나?
 Annika|B1|Välkomna! Ni hittade hit. De flesta går till fel port första gången.|어서 오세요! 잘 찾아오셨네요. 처음엔 다들 다른 문으로 가거든요. (2층 문이 열린다. 남색 재킷, 손에는 고무줄로 묶은 메모 카드 뭉치)
 Elin|A2|God morgon. Vi är fyra, som vi sa.|안녕하세요. 말씀드린 대로 넷이에요.
-Annika|B1|Och vi är sex, om man räknar med mig. Det är hela kansliet. Häng av er där, krokarna håller nästan alla.|저희는 저까지 쳐서 여섯이에요. 그게 사무처 전부예요. 외투는 저기 거세요. 고리가 거의 다 버텨요.
+Annika|B1|Och vi är sex, om man räknar med mig. Det är hela kansliet. Häng av er där, nästan alla krokar håller.|저희는 저까지 쳐서 여섯이에요. 그게 사무처 전부예요. 외투는 저기 거세요. 고리가 거의 다 버텨요.
 Amir|B1|Sex personer för ett helt parti? Förlåt, jag menade bara att det inte är så många.|당 전체에 여섯 명이요? 죄송해요, 많지 않다는 뜻이었어요.
 Annika|C1|2022 hade vi fjorton anställda. Efter valet, när bidragen sinade och hyran för det gamla kansliet vid Fridhemsplan blev för hög, fick vi säga upp åtta – och två av de sex som är kvar arbetar halvtid ute i landet.|2022년엔 직원이 열네 명이었어요. 선거 끝나고 기부금은 말라 가고 프리드헴스플란 옛 사무처 월세는 감당이 안 돼서, 여덟 명을 내보내야 했죠. 남은 여섯 중 둘은 지방에서 반일 근무하고요.
 Jonas|B1|Den där affischen – är den från ert första val?|저 포스터요, 첫 선거 때 건가요? (복도 끝 벽에 빛바랜 포스터. 'Bygg broar – inte murar. Brobyggarna 2018')
@@ -72,7 +72,7 @@ Annika|B1|Kom tillbaka klockan tre med ert förslag på papper. Mattias och jag 
 # 장면 3 — 쇠데르말름 호른스가탄, Klarsyn 사무실, 같은 날 오전 11시 반
 Amir|B1|Asså, trettiotvå löften. Hon hann läsa upp tjugoåtta innan Elin stoppade henne. Sjukt.|아니 진짜, 공약 서른두 개요. 엘린이 멈추기 전까지 스물여덟 개를 읽었어요. 미쳤어요. (오전 11시 반, 호른스가탄. 12월에 새로 끼운 유리창에는 여전히 이름이 없다. 커피 머신 밑엔 행주. 아미르의 시나몬롤 봉투는 그대로 돌아왔다)
 Sofia|B1|Och hon svarade inte på Jonas fråga. Men hon blev tyst på riktigt. Det har jag aldrig sett henne bli.|그리고 요나스 질문엔 대답을 못 했어. 그래도 진짜로 조용해졌잖아. 그런 모습은 처음 봤어.
-Jonas|C1|Tystnad är underskattad. Den som tystnar har insett att frågan är svårare än svaret hon hade med sig, och det är först där som det verkliga arbetet kan börja.|침묵은 과소평가돼 있어. 조용해진다는 건, 가져온 답보다 질문이 더 어렵다는 걸 깨달았다는 거지. 진짜 일은 거기서부터 시작돼.
+Jonas|C1|Tystnad är underskattad. Den som tystnar har insett att frågan är svårare än svaret den hade med sig, och det är först där som det verkliga arbetet kan börja.|침묵은 과소평가돼 있어. 조용해진다는 건, 가져온 답보다 질문이 더 어렵다는 걸 깨달았다는 거지. 진짜 일은 거기서부터 시작돼.
 Elin|B2|Innan vi skriver något till klockan tre måste vi göra det vi lovade i december. Karin och Per-Olof ska höra det från oss först.|3시까지 뭘 쓰기 전에 12월에 약속한 걸 먼저 해야 해. 카린이랑 퍼-울로프는 우리한테서 먼저 들어야 하잖아.
 Jonas|B1|Jag ringer Karin. Du tar Per-Olof – han tycker inte om telefonsamtal.|카린한텐 내가 전화할게. 퍼-울로프는 네가 맡아. 그분 전화 싫어하시잖아.
 Elin|B2|Jag mejlar honom nu, medan det är kontorstid. Han svarar aldrig på något som kommer efter fem.|지금 메일 보낼게, 근무 시간일 때. 5시 넘어서 오는 건 절대 답 안 하시니까. (노트북을 연다)
@@ -140,7 +140,7 @@ Mattias|B1|Konsulter kommer och går. Partiet blir kvar.|컨설턴트는 왔다 
 | `A2` | **Vi ligger under fyra procent.** | 우리는 4% 아래예요. | 지지율·순위에는 *ligga* 를 쓴다: *ligga på 2,9 procent* (2.9%에 머물다), *ligga under/över* (아래/위에 있다). 4부 내내 반복될 문장 |
 | `A2` | **Häng av er där.** | 외투는 저기 거세요. | *hänga av sig* = (들어와서) 외투를 벗어 걸다. 재귀대명사가 주어에 맞춰 변한다: *häng av dig* (한 명), *häng av er* (여러 명) |
 | `B1` | **Vad vill ni att väljarna ska komma ihåg?** | 유권자들이 뭘 기억하길 원하세요? | *vilja att* + 주어 + *ska* + 동사원형 = ~가 ~하기를 원하다. *komma ihåg* = 기억하다(분리 동사, *ihåg* 에 강세) |
-| `B1` | **Det var därför jag ringde er.** | 그래서 전화드린 거예요. | *det är/var därför* + 절 = 바로 그래서 ~한 것이다. 뒤 절은 종속절 어순이 아니라 평서 어순(*jag ringde*) |
+| `B1` | **Det var därför jag ringde er.** | 그래서 전화드린 거예요. | *det är/var därför* + 절 = 바로 그래서 ~한 것이다. 뒤 절은 종속절이라 부정어는 동사 앞에 온다(*det var därför jag inte ringde*) |
 | `B2` | **En röst på ett parti under spärren riskerar att bli en bortkastad röst.** | 기준선 아래 정당에 던진 표는 버려진 표가 될 위험이 있죠. | *riskera att* + 동사 = ~할 위험이 있다. *bortkastad* (← *kasta bort* 버리다)는 과거분사 형용사, *en bortkastad röst / ett bortkastat år / bortkastade röster* |
 | `B2` | **På det här kansliet har ingen niat någon sedan du-reformen.** | 이 사무처에선 du 개혁 이후로 아무도 남한테 존칭을 쓴 적이 없어요. | *nia* = 상대를 *ni* 로 높여 부르다 ↔ *dua* = *du* 로 부르다(*nia, niade, niat*). 1960년대 말 '*du* 개혁' 이후 스웨덴에선 거의 모두가 *du* 를 쓴다. 장소 부사구가 앞에 와서 *har ingen* 으로 도치 |
 | `B2` | **Det är inte Karin jag oroar mig för, utan Hanna, Lars och Mārtiņš.** | 제가 걱정하는 건 카린이 아니라 한나, 라르스, 마르틴스예요. | 강조 구문 *det är … (som)* + *inte X, utan Y* (X가 아니라 Y). *som* 은 목적어 자리에서 생략 가능. *oroa sig för* = ~를 걱정하다 |

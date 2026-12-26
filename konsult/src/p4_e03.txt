@@ -71,7 +71,7 @@ Annika|B2|Ge mig något bättre, så ska jag tänka på saken. Men inte förrän
 Elin|B1|Ge mig en timme. Okej – två, med lunch. Jag har fått in svaren från Örebro.|한 시간만 주세요. 좋아요, 점심 포함해서 두 시간. 외레브로 답변이 들어왔거든요. (아미르가 고개를 돌리고 웃음을 참는다)
 # 장면 3 — 다시 '큰 방', 점심 뒤 오후 1시 15분
 Amir|B1|Sextiotre svar på formuläret hittills. De flesta från Örebro, några från Västerås och Luleå.|지금까지 양식으로 들어온 답변이 63개예요. 대부분 외레브로, 몇 개는 베스테로스랑 룰레오. (오후 1시 15분. 엘린의 노란 노트에 바를 정(正) 자 같은 표시가 빽빽하다. 복도에서 마티아스가 점심 뒤 시나몬롤을 먹으며 지나간다)
-Elin|B2|Och jag har läst alla sextiotre, plus det Maria, Bosse och Hampus sa. Jag har räknat ord, inte åsikter.|그리고 난 63개를 다 읽었어요. 마리아, 보세, 함푸스가 한 말까지 더해서. 의견이 아니라 단어를 셌어요.
+Elin|B2|Och jag har läst alla sextiotre, plus det Maria, Bosse och Hampus sa. Jag har räknat ord, inte åsikter.|그리고 저는 63개를 다 읽었어요. 마리아, 보세, 함푸스가 한 말까지 더해서. 의견이 아니라 단어를 셌어요.
 Jonas|A2|Och?|그래서?
 Elin|C1|Bara nio svar nämner brott uttryckligen. Men fyrtioett beskriver något som borde fungera och inte gör det: bussen som inte kommer, vårdcentralen som inte svarar, polisen som aldrig hörde av sig efter inbrottet.|범죄를 명시적으로 언급한 답은 아홉 개뿐이야. 그런데 마흔하나가 제대로 돌아가야 하는데 안 돌아가는 뭔가를 묘사해. 안 오는 버스, 전화 안 받는 보건소, 빈집털이 뒤에 끝내 연락 없던 경찰.
 Annika|B2|Fyrtioett av sextiotre. Det är ju nästan två av tre.|63개 중 41개. 거의 세 명 중 두 명이네요.
@@ -111,10 +111,10 @@ Lukas|B1|Tagning två. Och försök att inte prassla med pappret den här gånge
 Elin|B2|Medan hon andas: Ulfs budget ger oss 1,9 miljoner till reklam. Det räcker till radio och nätet, inte till tv.|안니카 씨가 숨 고르는 동안. 울프 예산으로 광고비는 190만이야. 라디오랑 온라인까진 되는데 TV는 안 돼. (조정실 뒤쪽, 요나스에게 낮은 목소리로)
 Jonas|C1|Då får radion bli vår tv. Ingen kommer att se henne, så rösten måste bära allt som en bild annars hade gjort.|그럼 라디오가 우리 TV가 돼야지. 아무도 안니카를 못 보니까, 원래 화면이 해 줬을 걸 목소리가 다 짊어져야 해.
 Elin|C1|En sak till, som jag inte vill ta upp inför Annika än. Posten ”övrigt” ligger på 1,4 miljoner, och Ulf har inte kunnat specificera den. Han säger att den alltid har sett ut så.|하나 더. 안니카 씨 앞에선 아직 꺼내고 싶지 않은 건데. '기타' 항목이 140만인데, 울프가 내역을 못 대. 원래 늘 그랬대.
-Jonas|C1|”Alltid” är ett farligt ord i en budget. Be om en specifikation långt före den trettioförsta mars – och hittar du något, gäller fyrtioåtta timmar.|예산에서 '늘'은 위험한 단어야. 3월 31일 훨씬 전에 내역서를 요구해. 그리고 뭐라도 나오면, 48시간 규칙이야.
+Jonas|C1|”Alltid” är ett farligt ord i en budget. Be om en specifikation långt före den trettioförsta mars – och hittar du något, gäller regeln om fyrtioåtta timmar.|예산에서 '늘'은 위험한 단어야. 3월 31일 훨씬 전에 내역서를 요구해. 그리고 뭐라도 나오면, 48시간 규칙이야.
 Lukas|B1|Tagning fyra: en minut och tio. Tagning fem: femtioåtta sekunder.|테이크 4, 1분 10초. 테이크 5, 58초. (40분이 흐른다. 부스 안 물컵이 세 번 채워졌다)
 Annika|B2|Det går åt rätt håll, i alla fall. Men nu låter jag som en robot som läser upp en busstidtabell.|어쨌든 맞는 방향으로 가고는 있네요. 그런데 이젠 버스 시간표 읽는 로봇 같아요.
-Sofia|B2|Det är för att du läser orden i stället för att mena dem. Titta inte på pappret. Titta på mig.|단어를 뜻하는 게 아니라 읽고 있어서 그래요. 종이 보지 마요. 저를 봐요. (유리창 앞으로 다가선다)
+Sofia|B2|Det är för att du läser orden i stället för att mena dem. Titta inte på pappret. Titta på mig.|단어를 진심으로 말하는 게 아니라 그냥 읽고 있어서 그래요. 종이 보지 마요. 저를 봐요. (유리창 앞으로 다가선다)
 Amir|B1|Får jag säga en sak? Stryk ”varav merparten”. Ingen säger ”varav” på riktigt.|한마디 해도 될까요? '그중 대부분'은 빼세요. 실제로 '그중'이라고 말하는 사람은 없어요.
 Annika|B1|Inte ens när man har jobbat natt på IVA?|중환자실에서 밤샘 근무를 했어도요?
 Amir|B1|Särskilt inte då. Då säger man ”han har ont” och går vidare.|그땐 더더욱 안 하죠. 그땐 "환자 아파해요" 하고 다음으로 넘어가잖아요.

@@ -17,7 +17,7 @@ Amir|B2|Dina två minuter brukar motsvara tjugo för alla andra, så jag säger 
 Annika|B1|Börja med det enkla. Var kommer siffrorna ifrån?|쉬운 것부터 시작해 주세요. 숫자는 어디서 나온 거예요?
 Amir|C1|Jag har kombinerat Valmyndighetens resultat per valdistrikt från 2022 med SCB:s befolkningsstatistik för motsvarande områden, och därefter vägt in de opinionsmätningar som har publicerats sedan i höstas.|선거관리청의 2022년 선거구별 개표 결과를 해당 지역의 통계청 인구 통계와 합치고, 그다음 지난가을 이후 발표된 여론조사들을 가중해 반영했습니다. (안니카 앞에서는 완벽한 비즈니스 말투로)
 Annika|B1|Valdistrikt – hur många finns det?|선거구요. 몇 개나 있어요?
-Amir|B1|Drygt sex tusen. Ett distrikt är ofta några kvarter eller en liten ort, med ett par tusen röstberättigade.|6천 개 조금 넘어요. 한 선거구는 보통 몇 블록이나 작은 마을 하나 정도고, 유권자는 2천 명 안팎이에요.
+Amir|B1|Drygt sextusen. Ett distrikt är ofta några kvarter eller en liten ort, med ett par tusen röstberättigade.|6천 개 조금 넘어요. 한 선거구는 보통 몇 블록이나 작은 마을 하나 정도고, 유권자는 2천 명 안팎이에요.
 Jonas|B2|Och medlemsregistret? Jag utgår från att det inte har lämnat Kungsholmen.|당원 명부는? 쿵스홀멘 밖으로 나온 건 아니라고 보면 되지?
 Amir|C1|Nej. Registret har jag bara tittat på inne på kansliet, i enlighet med punkt fyra. Underlaget här bygger uteslutande på öppna data på områdesnivå, och vi upprättar inga profiler över enskilda individer.|아니요. 명부는 4항에 따라 당사 안에서만 봤어요. 여기 자료는 오로지 지역 단위의 공개 데이터로만 만든 거고, 개인별 프로필은 작성하지 않습니다.
 Elin|C1|Det är viktigt att hålla isär. Ett valdistrikt röstar inte – det gör människor. Drar vi slutsatser om enskilda väljare utifrån data om ett helt område, begår vi det som statistiker kallar ett ekologiskt felslut.|그 구분이 중요해요. 투표하는 건 선거구가 아니라 사람이에요. 지역 전체 데이터로 개별 유권자에 대한 결론을 내리면, 통계학자들이 말하는 '생태학적 오류'를 저지르는 거예요.
@@ -87,7 +87,7 @@ Annika|B2|Och i dag? Skulle du förstå den om du fick den i handen nu?|지금�
 Youssef|B2|Nu förstår jag broschyren. Det jag fortfarande inte förstår är varför jag ska bry mig.|팸플릿은 이제 이해해요. 아직도 모르겠는 건, 내가 왜 신경 써야 하느냐는 거죠.
 Maria|B1|Förlåt att jag lägger mig i, men jag har jobbat natt och har inget filter kvar.|끼어들어서 미안해요. 근데 밤샘 근무를 하고 와서 거를 기운이 하나도 없네요. (옆 테이블. 50대 여자, 패딩 아래로 요양원 근무복 바지가 보인다. 앞에는 반쯤 먹은 치즈 샌드위치)
 Annika|B1|Lägg dig i, bara. Det är därför vi sitter här.|끼어드세요, 얼마든지. 그래서 저희가 여기 앉아 있는 거니까요.
-Maria|B2|Jag är undersköterska på ett äldreboende här i Södertälje, sedan tjugotvå år. I natt var vi två på tjugoåtta boende, eftersom en var sjuk och det inte fanns någon vikarie.|여기 쇠데르텔리에 요양원 요양보호사예요. 22년째. 어젯밤엔 한 명이 아픈데 대체 인력이 없어서, 입소자 스물여덟 명에 우리 둘이었어요.
+Maria|B2|Jag är undersköterska på ett äldreboende här i Södertälje, sedan tjugotvå år tillbaka. I natt var vi två på tjugoåtta boende, eftersom en var sjuk och det inte fanns någon vikarie.|여기 쇠데르텔리에 요양원 요양보호사예요. 22년째. 어젯밤엔 한 명이 아픈데 대체 인력이 없어서, 입소자 스물여덟 명에 우리 둘이었어요.
 Annika|C1|Två på tjugoåtta. Sådana nätter har jag själv jobbat på IVA. Man går hem i gryningen med vetskapen om att man inte hann med det viktigaste, och det är den känslan som sitter kvar längst.|스물여덟에 둘. 저도 중환자실에서 그런 밤을 일해 봤어요. 새벽에 집에 가면서 정작 제일 중요한 걸 못 했다는 걸 알죠. 제일 오래 남는 게 그 느낌이에요.
 Maria|A2|Var du sjuksköterska?|간호사였어요?
 Annika|A2|I femton år. I Örebro.|15년이요. 외레브로에서.
@@ -97,7 +97,7 @@ Jonas|A2|Annika.|안니카 씨. (조용히)
 Annika|B1|Förlåt. Berätta mer. Vad hade ni behövt i natt?|미안해요. 더 얘기해 주세요. 어젯밤엔 뭐가 필요했어요?
 Maria|B2|En till. Bara en. Inte en lönetrappa om fem år, inte en utredning. En människa till klockan tre på natten, när någon ramlar i korridoren.|한 명 더요. 딱 한 명. 5년 뒤의 임금 사다리 말고, 조사 위원회 말고. 새벽 3시에 누가 복도에서 넘어질 때 사람 하나 더.
 Youssef|B1|Min mamma bor på ett sånt ställe. Jag ser det när jag hälsar på. De springer hela tiden.|우리 엄마도 그런 데 계세요. 면회 가면 보여요. 다들 계속 뛰어다녀요.
-Amir|B2|Får jag fråga en sak? Om det vore val på söndag – skulle du rösta då, och vet du i så fall på vad?|하나 여쭤봐도 될까요? 이번 일요일이 선거라면 투표하시겠어요? 그렇다면 누굴 찍을지 아세요? (마리아에게)
+Amir|B2|Får jag fråga en sak? Om det vore val på söndag – skulle du rösta då, och vet du i så fall på vilket parti?|하나 여쭤봐도 될까요? 이번 일요일이 선거라면 투표하시겠어요? 그렇다면 어느 당을 찍을지 아세요? (마리아에게)
 Maria|B2|Förra gången röstade jag på Brobyggarna, faktiskt, för att det stod en sjuksköterska på affischen. Nu vet jag inte ens om jag orkar gå dit.|지난번엔 사실 브로비가르나를 찍었어요. 포스터에 간호사가 있길래. 지금은 거기까지 갈 기운이 있을지도 모르겠어요. (안니카를 알아보지 못한 채)
 Annika|B1|Tack för att du säger det rakt ut. Får jag ge dig mitt kort? Du behöver inte ringa.|솔직하게 말씀해 주셔서 고마워요. 제 명함 드려도 될까요? 전화 안 하셔도 돼요. (다리 로고가 찍힌 명함. 마리아는 이름을 보고 잠깐 멈췄다가, 말없이 패딩 주머니에 넣는다)
 # 장면 4 — 외레브로, 예른토리에트 근처 지하 임대 회의실, 저녁 6시 25분 ~ 8시 45분
@@ -115,7 +115,7 @@ Elin|C1|Det kan mycket väl stämma, men i augusti behöver vi människor som kn
 Hampus|B2|Jag står i registret och betalar varje år. Men ingen har någonsin hört av sig och bett mig att göra något.|저는 명부에도 있고 당비도 매년 내요. 그런데 누가 연락해서 뭘 해 달라고 한 적은 한 번도 없어요. (뒷줄. 외레브로대 후드티)
 Annika|C1|Jag hade tänkt hålla ett tal i kväll. Jag har trettiotvå kort i väskan, ett för varje löfte, och ni har hört dem alla förut. I stället vill jag berätta om två människor som jag träffade i Södertälje i dag – och sedan vill jag lyssna på er.|오늘 밤 연설을 하려고 했어요. 가방에 카드가 서른두 장 있어요. 공약 하나에 한 장씩. 여러분은 다 들어 보셨죠. 대신 오늘 쇠데르텔리에에서 만난 두 사람 이야기를 하고, 그다음엔 여러분 얘기를 듣고 싶어요. (7시. 의자 마흔 개 중 스물네 개가 찼다. 안니카는 카드를 꺼내지 않는다)
 Bosse|B2|Ska du inte prata om elpriset? Det är ju det enda folk pratar om i fikarummet sedan i vintras.|전기요금 얘기는 안 해요? 지난겨울부터 휴게실에선 다들 그 얘기뿐인데. (앞줄, 털모자를 무릎에 올려놓은 남자)
-Annika|C1|Snart. Men först vill jag berätta om en undersköterska som i natt ensam med en kollega ansvarade för tjugoåtta boende, och om en taxichaufför som aldrig har röstat, eftersom ingen någonsin har brytt sig om att fråga honom.|곧 할게요. 그 전에, 어젯밤 동료 한 명이랑 단둘이 입소자 스물여덟 명을 책임진 요양보호사 이야기, 그리고 아무도 물어볼 생각조차 안 해서 한 번도 투표를 안 한 택시 기사 이야기를 하고 싶어요.
+Annika|C1|Snart. Men först vill jag berätta om en undersköterska som natten till i dag ensam med en kollega ansvarade för tjugoåtta boende, och om en taxichaufför som aldrig har röstat, eftersom ingen någonsin har brytt sig om att fråga honom.|곧 할게요. 그 전에, 어젯밤 동료 한 명이랑 단둘이 입소자 스물여덟 명을 책임진 요양보호사 이야기, 그리고 아무도 물어볼 생각조차 안 해서 한 번도 투표를 안 한 택시 기사 이야기를 하고 싶어요.
 Hampus|B2|Mina kompisar på universitetet röstar inte heller. De tycker att alla partier säger samma sak, bara med olika färger på affischerna.|대학 친구들도 투표 안 해요. 당마다 포스터 색깔만 다르고 하는 말은 다 똑같다고 생각하거든요.
 Annika|B1|Vad skulle få dem att gå och rösta?|뭐가 있으면 그 친구들이 투표하러 갈까요?
 Hampus|B1|Om någon pratade med dem, och inte till dem.|누가 그 애들'한테' 떠드는 게 아니라, 그 애들'이랑' 얘기를 한다면요.
@@ -145,7 +145,7 @@ Maria|B1|Ni pratar alla likadant. Varför skulle du vara annorlunda?|당신들�
 | `B2` | **Den som siktar på alla träffar ingen.** | 모두를 노리면 아무도 못 맞혀. | 속담형 문장. *den som* = ~하는 사람(일반 주어). *sikta på* = 겨냥하다. 주어절이 길어도 동사(*träffar*)는 두 번째 자리 |
 | `B2` | **Det är inget underkänt, det är en startpunkt.** | 낙제가 아니라 출발점이에요. | *underkänt* = (시험의) 낙제·불합격(학교 성적 U에서). *inget* 은 중성 명사화된 형용사에 맞춘 형태 |
 | `C1` | **Ett valdeltagande på knappt sextio procent är inte en statistisk detalj, det är ett demokratiskt underskott.** | 60%도 안 되는 투표율은 통계상의 세부가 아니라 민주주의의 적자입니다. | *knappt* = 겨우, ~에 조금 못 미치는(↔ *drygt* 조금 넘는). *underskott* (적자) 는 원래 재정 용어 — 경제 어휘를 민주주의에 빗댄 수사 |
-| `C1` | **Drar vi slutsatser om enskilda väljare utifrån data om ett helt område, begår vi ett ekologiskt felslut.** | 지역 전체 데이터로 개별 유권자에 대한 결론을 내리면 생태학적 오류를 범하는 거예요. | *om* 없이 동사를 맨 앞에 두는 조건절(*Drar vi … , begår vi …*) — 문어·논증체. *dra slutsatser* = 결론을 내리다, *begå ett fel* = 오류를 범하다 |
+| `C1` | **Drar vi slutsatser om enskilda väljare utifrån data om ett helt område, begår vi det som statistiker kallar ett ekologiskt felslut.** | 지역 전체 데이터로 개별 유권자에 대한 결론을 내리면, 통계학자들이 말하는 '생태학적 오류'를 저지르는 거예요. | *om* 없이 동사를 맨 앞에 두는 조건절(*Drar vi … , begår vi …*) — 문어·논증체. *dra slutsatser* = 결론을 내리다, *begå ett fel* = 오류를 범하다 |
 
 ## 현안 메모
 - **투표율 격차** — 2022년 총선(riksdagsval)의 전국 투표율은 약 84%로 국제적으로 높은 편이지만, 지역 차가 크다. 스톡홀름 야르바(링케뷔·텐스타·후스뷔), 쇠데르텔리에의 일부 지역, 예테보리·말뫼의 일부 교외 선거구에서는 투표율이 50~60%대에 머물렀고, 같은 시 안의 부유한 지역은 90% 안팎이다. 통계청(SCB)의 투표율 조사도 젊은 층, 외국 출생자, 소득·학력이 낮은 집단에서 투표율이 낮다는 경향을 꾸준히 보여 준다.
