@@ -20,7 +20,7 @@ Elin|A2|Det tog en timme. Det är bättre än förra gången.|한 시간 걸렸�
 Sofia|B2|Kjell hälsar, förresten. Han har klarat nästan två månader som tillförordnad vd, och nu ringer han mig bara två gånger om dagen.|그런데 셸이 안부 전해 달래요. 대표이사 대행으로 거의 두 달을 버텼고, 이제 저한테 전화는 하루에 두 번밖에 안 해요.
 Jonas|B2|Bara två? Då är han redo. Men du – är du säker på att du vill byta niohundra anställda mot fyra personer och en kaffemaskin som läcker?|두 번밖에? 그럼 준비된 거네. 그런데 너, 정말 직원 900명을 네 사람이랑 물 새는 커피 머신하고 바꾸고 싶은 거 맞아?
 Sofia|B2|Det är därför jag kommer. I Hallsjö blev jag den som höll ordning på alla andra. Här vill jag lyssna på människor igen – på riktigt.|그래서 오는 거예요. 할셰에선 남들 다 챙기는 사람이 돼 버렸어요. 여기선 다시 사람들 말을 듣고 싶어요. 진짜로요.
-Amir|B1|Och du får en egen mugg. Inte den blå – den blå är Jonas mugg, och den rör man inte.|그리고 너 전용 머그도 있어. 파란 거 말고. 파란 건 요나스 형 거고, 그건 건드리면 안 돼. (선반의 'JONAS' 머그 옆에 새 하얀 머그가 놓여 있다)
+Amir|B1|Och du får en egen mugg. Inte den blå – den blå är Jonas mugg, och den rör man inte.|그리고 너 전용 머그도 있어. 파란 거 말고. 파란 건 요나스 거고, 그건 건드리면 안 돼. (선반의 'JONAS' 머그 옆에 새 하얀 머그가 놓여 있다)
 Elin|B2|Formaliteterna först: du är anställd från och med i dag, på samma villkor som Amir. Tidrapport varje dag, och inget arbete som inte går att visa upp i efterhand.|형식적인 것부터. 오늘부로 채용이야. 아미르랑 같은 조건으로. 시간 기록은 매일, 그리고 나중에 보여 줄 수 없는 일은 하나도 하지 않기.
 Sofia|B1|Det låter som du. Har ni ett uppdrag åt mig, eller ska jag bara äta bullar?|딱 엘린 씨답네요. 저한테 줄 일은 있어요, 아니면 롤만 먹으면 돼요?
 Jonas|B2|Karin Wedin ringde i torsdags. Revisorerna i Sörviken vill att vi tar ett uppdrag till: hur kommunen betalar och följer upp de privata hemtjänstföretagen.|카린 베딘이 지난 목요일에 전화했어. 쇠르비켄 감사인들이 의뢰를 하나 더 맡아 달래. 시가 민간 재가요양 업체에 돈을 어떻게 주고, 어떻게 점검하는지.
@@ -128,7 +128,7 @@ Jonas|C1|Den tjugonde maj står det "INGEN" i hans kalender. Om Amirs fil säger
 Sofia|C1|Ett ansikte som vi ska skydda, inte visa upp. Gunnar ska aldrig behöva bli "brukare 112" i en tidningsartikel – och han ska inte heller få betala för att han öppnade dörren för oss.|우리가 지켜야 할 얼굴이지, 내보일 얼굴이 아니에요. 군나르 씨가 신문 기사 속 '이용자 112'가 되는 일은 절대 없어야 해요. 우리한테 문을 열어 줬다는 이유로 대가를 치르셔서도 안 되고요.
 Jonas|B1|Det är Amir. ... Hej, du är på högtalare. Sofia är här också.|아미르다. …어, 스피커폰이야. 소피아도 같이 있어. (1층 현관 앞. 휴대폰이 울린다)
 Amir|B2|Registreringsbeviset har kommit. Jag har gått igenom alla namn sedan bolaget bildades 2021. Den nuvarande vd:n tillträdde i februari, är född 2002 och har en adress i Botkyrka.|등본 왔어요. 2021년 회사 설립 이후 이름을 전부 훑어봤어요. 현 대표는 2월에 취임했고, 2002년생이고, 주소가 보트셰르카예요.
-Sofia|B1|2002? Han är ju bara tjugotvå, tjugotre år. Har han någon erfarenhet av omsorg?|2002년생? 겨우 스물둘, 스물셋이잖아. 돌봄 일 해 본 적은 있대?
+Sofia|B1|2002? Då är vd:n bara tjugotvå, tjugotre år. Har hen någon erfarenhet av omsorg?|2002년생? 겨우 스물둘, 스물셋이잖아. 돌봄 일 해 본 적은 있대?
 Jonas|A2|Amir? Är du kvar?|아미르? 듣고 있어? (수화기 너머가 조용하다. 차 한 대가 천천히 지나간다)
 Amir|B1|Jag känner honom. Kevin. Vi gick i samma skola i Alby.|이 사람 알아요. 케빈. 알뷔에서 같은 학교 다녔어요.
 @@footer
@@ -141,7 +141,7 @@ Amir|B1|Jag känner honom. Kevin. Vi gick i samma skola i Alby.|이 사람 알�
 | `B1` | **Enligt systemet var hon hos tre brukare samtidigt.** | 시스템상으로 그녀는 이용자 세 명의 집에 동시에 있었어요. | *enligt* + 출처 = ~에 따르면(뒤에 바로 V2: *enligt systemet var hon*). *hos* = ~의 집에, ~에게(프랑스어 *chez*). *brukare* = 복지 서비스 이용자(행정 용어) |
 | `B1` | **Det låter som du.** | 딱 너답다. | *låta som* = ~처럼 들리다. 사람을 넣으면 "그 사람이 할 법한 말"이라는 뜻. 반대로 *Det låter inte likt dig* (너답지 않다) |
 | `B2` | **Det är inte bara skattepengar som försvinner – det är omsorg som aldrig blir av.** | 사라지는 건 세금만이 아니에요. 결코 제공되지 않은 돌봄이죠. | 강조 구문 *Det är X som…* 두 번 반복. *bli av* = (계획한 일이) 실제로 이루어지다 — *Resan blev aldrig av.* (여행은 끝내 못 갔다) |
-| `B2` | **Hur kommer det sig att ingen har jämfört dem?** | 어떻게 아무도 그걸 비교하지 않았을까요? | *Hur kommer det sig att…* = 어째서 ~인가. *varför* 보다 부드럽고 궁금함이 담긴다. *att* 절은 종속절이라 부정어·부사가 동사 앞: *att ingen har…* |
+| `B2` | **Hur kommer det sig att ingen på kommunen har jämfört dem med fakturorna?** | 어떻게 시에서 아무도 그걸 청구서랑 비교해 보지 않았을까요? | *Hur kommer det sig att…* = 어째서 ~인가. *varför* 보다 부드럽고 궁금함이 담긴다. *att* 절은 종속절이라 부정어·부사가 동사 앞: *att ingen har…* |
 | `B2` | **Det är på tiden att någon kommer hit.** | 누가 올 때가 됐죠. | *det är på tiden* = (진작 했어야 할 일에) 이제야 때가 됐다. 감탄형 *Det var minsann på tiden!* (정말 진작 했어야지!) — 군나르의 말 |
 | `C1` | **Kontrollen förutsatte att utföraren var hederlig; därav dess blinda fläck.** | 통제는 공급자가 정직하다는 전제 위에 있었다. 그래서 사각지대가 생겼다. | *förutsätta* = 전제하다. *därav* = 그로부터, 그 때문에(문어) — 동사 없이 명사만 이어 붙인다. *dess* 는 사물·기관의 소유격(*kontrollens*) |
 | `C1` | **Vi skriver aldrig att pengarna har förskingrats; vi skriver att kommunen har betalat för tid som den inte kan visa att den har fått.** | 우린 돈이 횡령됐다고 쓰지 않아. 시가 받았다고 입증할 수 없는 시간에 대해 돈을 냈다고 쓰지. | *förskingra* = 횡령하다(s-수동 *har förskingrats*). 관계절 안에 *att* 절이 또 들어가는 구조 *tid som den inte kan visa att den har fått* — 감사 보고서의 신중한 문체 |

@@ -71,7 +71,7 @@ Amir|B2|Lägg till en fjärde: inga kunder där vi inte får se rådata. Om de b
 Jonas|B2|Skriv upp den, Elin. Och en femte, som jag har tänkt på hela dagen. En granskare som är beroende av sin kund är ingen granskare. Ingen kund får stå för mer än en tredjedel av vår omsättning.|적어, 엘린. 그리고 다섯 번째. 하루 종일 생각한 건데. 고객에게 의존하는 감사인은 감사인이 아니다. 어떤 고객도 우리 매출의 3분의 1을 넘으면 안 돼. (엘린이 적는다. 아미르가 '매출 0의 3분의 1은 0'이라고 중얼거리고, 마지막 시나몬롤을 집는다)
 # 장면 3 — 노르말름 스트룀가탄, 노르스트룀 파트너스 회의실 '스트뢰멘', 4월 2일 수요일 오전 9시
 Gunilla|B1|Sätt dig, Amir. Du bad om ett möte i Strömmen i stället för på mitt rum. Det brukar betyda något.|앉아, 아미르. 내 방 말고 '스트뢰멘'에서 보자고 했지. 그건 보통 뭔가 있다는 뜻이야. (4월 2일 수요일 오전 9시. 큰 회의실. 강 쪽 창 너머로 국회의사당이 보인다. 화이트보드에는 지난주 회의의 지워지지 않은 숫자들. 군닐라는 커피잔을 든 채 서 있다)
-Amir|B1|Jag vill säga upp mig. Här är brevet.|사직하려고요. 여기 서한이요. (봉투를 테이블 위로 민다)
+Amir|B1|Jag vill säga upp mig. Här är brevet.|사직하려고요. 여기 사직서요. (봉투를 테이블 위로 민다)
 Gunilla|A2|Till Jonas och Elin.|요나스랑 엘린한테 가는구나. (봉투를 열지 않는다)
 Amir|B1|Ja. Hur visste du det?|네. 어떻게 아셨어요?
 Gunilla|B2|Du har haft fler tandläkartider det senaste året än jag har haft på tio år, Amir. Och dina tänder ser utmärkta ut.|넌 지난 1년 동안 내가 10년간 간 것보다 치과 예약이 많았어, 아미르. 그런데 네 이는 아주 멀쩡해 보이고.
@@ -86,7 +86,7 @@ Gunilla|C1|Nej, kommunerna har vi lämnat åt revisionsbyråerna. Låga arvoden,
 Amir|B2|För att ingen annan tittar där. Elin säger att det är där felen gömmer sig.|아무도 거기를 안 보니까요. 엘린 말로는 잘못은 거기 숨어 있대요.
 Gunilla|C1|Elin har alltid talat som en revisor; nu får hon bli en. Men låt mig säga något som ingen av dem kommer att säga till dig.|엘린은 늘 감사인처럼 말했지. 이제 진짜 감사인이 되겠네. 그런데 그 둘 중 누구도 너한테 하지 않을 말을 하나 해 줄게. (잔을 내려놓고 처음으로 의자에 앉는다)
 Amir|A2|Okej. Jag lyssnar.|네. 듣고 있어요.
-Gunilla|C1|En revisor har inga vänner, Amir. Som konsult blir du omtyckt när du löser kundens problem. Som granskare blir du själv det problem som kunden helst vill slippa.|감사인은 친구가 없어, 아미르. 컨설턴트일 땐 고객의 문제를 풀어 주면 사랑받지. 감사인일 땐 네 자신이 고객이 제일 피하고 싶은 문제가 되는 거야.
+Gunilla|C1|En revisor har inga vänner, Amir. Som konsult blir du omtyckt när du löser kundens problem. Som granskare blir du själv det problem som kunden helst vill slippa.|감사인은 친구가 없어, 아미르. 컨설턴트일 땐 고객의 문제를 풀어 주면 사랑받지. 감사인일 땐 너 자신이 고객이 제일 피하고 싶은 문제가 되는 거야.
 Amir|B1|Jonas har fler vänner än någon jag känner.|요나스는 제가 아는 누구보다 친구가 많아요.
 Gunilla|C1|Just därför. Jonas vill bli omtyckt – det är hans styrka i ett styrelserum och hans svaghet i en granskningsintervju. Det blir ditt och Elins jobb att säga nej när han säger ja för snabbt.|바로 그래서야. 요나스는 사랑받고 싶어 해. 그게 이사회실에선 그의 강점이고, 감사 인터뷰에선 약점이지. 그가 너무 빨리 '응' 할 때 '아니'라고 하는 게 너와 엘린의 일이 될 거야.
 Amir|B2|Och vad är ditt råd till mig? Inte till Jonas, utan till mig.|그럼 저한테 주실 조언은요? 요나스 말고, 저한테요.
