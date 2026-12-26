@@ -91,11 +91,11 @@ Amira|B1|Om Fredrik är död är det Klubben som tjänar mest på det.|프레드
 Elin|B1|En man som inte kan vittna, inte kan läcka åt andra hållet och inte kan ångra sig.|증언할 수도, 반대쪽으로 흘릴 수도, 마음을 바꿀 수도 없는 남자.
 Viktor|B2|Ingen hittar en kropp i decembervattnet, och det är kanske precis därför någon valde den bron.|12월의 바닷물에선 아무도 시신을 못 찾아. 어쩌면 바로 그래서 누군가 그 다리를 골랐는지도 몰라.
 Lars|B1|”Någon” är ett stort ord i ett rum utan bevis, Viktor.|증거 없는 방에서 "누군가"는 큰 단어예요, 빅토르.
-Viktor|A2|Då tar vi bevisen. Amira.|그럼 증거로 가자. 아미라.
+Viktor|A2|Då tar vi bevisen. Amira.|그럼 증거로 가죠. 아미라.
 Amira|B1|Jag ringde Maria i går kväll och ställde en enda fråga: är hans konto tömt?|어젯밤에 마리아한테 전화해서 딱 하나 물었어. 그 사람 계좌 비워졌냐고.
 Noah|A1|Och?|그래서요?
 Amira|B2|Hon sa: ”Inte för publicering. Ni behöver veta det för er egen säkerhets skull.” Kontot tömdes i torsdags förmiddag, alltså före bron. Allt utom tvåhundra kronor.|"보도용 아니야. 너희 안전 때문에 알아야 하니까." 계좌는 목요일 오전에 비워졌대. 그러니까 다리 전에. 200크로나만 빼고 전부.
-Elin|A2|Vart tog pengarna vägen?|돈은 어디로 갔대요?
+Elin|A2|Vart tog pengarna vägen?|돈은 어디로 갔대?
 Amira|B1|En enda överföring, till ett konto som Maria inte ville prata om. Mer fick jag inte.|송금 딱 한 건. 마리아가 말하고 싶어 하지 않은 계좌로. 거기까지밖에 못 들었어.
 Viktor|B2|Den som ska dö på en bro behöver inga pengar. Den som ska försvinna behöver allt han har, och den som vill att vi ska tro att han är död behöver ett konto som ser tomt ut.|다리에서 죽을 사람은 돈이 필요 없어. 사라질 사람은 가진 걸 전부 필요로 하지. 그리고 우리가 그가 죽었다고 믿기를 바라는 사람한테는 텅 비어 보이는 계좌가 필요하고.
 Noah|A2|Får jag? Jag har också en grej.|저도 돼요? 저도 하나 있어요.
@@ -103,12 +103,12 @@ Sofia|A1|Varsågod, Noah.|말해 봐, 노아.
 Noah|B1|Hans jobbtelefon finns i vårt system för borttappade telefoner. Hedvig gav mig läsrätt i två timmar i morse, och hon satt bredvid mig hela tiden.|그 사람 업무폰이 우리 분실폰 관리 시스템에 등록돼 있어요. 헤드비그 씨가 오늘 아침에 두 시간 읽기 권한을 줬고, 내내 제 옆에 앉아 있었어요.
 Amira|A1|Och?|그래서?
 Noah|B1|Telefonen pingar systemet var femte minut när den är på. Sista pingen kom 22.20, från Hammarby sjöstad. Enligt samtalet till 112 stod bilen på bron 23.05.|폰이 켜져 있으면 5분마다 시스템에 신호를 보내요. 마지막 신호가 22시 20분, 함마르뷔 셰스타드에서요. 112 신고 전화 기준으로 차가 다리에 서 있던 건 23시 5분이고요.
-Elin|B1|Så den var redan avstängd när bilen körde ut på bron.|그럼 차가 다리로 들어설 때 이미 꺼져 있었네요.
+Elin|B1|Så den var redan avstängd när bilen körde ut på bron.|그럼 차가 다리로 들어설 때 이미 꺼져 있었네.
 Noah|A2|Hans telefon dog innan han ens kom fram till bron. Typ fyrtio minuter innan.|그 폰은 다리에 도착하기도 전에 꺼졌어요. 한 40분 전쯤.
 Amira|B1|Och ändå låg den mitt på sätet, som om han hade lagt ifrån sig den i sista sekunden.|그런데도 좌석 한가운데 있었지. 마지막 순간에 내려놓은 것처럼.
 Elin|B2|Varningsblinkers på, dörren öppen, telefonen mitt på sätet. Det är en scen, inte en olycka. Någon har tänkt på vad den som hittar bilen ska se först.|비상등 켜 놓고, 문 열어 두고, 폰은 좌석 한가운데. 이건 사고가 아니라 무대예요. 차를 발견할 사람이 맨 먼저 뭘 볼지 누군가 생각해 둔 거예요.
 Lars|B2|Eller en man som ville bli hittad snabbt, så att hans son inte skulle behöva vänta i veckor. Båda läsningarna ryms i samma bil.|아니면 아들이 몇 주씩 기다리지 않아도 되게 빨리 발견되고 싶었던 남자거나요. 두 해석이 같은 차 안에 다 들어갑니다.
-Viktor|B1|Därför skriver vi ingenting. Varken att han lever eller att han är död.|그래서 우린 아무것도 안 써. 살아 있다고도, 죽었다고도.
+Viktor|B1|Därför skriver vi ingenting. Varken att han lever eller att han är död.|그래서 우린 아무것도 안 써요. 살아 있다고도, 죽었다고도.
 Sofia|B2|Och ingenting av det här lämnar rummet. Inte till Kvällsbladet, inte till desken, inte till Hedvigs rapport. Om han lever kan varje rad vi skriver tala om för fel människor var de ska leta.|그리고 이 중 어떤 것도 이 방을 나가지 않아. 크벨스블라데트에도, 데스크에도, 헤드비그 보고서에도. 그가 살아 있다면 우리가 쓰는 한 줄 한 줄이 엉뚱한 사람들한테 어디를 찾아야 할지 알려 줄 수 있어.
 Amira|B1|Ni två vet något som vi andra inte vet. Du och Lars. Det syns på er.|두 사람, 우리가 모르는 걸 알고 있죠. 소피아랑 라르스 씨. 얼굴에 다 보여요.
 Lars|B2|Jag har tystnadsplikt, Amira, även mot människor som jag litar på. Och tystnadsplikten dör inte med människan.|저는 비밀유지 의무가 있어요, 아미라. 제가 믿는 사람들 앞에서도요. 그리고 비밀유지 의무는 사람과 함께 죽지 않습니다.

@@ -59,7 +59,7 @@ Kungen|B1|Femton och skyldig tjugo lax för en väska som någon hade ”tagit�
 Viktor|A2|Fick han betalt?|돈은 받았어?
 Kungen|B1|Inget förskott, betalt när jobbet är klart. Det stod i reglerna. Jobbet blev aldrig klart.|선금 없음, 일 끝나면 지급. 규칙에 그렇게 써 있었어. 그 일은 끝나지 않았지.
 Viktor|B1|Ni hade en prislista. Trettio till femtio för en dörr, tjugo för ett fönster.|너희한텐 가격표가 있었어. 문은 3만에서 5만, 창문은 2만.
-Kungen|B2|Ungarna var billiga, len. Det dyra var tystnaden — och den sålde Ekwall.|애들은 쌌어, 형. 비싼 건 침묵이었지 — 그걸 Ekwall이 팔았어.
+Kungen|B2|Ungarna var billiga, len. Det dyra var tystnaden — och den sålde Ekwall.|애들은 쌌어, 형. 비싼 건 침묵이었지 — 그걸 에크발이 팔았어.
 Viktor|A1|Säg det igen. Hela namnet.|다시 말해. 전체 이름으로.
 Kungen|A2|Magnus Ekwall. Nordhavn. Han som alltid har slips.|마그누스 에크발. 노르드하븐. 늘 넥타이 매고 있는 그 사람.
 Viktor|A2|Vad betyder ”tystnaden”?|"침묵"이 무슨 뜻이야?
@@ -67,11 +67,11 @@ Kungen|B2|Maj 2022. Huvudvittnet i mitt narkotikamål kom till rätten och minde
 Viktor|B2|Jag gissar inte i en intervju. Påstår du att någon köpte ett vittne får du säga vem, och sedan får jag leta efter papper som visar det.|인터뷰에서 난 추측 안 해. 누가 증인을 샀다고 주장하려면 누군지 말해. 그다음에 그걸 보여 주는 서류는 내가 찾을 테니까.
 Kungen|B1|Jag fick en advokat som jag aldrig hade haft råd med och ett vittne som glömde. Tre månader senare satt jag på ett plan hit.|난 내 돈으론 꿈도 못 꿀 변호사를 얻었고, 기억을 잃은 증인을 얻었지. 석 달 뒤엔 여기 오는 비행기에 앉아 있었고.
 Viktor|B1|Varför skulle en man med slips betala för en gängledare från Fittja?|넥타이 맨 남자가 왜 피티아 출신 갱 두목한테 돈을 써?
-Kungen|B1|Ekwall använde oss som underleverantörer, åt både stater och företag.|Ekwall은 우리를 하청업자로 썼어. 국가들한테도, 회사들한테도.
+Kungen|B1|Ekwall använde oss som underleverantörer, åt både stater och företag.|에크발은 우리를 하청업자로 썼어. 국가들한테도, 회사들한테도.
 Viktor|A2|Vilka företag?|어떤 회사들?
 Kungen|B2|Företag som behövde kontanter som inte syntes och folk som skrev under papper utan att läsa dem. Jag hade båda, och jag hade dem billigt.|안 보이는 현금이랑, 읽지도 않고 서류에 서명해 줄 사람이 필요한 회사들. 난 둘 다 있었고, 싸게 갖고 있었지.
 Viktor|A1|Och staterna?|그럼 국가들은?
-Kungen|B1|Perserna var den största kunden. Ni kallar honom Doktorn, va? Det var Ekwall som presenterade oss.|페르시아 사람들이 제일 큰 손님이었어. 너희는 그 사람을 "Doktorn"이라고 부르지? 우릴 소개한 게 Ekwall이야.
+Kungen|B1|Perserna var den största kunden. Ni kallar honom Doktorn, va? Det var Ekwall som presenterade oss.|페르시아 사람들이 제일 큰 손님이었어. 너희는 그 사람을 "Doktorn"이라고 부르지? 우릴 소개한 게 에크발이야.
 Viktor|B2|Det du beskriver kallar polisen brott som tjänst: någon beställer, någon annan utför, och den som betalar syns aldrig.|네가 말하는 걸 경찰은 서비스형 범죄라고 불러. 누군가 주문하고, 다른 누군가 실행하고, 돈 내는 사람은 절대 안 보이지.
 Kungen|A2|Ni har fina ord för allt. Jag sa bara ”beställningar”.|너희는 뭐든 근사한 말이 있네. 난 그냥 "주문"이라고 했어.
 Viktor|B1|Jag har fem datum med mig. Jag läser dem, och du säger vad som hände.|날짜 다섯 개 갖고 왔어. 내가 읽을 테니까 무슨 일이 있었는지 말해.
@@ -93,9 +93,9 @@ Kungen|B1|Doktorn betalade för första gången. Fyra överföringar från min k
 Viktor|A1|Varför din kassa?|왜 네 금고야?
 Kungen|B2|För att det skulle se ut som gängbråk, så klart. Om polisen följde pengarna skulle de hitta mig och sluta leta — en kung är en bra syndabock.|갱단 싸움처럼 보이게 하려고, 당연히. 경찰이 돈을 따라가면 날 찾고 거기서 그만 찾겠지 — 왕은 좋은 희생양이거든.
 Viktor|A2|Sista. Tjugoåttonde juli 2026.|마지막. 2026년 7월 28일.
-Kungen|B2|Sextio lax till en man som skulle bränna en bok framför en ambassad. Jag visste inte ens vad han hette — Ekwall gav mig en adress, och jag skickade.|대사관 앞에서 책을 태우려던 남자한테 6만. 난 그 사람 이름도 몰랐어 — Ekwall이 주소를 줬고, 난 보냈지.
+Kungen|B2|Sextio lax till en man som skulle bränna en bok framför en ambassad. Jag visste inte ens vad han hette — Ekwall gav mig en adress, och jag skickade.|대사관 앞에서 책을 태우려던 남자한테 6만. 난 그 사람 이름도 몰랐어 — 에크발이 주소를 줬고, 난 보냈지.
 Viktor|B1|Fyra bockar och ett frågetecken. Men det du säger är fortfarande ditt ord, inte bevis.|체크 넷에 물음표 하나. 그래도 네 말은 여전히 네 말이지, 증거가 아니야.
-Kungen|B2|Varje gång Sverige bad Dubai om mig visste jag det innan Dubai visste det. Fråga Ekwall vem han äter middag med, så förstår du hur.|스웨덴이 두바이에 날 넘겨 달라고 할 때마다, 난 두바이보다 먼저 알았어. Ekwall한테 누구랑 저녁 먹는지 물어봐. 그럼 어떻게 된 건지 알 거야.
+Kungen|B2|Varje gång Sverige bad Dubai om mig visste jag det innan Dubai visste det. Fråga Ekwall vem han äter middag med, så förstår du hur.|스웨덴이 두바이에 날 넘겨 달라고 할 때마다, 난 두바이보다 먼저 알았어. 에크발한테 누구랑 저녁 먹는지 물어봐. 그럼 어떻게 된 건지 알 거야.
 Viktor|A1|Vem?|누구?
 Kungen|A2|Det får du ta reda på själv. Du är ju bra på det.|그건 네가 직접 알아내. 너 그런 거 잘하잖아.
 # 장면 3 — 오전 11시, 같은 거실 (녹음기는 바닥의 체스판 옆, 사미는 현관 쪽 벽에 기대 서 있다)
@@ -108,19 +108,19 @@ Sami|A1|Han skojar inte, bror.|이 사람 농담 아니야, 형.
 Viktor|B2|Vi betalar aldrig för intervjuer, eftersom det skulle göra varje ord du säger misstänkt.|우린 인터뷰에 절대 돈을 안 줘. 그러면 네가 하는 말 한 마디 한 마디가 다 의심스러워지니까.
 Kungen|B2|Hör du, Sami? Han är den förste svensken på fyra år som inte har försökt köpa eller sälja något till mig. Om du hade sagt ja hade jag kastat ut dig, Holm.|들었어, 사미? 4년 만에 처음으로 나한테 뭘 사거나 팔려고 하지 않은 스웨덴 사람이야. 네가 "좋아"라고 했으면 내가 널 내쫓았을 거야, 홀름.
 Viktor|A1|Varför?|왜?
-Kungen|B2|För att en journalist som går att köpa också går att köpa av Ekwall, och då hade allt jag sa i dag legat på hans skrivbord före kvällen.|돈으로 살 수 있는 기자는 Ekwall도 살 수 있거든. 그럼 오늘 내가 한 말은 저녁이 되기 전에 다 그 사람 책상 위에 가 있었을 테고.
+Kungen|B2|För att en journalist som går att köpa också går att köpa av Ekwall, och då hade allt jag sa i dag legat på hans skrivbord före kvällen.|돈으로 살 수 있는 기자는 에크발도 살 수 있거든. 그럼 오늘 내가 한 말은 저녁이 되기 전에 다 그 사람 책상 위에 가 있었을 테고.
 Viktor|B1|Du ska veta en sak till: det är inte jag som bestämmer vad som publiceras. Det gör min chef.|하나 더 알아 둬. 뭘 낼지는 내가 안 정해. 우리 편집국장이 정해.
 Kungen|B1|Jag vill inte ha någon artikel. Jag vill ha en inspelning som finns kvar om inte jag gör det.|기사 같은 거 필요 없어. 내가 없어져도 남아 있는 녹음이 필요해.
 Viktor|B2|Jag lovar ingenting om när eller hur vi använder den. Allt du har sagt ska kontrolleras mot annat material, och det som inte håller skriver vi inte.|그걸 언제 어떻게 쓸지는 아무것도 약속 못 해. 네가 한 말은 전부 다른 자료랑 대조할 거고, 안 맞는 건 안 써.
 Kungen|B2|Bra. Det är just därför jag skrev till dig och inte till någon tv-kanal som hade klippt ner mig till tio sekunder och en svart bakgrund.|좋아. 바로 그래서 TV 말고 너한테 연락한 거야. 날 10초짜리랑 검은 배경으로 잘라 버렸을 방송국 말고.
 Viktor|A2|Varför pratar du nu?|왜 이제 와서 말하는 거야?
-Kungen|B2|Pengarna från Ekwall slutade komma i höstas, och när han slutar betala börjar han städa. Jag är det sista som ligger kvar på hans bord, och jag har sett hur han dukar av.|Ekwall한테서 오던 돈이 지난가을에 끊겼어. 그 사람은 돈을 끊으면 청소를 시작하지. 그 식탁에 마지막으로 남은 게 나고, 그가 상을 어떻게 치우는지 난 봤어.
+Kungen|B2|Pengarna från Ekwall slutade komma i höstas, och när han slutar betala börjar han städa. Jag är det sista som ligger kvar på hans bord, och jag har sett hur han dukar av.|에크발한테서 오던 돈이 지난가을에 끊겼어. 그 사람은 돈을 끊으면 청소를 시작하지. 그 식탁에 마지막으로 남은 게 나고, 그가 상을 어떻게 치우는지 난 봤어.
 Viktor|B1|Det finns en sak till som jag vill fråga om. Tensta, 2019.|하나 더 묻고 싶은 게 있어. 텐스타, 2019년.
 Kungen|B2|Jag vet vem du menar, och jag ser på dig att du har burit honom i åtta år. Inte i dag, Holm. Den frågan får du ställa i en rättssal.|누구 말하는지 알아. 네가 8년 동안 그 애를 지고 다닌 게 얼굴에 보이네. 오늘은 아니야, 홀름. 그 질문은 법정에서 해.
 Viktor|A2|Jag kommer att ställa den.|할 거야.
 Kungen|B1|Hur mår förresten Alva? Hon går väl i ettan på gymnasiet nu.|그런데 알바는 잘 지내? 이제 고등학교 1학년이지?
 Viktor|B2|Om du nämner min dotter en gång till stänger jag av inspelaren och går, och då har du ingen som lyssnar på dig alls.|제 딸 얘기를 한 번만 더 하시면 녹음기를 끄고 나가겠습니다. 그러면 당신 말을 들어 줄 사람은 아무도 없게 되겠죠.
-Kungen|B1|Lugn, len. Det var bara ett sätt att säga att jag vet var du bor. Det vet Ekwall också.|진정해, 형. 네가 어디 사는지 안다고 말한 것뿐이야. Ekwall도 알고.
+Kungen|B1|Lugn, len. Det var bara ett sätt att säga att jag vet var du bor. Det vet Ekwall också.|진정해, 형. 네가 어디 사는지 안다고 말한 것뿐이야. 에크발도 알고.
 Viktor|A2|Jag stänger av nu. Är vi klara?|이제 끌게. 끝났어?
 Kungen|B1|Nästan. Säg till tjejen på kaféet vid sjön att hon kan gå hem, hon har suttit där sedan tio. Och sätt på den igen — en mening till.|거의. 호숫가 카페에 있는 그 여자한테 이제 집에 가도 된다고 해. 10시부터 거기 앉아 있었잖아. 그리고 다시 켜 — 한 마디만 더.
 # 장면 4 — 이틀 뒤, 2월 6일 토요일 오전 10시, 스톡홀름 Källaren 오프라인실 (창문 없는 옛 자료실, 무선 카드를 뺀 노트북, 휴대폰은 문 옆 상자 안)
@@ -153,9 +153,9 @@ Maria|B2|Tacka inte mig. Jag ringde bara för att du inte skulle läsa det i en 
 Sofia|B1|TT har den redan. Justitieminister Märta Ehn kallar gripandet ”ett resultat av ett långsiktigt samarbete med Förenade Arabemiraten”.|TT엔 벌써 떴어. 법무장관 메르타 엔은 이번 체포를 "아랍에미리트와의 장기적인 협력의 결과"라고 했고.
 Viktor|B2|Han sa att han alltid fick veta när Sverige bad om honom, innan Dubai ens hade läst begäran. Den här gången visste han säkert också — och han satt kvar.|그가 그랬어. 스웨덴이 자길 넘겨 달라고 할 때마다 두바이가 요청서를 읽기도 전에 자긴 알았다고. 이번에도 분명 알았을 거야 — 그런데 그대로 있었던 거지.
 Elin|B1|Vi betalade ingenting, och han pratade ändå i en timme. Två dagar senare öppnar han dörren för polisen.|우린 한 푼도 안 줬는데 그는 한 시간이나 말했어요. 그리고 이틀 뒤에 경찰한테 문을 열어 주고요.
-Sofia|B2|Om vi publicerar intervjun före tisdag kan hans försvarare säga att vi har påverkat utredningen, och Ekwall får veta exakt vad vi har, tre veckor före den första mars.|화요일 전에 인터뷰를 내면 그의 변호인은 우리가 수사에 영향을 줬다고 할 수 있어. 그리고 Ekwall은 3월 1일 3주 전에 우리가 뭘 가졌는지 정확히 알게 되고.
+Sofia|B2|Om vi publicerar intervjun före tisdag kan hans försvarare säga att vi har påverkat utredningen, och Ekwall får veta exakt vad vi har, tre veckor före den första mars.|화요일 전에 인터뷰를 내면 그의 변호인은 우리가 수사에 영향을 줬다고 할 수 있어. 그리고 에크발은 3월 1일 3주 전에 우리가 뭘 가졌는지 정확히 알게 되고.
 Viktor|B1|Vi skriver bara det som stämmer med boken och med papper vi kan visa. Resten är hans ord, och det står som hans ord.|장부랑, 우리가 보여 줄 수 있는 서류랑 맞는 것만 쓰자. 나머진 그의 말이고, 그의 말로만 남겨.
-Sofia|B2|Och Ekwall får varje påstående i förväg med rätt att svara, samma dag som allt annat går ut. Inte en rad före dess.|그리고 Ekwall한테는 모든 주장을 미리 보내서 반론권을 줄 거야. 나머지 기사가 다 나가는 같은 날에. 그 전엔 한 줄도 안 내.
+Sofia|B2|Och Ekwall får varje påstående i förväg med rätt att svara, samma dag som allt annat går ut. Inte en rad före dess.|그리고 에크발한테는 모든 주장을 미리 보내서 반론권을 줄 거야. 나머지 기사가 다 나가는 같은 날에. 그 전엔 한 줄도 안 내.
 Elin|A2|Men varför valde han ett fängelse?|그런데 그는 왜 감옥을 골랐을까요?
 Viktor|A2|Jag skriver in lösenordet. Lyssna på den sista meningen.|비밀번호 넣을게. 마지막 한 마디를 들어 봐.
 Kungen|B1|Ett svenskt fängelse är det säkraste stället jag kan hitta just nu, len.|지금 내가 찾을 수 있는 제일 안전한 곳은 스웨덴 감옥이야, 형.

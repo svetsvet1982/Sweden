@@ -56,17 +56,17 @@ Fredrik|B2|Då gör vi det till en del av historien: frågorna klockan tio och a
 Lars|A2|Det är inte det enda som har kommit i dag.|오늘 온 게 그것만은 아닙니다.
 Sofia|A1|Ett brev?|편지요?
 Lars|B2|Från Advokatfirman Granholm Wester, för Omsorgias och Magnus Ekwalls räkning. Om vi publicerar uppgifter som ”antyder” att Ekwall eller Nordhavn har del i oegentligheter, kommer de att gå till domstol för förtal.|그란홀름 베스테르 법률사무소에서 왔습니다. Omsorgia와 마그누스 에크발을 대리해서요. 에크발이나 Nordhavn이 부정에 관여했다고 "암시하는" 내용을 보도하면 명예훼손으로 소송을 걸겠답니다.
-Viktor|A2|Vi har inte skrivit ett ord om Nordhavn.|우린 Nordhavn에 대해 한 글자도 안 썼는데.
+Viktor|A2|Vi har inte skrivit ett ord om Nordhavn.|우린 Nordhavn에 대해 한 글자도 안 썼는데요.
 Lars|B2|Precis. De hotar en text som de inte har läst, och det är själva poängen. Ett sådant brev skrivs inte för domstolen, utan för att ni ska börja stryka saker i kväll.|바로 그겁니다. 읽지도 않은 글을 상대로 위협하는 거죠. 그게 핵심이에요. 이런 편지는 법원 때문이 아니라, 여러분이 오늘 밤 이것저것 지우기 시작하라고 쓰는 겁니다.
 Amira|A1|Jävla fegisar.|비겁한 새끼들.
 Sofia|B1|Det står något för hand längst ner, under advokatens namn. ”Lycka till, Sofia. M.”|맨 아래 변호사 이름 밑에 손글씨로 뭐가 있어. "행운을 빌어, 소피아. M."
 Viktor|A2|Vad är det mellan er två?|둘 사이에 뭐가 있는 거야?
 Sofia|A2|En gammal historia. Inte i kväll.|오래된 이야기야. 오늘 밤은 아니야.
 Lars|B1|I januari frågade ni Nordhavn vad de gör för Omsorgia. Svaret kom aldrig, men de vet alltså att frågan finns.|1월에 Nordhavn에 Omsorgia를 위해 무슨 일을 하느냐고 물으셨죠. 답은 끝내 안 왔지만, 그 질문이 있다는 건 안다는 얘기예요.
-Viktor|B1|Och i texterna står bara det vi kan visa: att Ekwall är Omsorgias pr-rådgivare. Det sa han själv på mässan i januari.|그리고 기사엔 우리가 보여 줄 수 있는 것만 있어. 에크발이 Omsorgia 홍보 고문이라는 것. 1월 박람회에서 자기 입으로 말했고.
+Viktor|B1|Och i texterna står bara det vi kan visa: att Ekwall är Omsorgias pr-rådgivare. Det sa han själv på mässan i januari.|그리고 기사엔 우리가 보여 줄 수 있는 것만 있어요. 에크발이 Omsorgia 홍보 고문이라는 것. 1월 박람회에서 자기 입으로 말했고요.
 Sofia|A2|Vad kan de göra, Lars? Rakt på sak.|라르스, 저쪽이 뭘 할 수 있죠? 단도직입적으로요.
 Lars|B2|Ett bolag kan inte förtalas enligt brottsbalken, så Omsorgia som företag har ingen talan. Men Fält och Ekwall är människor, och de kan själva väcka enskilt åtal för förtal – och då riktas det mot dig, Sofia.|형법상 회사는 명예훼손의 피해자가 될 수 없어요. 그러니 회사로서 Omsorgia는 소송을 못 합니다. 하지만 펠트와 에크발은 사람이고, 직접 명예훼손 사인소추를 할 수 있어요. 그러면 그 화살은 소피아, 당신을 향합니다.
-Viktor|A2|Eller mot mig. Det är mitt namn under texterna.|아니면 나를 향하든가. 기사 밑엔 내 이름이 있잖아.
+Viktor|A2|Eller mot mig. Det är mitt namn under texterna.|아니면 저를 향하든가요. 기사 밑엔 제 이름이 있잖아요.
 Sofia|B2|Enligt grundlagen är det jag som ansvarig utgivare som bär ansvaret – inte reportrarna, och inte källorna.|헌법에 따라 책임을 지는 건 발행책임자인 나야. 기자들도 아니고, 취재원들도 아니고.
 Lars|B2|Hon har rätt, det kallas ensamansvar. Och de vinner bara om vi inte kan visa två saker: att det var försvarligt att publicera, och att varje uppgift är sann eller att vi hade skälig grund för den.|맞습니다. 단독책임이라고 하죠. 그리고 저쪽은 우리가 두 가지를 보여 주지 못할 때만 이겨요. 보도하는 게 정당했다는 것, 그리고 모든 내용이 사실이거나 우리에게 그렇게 믿을 상당한 근거가 있었다는 것.
 Amira|A1|Hur visar vi det?|그걸 어떻게 보여 줘요?

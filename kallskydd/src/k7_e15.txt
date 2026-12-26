@@ -2,7 +2,7 @@
 @subtitle (취재원 보호)
 @meta 날짜|2027년 4월 30일 금요일, 발보리(Valborgsmässoafton) — 오전 10시 판결 선고 ~ 자정 5분 전
 @meta 장소|스톡홀름 지방법원(쿵스홀멘) 보안법정 → 법원 앞 계단 (오전 10시 ~ 10시 50분) → 텐스타, 나왈 만수르의 아파트 문 앞과 부엌 (오후 2시) → 베링뷔 공원의 발보리 모닥불, 합창단과 보온병 (밤 9시) → Källaren, 남은 케이크 한 판 (밤 11시) → 혼자 남은 Källaren, 제보함 Brevlådan의 화면 (밤 11시 55분)
-@meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Gudrun** (구드룬 하그스트룀, 58, 스톡홀름 지방법원 재판장) · **Claes** (클라에스 노를링, 63, Ekwall의 변호인) · **Ekwall** (마그누스 에크발, 59, 전 차관·Nordhavn Strategi 창업자 — 구속 피고인) · **Helena** (헬레나 비크스트룀, 55, 반부패국 수석검사) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Nawal** (나왈 만수르, 56, 2019년 피살된 취재원 엘리아스의 어머니 — 텐스타) · **Alva** (알바 홀름, 16, 빅토르의 딸) · **Karin** (카린 홀름, 46, 변호사·빅토르의 전처) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 은퇴한 사진기자 — 고틀란드에서 전화) · **Noah** (노아 베리룬드, 24, 기자) · **Dejan** (데얀 페트로비치, 38, 후스뷔 청소년 활동가 — 지팡이) · **Elin** (엘린 셰크비스트, 28, 잠입 전문 기자) · **Liam** (리암 안데르손, 15, 3월에 시설에서 나왔다 — Brevlådan 메시지)
+@meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Gudrun** (구드룬 하그스트룀, 58, 스톡홀름 지방법원 재판장) · **Claes** (클라에스 노를링, 63, Ekwall의 변호인) · **Ekwall** (마그누스 에크발, 58, 전 차관·Nordhavn Strategi 창업자 — 구속 피고인) · **Helena** (헬레나 비크스트룀, 55, 반부패국 수석검사) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Nawal** (나왈 만수르, 56, 2019년 피살된 취재원 엘리아스의 어머니 — 텐스타) · **Alva** (알바 홀름, 16, 빅토르의 딸) · **Karin** (카린 홀름, 46, 변호사·빅토르의 전처) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 은퇴한 사진기자 — 고틀란드에서 전화) · **Noah** (노아 베리룬드, 24, 기자) · **Dejan** (데얀 페트로비치, 38, 후스뷔 청소년 활동가 — 지팡이) · **Elin** (엘린 셰크비스트, 28, 잠입 전문 기자) · **Liam** (리암 안데르손, 15, 3월에 시설에서 나왔다 — Brevlådan 메시지)
 @intro **지난 이야기** — 3월 1일 오전 6시, 다섯 나라에서 동시에 기사가 나갔다. 아홉 시 사십 분 Ekwall은 두바이행 탑승구 앞에서 체포됐고, 정오에 Valvet Partners가 인수를 철회했으며, 오후에 법무장관 메르타 엔이 사임했다. 4월의 재판에서 프레드릭은 주소를 감춘 채 증인석에서 2019년의 4초짜리 전화를 증언했고, 증인석에 선 빅토르는 하드디스크의 출처를 묻는 질문에 답하지 않았다 — 재판장은 그 질문을 허용하지 않았다.
 @intro 4월 30일, 발보리. 스톡홀름은 오늘 밤 곳곳에서 모닥불을 피워 겨울을 보낸다. 오전 10시, 쿵스홀멘의 같은 보안법정에서 판결이 선고된다. 빅토르의 외투 안주머니에는 8년 가까이 그랬듯 작은 은색 닻 목걸이가 들어 있다.
 # 장면 1 — 오전 10시, 스톡홀름 지방법원 보안법정 → 10시 40분, 법원 앞 계단 (4월의 바람, 아미라의 휴대폰 속 판결문)
@@ -14,7 +14,7 @@ Sofia|A1|Sju år.|7년.
 Gudrun|B2|Åtalet mot Magnus Ekwall för medverkan till de brott som nätverket Zenit har begått ogillas, eftersom det inte är ställt utom rimligt tvivel att han kände till dem.|Zenit 조직이 저지른 범죄에 가담했다는 마그누스 에크발에 대한 공소는 기각한다. 그가 그 범죄들을 알고 있었다는 것이 합리적 의심의 여지 없이 입증되지 않았기 때문이다.
 Amira|A1|Fan.|젠장.
 Gudrun|B1|Robin Saarinen döms för anstiftan till mord till fängelse på livstid.|로빈 사리넨은 살인 교사죄로 종신형에 처한다.
-Viktor|B2|Han tittar inte ens på Ekwall, som om mannen två stolar bort vore en främling som han aldrig hade suttit vid samma bord som.|Ekwall 쪽은 쳐다보지도 않네. 의자 두 개 건너 앉은 남자가 한 식탁에 앉아 본 적도 없는 낯선 사람이라도 되는 것처럼.
+Viktor|B2|Han tittar inte ens på Ekwall, som om mannen två stolar bort vore en främling som han aldrig hade suttit vid samma bord som.|에크발 쪽은 쳐다보지도 않네. 의자 두 개 건너 앉은 남자가 한 식탁에 앉아 본 적도 없는 낯선 사람이라도 되는 것처럼.
 Gudrun|B1|Ola Fridell döms för grovt penningtvättsbrott till fängelse i tre år.|올라 프리델은 중대 자금세탁죄로 징역 3년에 처한다.
 Sofia|B1|Han är den enda från Nordfast som sitter här i dag.|오늘 여기 앉아 있는 Nordfast 사람은 저 사람 하나뿐이네.
 Gudrun|B2|Magnus Ekwall ska stanna kvar i häkte tills domen har vunnit laga kraft. Den som vill överklaga ska göra det inom tre veckor.|마그누스 에크발은 판결이 확정될 때까지 계속 구금한다. 항소하려는 사람은 3주 안에 해야 한다.
@@ -114,7 +114,7 @@ Alva|A2|Det vet jag. Den ringer nu.|알아. 지금 울리고 있잖아.
 Viktor|A1|Hesa?|헤사?
 Henrik|B1|Hör du havet, Viktor? Det är det enda härute som aldrig ljuger.|바다 소리 들려, 빅토르? 여기선 저것만 절대 거짓말을 안 해.
 Viktor|A2|Jag hör det. Och kören här borta.|들려. 여기 합창단 소리도.
-Henrik|B1|Jag läste domen på telefonen i morse, nere vid stranden. Min sista förstasida blev Ekwall i handfängsel vid gaten, och den bilden får duga som sista.|아침에 바닷가에서 휴대폰으로 판결 읽었어. 내 마지막 1면은 탑승구 앞에서 수갑 찬 Ekwall이었지. 마지막 사진으로는 그거면 됐어.
+Henrik|B1|Jag läste domen på telefonen i morse, nere vid stranden. Min sista förstasida blev Ekwall i handfängsel vid gaten, och den bilden får duga som sista.|아침에 바닷가에서 휴대폰으로 판결 읽었어. 내 마지막 1면은 탑승구 앞에서 수갑 찬 에크발이었지. 마지막 사진으로는 그거면 됐어.
 Viktor|B1|Fredrik fick ett och ett halvt år i måndags, i sin egen rättegång.|프레드릭은 월요일에 1년 6개월 받았어. 자기 재판에서.
 Henrik|B2|Jag vet. Han har skrivit ett brev till mig, via polisen. Det ligger oöppnat på köksbordet, och där får det ligga tills jag vet vad jag vill.|알아. 경찰을 통해 나한테 편지를 보냈더라. 뜯지도 않고 부엌 식탁에 있어. 내가 뭘 원하는지 알 때까지 거기 둘 거야.
 Viktor|B1|Jag kommer inte att träffa honom igen. Han får ett nytt namn, och jag skyddar det han gav mig. Mer blir det inte.|난 다시는 그를 안 만날 거야. 그는 새 이름을 받을 거고, 나는 그가 준 걸 지킬 거야. 그 이상은 없어.
