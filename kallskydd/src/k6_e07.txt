@@ -90,7 +90,7 @@ Janne|A1|Vänta. Jag går ut.|잠깐만요. 나갈게요.
 Viktor|A2|Janne, hans placering ligger ute på nätet. Ni måste flytta honom i dag.|야네, 리암 배치 정보가 인터넷에 떠 있어요. 오늘 옮겨야 해요.
 Janne|A1|Liams?|리암 거요?
 Viktor|B1|Hans akt ligger i Kommundatas dump, med avdelningen och en anteckning om att han har pratat med polisen.|그 애 서류가 Kommundata 덤프에 있어요. 병동이랑, 경찰이랑 얘기했다는 메모까지요.
-Janne|B2|Då vet varenda kille med en mobil i madrassen vad han har gjort redan före lunch. Här inne golar man inte, och den som har gjort det får betala.|그럼 매트리스에 폰 숨긴 놈들은 점심 전에 다 알겠네요, 걔가 뭘 했는지. 여기선 고자질 안 해요. 한 놈은 대가를 치르고요.
+Janne|B2|Då vet varenda kille med en mobil i madrassen vad han har gjort redan före lunch. Här inne golar man inte, och den som har gjort det får betala.|그럼 매트리스에 폰 숨긴 놈들은 점심 전에 다 알겠네요, 걔가 뭘 했는지. 여기선 고자질 안 해요. 그런 짓을 한 놈은 대가를 치르고요.
 Viktor|A1|Kan ni flytta honom?|옮길 수 있어요?
 Janne|B2|Det är socialtjänsten och SiS som beslutar om en flytt, inte jag. Men föreståndaren kan ta honom till ett enkelrum i väntan på beslutet.|이송은 사회복지과랑 SiS가 결정해요, 제가 아니라. 그래도 원장이 결정을 기다리는 동안 1인실로 옮길 수는 있어요.
 Viktor|B1|Hans handläggare i Hässelby måste få veta det nu, inte i morgon. Jag ringer polisen också.|헤셀뷔 담당 사회복지사도 내일 말고 지금 알아야 해요. 저는 경찰에도 전화할게요.
@@ -124,7 +124,7 @@ Sofia|B1|Och jag godkände budgeten. Det är lika mycket mitt ansvar.|그리고 
 Viktor|A1|Läste någon bilagorna?|부속서 읽은 사람 있어?
 Hedvig|B1|Bilaga fyra: "Standardloggning enligt leverantörens rutin." Ingen har strukit under någonting.|부속서 4: '공급사 절차에 따른 표준 로깅.' 아무도 밑줄 하나 안 그었어요.
 Fredrik|A2|Nej. Det gjorde jag inte.|그래. 난 안 읽었어.
-Agnes|B1|Så alla som har tipsat oss sedan maj 2024 ligger nu på en läcksajt, med klockslag.|그러니까 2024년 5월부터 우리한테 제보한 사람이 전부, 지금 시각까지 찍혀서 유출 사이트에 올라가 있다는 거네.
+Agnes|B1|Så alla som har tipsat oss sedan maj 2024 ligger nu på en läcksajt, med klockslag.|그러니까 2024년 5월부터 우리한테 제보한 사람이 전부, 제보한 시각까지 찍힌 채로 지금 유출 사이트에 올라가 있다는 거네.
 Amira|B1|Och med IP-adress. De flesta använde Tor eller ett kafé, men inte alla.|IP 주소까지. 대부분은 Tor나 카페를 썼는데, 다 그런 건 아니야.
 Noah|A2|Hur många skrev hemifrån?|집에서 보낸 사람은 몇 명이에요?
 Amira|A2|Jag har räknat till trettioen.|서른한 명까지 셌어.
@@ -143,7 +143,7 @@ Noah|B1|Och jag, sedan augusti, för valtipsen. Fredrik fixade det, och sedan to
 Fredrik|B1|För att ingen annan orkade sitta med valtipsen på nätterna. Det var jag tacksam för.|밤마다 선거 제보 붙잡고 앉아 있을 사람이 아무도 없었으니까. 그건 고마웠어.
 Hedvig|B2|Det är ett gemensamt konto vars lösenord tre personer känner till. Loggen säger att desk-admin loggade in, aldrig vem av er det var.|비밀번호를 세 사람이 아는 공용 계정입니다. 로그엔 desk-admin이 로그인했다고만 나오지, 셋 중 누구였는지는 절대 안 나와요.
 Agnes|B1|Fredrik, jag och Noah. Samma tre som satt på desken den fjortonde september. Vi borde starta ett band.|프레드릭, 나, 노아. 9월 14일 밤 데스크에 앉아 있던 그 셋이네. 우리 밴드라도 하나 차려야겠다.
-Viktor|B2|Det är samma tre namn, och just därför lär det oss ingenting nytt. Två identiska listor smalnar inte av någonting.|같은 세 이름이야. 바로 그래서 새로 알려 주는 게 없어. 똑같은 목록 두 개는 아무것도 좁혀 주지 않아.
+Viktor|B2|Det är samma tre namn, och just därför lär det oss ingenting nytt. Två identiska listor ringar inte in någonting.|같은 세 이름이야. 바로 그래서 새로 알려 주는 게 없어. 똑같은 목록 두 개는 아무것도 좁혀 주지 않아.
 Amira|B2|En sak till. Den som skickade MUST-dokumentet i april visste hur dörr två fungerar inifrån, och med desk-admin ser man exakt de inställningarna.|하나 더. 4월에 MUST 문서를 보낸 사람은 2번 문이 어떻게 돌아가는지 안에서 알고 있었어. 그리고 desk-admin으로 보면 바로 그 설정들이 보여.
 Sofia|B2|Eller så hade man en källas lapp och en bild av vår rutin, som den Katja tog i mars. Vi pekar inte ut någon i kväll.|아니면 취재원의 쪽지 한 장이랑, 카탸가 3월에 찍은 것 같은 우리 절차 문서 사진이 있었거나. 오늘 밤엔 아무도 지목하지 않아.
 Viktor|A2|Står nionde april i loggen?|4월 9일도 로그에 있어?
@@ -168,7 +168,7 @@ Amira|B1|Någon har laddat ner just vår mapp från forumet. Användaren heter K
 | `A2` | **Filerna ligger ute på nätet sedan i natt.** | 파일들이 어젯밤부터 인터넷에 떠 있어요. | *ligga ute*(밖에 나와 있다·공개되어 있다)는 정보·파일이 공개된 상태를 말하는 관용적 위치 동사. *sedan i natt*(어젯밤부터) — *sedan* + 시점은 '그때부터 지금까지'라서 현재형 *ligger*와 함께 쓴다 |
 | `B1` | **Vi laddar inte ner mer än vi behöver för att kunna verifiera läckan.** | 유출을 검증하는 데 필요한 것 이상은 받지 않는다. | 분리동사 *ladda ner*(내려받다) — 부정어 *inte*는 동사와 소사 사이에 온다. *mer än vi behöver*(필요한 것보다 더) + 목적의 *för att kunna* + 동사원형 |
 | `B2` | **Att metadata från vår egen tipslåda finns i dumpen betyder att vi har svikit dem som litade på oss.** | 우리 제보함의 메타데이터가 덤프에 있다는 건, 우리를 믿은 사람들을 우리가 저버렸다는 뜻이야. | *att*-절 전체가 주어가 되고 동사 *betyder*가 그 뒤에 온다. *svika*(저버리다·배신하다)의 완료형 *har svikit*. *dem som litade på oss* — *lita på*(믿다)는 전치사 *på*와 함께 |
-| `B2` | **Två identiska listor smalnar inte av någonting.** | 똑같은 목록 두 개는 아무것도 좁혀 주지 않아. | 분리동사 *smalna av*(좁아지다·좁히다)의 부정 — *inte*가 동사와 소사 사이. 빅토르가 단서를 읽는 방식: 같은 세 사람이 두 번 나왔다고 해서 범위가 줄지는 않는다 |
+| `B2` | **Två identiska listor ringar inte in någonting.** | 똑같은 목록 두 개는 아무것도 좁혀 주지 않아. | 분리동사 *ringa in*(범위를 좁히다·포위하다)의 부정 — *inte*가 동사와 소사 사이. 빅토르가 단서를 읽는 방식: 같은 세 사람이 두 번 나왔다고 해서 범위가 줄지는 않는다 |
 | `B2` | **Sekretessen stoppade inte NightLedger.** | 비밀 유지가 NightLedger는 못 막았죠. | *sekretess*는 공공기관 문서의 비공개 규정. 스웨덴에선 공개가 원칙(*offentlighetsprincipen*)이고 비공개는 예외라서, 거부할 땐 *skriftligt beslut*(서면 결정)을 내야 하고 시민은 *överklaga*(이의 제기)할 수 있다 |
 | 구어 | **det är kört** | 끝장이다, 이제 틀렸다 | *köra*(몰다)의 완료분사에서 온 비인칭 관용구. 아미라: *"Om adresserna ligger ute är det kört för de här ungarna."* 앞에 *nu*를 붙이면 '이제 끝났다'(*Nu är det kört.*) |
 | 보안·법 | **personuppgiftsincident** | 개인정보 침해 사고 | 개인정보가 유출·분실·무단 접근된 사고. GDPR에 따라 개인정보 처리 책임자는 사고를 안 때부터 **72시간 안에** 감독기관 *IMY*(Integritetsskyddsmyndigheten)에 신고해야 한다. 울프는 "오늘 아침부터" 72시간을 센다 — 공급사가 "제한적"이라고 했던 8월은 세지 않는다 |

@@ -73,38 +73,38 @@ Viktor|B1|Jag minns. Du sa att du aldrig skulle ringa mig.|기억나. 넌 나한
 Dejan|B2|Och nu ringer jag dig för att grannarnas element är kalla. Det är så man märker att man har blivit gammal, len.|근데 이젠 이웃집 라디에이터가 차갑다고 형한테 전화하네. 이렇게 늙은 걸 깨닫는 거야, 형.
 # 장면 3 — 오후 2시, Källaren의 오프라인실 (인터넷 없는 노트북, 출력한 등기부·과세 평가액·연차보고서, 휴대폰을 넣는 상자)
 Amira|A2|Stäng dörren. Och lägg telefonerna i lådan.|문 닫아. 그리고 폰은 상자에 넣어.
-Elin|A2|De ligger redan där. Båda två.|벌써 넣었어요. 둘 다요.
+Elin|A2|De ligger redan där. Båda två.|벌써 넣었어. 둘 다.
 Viktor|A1|Vad har du?|뭐 찾았어?
 Amira|B1|Lagfarter från Lantmäteriet och taxeringsvärden från Skatteverket. Allt är offentligt, så jag behövde inte fråga någon om lov.|국토측량청 등기랑 국세청 과세 평가액. 다 공개 자료라서 누구한테 허락받을 필요도 없었어.
 Viktor|A2|Hur många hus äger Nordfast här ute?|Nordfast가 이쪽에 건물을 몇 채 갖고 있어?
 Amira|B1|Elva i Järva. Men nio av dem köptes på bara fjorton månader, mellan 2021 och 2022, och det är de nio som jag tittar på.|야르바에 열한 채. 근데 그중 아홉 채를 2021년부터 2022년까지 겨우 14개월 동안 샀어. 내가 보는 건 그 아홉 채야.
-Elin|A1|Fatumas hus också?|파투마 씨 건물도요?
+Elin|A1|Fatumas hus också?|파투마 씨 건물도?
 Amira|A2|Fatumas hus är nummer fyra på listan.|파투마 씨 건물은 목록 4번이야.
 Viktor|A2|Vad betalade de för det?|그 건물엔 얼마 줬어?
 Amira|B2|Taxeringsvärdet är sextio miljoner, och det ska motsvara ungefär tre fjärdedelar av marknadsvärdet. Huset var alltså värt runt åttio miljoner. Nordfast betalade tvåhundrafyrtio.|과세 평가액이 6천만 크로나야. 그게 대략 시장가의 4분의 3이어야 하거든. 그러니까 시세는 8천만 정도. Nordfast는 2억 4천만을 냈어.
-Elin|A1|Tre gånger.|세 배네요.
+Elin|A1|Tre gånger.|세 배네.
 Amira|B1|Och det gäller inte bara det huset. Alla nio ligger mellan två komma åtta och tre komma två gånger marknadsvärdet.|그 건물만 그런 게 아니야. 아홉 채 전부 시세의 2.8배에서 3.2배 사이야.
 Viktor|B2|Det kan vara en dålig affär. Under nollräntan betalade alla för mycket, och ingen åklagare väcker åtal för dåligt omdöme.|그냥 나쁜 거래였을 수도 있어. 제로 금리 시절엔 다들 비싸게 샀고, 판단을 잘못했다고 기소하는 검사는 없어.
 Amira|B2|Alla betalade tjugo procent för mycket, Viktor. Ingen betalade tre gånger, och ingen gjorde det nio gånger i rad till samma säljare.|다들 20% 비싸게 산 거지, 빅토르. 세 배를 낸 사람은 없어. 그것도 같은 매도자한테 아홉 번 연속으로 그런 사람은 없고.
 Viktor|A1|Vilka säljare?|어떤 매도자?
 Amira|B1|Tre aktiebolag med samma adress på Kungsholms strand — samma hus som Omsorgias huvudkontor.|주소가 같은 주식회사 세 곳. 쿵스홀름스 스트란드, Omsorgia 본사랑 같은 건물이야.
-Elin|A2|Vem satt i styrelserna?|이사회엔 누가 있었어요?
+Elin|A2|Vem satt i styrelserna?|이사회엔 누가 있었어?
 Amira|B1|Omsorgias förra ekonomichef satt i alla tre. I ett av dem satt också deras fastighetschef, som slutade samma vecka som Fält avgick.|Omsorgia 전 재무 책임자가 세 곳 전부에 있었어. 한 곳엔 부동산 책임자도 있었는데, 펠트가 사임한 바로 그 주에 그만뒀어.
 Viktor|A2|När köpte säljarna husen?|매도자들은 그 건물들을 언제 샀는데?
 Amira|B1|2019 och 2020, för ungefär marknadspris. Två år senare sålde de dem till Nordfast för tre gånger så mycket.|2019년이랑 2020년에, 거의 시세대로. 그리고 2년 뒤에 Nordfast한테 세 배에 팔았어.
-Elin|B1|Men hur får man en värderare att skriva under på ett sådant pris?|근데 어떻게 감정평가사한테 그런 가격에 서명을 받아요?
+Elin|B1|Men hur får man en värderare att skriva under på ett sådant pris?|근데 어떻게 감정평가사한테 그런 가격에 서명을 받아?
 Amira|B2|Genom att höja hyrorna på papperet. Året före försäljningen fördubblades hyresintäkterna, eftersom Omsorgias egna bolag hyrde lokalerna i bottenvåningarna för priser som ingen annan skulle betala.|서류상으로 임대 수입을 부풀리는 거지. 매각 1년 전에 임대 수입이 두 배가 됐어. Omsorgia 자회사들이 1층 상가를 아무도 안 낼 가격에 빌렸거든.
 Viktor|B1|Så de betalade hyra till sig själva, och den hyran gjorde husen dyrare.|그러니까 자기들한테 임대료를 내고, 그 임대료로 건물 값을 올린 거네.
 Amira|B2|Med pengar som ingen har kunnat förklara. Och när Nordfast betalade blev samma pengar en helt vanlig fastighetsaffär, med lagfart och stämpelskatt och allt.|아무도 설명 못 한 돈으로. 그리고 Nordfast가 돈을 내는 순간, 그 돈이 아주 평범한 부동산 거래가 된 거야. 등기에 인지세까지 다 갖춰서.
-Elin|A1|Stämpelskatt?|인지세요?
+Elin|A1|Stämpelskatt?|인지세?
 Amira|B1|Ett bolag som köper ett hus direkt betalar över fyra procent i stämpelskatt. De flesta stora bolag köper därför husen inpackade i aktiebolag. Här betalade Nordfast nästan nittio miljoner i onödan.|회사가 건물을 직접 사면 4% 넘게 인지세를 내. 그래서 큰 회사들은 대부분 건물을 주식회사에 담아서 사. 근데 여기선 Nordfast가 안 내도 될 9천만 가까이를 냈어.
 Viktor|B2|Ingen betalar nittio miljoner i onödan, om det inte är viktigt att priset står svart på vitt i ett offentligt register.|9천만을 괜히 내는 사람은 없어. 그 가격이 공공 등기부에 확실하게 박혀 있는 게 중요한 게 아니라면.
 Amira|B2|Exakt. Priset var själva poängen, eftersom ett högt pris i ett offentligt register gör oförklarliga pengar till ett värde som ingen ifrågasätter.|바로 그거야. 가격 자체가 목적이었어. 공공 등기부에 비싼 가격이 박혀 있으면, 설명 못 하는 돈이 아무도 의심하지 않는 '가치'가 되거든.
-Elin|A2|Och pengarna? Vart tog de vägen?|그럼 돈은요? 어디로 갔어요?
+Elin|A2|Och pengarna? Vart tog de vägen?|그럼 돈은? 어디로 갔어?
 Amira|B2|Enligt årsredovisningarna lånades köpeskillingen ut till ett moderbolag på Cypern inom en vecka, varje gång. Där tar de offentliga papperen slut, och alla tre bolagen likviderades 2023.|연차보고서에 따르면 매각 대금은 매번 일주일 안에 키프로스의 모회사로 대여됐어. 공개 서류는 거기서 끝나. 세 회사 모두 2023년에 청산됐고.
 Viktor|A2|Och Nordfast i dag?|그럼 지금 Nordfast는?
 Amira|B2|Kreditbetyget sänktes till skräpnivå 2023 och en gång till i höstas. Aktien har fallit nittio procent, och i år förfaller lån som ingen bank verkar vilja refinansiera.|신용등급이 2023년에 투기 등급으로 떨어졌고, 지난가을에 한 번 더 떨어졌어. 주가는 90% 빠졌고, 올해 만기인 대출을 어느 은행도 차환해 주려 하지 않는 것 같아.
-Elin|A2|Så de sparar på värmen i Husby.|그래서 후스뷔 난방비를 아끼는 거군요.
+Elin|A2|Så de sparar på värmen i Husby.|그래서 후스뷔 난방비를 아끼는 거구나.
 Amira|A1|Nio hus för tre gånger marknadsvärdet. Det är ingen dålig affär — det är tvätt.|건물 아홉 채를 시세 세 배에. 이건 나쁜 거래가 아니야 — 세탁이야.
 Viktor|B1|Skriv upp det, Elin: bolaget köpte husen för tre gånger mer än vad de var värda. Det är meningen som vi kan bevisa i dag.|적어, 엘린. 회사는 건물들을 실제 가치보다 세 배 비싸게 샀다. 이게 오늘 우리가 증명할 수 있는 문장이야.
 Elin|A2|Och ordet tvätt kan vi inte bevisa än.|그리고 '세탁'이라는 말은 아직 증명 못 하고요.
