@@ -43,7 +43,7 @@ Oskar|A2|Okej. Du är inte arg.|알았어요. 화 안 났어요.
 Linnea|A2|Jag är inte arg på dig.|당신한테 화난 게 아니에요.
 # 장면 2 — 같은 서점, 마간의 "급한 볼일"
 Maggan|B2|Om ni ursäktar mig, har jag just kommit på att bilderböckerna i lagret måste räknas. Samtliga. I kväll.|(헛기침을 한 번 하고) 실례가 안 된다면… 창고에 있는 그림책을 세어야 한다는 게 방금 생각났어요. 전부 다. 오늘 밤에.
-Linnea|A2|Nu? Vi räknade dem ju i eftermiddags.|지금요? 오늘 오후에 다 셌잖아요.
+Linnea|A2|Nu? Vi räknade dem ju nyss.|지금요? 방금 다 셌잖아요.
 Maggan|B2|Man kan aldrig vara för noggrann med bilderböcker, lilla vän. De har en tendens att försvinna när man minst anar det.|그림책은 아무리 꼼꼼해도 지나치지 않단다, 얘야. 전혀 예상 못 할 때 사라지는 버릇이 있거든.
 Oskar|B1|Jaha. Det låter som ett jobb som kan ta hela natten.|그렇군요. 밤새 걸릴 수도 있는 일 같네요.
 Maggan|B1|Det finns te i termosen bakom disken. Ta en kopp, Oskar, du ser ut som en dränkt katt.|계산대 뒤 보온병에 차가 있어요. 한 잔 마셔요, 오스카르. 꼭 물에 빠진 고양이 같아요.
@@ -72,7 +72,7 @@ Oskar|A1|Såg?|봤다고요?
 Linnea|A2|Det låter dumt.|바보같이 들릴 거예요.
 Oskar|A1|Säg det.|말해 봐요.
 Maggan|B2|Förlåt att jag stör, men har någon av er sett mina läsglasögon? Utan dem är det fullkomligt omöjligt att räkna någonting.|(창고 문이 빼꼼 열린다) 방해해서 미안한데, 누구 내 돋보기 못 봤어요? 그게 없으면 뭘 센다는 건 완전히 불가능하거든요.
-Linnea|A2|De sitter på ditt huvud, Maggan.|머리 위에 있어요, 마간.
+Linnea|A2|Du har dem på huvudet, Maggan.|머리 위에 있어요, 마간.
 Maggan|B1|Jaså, minsann. Då ber jag om ursäkt och försvinner igen. Fortsätt, fortsätt.|어머나, 그러네. 그럼 실례했어요, 다시 사라질게요. 계속해요, 계속.
 Oskar|A2|Hon lyssnar, va?|(문이 닫히고, 라디오 소리가 아까보다 한 단계 작아진다) 듣고 계시죠?
 Linnea|B1|Ja, garanterat. Hon har nog örat mot dörren just nu, radio eller inte.|네, 장담해요. 라디오를 켜든 말든, 지금 문에 귀를 대고 있을걸요.
@@ -102,7 +102,7 @@ Linnea|B2|Det värsta är att jag gick tillbaka till kaféet i dag, och baristan
 Oskar|A2|Gick du dit? I regnet?|거기 갔었어요? 이 빗속에?
 Linnea|B2|Ja. Med paraply, men utan värdighet. Jag satt vid fönstret och stirrade på fontänen som en hjältinna i en dålig roman.|네. 우산은 챙겼지만 체면은 못 챙겼죠. 창가에 앉아서 분수만 노려봤어요. 삼류 소설 여주인공처럼.
 Oskar|B1|Du hade kunnat fråga mig. Jag hade svarat direkt.|저한테 물어봤으면 됐잖아요. 바로 대답했을 텐데.
-Linnea|B1|Jag vet. Min syster har sagt samma sak i fyra dagar. Hon kommer att bli outhärdlig nu.|알아요. 우리 언니가 나흘 내내 똑같은 말을 했어요. 이제 언니 잘난 척 감당 못 할 거예요.
+Linnea|B1|Jag vet. Min syster har sagt samma sak hela dagen. Hon kommer att bli outhärdlig nu.|알아요. 우리 언니가 오늘 하루 종일 똑같은 말을 했어요. 이제 언니 잘난 척 감당 못 할 거예요.
 Oskar|B1|Vill du veta vad Sara viskade? Det handlade om dig.|사라가 뭐라고 속삭였는지 알고 싶어요? 당신 얘기였어요.
 Linnea|A1|Om mig?|저요?
 Oskar|B2|Hon sa att du är bra. Och att jag inte fick släppa taget den här gången. Det var typiskt henne – hon har aldrig kunnat låta bli att lägga sig i.|당신 좋은 사람이래요. 그리고 이번엔 놓치지 말라고요. 딱 누나다운 말이죠. 남의 일에 끼어들지 않고는 못 배기는 사람이라.
@@ -135,15 +135,15 @@ Oskar|A1|Jag har ingen flickvän. Än.|(린네아를 똑바로 보며, 아주 �
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
 | `A1` | **Är du arg?** | 화났어요? | *är* + 주어 + 형용사로 묻는 예/아니오 의문문. 대답은 *Ja.* / *Nej.* "누구한테" 화났는지는 *arg på* + 사람 (*Jag är inte arg på dig.*) |
-| `A1` | **Nej! — Jo.** | 아니에요! — (아니긴) 맞잖아요. | 부정문·부정 의문에 "아니, 그렇다"고 반박할 때는 *ja*가 아니라 *jo*. *Är du inte arg?* — *Jo!* (화났어!) |
+| `A1` | **Nej! – Jo.** | 아니에요! — (아니긴) 맞잖아요. | 부정문·부정 의문에 "아니, 그렇다"고 반박할 때는 *ja*가 아니라 *jo*. *Är du inte arg?* — *Jo!* (화났어!) |
 | `A2` | **Jag såg dig i lördags.** | 토요일에 당신 봤어요. | *i lördags* = 지난 토요일, *på lördag* = 이번(돌아오는) 토요일. *i går*, *i fjol*(작년)처럼 *i* + 과거 시점 |
 | `A2` | **Det var min syster.** | 우리 누나였어요. | 사람을 소개·지칭할 때 성별과 상관없이 *det*. *Det är Oskar.* (오스카르예요.) *syster*는 언니·누나·여동생 모두 |
 | `A2` | **Vi har väl slutat vara främlingar nu?** | 우리 이제 남은 아니죠? | *sluta* + 동사 원형 = ~하기를 그만두다. 문중 *väl*은 동의를 구하는 "~잖아요, 그렇죠?" |
 | `B1` | **Jag trodde att hon var din flickvän.** | 그 여자가 당신 여자친구인 줄 알았어요. | 주절이 과거(*trodde*)면 *att*절도 과거(*var*). 한국어 "~인 줄 알았다"에 딱 맞는 틀 |
 | `B1` | **Du hade kunnat fråga mig.** | 저한테 물어봤으면 됐잖아요. | *hade* + *kunnat* + 원형 = "~할 수도 있었다"(하지 않은 일). *Jag hade svarat direkt.* (바로 대답했을 텐데.) |
 | `B2` | **Jag skäms nästan för mycket för att kunna skratta åt det.** | 너무 창피해서 웃을 수도 없을 지경이에요. | *för* + 형용사/부사 + *för att* + 원형 = "너무 ~해서 …할 수 없다". *skämmas*는 -s로 끝나는 탈형동사(현재 *skäms*) |
-| `B2` | **Om du hade sagt något fel, skulle Elsa ha påpekat det.** | 뭔가 잘못 말했으면 엘사가 지적했을걸요. | 과거 사실의 반대 가정: *om* + *hade* + 과거분사, 주절 *skulle ha* + 과거분사 |
-| `B2` | **Det finns sämre ställen att vara idiot på.** | 바보 노릇 하기에 더 나쁜 곳도 많죠. | 전치사 *på*가 문장 끝으로 가는 스웨덴어 특유의 어순(*ett ställe att bo på* 살 곳). 비교급 *sämre* ← *dålig* |
+| `B2` | **…om du hade sagt något fel, skulle Elsa ha påpekat det direkt.** | 뭔가 잘못 말했으면 엘사가 지적했을걸요. | 과거 사실의 반대 가정: *om* + *hade* + 과거분사, 주절 *skulle ha* + 과거분사 |
+| `B2` | **…det finns sämre ställen att vara idiot på** | 바보 노릇 하기에 더 나쁜 곳도 많죠. | 전치사 *på*가 문장 끝으로 가는 스웨덴어 특유의 어순(*ett ställe att bo på* 살 곳). 비교급 *sämre* ← *dålig* |
 
 ## 문화 메모
 - **스웨덴어에는 존댓말이 없다?** — 옛날에는 스웨덴어에도 존칭 *ni*와 직함으로 부르는 복잡한 경어 체계가 있었지만, 1960년대 후반 이른바 **du-reformen**(du 개혁)으로 거의 사라졌다. 1967년 사회복지청장 브로르 렉세드(Bror Rexed)가 직원들에게 모두 *du*로 부르자고 선언한 일이 상징처럼 기억된다. 그래서 이 드라마의 존댓말/반말은 스웨덴어가 아니라 **한국어 번역**에서만 드러난다. 오늘 밤부터 린네아와 오스카르의 번역은 반말이다.
@@ -151,4 +151,4 @@ Oskar|A1|Jag har ingen flickvän. Än.|(린네아를 똑바로 보며, 아주 �
 - **이바르 로 공원(Ivar Los park)** — 바스투가탄의 작은 언덕 공원. 노동자 문학 작가 이바르 로-요한손(Ivar Lo-Johansson)의 이름을 땄으며, 그가 말년을 보낸 바스투가탄의 아파트는 지금도 기념 공간으로 남아 있다. 리다르피에르덴 너머로 시청사(Stadshuset)와 쿵스홀멘이 한눈에 보여, 비 그친 밤 벤치에 앉기 좋은 곳이다.
 
 ## 다음 화 예고 — 9화 *Deadline* (마감)
-일주일 뒤 목요일 밤. 출판사의 독촉 전화는 점점 정중해지고, 그만큼 무서워진다. 사흘째 잠을 못 잔 린네아의 원룸은 원고와 빈 커피잔과 시나몬롤 봉지로 난장판이다. 그때 초인종이 울린다. 이번엔 어느 건물인지 아는 오스카르가, 냄비째 수프를 들고 서 있다. "Är du hungrig?" 한 문장이 아무리 해도 스웨덴어로 펴지지 않는다는 린네아에게, 오스카르는 배 이야기를 꺼낸다. "Man kan inte tvinga träet att böja sig åt fel håll — det spricker." 이제 서로 말을 놓은 두 사람의 첫 밤 — 그리고 다음 날 아침, 냉장고에 붙은 쪽지 한 장.
+일주일 뒤 목요일 밤. 출판사의 독촉 전화는 점점 정중해지고, 그만큼 무서워진다. 사흘째 잠을 못 잔 린네아의 원룸은 원고와 빈 커피잔과 크네케브뢰드 부스러기로 난장판이다. 그때 초인종이 울린다. 이번엔 어느 건물인지 아는 오스카르가, 냄비째 수프를 들고 서 있다. "Är du hungrig?" 한 문장이 아무리 해도 스웨덴어로 펴지지 않는다는 린네아에게, 오스카르는 배 이야기를 꺼낸다. "Man kan inte tvinga träet att böja sig åt fel håll — det spricker." 이제 서로 말을 놓은 두 사람의 첫 밤 — 그리고 다음 날 아침, 냉장고에 붙은 쪽지 한 장.

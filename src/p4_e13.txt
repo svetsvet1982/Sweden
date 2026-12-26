@@ -4,7 +4,7 @@
 @meta 장소|서울 — 인천공항 입국장 → 공항철도(AREX) → 서울역 → 지하철 4호선·3호선, 종로 뒷골목의 작은 헌책방, 눈 덮인 북촌 → 떡국집 → 뚝섬 한강공원, 서촌 '번역가의 집' 꼭대기 층
 @meta 등장인물|**Linnea** (린네아, 28) · **Oskar** (오스카르, 31) — 그 밖에 편의점 직원, 헌책방 주인(60대), 떡국집 주인(모두 대사 없음, 지문으로만)
 @intro **지난 이야기 — 4부 12화** 다섯 달, 다섯 번의 통화. 털양말 두 켤레에 싸여 서울까지 온 참나무 등불과 티라이트 열 개, 엘사의 열 번째 생일 아침, 새벽 세 시 라면 가게와 Lyktan 창가를 잇는 오스카르의 첫 "사… 랑… 해". 1월 17일, 영하 16도의 추위에 휴대폰이 꺼지자 두 사람은 반 토막 문장으로 각자 공중누각을 지었지만, 린네아가 자정 20분 전에 먼저 전화했다. "Vi lovade att aldrig låta en missförståelse ligga kvar över natten." 그리고 1월 31일 일요일, 알란다 공항에서 걸려 온 영상통화. 2월 12일이 아니라 오늘 떠난다고, 3주 동안 있겠다고. "Den gamla är för mörka dagar. Den här är för något annat."
-@intro 2월 1일 월요일 아침 9시 40분, 인천공항 입국장. 스톡홀름은 새벽 1시 40분이다. 처음으로 '외국인'이 된 오스카르와 처음으로 '안내자'가 된 린네아. 린네아의 원고 마감(『소금의 집』 앞쪽 절반, 2월 15일)은 그대로이고, 다음 주 일요일은 음력 설이다. 이번 화는 오스카르의 3주 가운데 네 개의 날이다.
+@intro 2월 1일 월요일 아침 9시 40분, 인천공항 입국장. 스톡홀름은 새벽 1시 40분이다. 처음으로 '외국인'이 된 오스카르와 처음으로 '안내자'가 된 린네아. 린네아의 원고 마감(『소금의 집』 앞쪽 절반, 2월 15일)은 그대로이고, 이번 주 일요일(2월 7일)은 음력 설이다. 이번 화는 오스카르의 3주 가운데 네 개의 날이다.
 # 장면 1 — 2월 1일(월) 오전 9시 40분 · 인천공항 입국장 → 공항철도 → 서울역 → 지하철
 Oskar|A1|Hej.|(자동문이 열리고, 회색 스웨터를 입은 키 큰 남자가 걸어 나온다. 한 손엔 여행 가방, 다른 손엔 손바닥만 한 참나무 등불) 안녕.
 Linnea|A1|Hej… Du är här.|(난간 앞에서 꼼짝도 못 하고 서 있다가) 안녕… 너 여기 있네.
@@ -38,7 +38,7 @@ Oskar|A2|Varför tittar alla på mig?|(4호선 객차 안. 손잡이를 잡은 �
 Linnea|B2|För att du är ett huvud längre än alla andra i vagnen och håller i en träbit som om den vore gjord av glas.|네가 이 칸에서 다른 사람들보다 머리 하나는 더 크고, 나무토막 하나를 유리로 만든 것처럼 들고 있으니까.
 # 장면 2 — 2월 3일(수) 오후 · 종로 뒷골목의 작은 헌책방
 Oskar|A2|Den här ser ut som Lyktan.|(종로 3가 뒷골목. 문을 열자 풍경이 맑게 울린다. 천장까지 쌓인 책, 석유난로, 계산대 뒤 60대 여주인) 여기 Lyktan 같다.
-Linnea|B2|Jag hittade den mitt första år som utbytesstudent, en kväll när hemlängtan var så stark att jag inte stod ut i mitt eget rum.|교환학생 첫해에 찾은 데야. 집이 너무 그리워서 내 방에 있을 수가 없던 어느 날 저녁에.
+Linnea|B2|Jag hittade den min första höst som utbytesstudent, en kväll när hemlängtan var så stark att jag inte stod ut i mitt eget rum.|교환학생 첫 가을에 찾은 데야. 집이 너무 그리워서 내 방에 있을 수가 없던 어느 날 저녁에.
 Oskar|B2|Klockan över dörren låter ljusare än vår. Metallen är tunnare, och den hänger så att minsta drag får den att sjunga.|(문 위를 올려다본다) 문 위의 종이 우리 거보다 소리가 맑네. 쇠가 더 얇고, 바람이 조금만 불어도 울리게 매달아 놨어.
 Linnea|B1|Det är ett vindspel, ingen ringklocka. Men det gör samma jobb.|그건 종이 아니라 풍경이야. 그래도 하는 일은 똑같아.
 Oskar|B2|Jag vill fråga själv. Jag har övat hela morgonen i duschen, och det tänker jag inte låta gå till spillo.|내가 직접 물어볼래. 아침 내내 샤워하면서 연습했는데, 그걸 헛수고로 만들 순 없지.
@@ -51,12 +51,12 @@ Oskar|B2|Säg att jag inte kan läsa skylten. Inte på svenska heller, om sannin
 Linnea|B1|Är du säker på att du vill att jag ska säga det?|정말 그 말까지 하라고?
 Oskar|A1|Ja. Det är okej.|응. 괜찮아.
 Linnea|B2|Hon säger att det var hennes pappa som öppnade butiken, och att han aldrig lärde sig läsa ordentligt. Han sålde böcker på känn.|(주인의 긴 대답을 듣고 나서) 이 가게는 아버님이 여셨는데, 그분은 끝내 글을 제대로 못 배우셨대. 책을 감으로 파셨대.
-Oskar|A1|Då är vi två.|그럼 우리 둘이네.
+Oskar|A1|Då är vi två.|그럼 나랑 같으시네.
 Linnea|A2|Vad letar du efter?|뭐 찾는 거 있어?
 Oskar|A2|Saltets hus. På koreanska.|『소금의 집』. 한국어로.
 Linnea|B1|Du kan inte läsa den. Den har tolvhundra sidor, och inte en enda av dem är på svenska.|그거 못 읽잖아. 1,200쪽인데 스웨덴어로 된 쪽은 한 장도 없어.
 Oskar|B1|Jag vet. Jag vill ha den i bokhyllan ändå, bredvid Ronja.|알아. 그래도 책꽂이에 꽂아 두고 싶어. 『로냐』 옆에.
-Linnea|B1|Den finns i två band, eftersom den är för tjock för att få plats i ett.|(주인이 안쪽 서가에서 두 권짜리 책을 꺼내 온다) 두 권으로 돼 있어.
+Linnea|B1|Den finns i två band, eftersom den är för tjock för att få plats i ett.|(주인이 안쪽 서가에서 두 권짜리 책을 꺼내 온다) 두 권으로 나와 있어. 한 권에 다 들어가기엔 너무 두꺼워서.
 Oskar|A1|Två? Bra.|두 권? 좋네.
 Linnea|B2|Hon undrar varför en svensk som inte kan koreanska vill köpa en roman på tolvhundra sidor, och jag vet faktiskt inte vad jag ska svara.|한국어도 모르는 스웨덴 사람이 왜 1,200쪽짜리 소설을 사려는지 궁금하시대. 나도 솔직히 뭐라고 대답해야 할지 모르겠어.
 Oskar|B1|Säg att min flickvän har bott i den boken sedan i september. Jag vill veta hur den känns i handen.|내 여자 친구가 9월부터 그 책 속에서 살고 있다고 해. 손에 쥐면 어떤 느낌인지 알고 싶다고.
@@ -75,7 +75,7 @@ Oskar|A1|Kamsahamnida!|(귤을 두 손으로 받쳐 들고 아까보다 더 깊�
 # 장면 3 — 2월 7일(일) 설날 · 눈 덮인 북촌 → 떡국집 → 뚝섬 한강공원
 Linnea|B2|Det har snöat hela natten. Titta på taken – det är som om någon har lagt ett vitt täcke över hela stadsdelen medan vi sov.|(아침, 북촌 한옥 골목. 밤새 내린 눈이 기와지붕마다 하얗게 쌓였다) 밤새 눈 왔어. 지붕 좀 봐. 우리가 자는 동안 누가 동네 전체에 하얀 이불을 덮어 놓은 것 같아.
 Oskar|B2|Taken svänger uppåt i ändarna, precis som stäven på en gammal allmogebåt. Och jag ser inte en enda spik i hela takstolen.|(처마 밑에 멈춰 서서 고개를 젖힌다) 지붕 끝이 위로 휘어 올라가네. 옛날 나무배 이물처럼. 그리고 지붕 틀 전체에 못이 하나도 안 보여.
-Linnea|B2|Hanok byggs med träfogar som låser varandra, utan en enda spik. Jag visste att du skulle fråga om det innan du ens hade lagt märke till snön.|한옥은 나무끼리 서로 물리게 짜 맞춰서, 못 하나 없이 지어. 네가 눈이 온 것도 알아채기 전에 그것부터 물어볼 줄 알았어.
+Linnea|B2|Hanok byggs med träfogar som griper in i varandra, utan en enda spik. Jag visste att du skulle fråga om det innan du ens hade lagt märke till snön.|한옥은 나무끼리 서로 물리게 짜 맞춰서, 못 하나 없이 지어. 네가 눈이 온 것도 알아채기 전에 그것부터 물어볼 줄 알았어.
 Oskar|A2|Det är snyggt gjort.|잘 만들었다.
 Linnea|B1|Och i dag är det Seollal, koreanskt nyår. Därför är det så tyst – nästan alla har åkt hem till sina familjer.|그리고 오늘은 설날이야. 한국의 새해. 그래서 이렇게 조용한 거야. 다들 가족한테 내려갔거든.
 Oskar|A2|Vad säger man i dag?|오늘은 뭐라고 인사해?
@@ -116,7 +116,7 @@ Linnea|B2|Och i dag är det precis ett år sedan du sa det först, hemma hos dig
 Oskar|A2|Nu är det mörkt. Nu får du se den.|(가방에서 새 등불을 꺼낸다) 이제 어두워. 이제 보여 줄게.
 Linnea|A1|Äntligen!|드디어!
 Oskar|B1|Den är gjord av Svalans gamla mastspår. Pappas krona låg under den i alla år.|(건전지 초를 켠다. 손바닥만 한 참나무 등불에 노란 불빛이 번진다) 스발란의 옛 돛대 받침으로 만든 거야. 아빠의 1크로나가 그 밑에 줄곧 있었지.
-Linnea|B1|Det står bokstäver på sidan. H.L. O.L. – det är ju de som din pappa skar.|(등불을 조심스럽게 돌려 본다) 옆면에 글자가 있어. H.L. O.L.… 이거 너희 아빠가 새긴 거잖아.
+Linnea|B1|Det står bokstäver på sidan. H.L. O.L. – det är ju de som din pappa ristade.|(등불을 조심스럽게 돌려 본다) 옆면에 글자가 있어. H.L. O.L.… 이거 너희 아빠가 새긴 거잖아.
 Oskar|B1|Jag sågade runt dem. Resten av biten fick bli en lykta.|그 글자를 피해서 톱질했어. 나머지 조각이 등불이 된 거야.
 Linnea|A2|Och under? Får jag vända på den?|밑면은? 뒤집어 봐도 돼?
 Oskar|A2|Ja. Elsa har kollat stavningen.|응. 철자는 엘사가 확인했어.
@@ -127,7 +127,7 @@ Oskar|B1|Kerstin mejlade i förra veckan. Jag börjar första maj, och sedan bli
 Linnea|B1|Fem timmar med tåg. Jag har räknat på det sedan i augusti, men jag har inte vågat säga det högt förrän nu.|기차로 다섯 시간. 8월부터 계속 따져 봤어. 근데 지금까지 소리 내서 말할 용기가 없었어.
 Oskar|B1|Efter Seoul är fem timmar på ett tåg ingenting. Jag kan sova hela vägen, och på sommaren seglar vi Svalan norrut.|서울 다음이면 기차 다섯 시간은 아무것도 아니야. 가는 내내 자도 되고. 여름엔 스발란 타고 북쪽으로 올라가면 되고.
 Linnea|B1|Då vet jag var den nya lyktan ska stå: i fönstret på Lyktan, bredvid Stigs.|그럼 새 등불을 어디에 둘지 알겠다. Lyktan 창가에. 스티그의 등불 옆에.
-Oskar|A2|Måndag om en vecka sitter jag i fönstret igen. Ska jag hälsa något?|다음 주 월요일이면 나 다시 그 창가에 앉아 있을 거야. 뭐 전할 말 있어?
+Oskar|A2|Måndag om en vecka sitter jag i fönstret igen. Ska jag hälsa något?|일주일 뒤 월요일, 22일이면 나 다시 그 창가에 앉아 있을 거야. 뭐 전할 말 있어?
 Linnea|A2|Säg till Maggan att jag tackar ja.|마간한테 수락한다고 전해 줘.
 @@footer
 ## 이번 화의 표현
@@ -152,4 +152,4 @@ Linnea|A2|Säg till Maggan att jag tackar ja.|마간한테 수락한다고 전�
 - **스웨덴의 설? — 1월 6일까지의 크리스마스** — 스웨덴의 새해는 양력 1월 1일 하나뿐이지만, 크리스마스 시즌은 1월 6일 주현절(trettondedag jul)까지, 전통적으로는 1월 13일 '성 크누트의 날(tjugondedag Knut)'에 크리스마스트리를 치우며 끝난다. 아이들은 이날 트리에 남은 과자를 따 먹는다.
 
 ## 다음 화 예고 — 14화 *Ursäkta, jobbar du här?* (실례합니다, 여기서 일하세요?)
-그리고 일곱 달 뒤, 9월 26일 — 첫 만남으로부터 꼭 2년. 서울에서 돌아온 린네아가 Lyktan의 새 공동 대표로 첫 출근하는 날이다. 초록 카디건, 책 한 아름, 마간의 마지막 인수인계. 창가에는 스티그의 등불 옆에 손바닥만 한 참나무 등불이 하나 더 놓여 있다. 손님이 하나둘 들어오고, 문의 종이 다시 울린다. 회르뇌산드에서 밤새 내려온 키 큰 남자가 묻는다. "Ursäkta, jobbar du här?" — "Ja. Från och med idag." 시리즈 피날레.
+그리고 일곱 달 뒤, 9월 26일 — 첫 만남으로부터 꼭 2년. 서울에서 돌아온 린네아가 Lyktan의 새 공동 대표로 첫 출근하는 날이다. 초록 카디건, 책 한 아름, 마간의 마지막 인수인계. 창가에는 스티그의 등불 옆에 참나무 등불 두 개가 나란히 놓여 있다. 손님이 하나둘 들어오고, 문의 종이 다시 울린다. 회르뇌산드에서 밤새 내려온 키 큰 남자가 묻는다. "Ursäkta, jobbar du här?" — "Ja. Från och med idag." 시리즈 피날레.

@@ -24,7 +24,7 @@ Ida|B1|Och du är alltså snickaren som min syster har pratat om ända sedan sep
 Oskar|A1|Båtbyggare.|배 목수요.
 Ida|A2|Är det inte samma sak?|그게 그거 아니야?
 Oskar|B2|Nä. En snickare arbetar mest med raka linjer, men på en båt finns det knappt en enda, och allt ska hålla när havet trycker på från alla håll.|아니요. 목수는 주로 직선으로 일하는데, 배엔 직선이 거의 하나도 없어요. 그리고 바다가 사방에서 밀어도 전부 버텨야 하고요.
-Linnea|B2|Johan kallade honom också "snickaren" på julbordet, i en ton som om det vore något man borde skämmas för.|요한도 율보르드에서 이 사람을 "목수"라고 불렀어. 무슨 부끄러운 거라도 되는 것처럼.
+Linnea|B2|Johan kallade honom också ”snickaren” på julbordet, i en ton som om det vore något man borde skämmas för.|요한도 율보르드에서 이 사람을 "목수"라고 불렀어. 무슨 부끄러운 거라도 되는 것처럼.
 Ida|B1|Usch. Då tar jag tillbaka det direkt, för jag vill inte låta som Johan.|윽. 그럼 당장 취소. 요한처럼 들리긴 싫으니까.
 Oskar|A2|Ingen fara. Nästa fråga.|괜찮아요. 다음 질문.
 Ida|A2|Hur mycket tjänar du?|돈은 얼마나 벌어?
@@ -54,7 +54,7 @@ Oskar|A1|Nä.|아니요.
 Ida|A1|Dricker du?|술은?
 Oskar|A1|Kaffe.|커피요.
 Ida|B1|Okej, en svårare fråga. Min syster läser hela tiden, så vad läser du själv just nu?|좋아, 좀 어려운 질문. 우리 동생은 맨날 책 읽잖아. 그럼 넌 지금 뭐 읽고 있어?
-Linnea|B1|Ida, den frågan behöver han faktiskt inte svara på—|(재빨리) 언니, 그 질문은 꼭 대답 안 해도—
+Linnea|B1|Ida, den frågan behöver han faktiskt inte svara på – |(재빨리) 언니, 그 질문은 꼭 대답 안 해도—
 Oskar|B1|Det är okej. Jag vill svara. Ronja Rövardotter, kapitel nio. Det går långsamt, eftersom jag har dyslexi.|(식탁 위 린네아의 손등에 손을 얹는다) 괜찮아. 대답하고 싶어. (이다를 본다) 『산적의 딸 로냐』요. 9장. 천천히 읽어요. 난독증이 있어서요.
 Ida|A2|Hur länge har du vetat det?|(정적. 이다가 포크를 내려놓는다. 장난기가 빠진 목소리 — 응급실 간호사의 차분한 말투다) 안 지 얼마나 됐어?
 Oskar|B2|Sedan jag var tjugofyra. Ahmed hade sett mig låtsas läsa samma arbetsorder i en kvart, och dagen efter hade han bokat en tid åt mig.|스물넷 때부터요. 제가 같은 작업 지시서를 15분째 읽는 척하는 걸 아메드가 봤거든요. 다음 날 아메드가 검사 예약을 잡아 놨더라고요.
@@ -92,7 +92,7 @@ Samir|A1|Lite.|조금요.
 Ida|B1|Han ville inte ta betalt, så jag sa att han fick efterrätt i stället. Det är bara rättvist.|돈을 안 받겠다잖아. 그래서 대신 디저트 먹으러 오라고 했지. 그게 공평하잖아.
 Linnea|B2|Och det råkade bara bli samma kväll som du förhörde min pojkvän, så att jag inte skulle hinna förhöra dig tillbaka?|그리고 하필 내 남자 친구 심문하는 날이랑 겹쳤고? 내가 언니를 거꾸로 심문할 틈도 없게?
 Ida|B2|Precis. Den som jobbar på akuten lär sig att planera allt, till och med sina egna överraskningar.|맞아. 응급실에서 일하면 다 계획하게 돼. 자기가 벌이는 깜짝 이벤트까지.
-Samir|B1|Hon sa "kom klockan nio", och jag sa ja innan jag hann tänka. Det var faktiskt mitt nyårslöfte.|아홉 시에 오라고 하시길래, 생각할 틈도 없이 좋다고 했어요. 사실 그게 제 새해 결심이었거든요.
+Samir|B1|Hon sa ”kom klockan nio”, och jag sa ja innan jag hann tänka. Det var faktiskt mitt nyårslöfte.|아홉 시에 오라고 하시길래, 생각할 틈도 없이 좋다고 했어요. 사실 그게 제 새해 결심이었거든요.
 Oskar|A2|Att bli modigare. Jag minns.|더 용감해지는 거. 기억나.
 Ida|A2|Vilket nyårslöfte?|(섣달그믐엔 자정 직전에야 도착했던 이다) 무슨 새해 결심?
 Samir|A1|Det säger jag inte.|그건 말 안 할래요.
@@ -152,4 +152,4 @@ Maggan|A2|Ta med Oskar. Kom förbi på tisdag. Jag bjuder på semlor.|(잠깐, �
 - **kleicha (클레이차)** — 이라크의 전통 과자로, 대추야자·견과류 소를 넣고 카다멈 등으로 향을 낸다. 명절에 집집마다 대량으로 굽는다. 스웨덴에는 이라크 출신 이민자 공동체가 커서, 이런 과자를 중동 식료품점에서 쉽게 볼 수 있다.
 
 ## 다음 화 예고 — 12화 *Fettisdagen* (셈라의 날)
-화요일 오후, 바스투가탄의 Lyktan. 마간의 계산대 위에 크림이 산처럼 올라간 셈라가 줄지어 있다. 뚜껑부터 떼어 먹을까, 통째로 베어 물까 — 린네아와 오스카르의 진지한 논쟁 사이로 엘사가 『로냐』를 들고 나타나 삼촌에게 "책 읽기 시합"을 신청한다. 마간은 셈라의 역사를 이야기하며 "작은 것들의 의미"를 말하지만, 린네아는 그녀가 계산대 서랍 속 흰 봉투를 급히 밀어 넣는 걸 본다. "En del traditioner överlever just för att de är så onödiga."
+화요일 오후, 바스투가탄의 Lyktan. 마간의 계산대 위에 크림이 산처럼 올라간 셈라가 줄지어 있다. 뚜껑부터 떼어 먹을까, 통째로 베어 물까 — 린네아와 오스카르의 진지한 논쟁 사이로, 처음 Lyktan에 온 엘사가 삼촌 배낭 속 『로냐』를 발견하고 "책 읽기 시합"을 신청한다. 마간은 셈라의 역사를 이야기하며 "작은 것들의 의미"를 말하지만, 린네아는 그녀가 계산대 서랍 속 흰 봉투를 급히 밀어 넣는 걸 본다. "En del traditioner överlever just för att de är så onödiga."

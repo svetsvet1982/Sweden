@@ -4,7 +4,7 @@
 @meta 장소|링케뷔, 아메드 어머니 집 아파트 단지 마당 — 야스민의 졸업 축하 파티(studentmottagning) → 혼스툴, 린네아의 원룸
 @meta 등장인물|**Linnea** (린네아, 28) · **Oskar** (오스카르, 31) · **Ahmed** (아메드, 32) · **Yasmin** (야스민 카림, 19, 아메드의 여동생 — 첫 등장) · **Hanan** (하난 카림, 50대 후반, 아메드의 어머니 — 첫 등장) · **Leila** (레일라, 31) · **Ida** (이다, 32) · **Samir** (사미르, 29) · **Maggan** (마간, 68) · (누르·아담, 4살 쌍둥이)
 @intro **지난 이야기 — 3부 봄** 서울 레지던시 제안을 숨긴 데서 시작된 봄은 싸움과 이별 직전의 침묵으로 이어졌다. 4월 5일 새벽 두 사람은 화해했고, 발보리의 밤 스칸센에서 '떠나도 끝나지 않는' 여섯 가지 계획을 세웠다. 오스카르에게는 회르뇌산드 해양박물관의 갈레아스 *Ingeborg* 복원 제안이 왔고, 문 닫을 위기의 Lyktan은 이웃들의 모금과 낭독의 밤 끝에 임대료 3년 동결로 살아남았다. 그 밤 오스카르는 142명 앞에서 난독증을 고백했다. 그리고 5월 31일 몬텔리우스베겐에서 그는 잉에보리를 1년 미루겠다고, 린네아는 서울에 가겠다고 말했다. "Åk. Och kom hem." — "Jag lovar." 밤 11시 2분, 수락 메일이 서울로 날아갔다.
-@intro 4부 여름 *Skärgården*(군도)은 엿새 뒤에 시작한다. 6월 6일 토요일, 스웨덴 국경일. 어제 금요일 오후, 아메드의 여동생 야스민이 하얀 학생 모자를 쓰고 고등학교 문을 뛰쳐나왔다. 오늘은 링케뷔 엄마 집 마당에서 열리는 졸업 축하 파티 날이다. 그리고 린네아와 오스카르에게는 아직 둘 말고 아무도 모르는 소식이 있다. 출국까지 12주.
+@intro 4부 여름 *Skärgården*(군도)은 그로부터 엿새 뒤에 시작한다. 6월 6일 토요일, 스웨덴 국경일. 어제 금요일 오후, 아메드의 여동생 야스민이 하얀 학생 모자를 쓰고 고등학교 문을 뛰쳐나왔다. 오늘은 링케뷔 엄마 집 마당에서 열리는 졸업 축하 파티 날이다. 그리고 린네아와 오스카르에게는 아직 둘 말고 아무도 모르는 소식이 있다. 출국까지 12주.
 # 장면 1 — 링케뷔, 야스민의 졸업 파티
 Ahmed|A1|Där är ni! Välkomna!|(6월 6일 토요일 오후 3시, 링케뷔. 아파트 사이 마당 잔디밭에 긴 테이블 세 개, 파랑·노랑 풍선, 작은 스웨덴 국기들. 아메드가 두 팔을 벌리고 달려온다) 왔네요! 어서 와요!
 Linnea|A2|Hej, Ahmed! Var är studenten?|안녕하세요, 아메드 씨! 졸업생은 어디 있어요?
@@ -25,7 +25,7 @@ Ahmed|B1|Han har suttit och täljt på den varje lunch i två veckor, och jag fi
 Yasmin|B2|Om du hade varit tyst lika ofta hela livet hade han hunnit tälja en hel flock.|오빠가 평생 그만큼만 조용했으면 오스카르는 새를 한 무리는 깎았겠다.
 Linnea|B1|Hur var utspringet i går? Ahmed har skickat minst tjugo filmer.|어제 '우트스프링'은 어땠어요? 아메드 씨가 영상을 스무 개는 보냈어요.
 Yasmin|B1|Helt galet. Vi sprang ut genom dörren, alla skrek, och mamma grät redan innan hon hade hittat mig.|완전 난리였어요. 문 열고 뛰쳐나가는데 다들 소리 지르고, 엄마는 저를 찾기도 전에 벌써 울고 있었어요.
-Ahmed|B2|Sedan åkte de flak genom halva stan, och jag sprang efter i två kilometer. Om någon frågar var det träning inför Midnattsloppet, inte för att jag grät.|그다음엔 트럭 짐칸 타고 시내 반을 돌았는데, 내가 2킬로를 쫓아 뛰었어요. 누가 물어보면, 미드나츠로페트 훈련이었다고 해 줘요. 운 거 아니고.
+Ahmed|B2|Sedan åkte de flak genom halva stan, och jag sprang efter i två kilometer. Om någon frågar var det träning inför Midnattsloppet. Jag grät inte.|그다음엔 트럭 짐칸 타고 시내 반을 돌았는데, 내가 2킬로를 쫓아 뛰었어요. 누가 물어보면, 미드나츠로페트 훈련이었다고 해 줘요. 운 거 아니고.
 Oskar|A2|Han grät hela vägen.|쟤 가는 내내 울었어.
 Ahmed|A1|Len! Det var svett!|야! 그건 땀이었거든!
 Leila|B2|Det var tårar. Jag har det på film, och dessutom sjöng han med i Studentsången, trots att han inte kan ett enda ord av texten.|(쌍둥이 손을 하나씩 잡고 다가오며) 눈물이었어요. 영상도 있어요. 게다가 가사는 한 단어도 모르면서 졸업 노래까지 따라 불렀다니까요.
@@ -52,11 +52,11 @@ Ahmed|B1|Jag var hungrig! Och jag hade trott att svensk tårta skulle vara godar
 Ida|B1|Men vad är svenskt, egentligen? Om man frågar tio personer får man tio olika svar.|근데 스웨덴다운 게 대체 뭐야? 열 명한테 물으면 대답이 열 개 나올걸.
 Samir|A2|Att stå i kö.|줄 서는 거요.
 Ahmed|A2|Att ta av sig skorna inomhus!|집 안에서 신발 벗는 거!
-Leila|B1|Att säga "vi måste ses snart" och sedan inte ses på tre år.|"우리 조만간 꼭 봐요" 해 놓고 3년 동안 안 보는 거요.
+Leila|B1|Att säga ”vi måste ses snart” och sedan inte ses på tre år.|"우리 조만간 꼭 봐요" 해 놓고 3년 동안 안 보는 거요.
 Oskar|B2|Där jag växte upp var det svenskaste man kunde göra att inte prata om vad som är svenskt. Man flaggade, drack kaffe och gick hem.|제가 자란 데선, 뭐가 스웨덴다운지 얘기하지 않는 게 제일 스웨덴다운 거였어요. 국기 달고, 커피 마시고, 집에 가고.
 Hanan|A2|Det låter som Norrland.|노를란드 같네.
 Oskar|A1|Jo. Det är Norrland.|네. 노를란드죠.
-Linnea|B2|För mig sitter svenskheten i språket. När jag översätter från koreanska märker jag först hur svenska vissa ord är – som "lagom", eller "orka".|저한텐 스웨덴다움이 언어 안에 있어요. 한국어를 옮기다 보면 그제야 어떤 단어가 얼마나 스웨덴적인지 알게 되거든요. '라곰'이나 '오르카' 같은 거요.
+Linnea|B2|För mig sitter svenskheten i språket. När jag översätter från koreanska märker jag först hur svenska vissa ord är – som ”lagom”, eller ”orka”.|저한텐 스웨덴다움이 언어 안에 있어요. 한국어를 옮기다 보면 그제야 어떤 단어가 얼마나 스웨덴적인지 알게 되거든요. '라곰'이나 '오르카' 같은 거요.
 Maggan|B2|För mig är det allemansrätten. Att vem som helst får gå ut i skogen och plocka blåbär, oavsett var man är född, säger mer om ett land än någon flagga.|나한텐 알레만스레텐이에요. 어디서 태어났든 누구나 숲에 들어가 블루베리를 딸 수 있다는 것, 그게 어떤 국기보다 그 나라에 대해 많은 걸 말해 주죠.
 Yasmin|B1|Jag är född på Danderyds sjukhus och har bott i Rinkeby hela mitt liv. Ändå frågar folk varifrån jag egentligen kommer.|전 단데뤼드 병원에서 태어나서 평생 링케뷔에 살았어요. 그런데도 사람들이 저한테 원래 어디서 왔냐고 물어요.
 Ida|A2|Och vad svarar du då?|그래서 뭐라고 대답해?
@@ -64,11 +64,11 @@ Yasmin|A2|Från Rinkeby. Sedan blir det tyst.|링케뷔요. 그러면 조용해�
 Hanan|B2|Hon har rätt. Jag har två hem, men mina barn har bara ett, och det är här. Det tog mig trettio år att förstå att det inte är en förlust.|얘 말이 맞아. 나한텐 집이 두 개지만 우리 애들한텐 하나뿐이야. 여기. 그게 잃은 게 아니라는 걸 아는 데 30년이 걸렸어.
 Maggan|B2|Kanske är det just det som är svenskhet: inte något man har, utan något man gör tillsammans med dem som råkar finnas omkring en.|어쩌면 그게 바로 스웨덴다움인지도 모르겠네요. 가지고 있는 게 아니라, 마침 곁에 있는 사람들이랑 같이 하는 것.
 Ida|B1|På tal om hem. Linnea, du har inte sagt ett ord om sista maj, och i dag är det sjätte juni.|(포크로 린네아를 가리킨다) 집 얘기 나온 김에. 린네아, 너 5월 31일 얘기는 한마디도 안 했어. 오늘이 벌써 6월 6일이야.
-Linnea|B1|Vi ville berätta för alla på en gång. Och i dag är det ju fest.|(오스카르와 눈을 맞춘다) 다들 한꺼번에 말하고 싶었어. 그리고 오늘은 파티잖아.
+Linnea|B1|Vi ville berätta för alla på en gång. Och i dag är det ju fest.|(오스카르와 눈을 맞춘다) 다 같이 있을 때 한꺼번에 말하고 싶었어. 그리고 오늘은 파티잖아.
 Ahmed|A1|Säg det nu!|지금 말해요!
 Linnea|A2|Jag åker till Seoul i augusti.|(숨을 고르고) 저 8월에 서울 가요.
 Ida|A1|Grattis!|(포크를 내려놓고 동생을 와락 끌어안는다) 축하해!
-Maggan|B2|Jag visste det i samma ögonblick som du kom in genom grinden. Du gick som någon som äntligen har ställt ner något tungt.|대문으로 들어오는 순간 알았어. 무거운 걸 드디어 내려놓은 사람처럼 걷더구나.
+Maggan|B2|Jag visste det i samma ögonblick som jag såg dig vid bordet. Du såg ut som någon som äntligen har ställt ner något tungt.|테이블에 앉은 널 보는 순간 알았어. 무거운 걸 드디어 내려놓은 사람 같은 얼굴이더구나.
 Ahmed|B1|Och du, len? Du flyttar väl till Härnösand i höst, då? Till den där gamla båten?|그럼 형제, 너는? 가을에 회르뇌산드로 가는 거지? 그 낡은 배한테?
 Oskar|B1|Nej. Jag har sagt till museet att jag börjar om ett år. Till dess stannar jag på varvet.|아니. 박물관엔 1년 뒤에 시작한다고 했어. 그때까진 조선소에 남아.
 Ahmed|B2|Ett år till med dig på varvet? Walla, då måste jag ju springa det där loppet på riktigt – du kommer att hinna läsa ut hela biblioteket.|(입을 떡 벌렸다가, 오스카르의 어깨를 끌어안는다) 너랑 조선소에서 1년 더? 진짜, 그럼 나 그 달리기 진짜로 뛰어야 되잖아. 넌 도서관 책을 다 읽고도 남겠다.
@@ -92,7 +92,7 @@ Linnea|A2|Tio får plats på en sida. Vi har tolv veckor kvar.|열 개면 한 �
 Oskar|B1|Du räknar ju. Jag har inte räknat en enda dag sedan sista maj.|너 세고 있잖아. 난 5월 31일 이후로 하루도 안 셌는데.
 Linnea|B1|Jag vet, jag vet. Jag vill hinna göra allt innan jag åker.|알아, 알아. 떠나기 전에 다 해 보고 싶어서 그래.
 Oskar|B2|Allt hinner man aldrig. Det har varvet lärt mig – ett jobb tar alltid dubbelt så lång tid som man har räknat med.|다 해낼 수는 없어. 조선소에서 배운 거야. 일은 언제나 계산한 것보다 두 배는 걸려.
-Linnea|B2|Då gör vi så här. Vi ska inte räkna dagarna — vi ska få dagarna att räknas.|(연필 끝으로 노트를 톡톡 친다) 그럼 이렇게 하자. 날짜를 세지 말자. 하루하루가 셀 만한 날이 되게 하자.
+Linnea|B2|Då gör vi så här. Vi ska inte räkna dagarna – vi ska få dagarna att räknas.|(연필 끝으로 노트를 톡톡 친다) 그럼 이렇게 하자. 날짜를 세지 말자. 하루하루가 셀 만한 날이 되게 하자.
 Oskar|A2|Skriv det överst på sidan.|그거 맨 위에 써.
 Linnea|B1|Nej, det får bli nummer tio, så att vi har något att sikta mot.|아니, 그건 10번으로 하자. 목표로 삼을 게 있게.
 Oskar|B1|Nummer ett vill jag skriva själv. Men jag vill ta den sist.|1번은 내가 직접 쓰고 싶어. 근데 그건 마지막에 할래.
@@ -121,12 +121,12 @@ Linnea|A2|Tio har vi redan. Nu är det din tur.|10번은 벌써 있고. 이제 �
 Oskar|A2|Ge mig pennan, då.|그럼 연필 줘.
 Linnea|A1|Ta din tid.|천천히 해.
 Oskar|A1|Klar.|(맨 위 빈 줄에 연필 끝을 대고, 꾹꾹 눌러 한 글자씩 쓴다. 3분쯤 걸린다. 그동안 린네아는 창밖만 본다) 다 했어.
-Linnea|A1|"Segla med Svalan."|(소리 내어 읽는다. 철자가 하나도 틀리지 않았다) "스발란 타고 항해하기."
+Linnea|A1|”Segla med Svalan.”|(소리 내어 읽는다. 철자가 하나도 틀리지 않았다) "스발란 타고 항해하기."
 Oskar|B1|Det har jag velat sedan pappa och jag hittade henne i ladan. Hon har inte varit i vattnet på över tjugofem år.|아빠랑 헛간에서 그 배를 찾은 뒤로 계속 하고 싶었던 거야. 25년 넘게 물에 한 번도 못 들어갔어.
 Linnea|B2|Och jag sitter i aktern när hon sjösätts. Det lovade jag i vintras, innan jag ens visste vad en akter var.|그리고 진수할 때 난 고물에 앉는 거고. 지난겨울에 약속했지. 고물이 뭔지도 모를 때.
 Oskar|A2|Vet du det nu?|이제는 알아?
 Linnea|A2|Bak. Aktern är bak på båten.|뒤. 고물은 배 뒤쪽.
-Oskar|B2|Masten står sedan i tisdags, och seglet hämtar jag hos segelmakaren på måndag. Det enda som återstår är det man inte ser – och det är alltid det som tar längst tid.|돛대는 지난 화요일에 세웠고, 돛은 월요일에 돛 장인한테 찾으러 가. 남은 건 눈에 안 보이는 것들뿐이야. 그리고 늘 그게 제일 오래 걸려.
+Oskar|B2|Masten står sedan i tisdags, och seglen hämtar jag hos segelmakaren på måndag. Det enda som återstår är det man inte ser – och det är alltid det som tar längst tid.|돛대는 지난 화요일에 세웠고, 돛은 월요일에 돛 장인한테 찾으러 가. 남은 건 눈에 안 보이는 것들뿐이야. 그리고 늘 그게 제일 오래 걸려.
 Linnea|B1|Men när får jag se henne? Ahmed säger att du aldrig visar en båt för någon innan hon är helt färdig.|그럼 나는 언제 볼 수 있어? 아메드 씨가 그러는데, 넌 배가 완전히 끝나기 전엔 절대 아무한테도 안 보여 준다며.
 Oskar|A1|Svalan är klar. Nästan.|(노트를 덮고, 그 위에 손을 얹는다. 창턱의 등불이 흔들린다) 스발란은 다 됐어. 거의.
 @@footer
@@ -141,7 +141,7 @@ Oskar|A1|Svalan är klar. Nästan.|(노트를 덮고, 그 위에 손을 얹는�
 | `B1` | **Jag vill hinna göra allt innan jag åker.** | 떠나기 전에 다 해 보고 싶어. | *hinna* = (시간 안에) ~할 겨를이 있다, 해내다. 한국어 '-ㄹ 시간이 되다'에 가깝다. *Jag hann inte.*(시간이 없어서 못 했어) |
 | `B1` | **Om man frågar tio personer får man tio olika svar.** | 열 명한테 물으면 대답이 열 개 나와. | *om*절이 앞에 오면 주절은 동사부터(*får man*). 일반 주어 *man*(사람들, 누구든) |
 | `B1` | **Jag har inte räknat en enda dag sedan sista maj.** | 5월 31일 이후로 하루도 안 셌어. | *inte en enda* = 단 하나도 ~ 않다(강조). *sedan* + 시점 = ~ 이후로. *sista maj* = 5월 마지막 날 |
-| `B2` | **Vi ska inte räkna dagarna — vi ska få dagarna att räknas.** | 날짜를 세지 말자. 하루하루가 셀 만한 날이 되게 하자. | *få* + 목적어 + *att* + 부정사 = ~가 …하게 만들다. *räknas*는 수동형이 아니라 '셀 가치가 있다, 중요하다'라는 뜻의 -s 동사(*Det räknas.* 그거 쳐 줄게) |
+| `B2` | **Vi ska inte räkna dagarna – vi ska få dagarna att räknas.** | 날짜를 세지 말자. 하루하루가 셀 만한 날이 되게 하자. | *få* + 목적어 + *att* + 부정사 = ~가 …하게 만들다. *räknas*는 수동형이 아니라 '셀 가치가 있다, 중요하다'라는 뜻의 -s 동사(*Det räknas.* 그거 쳐 줄게) |
 | `B2` | **Om du hade varit tyst lika ofta hela livet hade han hunnit tälja en hel flock.** | 오빠가 평생 그만큼만 조용했으면 그 사람은 새를 한 무리는 깎았겠다. | 과거 사실의 반대 가정: *om* + 과거완료, 주절도 과거완료(*hade hunnit*). 구어에서는 *skulle ha hunnit*도 쓴다 |
 | `B2` | **Inte något man har, utan något man gör.** | 가지고 있는 게 아니라 하는 것. | *inte X utan Y* = X가 아니라 Y. '그러나'의 *men*과 달리, 앞의 부정을 바로잡을 때는 *utan*을 쓴다 |
 

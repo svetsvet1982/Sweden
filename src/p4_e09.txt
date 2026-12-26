@@ -80,7 +80,7 @@ Ida|B1|Nu måste jag gå, jag har nattpass på akuten. Men på fredag morgon st�
 Linnea|A1|Tack, Ida.|(이다를 꽉 안는다) 고마워, 언니.
 Ida|B2|Ät något innan ni svimmar bland kartongerna. Och Oskar – ta hand om henne, även när hon låtsas att hon inte behöver det.|(현관에서 돌아보며) 상자 사이에서 쓰러지기 전에 뭐라도 먹어. 그리고 오스카르, 얘 좀 잘 챙겨. 필요 없는 척할 때도.
 # 장면 3 — 이다가 떠난 뒤, 텅 빈 책장 앞
-Linnea|A2|Det blev tyst.|(밤 8시. 이다의 발소리가 계단 아래로 멀어진다. 창밖으로 롱홀멘 쪽 하늘이 회색에서 보라색으로 바뀐다) 조용해졌다.
+Linnea|A2|Det blev tyst.|(저녁 7시 반. 이다의 발소리가 계단 아래로 멀어진다. 창밖으로 롱홀멘 쪽 하늘이 회색에서 보라색으로 바뀐다) 조용해졌다.
 Oskar|A2|Ja. Och hyllan är tom.|응. 책장도 비었고.
 Linnea|B1|Väggarna ser större ut när det inte står några böcker framför dem.|책이 앞에 안 서 있으니까 벽이 더 넓어 보여.
 Oskar|B2|Så är det med båtar också. Först när man har tagit ut allt ur ett skrov ser man hur det egentligen är byggt.|배도 그래. 선체에서 전부 들어내고 나서야 비로소 그게 실제로 어떻게 지어졌는지 보이거든.
@@ -106,7 +106,7 @@ Linnea|B2|Jag kan läsa in ett kapitel i månaden och skicka det, så att du har
 Oskar|B2|Bara om jag ber om det. Men jag misstänker att jag kommer att be om det oftare än jag vill erkänna.|내가 부탁할 때만. 근데 아마 내가 인정하고 싶은 것보다 더 자주 부탁하게 될 것 같아.
 Linnea|B2|Britt sa att den som reser väntar också. Jag förstod inte vad hon menade förrän jag började packa.|브리트 할머니가 떠나는 사람도 기다리는 거라고 하셨잖아. 짐을 싸기 시작하고 나서야 그게 무슨 말인지 알겠어.
 Oskar|A2|Har du packat den gula boken?|노란 노트는 챙겼어?
-Linnea|B1|Den ligger överst. Alla punkter är överstrukna utom en.|(가방 맨 위에서 노란 노트를 꺼내 여름 목록을 편다. 9번까지 전부 줄이 그어져 있고, 8번 옆엔 체크 표시가 빼곡하다) 맨 위에 있어. 하나만 빼고 다 지웠어.
+Linnea|B1|Den ligger överst. Alla punkter är avklarade utom en.|(가방 맨 위에서 노란 노트를 꺼내 여름 목록을 편다. 8번을 뺀 9번까지 전부 줄이 그어져 있고, 8번 옆엔 체크 표시가 빼곡하다) 맨 위에 있어. 하나만 빼고 다 했어.
 Oskar|A1|Tio.|10번.
 Linnea|B2|”Inte räkna dagarna.” Den stryker jag aldrig, för i samma sekund som den är överstruken har jag börjat räkna.|"날짜 세지 않기." 그건 절대 안 지워. 줄을 긋는 순간, 나는 세기 시작한 거니까.
 # 장면 4 — 현관, 여행 가방
@@ -143,7 +143,7 @@ Oskar|A1|Där allt började.|모든 게 시작된 곳.
 | `B1` | **Han ligger under en båt utan täckning.** | 그는 신호 안 잡히는 배 밑에 누워 있다. | *täckning* = (휴대폰) 수신 범위. *Jag har ingen täckning här.* = 여기 신호가 안 터져 |
 | `B2` | **Regler i all ära, men vi får nog improvisera mer än vi tror.** | 규칙도 좋지만, 우린 생각보다 더 많이 즉흥으로 해야 할 거야. | *X i all ära, men…* = X의 가치는 인정하지만… (관용구). *få* = ~해야 하다(*måste*보다 부드러운 체념), *nog* = 아마 |
 | `B2` | **Den som reser väntar också.** | 떠나는 사람도 기다린다. | *den som* + 동사 = ~하는 사람(일반적인 '누구든'). 주절의 동사 *väntar*가 관계절 뒤에 바로 온다. 속담처럼 쓰기 좋은 구조 |
-| `B2` | **Jag har packat i tre dagar bara för att slippa tänka på att jag ska åka.** | 떠난다는 생각을 안 하려고 사흘째 짐만 쌌어. | *slippa* = (하기 싫은 일을) 안 해도 되다, 면하다. *för att slippa* = ~하지 않으려고. 한국어로 옮기기 어려운 스웨덴어다운 동사 |
+| `B2` | **Jag har packat i tre dagar bara för att slippa tänka på att jag faktiskt ska åka.** | 진짜로 떠난다는 생각을 안 하려고 사흘째 짐만 쌌어. | *slippa* = (하기 싫은 일을) 안 해도 되다, 면하다. *för att slippa* = ~하지 않으려고. 한국어로 옮기기 어려운 스웨덴어다운 동사 |
 
 ## 문화 메모
 - **서머타임과 시차** — 스웨덴은 EU 규칙에 따라 3월 마지막 일요일 새벽 2시에 시계를 한 시간 앞당기고(*sommartid*), 10월 마지막 일요일 새벽 3시에 한 시간 되돌린다(*vintertid*, 정식으로는 *normaltid*). 한국은 서머타임을 쓰지 않으므로(마지막으로 시행한 것이 1988년 서울 올림픽 무렵), 스톡홀름–서울 시차는 여름엔 7시간, 겨울엔 8시간이 된다. 장거리 커플이 1년에 두 번 통화 시간을 다시 짜야 하는 이유다.
@@ -152,4 +152,4 @@ Oskar|A1|Där allt började.|모든 게 시작된 곳.
 - **수하물 23킬로그램** — 장거리 일반석 위탁 수하물은 보통 한 개에 23킬로그램까지다. 그래서 출국 전날 밤 욕실 체중계 위에 가방을 올려 보는 장면은 스웨덴에서도 한국에서도 비슷하다. 책과 사전이 가장 먼저 쫓겨나는 것도.
 
 ## 다음 화 예고 — 10화 *Sista kvällen* (마지막 밤)
-8월 27일 목요일, 출국 전날 밤. 바스투가탄의 Lyktan은 문을 닫았지만, 창가의 등불은 아직 켜져 있다. 마간은 열쇠 꾸러미를 계산대 위에 내려놓고, 윙크 한 번과 함께 문을 나선다. 텅 빈 서점에 남은 두 사람. 문종이 울리고, 오스카르가 1년 전 그날처럼 비에 젖은 척 들어선다. "Ursäkta, jobbar du här?" 이번에는 둘 다 웃는다. "Minns du första gången?" 그리고 1년 동안 하지 못한 말들. 휴대폰 알람은 새벽 4시에 맞춰져 있다.
+8월 27일 목요일, 출국 전날 밤. 바스투가탄의 Lyktan은 문을 닫았지만, 창가의 등불은 아직 켜져 있다. 마간은 열쇠 꾸러미를 계산대 위에 내려놓고, 윙크 한 번과 함께 문을 나선다. 텅 빈 서점에 남은 두 사람. 문종이 울리고, 오스카르가 1년 전 그날처럼 문을 열고 들어선다. "Ursäkta, jobbar du här?" 이번에는 둘 다 웃는다. "Minns du första gången?" 그리고 1년 동안 하지 못한 말들. 휴대폰 알람은 새벽 4시에 맞춰져 있다.

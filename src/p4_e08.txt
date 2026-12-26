@@ -13,7 +13,7 @@ Leila|B1|Han sov med den också. Jag vaknade i morse av att den låg i mitt öra
 Samir|A2|Grattis, Ahmed. Vilken tid fick du?|축하해, 형. 기록 몇 나왔어?
 Ahmed|B1|Femtionio minuter och tolv sekunder. Jag hade bestämt mig för att komma under en timme, och det gjorde jag, len!|59분 12초. 한 시간 안에 들어오기로 마음먹었는데, 해냈다고, 야!
 Samir|A2|Det blir nästan sex minuter per kilometer.|(곧바로 머릿속으로 계산한다) 킬로미터당 거의 6분이네.
-Ida|A2|Samir, sluta räkna nu. Ta en hatt i stället.|사미르, 이제 그만 세. 모자나 써.
+Ida|A2|Samir, sluta räkna nu. Ta en hatt i stället.|사미르, 이제 계산 그만해. 모자나 써.
 Nour|A1|Den här är din, Oskar!|(종이 모자를 들고 달려온다. 크레용으로 그린 빨간 가재와 삐뚤빼뚤한 OSKAR) 이거 오스카르 삼촌 거야!
 Oskar|A1|Tack, Nour.|(머리에 비해 한참 작은 모자를 조심스럽게 쓴다) 고마워, 누르.
 Maggan|B2|Den klär dig, Oskar. Du ser ut som en båtbyggare som har blivit kung av misstag.|잘 어울리네, 오스카르. 어쩌다 왕이 돼 버린 배 목수 같아.
@@ -71,7 +71,7 @@ Linnea|B2|Han läste sista kapitlet på en bänk vid Hornsgatan medan vi väntad
 Maggan|B2|En bok som köptes på Lyktan i december och lästes ut under en gatlykta på Söder. Stig hade sagt att det inte finns någon finare plats att läsa ut en bok på.|12월에 Lyktan에서 산 책을, 쇠데르의 가로등 밑에서 다 읽었구나. 스티그라면 책을 끝내기에 그보다 멋진 곳은 없다고 했을 거야.
 Elsa|A2|Grattis, morbror! Nu måste du läsa nästa bok också.|축하해, 삼촌! 이제 다음 책도 읽어야 돼.
 Oskar|A2|Tack. Det tog åtta månader.|고마워. 여덟 달 걸렸어.
-Linnea|B1|Elsas lag vinner visan. Men Oskar vinner kvällen.|노래는 엘사 팀 우승이에요. 그런데 오늘 밤은 오스카르가 이겼어요.
+Linnea|B1|Elsas lag vinner vistävlingen. Men Oskar vinner kvällen.|노래 대회는 엘사 팀 우승이에요. 그런데 오늘 밤은 오스카르가 이겼어요.
 Ahmed|A1|Skål!|(잔을 높이 든다. 아이들은 주스, 어른들은 작은 슈냅스 잔) 건배!
 Samir|A2|Nu sjunger vi den riktiga. ”Helan går…”|(3화 때처럼 선창한다) 이제 진짜 노래 불러요. "헬란 고르…"
 # 장면 3 — 종이 등불 아래, 마간의 제안
@@ -141,7 +141,7 @@ Nour|A1|Arlanda!|(크레용 비행기와 무지개색 동그라미를 손가락�
 | `A2` | **Du har ett år på dig.** | 너한텐 1년이 있어. | *ha* + 시간 + *på sig* = ~의 시간(말미)이 있다. *Vi har tio minuter på oss.* 주어에 따라 *mig/dig/sig/oss/er*로 바뀐다 |
 | `B1` | **Jag har funderat på att gå i pension.** | 은퇴를 생각해 왔어요. | *fundera på att* + 동사 = ~할까 생각하다. 현재완료로 '한동안 계속 생각해 왔다'는 뉘앙스. *gå i pension* = 은퇴하다 |
 | `B1` | **Den svarta tråden äter man inte.** | 검은 실 같은 건 안 먹어. | 목적어(*den svarta tråden*)를 앞으로 빼 강조. V2 규칙으로 동사 *äter*가 두 번째, 주어 *man*이 세 번째 자리로 간다 |
-| `B1` | **Det rimmar inte. — Men det stämmer.** | 운이 안 맞아요. — 그래도 맞아요. | *rimma* = 운이 맞다. *stämma* = (사실·숫자가) 맞다, 틀림없다. *Det stämmer!* = 맞아요! |
+| `B1` | **Det rimmar inte. – Men det stämmer.** | 운이 안 맞아요. — 그래도 맞아요. | *rimma* = 운이 맞다. *stämma* = (사실·숫자가) 맞다, 틀림없다. *Det stämmer!* = 맞아요! |
 | `B2` | **Jag kan inte tänka mig någon jag hellre skulle lämna över Lyktan till.** | Lyktan을 넘겨주고 싶은 사람으로 (너보다) 나은 사람은 떠오르지 않아. | *tänka sig* = 상상하다. 관계절에서 *som*이 생략된 형태(*någon [som] jag…*), 전치사 *till*은 관계절 끝에 남는다. *hellre* = 차라리, 더 기꺼이 |
 | `B2` | **Så länge jag har något att säga till om ska Lyktan inte stänga.** | 내가 뭐라도 말할 수 있는 한 Lyktan은 문 안 닫아. | *så länge* = ~하는 한. 종속절이 문장 맨 앞에 오면 주절은 동사(*ska*)부터 시작한다. *ha något att säga till om* = 결정권이 있다 |
 

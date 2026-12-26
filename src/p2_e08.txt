@@ -15,16 +15,16 @@ Linnea|A1|Hej! Vem är det?|안녕하세요! 이분은 누구세요?
 Ahmed|B1|Det här är Samir, min kusin. Våra mammor är systrar, så han är typ min lillebror, fast snyggare.|이쪽은 사미르, 제 사촌이에요. 저희 엄마들이 자매라서 거의 남동생이에요. 저보다 잘생긴 것만 빼면요.
 Samir|A1|Hej. Samir.|(목도리에 턱을 묻은 채 고개만 살짝 숙인다) 안녕하세요. 사미르예요.
 Leila|B2|Han tänkte sitta ensam hemma i Sundbyberg och titta på Skansen på tv, men Ahmed vägrade gå med på det och släpade med honom hit.|순드뷔베리 집에서 혼자 텔레비전으로 스칸센 중계나 보려고 했는데, 아메드가 절대 안 된다면서 여기까지 끌고 왔어요.
-Oskar|A1|Hej, Samir.|안녕하세요, 사미르.
+Oskar|A1|Hej, Samir.|안녕, 사미르.
 Samir|B1|Vi har träffats en gång förut. Du höll det kortaste talet på Ahmeds bröllop.|우리 전에 한 번 만났어요. 아메드 결혼식에서 제일 짧은 축사 하신 분이잖아요.
-Oskar|A2|Fem ord. Det räckte.|다섯 단어요. 그걸로 충분했어요.
+Oskar|A2|Fem ord. Det räckte.|다섯 단어. 그걸로 충분했어.
 Ahmed|A2|Var är din syster, Linnea? Jag har hört så mycket om henne.|린네아, 언니는 어디 있어요? 얘기 엄청 들었는데.
 Linnea|B2|Hon skulle ha slutat klockan tio, men enligt hennes sms är akuten full av folk som har bränt sig på tomtebloss eller halkat på väg till festen.|10시에 끝났어야 했는데, 문자 보니까 응급실이 불꽃 막대에 데거나 파티 가다가 미끄러진 사람들로 꽉 찼대요.
 Oskar|A2|Men hon kommer, va?|그래도 오긴 오는 거지?
 Linnea|B2|Hon har lovat att komma före tolvslaget, och när Ida har bestämt sig för att förhöra någon, så stoppar varken trafiken eller akuten henne.|자정 전엔 꼭 오겠대. 이다 언니가 누구를 심문하기로 마음먹으면, 교통 체증이든 응급실이든 못 막아.
 Ahmed|A1|Förhöra?!|심문이요?!
 Oskar|A1|Jaha.|(아주 작게) 그렇군.
-Linnea|B1|Det där var det tredje, Ahmed. Det betyder "nu blir det jobbigt".|방금 그거 세 번째예요, 아메드. "이제 골치 아프겠다"는 뜻이에요.
+Linnea|B1|Det där var det tredje, Ahmed. Det betyder ”nu blir det jobbigt”.|방금 그거 세 번째예요, 아메드. "이제 골치 아프겠다"는 뜻이에요.
 Ahmed|B2|Walla, han har ett helt eget språk, och du har knäckt koden på tre månader, medan jag har jobbat bredvid honom i nästan tio år.|진짜, 이 사람만의 언어가 따로 있는데 린네아는 석 달 만에 암호를 풀었네요. 난 거의 10년을 옆에서 일했는데.
 Leila|A2|Ahmed, var lade du glasen?|아메드, 잔 어디 뒀어?
 Ahmed|A2|I den blå väskan. Under filtarna.|파란 가방에. 담요 밑에.
@@ -32,8 +32,8 @@ Linnea|A2|Jag har köpt en flaska bubbel. Det är cava, inte champagne.|저 스�
 Oskar|B1|Hon har sagt det tre gånger sedan vi gick av tunnelbanan vid Slussen.|슬루센역에서 내린 뒤로 그 말 세 번째야.
 Linnea|B2|För att det spelar roll! Champagne får bara heta champagne om det kommer från Champagne, och jag vägrar kalla saker vid fel namn.|중요하니까! 샴페인은 샹파뉴 지방에서 나온 것만 샴페인이라고 부를 수 있어. 그리고 난 뭐든 틀린 이름으로 부르는 건 싫어.
 Samir|A2|Jag har jour i morgon. Finns det kaffe?|전 내일 당직이라서요. 커피 있어요?
-Oskar|B1|Det finns i termosen, men det har stått sedan sex, så det är starkt.|보온병에 있어요. 근데 여섯 시부터 담아 둔 거라 진해요.
-Leila|B2|Samir är elektriker, och på nyårsdagen finns det alltid någon som har kopplat in så många ljusslingor att proppen har gått.|사미르는 전기 기사예요. 새해 첫날엔 꼭 꼬마전구를 하도 많이 꽂아서 두꺼비집을 내려 버리는 사람이 있거든요.
+Oskar|B1|Det finns i termosen, men det har stått sedan sex, så det är starkt.|보온병에 있어. 근데 여섯 시부터 담아 둔 거라 진해.
+Leila|B2|Samir är elektriker, och på nyårsdagen finns det alltid någon som har kopplat in så många ljusslingor att proppen har gått.|사미르는 전기 기사예요. 새해 첫날엔 꼭 꼬마전구를 하도 많이 꽂아서 두꺼비집이 내려가 버린 사람이 있거든요.
 Linnea|A1|Titta, stan!|(난간 너머로 리다르피에르덴의 검은 물, 불 켜진 시청 탑, 감라스탄의 지붕들이 펼쳐진다) 봐요, 시내!
 Ahmed|B2|Det här är Stockholms bästa utsikt, och ändå har jag bott i stan i trettiotvå år utan att någonsin ha varit här uppe på nyårsafton.|여기가 스톡홀름 최고의 전망인데, 32년을 살면서 섣달그믐에 여기 올라와 본 적이 한 번도 없어요.
 # 장면 2 — 새해 결심 게임
@@ -47,7 +47,7 @@ Samir|A1|När då?|언제?
 Ahmed|B1|När det blir varmare. Man ska inte springa när det är sex minusgrader, det vet alla.|날 좀 풀리면. 영하 6도에 뛰면 안 되는 거 다들 알잖아.
 Oskar|A2|Det blir varmare i maj.|5월이면 풀려.
 Ahmed|A2|Tack, bror. Väldigt hjälpsamt.|고맙다, 형제. 아주 도움 되네.
-Linnea|B2|Lägg märke till att han sa "ska" och inte "kommer att". "Kommer att" är bara en förutsägelse, men "ska" är ett löfte – och det kan vi hålla honom till.|근데 "kommer att"가 아니라 "ska"라고 한 거 다들 들었죠? "kommer att"는 그냥 예측이지만 "ska"는 약속이에요. 그러니까 책임지게 할 수 있어요.
+Linnea|B2|Lägg märke till att han sa ”ska” och inte ”kommer att”. ”Kommer att” är bara en förutsägelse, men ”ska” är ett löfte – och då kan vi hålla honom vid hans ord.|근데 "kommer att"가 아니라 "ska"라고 한 거 다들 들었죠? "kommer att"는 그냥 예측이지만 "ska"는 약속이에요. 그러니까 책임지게 할 수 있어요.
 Ahmed|A2|Kan du inte sluta vara översättare en enda kväll?|하룻밤만이라도 번역가 그만하면 안 돼요?
 Linnea|A1|Nej.|안 돼요.
 Leila|B1|Okej, min tur. Jag ska lära tvillingarna att cykla, så att Ahmed slipper springa efter dem i parken.|좋아요, 내 차례. 쌍둥이한테 자전거 가르칠 거예요. 아메드가 공원에서 애들 쫓아 뛰어다니지 않아도 되게.
@@ -62,7 +62,7 @@ Leila|A1|Touché.|한 방 먹었네.
 Samir|B2|Om ett år hoppas jag att jag är modigare än jag är idag.|(잔을 내려다보다가, 물 건너 불빛 쪽으로 시선을 둔다) 1년 뒤엔 지금보다 용감한 사람이었으면 좋겠어요.
 Linnea|A2|Vad fint. Varför modigare?|멋지다. 왜 더 용감하게요?
 Samir|B2|För att jag nästan alltid kommer på vad jag borde ha sagt först när jag har kommit hem och det redan är för sent.|전 거의 늘, 집에 다 와서 이미 늦었을 때에야 무슨 말을 했어야 했는지 생각나거든요.
-Oskar|A1|Jo. Samma här.|그거 알아요. 저도 그래요.
+Oskar|A1|Jo. Samma här.|응. 나도 그래.
 Ahmed|B2|Där ser ni! Två män som hellre fryser ihjäl på en parkbänk än säger tre ord för mycket. Jag är omgiven av norrlänningar, fast bara en av er är född där uppe.|봐요! 세 마디 더 하느니 공원 벤치에서 얼어 죽는 걸 택할 남자 둘. 난 노를란드 사람들한테 둘러싸여 있어요. 거기서 태어난 건 한 명뿐인데.
 Leila|B1|Linnea, nu är det din tur. Och du får inte översätta någon annans löfte i stället.|린네아, 이제 린네아 차례예요. 그리고 남의 결심을 대신 번역하는 건 반칙이에요.
 Linnea|B1|Okej. Mitt löfte är att jag… Vänta, det är Ida som ringer.|(잠깐 오스카르 쪽을 본다) 좋아요. 제 결심은… 잠깐, 이다 언니 전화다.
@@ -79,7 +79,7 @@ Linnea|A2|Var var jag? Jag har glömt.|(휴대폰을 주머니에 넣으며, 너
 Ahmed|A2|Kom igen, Oskar. Nu är det du.|(오스카르는 린네아가 결심을 말하지 않고 넘어간 걸 알아챘지만 아무 말도 하지 않는다) 자, 오스카르. 이제 너야.
 Oskar|A2|Jag ska läsa en hel bok.|(한참 등불을 내려다보다가) 책 한 권을 끝까지 읽을 거야.
 Samir|A1|En bok? Bara en?|책이요? 딱 한 권?
-Oskar|B1|Bara en. Jag har inte läst ut en enda roman sedan gymnasiet.|딱 한 권요. 고등학교 이후로 소설을 한 권도 끝까지 읽은 적이 없어요.
+Oskar|B1|Bara en. Jag har inte läst ut en enda roman sedan gymnasiet.|딱 한 권. 고등학교 이후로 소설을 한 권도 끝까지 읽은 적이 없어.
 Samir|B1|Inte jag heller, ärligt talat. Jag läser mest manualer till elcentraler.|솔직히 저도요. 전 거의 배전반 설명서만 읽어요.
 Leila|A2|Varför just nu, Oskar?|(오스카르를 잠깐 바라본다. 그 이상은 묻지 않는다) 왜 하필 지금이에요, 오스카르?
 Oskar|B2|För att bokstäverna och jag aldrig har varit vänner, och jag har ägnat alldeles för många år åt att låtsas att det inte spelar någon roll.|글자랑 저는 한 번도 친했던 적이 없거든요. 그리고 그게 아무렇지 않은 척하느라 너무 많은 해를 썼어요.
@@ -102,7 +102,7 @@ Ida|B1|Du måste vara Ahmed. Jag kände igen rösten från telefonen direkt.|너
 Oskar|A1|Hej. Oskar.|(한 걸음 앞으로 나와 손을 내민다) 안녕하세요. 오스카르예요.
 Ida|B2|Så det är du. I tre månader har jag hört talas om dig utan att få se dig, och nu tänker jag titta ordentligt.|(손을 잡은 채 그를 위아래로 훑어본다. 아주 오래) 그러니까 네가 그 사람이구나. 석 달 동안 얘기만 듣고 얼굴은 못 봤으니까, 이제 제대로 좀 봐야겠다.
 Oskar|A1|Jo.|네.
-Ida|B1|Linnea sa att du skulle svara "jo" på allt jag frågar.|린네아가 너 내가 뭘 물어도 다 "jo"라고 할 거라더라.
+Ida|B1|Linnea sa att du skulle svara ”jo” på allt jag frågar.|린네아가 너 내가 뭘 물어도 다 "jo"라고 할 거라더라.
 Linnea|B1|Ida, snälla. Det är elva minuter kvar till midnatt, inte ett förhör.|언니, 제발. 자정까지 11분 남은 거지, 심문 시간이 아니라고.
 Ida|B1|Lugn. Jag har bestämt mig för att sluta skjuta upp saker.|진정해. 나 이제 일 미루는 거 그만두기로 했거든.
 Ahmed|A2|Så du börjar nu? Klockan tolv i natt?|그럼 지금 시작해? 오늘 밤 열두 시에?
@@ -127,7 +127,7 @@ Ahmed|A1|Sju! Sex! Fem!|일곱! 여섯! 다섯!
 Ida|A1|Fyra! Tre!|넷! 셋!
 Samir|A1|Två!|(이다 옆에서, 생각보다 큰 목소리로) 둘!
 Linnea|A1|Ett! Gott nytt år!|하나! 새해 복 많이 받아!
-Oskar|B1|Gott nytt år. Du sa aldrig vad du har lovat dig själv.|(시청 위로, 물 위로, 온 하늘로 불꽃이 터진다. 그 소리 속에서 그녀의 귀에 대고) 새해 복 많이 받아. 근데 너, 너 자신한테 무슨 약속을 했는지는 끝내 말 안 했어.
+Oskar|B1|Gott nytt år. Du sa aldrig vad du har lovat dig själv.|(시청 위로, 물 위로, 온 하늘로 불꽃이 터진다. 그 소리 속에서 그녀의 귀에 대고) 새해 복 많이 받아. 근데 너 자신한테 무슨 약속을 했는지는 끝내 말 안 했네.
 Linnea|A2|Nej. Det får du veta om ett år.|(대답 대신 그에게 입을 맞춘다. 뒤에서 이다와 아메드가 동시에 환호성을 지르고, 레일라는 고개를 젓고, 사미르는 이다에게 커피를 한 잔 더 따른다. 벤치 위 참나무 등불 속에서 작은 불꽃이 흔들린다) 응. 그건 1년 뒤에 알려 줄게.
 @@footer
 ## 이번 화의 표현
@@ -142,7 +142,7 @@ Linnea|A2|Nej. Det får du veta om ett år.|(대답 대신 그에게 입을 맞�
 | `B1` | **Jag har bestämt mig för att sluta skjuta upp saker.** | 일 미루는 거 그만두기로 했어. | *bestämma sig för att* = ~하기로 결심하다(재귀). *skjuta upp* = 미루다(직역: 위로 밀다). *sluta* + 동사원형 = 그만두다 |
 | `B1` | **Säg till honom att han inte får gå hem.** | 집에 가면 안 된다고 그 사람한테 전해. | 종속절에서는 *inte*가 동사 앞: *att han inte får*. 주절이라면 *Han får inte gå hem.* |
 | `B2` | **Om ett år hoppas jag att jag är modigare än jag är idag.** | 1년 뒤엔 지금보다 용감한 사람이었으면 좋겠어. | 부사구 *Om ett år*가 맨 앞이라 V2 도치 *hoppas jag*. *modig – modigare – modigast* 비교급 |
-| `B2` | **"Kommer att" är bara en förutsägelse, men "ska" är ett löfte.** | "kommer att"는 예측일 뿐이고, "ska"는 약속이야. | 미래 표현 정리: *ska*(의지·약속), *tänker*(의도), *kommer att*(예측·자연스러운 결과). 날씨는 *Det kommer att snöa.* |
+| `B2` | **”Kommer att” är bara en förutsägelse, men ”ska” är ett löfte.** | "kommer att"는 예측일 뿐이고, "ska"는 약속이야. | 미래 표현 정리: *ska*(의지·약속), *tänker*(의도), *kommer att*(예측·자연스러운 결과). 날씨는 *Det kommer att snöa.* |
 | `B2` | **Förhöret tar vi en annan gång.** | 심문은 다음에 하자. | 목적어(*förhöret*)를 앞에 두는 강조 어순. *ta det en annan gång* = 다음 기회로 미루다 — 오스카르의 "en annan gång"을 이다가 쓴다 |
 
 ## 문화 메모

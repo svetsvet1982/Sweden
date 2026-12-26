@@ -25,7 +25,7 @@ Hanna|A1|Åh, vad snällt!|어머, 너무 다정하다!
 Viktor|B2|Kanelbullens dag är i och för sig ett kommersiellt påhitt, men jag tänker inte klaga när det gynnar mig.|시나몬롤의 날이란 게 사실 상업적으로 만들어 낸 날이긴 하지만, 나한테 득이 된다면야 불평할 생각은 없어요.
 Oskar|A1|Vill du ha en bulle?|(린네아에게 상자를 내밀며) 롤 하나 드실래요?
 Linnea|A2|Gärna, tack! Var har du köpt dem?|좋아요, 고마워요! 어디서 사셨어요?
-Oskar|A2|På ett bageri i Liljeholmen. De var fortfarande varma när jag gick.|릴리에홀멘에 있는 빵집에서요. 나올 때까지 따뜻했어요.
+Oskar|A2|På ett bageri i Liljeholmen. De var fortfarande varma när jag gick.|릴리에홀멘에 있는 빵집에서요. 나올 때도 아직 따뜻했어요.
 Maggan|B1|Eftersom vi har en ny medlem i kväll föreslår jag att vi börjar med en kort presentationsrunda.|오늘은 새 회원이 왔으니까, 간단하게 자기소개부터 한 바퀴 돌죠.
 Gunnel|B1|Gunnel. Jag var svensklärare i trettiofem år, och jag har läst boken två gånger.|군넬이에요. 35년 동안 국어 교사였고, 이 책은 두 번 읽었어요.
 Viktor|B1|Viktor. Jag skriver en avhandling om havet som metafor i nordisk litteratur.|빅토르입니다. 북유럽 문학 속 바다의 은유에 관한 논문을 쓰고 있어요.
@@ -43,7 +43,7 @@ Gunnel|A2|Är det allt du har att säga?|할 말이 그게 다예요?
 Oskar|A2|Än så länge, ja. Jag lyssnar hellre först.|아직은요, 네. 일단 듣는 게 좋아서요.
 Maggan|B2|Ett klokt förhållningssätt. Det finns medlemmar i den här cirkeln som skulle må bra av att pröva det någon gång.|현명한 태도네요. 이 모임에도 언젠가 한번 그렇게 해 보면 좋을 회원들이 있는데 말이죠.
 Viktor|A1|Menar du mig nu?|지금 저 말씀하시는 거예요?
-Maggan|A1|Kanske.|글쎄.
+Maggan|A1|Kanske.|글쎄요.
 Hanna|B1|Jag grät faktiskt i scenen där Ester hittar pappans gamla brev. Det var det finaste i hela boken.|저 사실 에스테르가 아빠의 옛날 편지를 찾는 장면에서 울었어요. 책 전체에서 제일 아름다웠어요.
 Linnea|B1|Jag också. Det är första gången han visar att han är stolt över henne.|저도요. 아빠가 딸이 자랑스럽다는 걸 처음으로 드러내는 장면이잖아요.
 Gunnel|B2|Fast han säger det aldrig rakt ut – han skriver det, och först när det nästan är för sent. Det är typiskt för en viss sorts norrländsk man.|하지만 대놓고 말하지는 않죠. 글로 쓰고, 그것도 거의 너무 늦었을 때야. 그게 노를란드 남자들의 한 전형이에요.
@@ -119,7 +119,7 @@ Oskar|A2|Var det så tydligt?|그렇게 티 났어요?
 Linnea|B1|Du sa ”Jo… intressant” fyra gånger. Och du pratade om bilden på omslaget!|"음… 흥미롭네요"를 네 번이나 했어요. 그리고 표지 그림 얘기까지 했고요!
 Oskar|B1|Jag försökte verkligen. Men jag läser långsamt, och jag kom bara till sidan fyrtiotvå.|진짜 노력은 했어요. 근데 제가 읽는 게 느려서, 42쪽까지밖에 못 갔어요.
 Linnea|B2|Fyrtiotvå sidor, och ändå var det du som sa det klokaste på hela kvällen. Gunnel blev imponerad, och det är inte direkt något som händer varje torsdag.|42쪽 읽고도 오늘 밤 제일 현명한 말을 한 사람이 오스카르였어요. 군넬이 감탄했잖아요. 그건 목요일마다 있는 일이 아니라고요.
-Oskar|B1|Och du räddade mig två gånger. Jag har undrat hela kvällen varför du gjorde det.|그리고 당신이 저를 두 번이나 구해 줬죠. 왜 그랬는지 저녁 내내 궁금했어요.
+Oskar|B1|Och du räddade mig tre gånger. Jag har undrat hela kvällen varför du gjorde det.|그리고 당신이 저를 세 번이나 구해 줬죠. 왜 그랬는지 저녁 내내 궁금했어요.
 Linnea|B2|För att jag inte ville att du skulle tro att bokcirklar bara handlar om att visa hur mycket man vet. Och för att… jag ville att du skulle komma tillbaka.|북클럽이 그냥 얼마나 많이 아는지 뽐내는 자리라고 생각하지 않았으면 해서요. 그리고… 다시 와 줬으면 해서요.
 Oskar|A2|Tillbaka till bokcirkeln?|북클럽에요?
 Linnea|A2|Till exempel. Men varför kom du egentligen? Du hade ju inte läst boken.|(시선을 피하며) 예를 들면요. 근데 진짜 왜 왔어요? 책도 안 읽었으면서.
@@ -138,9 +138,9 @@ Oskar|A2|Linnea! Ska vi ta en fika nån gång? Utan bok.|(돌아서는 그녀의
 | `A1` | **Förlåt att jag är sen.** | 늦어서 죄송해요. | *förlåt att + 문장* = ~해서 미안해요. *vara sen* = 늦다 |
 | `A2` | **Jag har inte läst klart.** | 다 못 읽었어요. | *läsa klart* = 끝까지 다 읽다. 현재완료 + *inte* (부정어는 조동사 *har* 뒤) |
 | `A2` | **Du har den gröna koftan på dig.** | 그 초록 카디건 입었네요. | *ha något på sig* = ~을 입고 있다. 한정형 형용사 *den gröna koftan* (den + 형용사 -a + 명사 한정형) |
-| `B1` | **Vad tyckte du om slutet?** | 결말 어떻게 보셨어요? | *tycka om något* = ~에 대해 생각하다(의견). 과거형 *tyckte*로 다 읽은 책에 대한 감상을 묻는다 |
+| `B1` | **Vad tyckte du om slutet?** | 결말 어떻게 보셨어요? | *Vad tycker du om …?* = ~을 어떻게 생각해요?(의견. '좋아하다'의 *tycka om*와 달리 *om*에 강세가 없다). 과거형 *tyckte*로 다 읽은 책에 대한 감상을 묻는다 |
 | `B1` | **Jag måste få det ur mig.** | 이거 말 안 하면 못 견디겠어요. | *få ur sig* = (속에 있는 말을) 꺼내다, 털어놓다 |
-| `B1` | **Boken utspelar sig på Höga kusten.** | 이 책은 회가쿠스텐이 배경이에요. | *utspela sig* = (이야기가) ~에서 펼쳐지다. 재귀동사 |
+| `B1` | **Boken utspelar sig ju på Höga kusten.** | 이 책은 회가쿠스텐이 배경이에요. | *utspela sig* = (이야기가) ~에서 펼쳐지다. 재귀동사 |
 | `B2` | **Huvudpersonen framstår som både sympatisk och självisk.** | 주인공은 공감이 가면서도 이기적으로 보여요. | *framstå som* = ~로 보이다, ~라는 인상을 주다. *både … och …* = ~이기도 하고 ~이기도 한 |
 | `B2` | **Jag har på känn att…** | ~할 것 같은 예감이 들어요. | 관용구 *ha på känn* = 예감이 들다, 감이 오다 |
 | `B2` | **Jag skulle inte ta ut segern i förväg.** | 김칫국부터 마시지 않는 게 좋을걸요. | *ta ut segern i förväg* = 이기기도 전에 승리를 장담하다. *skulle* + 동사로 부드러운 충고 |
@@ -152,4 +152,4 @@ Oskar|A2|Linnea! Ska vi ta en fika nån gång? Utan bok.|(돌아서는 그녀의
 - **Ispik (얼음송곳)** — 스웨덴에서는 언 호수나 바다 위를 걸을 때 목에 거는 *isdubbar*(얼음 탈출용 송곳)와 얼음 두께를 확인하는 *ispik*(긴 얼음 지팡이)를 챙기는 것이 기본 안전 수칙이다. 오스카르가 말하듯, 얼음은 얕은 만에서부터 먼저 언다.
 
 ## 다음 화 예고 — 4화 *Första fikan* (첫 피카)
-일요일 오후, 쇠데르말름의 작은 카페. 이번엔 책도, 북클럽 회원도, 마간의 귀도 없다. "En kaffe, tack." 어색한 침묵 끝에 회르뇌산드의 겨울과 스톡홀름 토박이의 삶이 이어지고, 린네아는 다시 한번 *정*을 꺼낸다. 오스카르가 답례로 건네는 단어는 *lagom*.
+일요일 오후, 쇠데르말름의 작은 카페. 이번엔 책도, 북클럽 회원도, 마간의 귀도 없다. "En kaffe, tack." 어색한 침묵 끝에 회르뇌산드의 할머니와 브롬마 토박이 가족 이야기가 이어지고, 린네아는 다시 한번 *정*을 꺼낸다. 오스카르가 답례로 건네는 단어는 *lagom*.

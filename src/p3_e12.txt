@@ -3,7 +3,7 @@
 @meta 날짜|5월 5일 화요일, 낮 12시 ~ 1시 40분쯤 (흐리다 갬, 영상 15도)
 @meta 장소|쿵스트레드고르덴 공원 옆 골목의 작은 레스토랑 '카스타니엔(Kastanjen)' — 흰 식탁보, 창밖으로 꽃이 거의 다 진 벚나무
 @meta 등장인물|**Linnea** (린네아, 28) · **Johan** (요한 발, 30, 출판사 Albatross 해외문학 편집자)
-@intro **지난 이야기** 4월 30일, 발보리 전야의 스칸센. 모닥불 앞에서 이다와 사미르는 손을 잡고 나타났고, 'sen 금지' 규칙 앞에서 사미르가 먼저 "Ja. Vi är tillsammans."라고 말했다. 언덕 끝 난간에서 린네아와 오스카르는 처음으로 '만약'이 아닌 '계획'을 이야기했다 — 7천 킬로미터, 7시간의 시차, 매일 통화, 크리스마스는 회르뇌산드, 2월엔 오스카르가 서울로. "Avståndet är inte det farliga – det farliga är att sluta prata med varandra." 그리고 오스카르가 처음으로 요한이 불안하다고 말했을 때, 린네아는 끝맺지 못한 일이 하나 있다고 했다. 3초 만에 떠나고 이유를 말하지 않은 것, 그리고 요한이 왜 묻지도 않고 자신을 추천했는지. "Fråga honom, då." 린네아는 오스카르 옆에서 문자를 소리 내어 읽으며 보냈다. "Kan vi ses? Bara vi två."
+@intro **지난 이야기** 4월 30일, 발보리 전야의 스칸센. 모닥불 앞에서 이다와 사미르는 손을 잡고 나타났고, 'sen 금지' 규칙 앞에서 사미르가 먼저 "Ja. Vi är tillsammans."라고 말했다. 언덕 끝 난간에서 린네아와 오스카르는 처음으로 '만약'이 아닌 '계획'을 이야기했다 — 7천 킬로미터, 7시간의 시차, 매일 통화, 크리스마스는 회르뇌산드, 2월엔 오스카르가 서울로. "Avståndet är inte det farliga – det farliga är att sluta prata med varandra." 그리고 오스카르가 처음으로 요한이 불안하다고 말했을 때, 린네아는 끝맺지 못한 일이 하나 있다고 했다. 3초 만에 헤어지자고 하고 해명할 기회조차 주지 않은 것, 그리고 요한이 왜 묻지도 않고 자신을 추천했는지. "Fråga honom, då." 린네아는 오스카르 옆에서 문자를 소리 내어 읽으며 보냈다. "Kan vi ses? Bara vi två."
 @intro 닷새 뒤 화요일 점심. 요한의 답장은 한 줄이었다 — 시간과 장소, 그리고 "Jag bokar." 그가 고른 곳은 쿵스트레드고르덴 옆 골목, 흰 식탁보가 깔린 작은 레스토랑이다. 2주 전만 해도 분홍빛이던 공원의 벚나무는 이제 꽃잎을 거의 다 떨궜다. 린네아는 4분 늦게 문을 연다. 요한은 벌써 와 있다.
 # 장면 1 — 흰 식탁보, 어색한 메뉴판
 Linnea|A1|Hej, Johan.|(5월 5일 화요일 낮 12시 4분. 레스토랑 안쪽 구석 자리. 요한이 일어선다. 낙타색 코트 대신 짙은 남색 재킷, 왼쪽 손목엔 가죽 줄 손목시계) 안녕, 요한.
@@ -11,7 +11,7 @@ Johan|A2|Hej. Du kom. Jag var inte helt säker.|안녕. 왔네. 솔직히 확신
 Linnea|A2|Jag skrev ju att jag ville ses.|만나고 싶다고 내가 문자 보냈잖아.
 Johan|B1|Jag vet. Jag har läst ditt sms fler gånger än jag vill erkänna.|알아. 그 문자, 인정하고 싶은 것보다 훨씬 여러 번 읽었어.
 Linnea|A1|Okej.|(어색하게 웃으며 코트를 의자에 건다) 그래.
-Johan|B2|Sätt dig. Jag bad om ett bord längst in, eftersom jag misstänkte att du inte ville sitta i fönstret och bli sedd av halva förlagsvärlden.|앉아. 제일 안쪽 자리로 달라고 했어. 창가에 앉아서 출판계 사람 절반한테 구경당하고 싶진 않을 것 같아서.
+Johan|B2|Sätt dig. Jag bad om ett bord längst in, eftersom jag misstänkte att du inte ville sitta vid fönstret och bli sedd av halva förlagsvärlden.|앉아. 제일 안쪽 자리로 달라고 했어. 창가에 앉아서 출판계 사람 절반한테 구경당하고 싶진 않을 것 같아서.
 Linnea|A1|Smart. Här är bra.|잘했네. 여기 좋아.
 Johan|B1|Körsbärsträden är nästan utblommade nu. För två veckor sedan var hela Kungsträdgården rosa.|(창밖으로 고개를 돌린다) 벚꽃이 거의 다 졌네. 2주 전만 해도 쿵스트레드고르덴 전체가 분홍색이었는데.
 Linnea|B1|Jag hann aldrig se dem i år. Det har varit en konstig vår.|올해는 볼 틈이 없었어. 이상한 봄이었거든.
@@ -23,21 +23,21 @@ Johan|B2|Dagens fisk brukar vara det säkraste kortet. Jag har ätit här nästa
 Linnea|A2|Är det nära jobbet?|회사에서 가까워?
 Johan|A2|Två kvarter bort. Förlaget ligger på andra sidan parken.|두 블록. 출판사가 공원 바로 건너편이야.
 Linnea|A1|Vad är det för fisk i dag?|오늘은 무슨 생선인데?
-Johan|A2|Gös med brynt smör och kokt potatis.|브라운 버터 소스 곤들매기에 삶은 감자.
+Johan|A2|Gös med brynt smör och kokt potatis.|브라운 버터를 곁들인 잔더(민물농어)에 삶은 감자.
 Linnea|A2|Du tog alltid caesarsallad. Varje gång, i tre år.|넌 맨날 시저 샐러드였잖아. 3년 동안 한 번도 안 빼고.
 Johan|B1|Jag har bytt. Det tog mig trettio år att inse att jag inte ens tycker om sallad.|바꿨어. 내가 샐러드를 좋아하지도 않는다는 걸 깨닫는 데 30년 걸렸어.
-Linnea|A1|Två gös, då.|(웃음을 참으며 웨이터에게 손가락 두 개를 들어 보인다) 그럼 곤들매기 둘.
+Linnea|A1|Två gös, då.|(웃음을 참으며 웨이터에게 손가락 두 개를 들어 보인다) 그럼 잔더로 둘이요.
 Johan|A1|Och att dricka?|마실 건?
-Linnea|A1|Bara kranvatten, tack.|그냥 수돗물, 고마워.
+Linnea|A1|Bara kranvatten, tack.|그냥 수돗물이면 돼, 고마워.
 Johan|A2|Du ser trött ut. Förlåt, det lät inte snällt.|너 피곤해 보인다. 미안, 좀 안 좋게 들렸네.
 Linnea|B1|Det är okej. Jag har sovit dåligt sedan i torsdags, för jag har övat på det här samtalet i huvudet.|괜찮아. 목요일부터 잠을 잘 못 잤어. 머릿속으로 이 대화를 연습하느라.
 Johan|B2|Då är vi två. Jag har formulerat ungefär femton olika inledningar, och ingen av dem lät som något en vanlig människa skulle säga.|그럼 우리 둘 다네. 난 첫마디를 열다섯 개쯤 만들어 봤는데, 평범한 사람이 할 법한 말처럼 들리는 건 하나도 없더라.
 Linnea|A2|Säg en av dem.|그중 하나 말해 봐.
-Johan|B1|"Den som väntar på något gott…" Nej. Där ser du. Jag citerar redan, och maten har inte ens kommit.|"좋은 걸 기다리는 사람은…" 아니다. 봐, 벌써 인용하고 있어. 음식도 아직 안 나왔는데.
+Johan|B1|”Den som väntar på något gott…” Nej. Där ser du. Jag citerar redan, och maten har inte ens kommit.|"좋은 걸 기다리는 사람은…" 아니다. 봐, 벌써 인용하고 있어. 음식도 아직 안 나왔는데.
 Linnea|B1|Ida säger att du alltid svarade med citat när någon frågade nåt på riktigt.|이다 언니가 그러는데, 넌 누가 진지하게 뭘 물으면 늘 인용구로 대답했대.
 Johan|B2|Ida har tyvärr rätt. Hon förhörde mig en gång i tre timmar, och jag citerade Strindberg bara för att slippa svara på var jag såg mig själv om fem år.|아쉽게도 이다 말이 맞아. 한번은 날 세 시간 동안 심문했는데, 5년 뒤 내가 어디 있을 것 같냐는 질문에 대답 안 하려고 스트린드베리를 인용했지.
 # 장면 2 — 그날 밤, 3초
-Linnea|B1|Då vill jag be dig om en sak innan vi börjar. Inga citat i dag. Bara dina egna ord.|(접시가 나온다. 노릇한 곤들매기 위로 브라운 버터가 반짝인다. 린네아는 포크를 들지 않는다) 그럼 시작하기 전에 하나만 부탁할게. 오늘은 인용 금지. 네 말로만.
+Linnea|B1|Då vill jag be dig om en sak innan vi börjar. Inga citat i dag. Bara dina egna ord.|(접시가 나온다. 노릇한 잔더 위로 브라운 버터가 반짝인다. 린네아는 포크를 들지 않는다) 그럼 시작하기 전에 하나만 부탁할게. 오늘은 인용 금지. 네 말로만.
 Johan|A1|Okej. Jag lovar.|그래. 약속해.
 Linnea|B2|På julbordet sa du att du fortfarande inte förstod vad jag såg den där kvällen. Jag tänker berätta det nu, för jag tycker att du har rätt att veta.|율보르드에서 네가 그랬지. 그날 밤 내가 뭘 봤는지 아직도 모르겠다고. 지금 말해 줄게. 넌 알 권리가 있다고 생각해.
 Johan|A1|Nu? Här?|지금? 여기서?
@@ -53,7 +53,7 @@ Linnea|B1|Vet du vad du gjorde innan du svarade?|대답하기 전에 네가 뭘 
 Johan|A1|Nej.|아니.
 Linnea|A2|Du tittade på klockan.|시계를 봤어.
 Johan|A1|Gjorde jag?|내가?
-Linnea|B1|I tre sekunder. Jag räknade. Sedan tittade du upp och sa: "Livet förstås baklänges, men måste levas framlänges."|3초 동안. 내가 셌어. 그러고 나서 고개를 들고 말했지. "삶은 뒤돌아볼 때 이해되지만, 앞을 향해 살아야 한다."
+Linnea|B1|I tre sekunder. Jag räknade. Sedan tittade du upp och sa: ”Livet förstås baklänges, men måste levas framlänges.”|3초 동안. 내가 셌어. 그러고 나서 고개를 들고 말했지. "삶은 뒤돌아볼 때 이해되지만, 앞을 향해 살아야 한다."
 Johan|B1|Kierkegaard. Herregud. Du frågade om barn, och jag svarade med en dansk filosof.|키르케고르. 맙소사. 넌 아이 얘기를 물었는데, 난 덴마크 철학자로 대답했구나.
 Linnea|A2|Ja. Och sen bad du om notan.|응. 그리고 계산서를 달라고 했어.
 Johan|A2|Och samma kväll gjorde du slut.|그리고 그날 밤 네가 헤어지자고 했지.
@@ -73,8 +73,8 @@ Linnea|A2|Rädd för vad?|뭐가 겁났는데?
 Johan|B2|För att jag inte visste svaret. Och ännu mer för att du skulle märka att jag inte visste. Så jag gjorde det jag alltid gjorde när något blev för stort: jag tittade bort – mot klockan, mot dörren, mot en bok.|답을 몰랐으니까. 그리고 내가 모른다는 걸 네가 눈치챌까 봐 그게 더 겁났어. 그래서 뭔가 너무 커지면 늘 하던 걸 했지. 딴 데를 봤어. 시계를, 문을, 책을.
 Linnea|A2|Mot Kierkegaard.|키르케고르를.
 Johan|A2|Mot Kierkegaard, ja.|그래, 키르케고르를.
-Linnea|B1|Varför sa du inte bara "jag vet inte"? Det hade jag förstått.|그냥 "모르겠어"라고 하지 그랬어? 그랬으면 난 이해했을 거야.
-Johan|B2|För att den Johan du var tillsammans med aldrig sa "jag vet inte". Han hade alltid ett svar, helst ett som lät klokare än frågan.|네가 사귀던 그 요한은 "모르겠어"라는 말을 절대 안 했으니까. 걘 늘 답이 있었어. 될 수 있으면 질문보다 더 똑똑하게 들리는 답이.
+Linnea|B1|Varför sa du inte bara ”jag vet inte”? Det hade jag förstått.|그냥 "모르겠어"라고 하지 그랬어? 그랬으면 난 이해했을 거야.
+Johan|B2|För att den Johan du var tillsammans med aldrig sa ”jag vet inte”. Han hade alltid ett svar, helst ett som lät klokare än frågan.|네가 사귀던 그 요한은 "모르겠어"라는 말을 절대 안 했으니까. 걘 늘 답이 있었어. 될 수 있으면 질문보다 더 똑똑하게 들리는 답이.
 Linnea|A1|Ja. Det hade han.|응. 그랬지.
 Johan|B1|Du såg rätt sak den kvällen. Men du läste den fel.|그날 밤 넌 맞는 걸 봤어. 근데 그걸 잘못 읽었어.
 # 장면 3 — 요한의 진심
@@ -83,7 +83,7 @@ Johan|B1|Inte så unga som vi gärna vill tro.|우리가 믿고 싶은 것만큼
 Linnea|A1|Nej. Kanske inte.|그래. 아닐지도.
 Johan|B1|Jag var aldrig riktigt närvarande när vi var tillsammans.|(왼쪽 손목의 시계를 풀어 재킷 안주머니에 넣는다) 우리가 함께였을 때, 난 한 번도 제대로 거기 있었던 적이 없어.
 Linnea|A1|Johan…|요한…
-Johan|B2|Låt mig säga klart, annars hittar jag ett citat att gömma mig bakom. Jag satt vid middagar med dig och tänkte på nästa manus. Jag stod i dörren på Lyktan och räknade minuter. Jag var alltid på väg någon annanstans, och jag trodde att det betydde att jag var viktig.|끝까지 말하게 해 줘. 안 그러면 또 뒤에 숨을 인용구를 찾을 거야. 너랑 저녁을 먹으면서 다음 원고 생각을 했어. Lyktan 문가에 서서 분을 셌어. 늘 다른 어딘가로 가는 중이었고, 그게 내가 중요한 사람이라는 뜻인 줄 알았어.
+Johan|B2|Låt mig prata klart, annars hittar jag ett citat att gömma mig bakom. Jag satt vid middagar med dig och tänkte på nästa manus. Jag stod i dörren på Lyktan och räknade minuter. Jag var alltid på väg någon annanstans, och jag trodde att det betydde att jag var viktig.|끝까지 말하게 해 줘. 안 그러면 또 뒤에 숨을 인용구를 찾을 거야. 너랑 저녁을 먹으면서 다음 원고 생각을 했어. Lyktan 문가에 서서 분을 셌어. 늘 다른 어딘가로 가는 중이었고, 그게 내가 중요한 사람이라는 뜻인 줄 알았어.
 Linnea|B1|Och nu? Är du fortfarande på väg någon annanstans?|그럼 지금은? 지금도 다른 어딘가로 가는 중이야?
 Johan|B2|Mindre. Efter dig började jag gå till någon och prata, varannan torsdag. Det var hennes idé att jag skulle sluta ha klockan på mig när det verkligen gäller.|덜해. 너랑 헤어지고 나서 격주 목요일마다 누구한테 가서 얘기를 하기 시작했어. 정말 중요한 자리에서는 시계를 풀라는 것도 그 사람 생각이었고.
 Linnea|A2|Du går och pratar med någon? Du?|상담을 받는다고? 네가?
@@ -112,11 +112,11 @@ Johan|A1|Gör han?|그래?
 Linnea|B1|Han stod bredvid mig när jag skrev sms:et. Vi har slutat ha hemligheter för varandra.|문자 보낼 때 옆에 있었어. 우린 이제 서로 비밀 안 만들어.
 Johan|B1|Det låter som honom. Jag har bara träffat honom tre gånger, men han verkar inte ens kunna låtsas.|그 사람답네. 세 번밖에 못 만나 봤지만, 그 사람은 꾸미는 것 자체를 못 할 것 같더라.
 Linnea|B2|Nej, han kan inte. Efter tre år med någon som alltid hade ett färdigt svar är det kanske det jag tycker allra bäst om hos honom.|못 해. 늘 준비된 대답이 있는 사람이랑 3년을 지내고 나니까, 어쩌면 그게 그 사람한테서 내가 제일 좋아하는 점일지도 몰라.
-Johan|A2|Kaffe? Det ingår i lunchen.|(웨이터가 접시를 치운다. 린네아의 곤들매기는 반쯤 남았다) 커피 마실래? 점심에 포함이야.
+Johan|A2|Kaffe? Det ingår i lunchen.|(웨이터가 접시를 치운다. 린네아의 잔더는 반쯤 남았다) 커피 마실래? 점심에 포함이야.
 Linnea|A1|Ja, gärna.|응, 좋아.
 Johan|B1|Får jag fråga en sak nu, när det är min tur? Har du bestämt dig för Seoul?|이제 내 차례니까 하나 물어봐도 돼? 서울은 결정했어?
 Linnea|B1|Inte än. Vi bestämmer det tillsammans, Oskar och jag, senast sista maj.|아직. 오스카르랑 같이 정할 거야. 늦어도 5월 말까지.
-Johan|A2|"Vi." Det låter bra.|(커피잔을 내려다보며 작게 웃는다) "우리." 듣기 좋네.
+Johan|A2|”Vi.” Det låter bra.|(커피잔을 내려다보며 작게 웃는다) "우리." 듣기 좋네.
 Linnea|A2|Tack för att du kom, Johan.|와 줘서 고마워, 요한.
 Johan|B1|Tack för att du frågade. Och vi ses på Lyktan den sextonde. Jag har lovat Margareta att läsa en text.|물어봐 줘서 고마워. 그리고 16일에 Lyktan에서 보자. 마르가레타 씨한테 한 편 낭독하겠다고 약속했거든.
 Linnea|A2|Jag betalar för mig själv.|(계산서 폴더가 탁자에 놓이자 먼저 손을 뻗는다) 내 건 내가 낼게.
@@ -128,7 +128,7 @@ Johan|A2|Linnea. Han är bra för dig.|(손을 놓으며) 린네아. 그 사람,
 Linnea|A2|Ja. Det är han. Ta hand om dig, Johan.|응. 맞아. 잘 지내, 요한.
 Johan|A1|Hej då.|잘 가.
 Linnea|A1|Hej då.|(코트를 들고 문 쪽으로 돌아선다) 안녕.
-Johan|B1|Förresten — tidningen vill skriva om Lyktan. Stort reportage.|(계산서 폴더를 든 채, 그녀의 등 뒤에서) 아, 그리고 — 신문사에서 Lyktan 기사를 쓰고 싶대. 대형 기획 기사로.
+Johan|B1|Förresten – tidningen vill skriva om Lyktan. Stort reportage.|(계산서 폴더를 든 채, 그녀의 등 뒤에서) 아, 그리고 — 신문사에서 Lyktan 기사를 쓰고 싶대. 대형 기획 기사로.
 @@footer
 ## 이번 화의 표현
 
@@ -140,7 +140,7 @@ Johan|B1|Förresten — tidningen vill skriva om Lyktan. Stort reportage.|(계�
 | `A2` | **Det ingår i lunchen.** | 점심에 포함돼 있어. | *ingå i* = ~에 포함되다. 스웨덴식 '오늘의 점심'엔 빵·샐러드·커피가 보통 *ingår* |
 | `B1` | **Jag var aldrig riktigt närvarande när vi var tillsammans.** | 우리가 함께였을 때, 난 한 번도 제대로 거기 있었던 적이 없어. | *närvarande* = 출석한, (마음이) 거기 있는. 부사 *aldrig*는 정동사 *var* 바로 뒤. *vara tillsammans* = 사귀다 |
 | `B1` | **Jag har sovit dåligt sedan i torsdags.** | 목요일부터 잠을 잘 못 잤어. | *i torsdags* = 지난 목요일(*-s*가 붙으면 과거). *på torsdag*는 다가오는 목요일. 현재완료 + *sedan* = ~부터 계속 |
-| `B1` | **Du såg rätt sak, men du läste den fel.** | 맞는 걸 봤는데, 잘못 읽었어. | *rätt*와 *fel*은 형태가 안 변하는 형용사·부사. *läsa fel* = 잘못 읽다, 오해하다(*höra fel*, *ringa fel*도 같은 짝) |
+| `B1` | **Du såg rätt sak den kvällen. Men du läste den fel.** | 그날 밤 넌 맞는 걸 봤어. 근데 그걸 잘못 읽었어. | *rätt*와 *fel*은 형태가 안 변하는 형용사·부사. *läsa fel* = 잘못 읽다, 오해하다(*höra fel*, *ringa fel*도 같은 짝) |
 | `B2` | **Jag rekommenderade dig för att ingen annan förstår de där texterna som du gör.** | 널 추천한 건, 그 글들을 너처럼 이해하는 사람이 아무도 없어서야. | *för att* + 절 = ~라서(이유). 대동사 *gör*가 *förstår*를 받는다(*som du gör* = 네가 이해하는 것처럼). *de där* = 그(저) ~들 |
 | `B2` | **Jag har vänt och vridit på den.** | 이리저리 뒤집어 봤어. | 관용구 *vända och vrida på något* = 어떤 문제를 모든 각도에서 따져 보다. 두운(*v–v*)을 맞춘 짝 표현 |
 | `B2` | **Livet förstås baklänges, men måste levas framlänges.** | 삶은 뒤돌아볼 때 이해되지만, 앞을 향해 살아야 한다. | 수동 *-s*(*förstås, levas*). 키르케고르의 말로 널리 인용된다. 요한이 그날 밤 대답 대신 꺼낸 문장 |
@@ -151,4 +151,4 @@ Johan|B1|Förresten — tidningen vill skriva om Lyktan. Stort reportage.|(계�
 - **각자 내기(dela på notan)** — 스웨덴에선 연인이나 친구 사이에도 각자 계산하는 일이 흔하다. 카드 단말기를 돌려 각자 결제하거나, 한 사람이 내고 모바일 송금 앱 *Swish*로 나눠 보내기도 한다. *Jag bjuder!*(내가 살게!)는 그래서 더 특별한 말이 된다.
 
 ## 다음 화 예고 — 13화 *Lyktans kväll* (Lyktan의 밤)
-5월 16일 토요일 저녁, 바스투가탄의 작은 서점이 사람들로 꽉 찬다. 신문의 대형 기사가 나간 뒤, 창가의 등불을 보고 처음 문을 여는 손님들까지. *Tack för att ni kom!* 마간이 스티그 이후 처음 여는 낭독회 — 마간이, 요한이, 그리고 엘사가 차례로 책을 펼친다. 낭독 순서의 마지막은 오스카르. 떨리는 손가락이 줄을 짚고, 한 번 멈췄다가, 다시 읽기 시작한다. *Jag har aldrig vågat läsa inför folk förut.* 그리고 박수 소리가 잦아들 무렵, 마간의 휴대폰에 도착한 한 통의 메일.
+5월 16일 토요일 저녁, 바스투가탄의 작은 서점이 사람들로 꽉 찬다. 신문의 대형 기사가 나간 뒤, 창가의 등불을 보고 처음 문을 여는 손님들까지. *Tack för att ni kom!* 마간이 스티그 이후 처음 여는 낭독회 — 마간이, 군넬이, 요한이, 그리고 엘사가 차례로 앞에 선다. 낭독 순서의 마지막은 오스카르. 떨리는 손가락이 줄을 짚고, 한 번 멈췄다가, 다시 읽기 시작한다. *Jag har aldrig vågat läsa inför folk förut.* 그리고 박수 소리가 잦아들 무렵, 마간의 휴대폰에 도착한 한 통의 메일.

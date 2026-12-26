@@ -31,7 +31,7 @@ Linnea|A1|Elsa? Vilket fint namn.|엘사? 이름 예쁘다.
 Oskar|B1|Hon läser jättemycket. Mer än jag har gjort i hela mitt liv.|걔는 책을 엄청 읽어요. 제가 평생 읽은 것보다 많이.
 Linnea|A2|Läser du inte så mycket?|책 많이 안 읽으세요?
 Oskar|B1|Nä. Jag har aldrig varit särskilt bra på böcker.|네. 저는 책이랑은 별로 안 친해서요.
-Linnea|B2|Det gör inget. Den här är skriven så att man glömmer att man läser – man bara är där, i skogen.|괜찮아요. 이 책은 읽고 있다는 걸 잊게 만들어요. 그냥 거기, 숲속에 있게 되죠.
+Linnea|B2|Det gör inget. Den här är skriven så att man glömmer att man läser – man är bara där, i skogen.|괜찮아요. 이 책은 읽고 있다는 걸 잊게 만들어요. 그냥 거기, 숲속에 있게 되죠.
 Oskar|A1|Då tar jag den.|그럼 이걸로 할게요.
 # 장면 2 — 계산대, 진짜 주인 등장
 Maggan|A2|Hallå där! Förlåt, jag var på lagret. Kan jag hjälpa till?|어머, 손님! 미안해요, 창고에 있었어요. 도와드릴까요?
@@ -54,7 +54,7 @@ Oskar|A2|Vad läser du för något?|뭘 읽으세요?
 Linnea|B1|Mest koreansk skönlitteratur. Jag jobbar som översättare, från koreanska till svenska.|주로 한국 소설이요. 번역가로 일해요, 한국어에서 스웨덴어로.
 Oskar|A1|Koreanska?|한국어요?
 Linnea|A1|Ja.|네.
-Oskar|B1|Wow. Jag har svårt nog med svenska ibland, så det låter nästan omöjligt.|와. 저는 가끔 스웨덴어도 버거운데, 거의 불가능한 일처럼 들리네요.
+Oskar|B1|Wow. Jag har svårt nog med svenskan ibland, så det låter nästan omöjligt.|와. 저는 가끔 스웨덴어도 버거운데, 거의 불가능한 일처럼 들리네요.
 Linnea|B1|Ibland. Men det är det roligaste jag vet. Vad jobbar du med?|가끔은요. 근데 제가 아는 것 중에 제일 재밌는 일이에요. 그쪽은 무슨 일 하세요?
 Oskar|B1|Jag bygger båtar. Eller, rättare sagt, jag restaurerar gamla träbåtar som ingen annan vill ta hand om.|배를 만들어요. 아니, 정확히 말하면 아무도 돌보려 하지 않는 오래된 목선을 복원해요.
 Maggan|B2|En båtbyggare och en översättare. Det låter som början på en roman som jag gärna skulle sälja.|목선 목수와 번역가라. 내가 기꺼이 팔고 싶은 소설의 첫머리 같네.

@@ -17,7 +17,7 @@ Linnea|B1|De här skridskorna är ju dubbelt så långa som de jag hade när jag
 Oskar|A2|Långa skenor. Man glider längre.|날이 길어. 그만큼 멀리 미끄러져.
 Linnea|B1|Jag åkte på konstisen i Bromma varje vinter, men mina gamla skridskor hade taggar längst fram.|겨울마다 브롬마 아이스링크에서 탔었는데, 내 옛날 스케이트는 앞쪽에 톱니가 있었거든.
 Oskar|A1|Inga taggar här.|여긴 톱니 없어.
-Linnea|B2|Då kommer jag att stå som en kalv på isen hela dagen, det vet du va?|그럼 나 하루 종일 얼음판 위 송아지처럼 비틀거릴 거야. 알지?
+Linnea|B2|Då kommer jag att stå som en kalv på isen hela dagen, det vet du, va?|그럼 나 하루 종일 얼음판 위 송아지처럼 비틀거릴 거야. 알지?
 Oskar|A2|Sätt på dig hjälmen också.|헬멧도 써.
 Linnea|B1|En hjälm? Jag trodde att man bara behövde hjälm när man cyklar.|헬멧? 자전거 탈 때만 쓰는 줄 알았는데.
 Oskar|B1|Man faller oftast bakåt på isen, och då är det bakhuvudet som slår i först.|얼음 위에선 대개 뒤로 넘어지거든. 그럼 뒤통수부터 부딪쳐.
@@ -67,7 +67,7 @@ Oskar|B2|När temperaturen ändras rör sig isen och spricker lite, långt bort,
 Linnea|B1|Att isen lever gör mig inte direkt lugnare, om jag ska vara ärlig.|솔직히 얼음이 살아 있다는 말 들으니까 딱히 안심은 안 되는데.
 Oskar|A1|Akta dig!|조심해!
 Linnea|A1|Vad? Var?|뭐? 어디?
-Oskar|B1|Där framme är en spricka. Den är torr, så den är inte farlig, men kliv över den rakt.|저 앞에 금이 있어. 말라 있으니까 위험하진 않은데, 똑바로 넘어가.
+Oskar|B1|Där framme är det en spricka. Den är torr, så den är inte farlig, men kliv över den rakt.|저 앞에 금이 있어. 말라 있으니까 위험하진 않은데, 똑바로 넘어가.
 Linnea|B1|Och om den inte hade varit torr?|말라 있지 않았으면?
 Oskar|B1|Om det kommer upp vatten åker vi runt. Och vi håller oss borta från sundet vid bron.|물이 올라와 있으면 돌아가. 그리고 다리 근처 해협엔 안 가.
 Linnea|A2|Varför? Det ser ju fint ut där.|왜? 저기 예뻐 보이는데.
@@ -110,7 +110,7 @@ Oskar|B1|Jag säger inget. Ska vi lägga oss ner en stund? Ryggsäcken blir en b
 Linnea|A2|På isen? Är det inte kallt?|얼음 위에? 안 추워?
 # 장면 4 — 얼음 위에 누워 본 하늘
 Oskar|B1|Inte om du ligger på sittunderlaget och har ryggsäcken under huvudet.|깔개 위에 눕고 배낭을 베면 안 추워.
-Linnea|A1|Titta. Himlen är så stor.|(나란히 눕는다. 낮게 걸린 1월의 해, 연한 파란 하늘에 비행기구름 한 줄) 봐. 하늘 진짜 넓다.
+Linnea|A1|Titta. Himlen är så stor.|(나란히 눕는다. 낮게 걸린 1월의 해, 연한 파란 하늘에 비행운 한 줄) 봐. 하늘 진짜 넓다.
 Oskar|B2|Här ute finns inga hus som skymmer, bara is åt alla håll. Det är som till sjöss, fast det är alldeles tyst.|여기선 시야를 가리는 집이 없어. 사방이 다 얼음이야. 바다에 나간 거랑 비슷해. 대신 완전히 조용하지.
 Linnea|B2|Utom när isen sjunger. Jag tror att jag har slutat vara rädd för den – eller i alla fall bestämt mig för att lita på den, fast inte blint.|얼음이 노래할 때만 빼고. 나 이제 얼음 안 무서운 것 같아. 아니, 적어도 믿기로 했어. 눈감고 믿진 않지만.
 Oskar|B1|Du lär dig fortare än jag gjorde.|넌 나보다 빨리 배운다.
@@ -119,16 +119,16 @@ Oskar|A1|Säg.|말해.
 Linnea|B2|Jag har alltid undvikit ordet framtid. Med Johan pratade vi om resor och lägenheter, men aldrig om framtiden, för då hade det blivit på riktigt.|난 늘 '미래'라는 단어를 피했어. 요한이랑은 여행 얘기, 집 얘기는 했어도 미래 얘기는 한 번도 안 했어. 그러면 진짜가 돼 버리니까.
 Oskar|B1|Framtid. Det är ett stort ord för någon som mest säger jo.|미래라. '응'만 하는 사람한텐 큰 단어다.
 Linnea|A1|För stort?|너무 커?
-Oskar|B2|I höstas tänkte jag inte längre än till nästa spant. Nu kommer jag på mig själv med att tänka på i sommar, när Svalan ska i sjön, och på vem som sitter i aktern.|가을엔 다음 늑골 하나 너머로는 생각을 안 했어. 근데 요즘 나도 모르게 올여름 생각을 해. 스발란이 물에 뜨는 날, 그리고 고물에 누가 앉아 있을지.
+Oskar|B2|I höstas tänkte jag inte längre än till nästa spant. Nu kommer jag på mig själv med att tänka på sommaren, när Svalan ska i sjön, och på vem som sitter i aktern.|가을엔 다음 늑골 하나 너머로는 생각을 안 했어. 근데 요즘 나도 모르게 올여름 생각을 해. 스발란이 물에 뜨는 날, 그리고 고물에 누가 앉아 있을지.
 Linnea|A2|Vem sitter i aktern?|고물에 누가 앉아 있는데?
 Oskar|B1|Du. Om du vill. Och om du lovar att inte ramla i båten.|너. 네가 원하면. 그리고 배 안에선 안 넘어진다고 약속하면.
 Linnea|B2|Då vill jag att du följer med mig till Seoul någon gång, en vinter, så att jag kan visa dig ställena som har öppet hela natten.|그럼 나도 언젠가 너랑 서울 가고 싶어. 겨울에. 밤새 여는 그 가게들 보여 주게.
 Oskar|A2|Jo. En dag åker vi dit.|응. 언젠가 가자.
-Linnea|B1|En dag? Inte "sen"? Vi lovade ju att inte säga sen till varandra.|언젠가? '나중에'가 아니고? 우리 서로 '나중에'라는 말 안 하기로 했잖아.
-Oskar|B2|Nä. "Sen" säger man när man inte vågar. Det här är ett löfte, och jag tänker hålla det, hur lång tid det än tar.|아니. '나중에'는 용기 없을 때 하는 말이야. 이건 약속이야. 얼마나 걸리든 지킬 거야.
+Linnea|B1|En dag? Inte ”sen”? Vi lovade ju att inte säga sen till varandra.|언젠가? '나중에'가 아니고? 우리 서로 '나중에'라는 말 안 하기로 했잖아.
+Oskar|B2|Nä. ”Sen” säger man när man inte vågar. Det här är ett löfte, och jag tänker hålla det, hur lång tid det än tar.|아니. '나중에'는 용기 없을 때 하는 말이야. 이건 약속이야. 얼마나 걸리든 지킬 거야.
 Linnea|B1|Min telefon… Det är Ida. Och det är inte ett D-vitamin-sms den här gången.|(배낭 주머니에서 휴대폰이 진동한다) 내 폰… 이다 언니다. 이번엔 비타민 D 문자가 아니네.
 Oskar|A2|Läs högt.|소리 내서 읽어.
-Linnea|A2|"Middag hos mig på fredag. Ta med snickaren."|(화면을 보고, 웃음을 참으며 또박또박 읽는다) "금요일에 우리 집에서 저녁. 그 목수 데려와."
+Linnea|A2|”Middag hos mig på fredag. Ta med snickaren.”|(화면을 보고, 웃음을 참으며 또박또박 읽는다) "금요일에 우리 집에서 저녁. 그 목수 데려와."
 @@footer
 ## 이번 화의 표현
 
@@ -152,4 +152,4 @@ Linnea|A2|"Middag hos mig på fredag. Ta med snickaren."|(화면을 보고, 웃�
 - **stå som en kalv på isen** — 송아지가 얼음 위에서 다리를 벌리고 쩔쩔매는 모습에서 온 관용구로, 낯선 상황에서 어찌할 바를 모르는 사람을 가리킨다. 얼음과 친한 나라답게 *på hal is*(미끄러운 얼음 위 = 위험한 상황에), *bryta isen*(어색함을 깨다) 같은 얼음 표현도 많다.
 
 ## 다음 화 예고 — 11화 *Ida tar över* (이다의 면접)
-2월 첫째 금요일, 링베겐의 이다네 아파트. 섣달그믐에 "다음에, 우리 집에서"로 미뤄 둔 심문이 드디어 열린다. 센 조명, 불편한 의자, 그리고 직설 질문 폭격. "Hur mycket tjänar du?" "Vill du ha barn?" 린네아는 식탁 밑에서 언니 발을 차지만, 오스카르는 놀랄 만큼 침착하다 — 그의 건조한 "Jo."와 "Nä." 앞에서 무너지는 건 오히려 이다 쪽이다. 그런데 디저트 시간, 초인종이 울린다. 문 앞에 선 사람은 섣달그믐 밤 보온병 커피를 따라 주던 그 사촌이다. "Din syster och Samir?!"
+2월 첫째 금요일, 링베겐의 이다네 아파트. 섣달그믐에 "다음에, 우리 집에서"로 미뤄 둔 심문이 드디어 열린다. 센 조명, 불편한 의자, 그리고 직설 질문 폭격. "Hur mycket tjänar du?" "Vill du ha barn?" 린네아는 물을 마시다 사레가 들리지만, 오스카르는 놀랄 만큼 침착하다 — 그의 건조한 "Jo."와 "Nä." 앞에서 무너지는 건 오히려 이다 쪽이다. 그런데 디저트 시간, 초인종이 울린다. 문 앞에 선 사람은 섣달그믐 밤 보온병 커피를 따라 주던 그 사촌이다. "Din syster och Samir?!"

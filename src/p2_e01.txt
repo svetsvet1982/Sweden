@@ -3,14 +3,14 @@
 @meta 날짜|11월 30일 일요일(대림절 첫째 일요일) 오후 3시 ~ 5시쯤
 @meta 장소|감라스탄 스토르토리에트(Stortorget) 광장 크리스마스 마켓 — 빨간 오두막 가판대들 → 골목의 창문들 → 증권거래소(Börshuset) 계단 → 광장 한가운데 우물 옆
 @meta 등장인물|**Linnea** (린네아, 28) · **Oskar** (오스카르, 31) · 마켓 상인 두 사람
-@intro **지난 이야기 — 1부 가을** 비 오는 9월 저녁, 쇠데르말름의 작은 서점 Lyktan에서 오스카르는 초록 카디건을 입은 린네아를 직원으로 착각하고 물었다. "Ursäkta, jobbar du här?" 북클럽과 첫 피카, 롱홀멘 조선소의 낡은 배 스발란을 지나며 두 사람은 조금씩 가까워졌다. 린네아의 오해로 일주일 내내 비가 내리기도 했지만, "짐작 대신 물어보기"로 약속하며 말을 놓았다. 만성절 묘지의 촛불 아래에서 오스카르는 바다에서 돌아오지 못한 아버지 이야기를 꺼냈고, 린네아는 그의 차가운 손을 먼저 잡았다. 그리고 11월 21일, 마간의 무릎이 하루 늦게 맞힌 첫눈 속에서, 베스테르브론 다리 한가운데의 첫 키스. "Var det ett glatt jo?" — "Jo."
+@intro **지난 이야기 — 1부 가을** 비 오는 9월 저녁, 쇠데르말름의 작은 서점 Lyktan에서 오스카르는 초록 카디건을 입은 린네아를 직원으로 착각하고 물었다. "Ursäkta, jobbar du här?" 북클럽과 첫 피카, 롱홀멘 조선소의 낡은 배 스발란을 지나며 두 사람은 조금씩 가까워졌다. 린네아의 오해로 나흘 내내 비가 내리기도 했지만, "짐작 대신 물어보기"로 약속하며 말을 놓았다. 만성절 묘지의 촛불 아래에서 오스카르는 바다에서 돌아오지 못한 아버지 이야기를 꺼냈고, 린네아는 그의 차가운 손을 먼저 잡았다. 그리고 11월 21일, 마간의 무릎이 하루 먼저 알아챈 첫눈 속에서, 베스테르브론 다리 한가운데의 첫 키스. "Var det ett glatt jo?" — "Jo."
 @intro 그로부터 아흐레. 린네아는 교정쇄 마감에, 오스카르는 손님 배 수리에 묶여 둘은 문자와 전화로만 지냈다. 오늘은 대림절 첫째 일요일, 키스 이후 첫 데이트다. 오후 3시, 해는 이미 졌고 감라스탄의 스토르토리에트 광장에는 빨간 오두막 가판대와 별 조명이 켜졌다. 글뢰그 향과 진저브레드 냄새 속에서, 두 사람 모두 같은 질문 하나를 주머니에 넣고 왔다. 2부 겨울 *Mörker och ljus*(어둠과 빛)의 시작.
 # 장면 1 — 빨간 오두막들, 글뢰그 두 잔
 Linnea|A2|Du är redan här. Hur länge har du väntat?|(오후 3시, 광장 한가운데 우물 옆. 목에는 여전히 오스카르의 목도리) 벌써 와 있네. 얼마나 기다렸어?
 Oskar|A1|Tio minuter. Kanske femton.|10분. 15분일 수도.
 Linnea|A2|Du var nervös, alltså.|긴장했구나, 그러니까.
 Oskar|A1|Jo.|응.
-Linnea|B1|Jag också. Det är löjligt, för vi har ju skrivit till varandra varje dag sedan kvällen på bron.|나도. 웃기지, 다리 위에서 그날 밤 이후로 매일 문자했는데.
+Linnea|B1|Jag också. Det är löjligt, för vi har ju skrivit till varandra varje dag sedan kvällen på bron.|나도. 웃기지, 다리 위에서의 그날 밤 이후로 매일 문자했는데.
 Oskar|B1|Men det är första gången vi ses sedan dess. Det är skillnad.|그래도 그 뒤로 만나는 건 처음이잖아. 그건 다르지.
 Linnea|A2|Nio dagar. Nu räknar jag också.|9일. 이제 나도 세.
 Oskar|B1|Du lär dig snabbt. Snart räknar du nitar också.|빨리 배우네. 곧 리벳도 세겠다.
@@ -27,7 +27,7 @@ Försäljaren|A2|Den kostar tvåhundra. Den är gjord för hand.|그건 200크�
 Oskar|A2|Vi tar den lilla, tack. Den är till Elsa.|작은 걸로 주세요. 엘사 줄 거예요.
 Försäljaren|A1|Varsågod! God jul!|여기 있어요! 메리 크리스마스!
 Linnea|B1|Du vet att priserna står på skylten, va? Man behöver inte fråga.|(걸어가며) 가격은 팻말에 다 쓰여 있는 거 알지? 안 물어봐도 돼.
-Oskar|B1|Solen gick ner för tio minuter sedan, och i det här ljuset ser alla siffror likadana ut.|해가 10분 전에 졌어. 이런 불빛에선 숫자가 다 똑같아 보여.
+Oskar|B1|Solen gick ner för en halvtimme sedan, och i det här ljuset ser alla siffror likadana ut.|해가 30분 전에 졌어. 이런 불빛에선 숫자가 다 똑같아 보여.
 Linnea|A2|Nu vill jag ha glögg. Kom!|이제 글뢰그 마시고 싶어. 가자!
 Glöggförsäljaren|A1|Hej hej! Vad får det vara?|(김이 피어오르는 큰 냄비 뒤에서) 어서 오세요! 뭐 드릴까요?
 Oskar|A2|Kan jag få två glögg?|글뢰그 두 잔 주시겠어요?
@@ -39,7 +39,7 @@ Linnea|A2|Nej, jag betalar! Det är min tur.|(오스카르가 카드를 꺼내�
 Oskar|B1|Det har du sagt sedan oktober. Och wienerbröd räknas fortfarande inte.|그 말 10월부터 했잖아. 그리고 비너브뢰드는 여전히 안 쳐.
 Linnea|A1|Jo, det räknas!|(카드를 먼저 단말기에 대며) 아니, 쳐!
 # 장면 2 — 첫 번째 촛불, 창문마다 별
-Oskar|A2|Skål, då. För första advent.|(종이컵을 들며) 그럼 건배. 대림절 첫째 주를 위해.
+Oskar|A2|Skål, då. För första advent.|(종이컵을 들며) 그럼 건배. 대림절 첫째 일요일을 위해.
 Linnea|B2|Skål! Jag hade inte ens kommit ihåg att det var första advent om inte mamma hade ringt i morse.|건배! 아침에 엄마가 전화 안 했으면 오늘이 대림절 첫째 일요일인 것도 몰랐을 거야.
 Oskar|A2|Vad sa hon?|어머님이 뭐라셨는데?
 Linnea|B2|Att hon hade tänt det första ljuset och att det kändes tomt att göra det utan oss, fast både Ida och jag flyttade hemifrån för länge sedan.|첫 번째 초를 켰는데, 우리 없이 하니까 허전하더래. 언니랑 나 집 나온 지가 언젠데.
@@ -68,7 +68,7 @@ Linnea|A2|Då äter man upp den och försöker igen.|그럼 먹어 치우고 다
 Oskar|A1|Tre bitar.|(손바닥을 내려다보며) 세 조각.
 Linnea|A2|Wow! Vad önskade du dig?|우와! 무슨 소원 빌었어?
 Oskar|B2|Det får man väl inte säga, för då går det inte i uppfyllelse.|그건 말하면 안 되잖아. 그럼 안 이루어지니까.
-Linnea|B2|Förresten invigs Gävlebocken i dag, och pappa har ett vad med sina kollegor om hur många dagar den klarar sig innan någon bränner ner den.|그러고 보니 오늘 예블레 염소 개막식이다. 아빠는 동료들이랑 내기했대. 누가 불태우기 전까지 며칠 버틸지.
+Linnea|B2|Förresten invigs Gävlebocken i dag, och pappa har ett vad med sina kollegor om hur många dagar den klarar sig innan någon bränner ner den.|그러고 보니 오늘 예블레 염소 세우는 날이네. 아빠는 동료들이랑 내기했대. 누가 불태우기 전까지 며칠 버틸지.
 Oskar|B2|Då får Elsas bock stå långt ifrån alla levande ljus, annars delar den nog Gävlebockens öde.|그럼 엘사 염소는 촛불이랑 멀찍이 세워 둬야겠다. 안 그러면 예블레 염소 신세 되겠어.
 Linnea|A1|Smart.|똑똑하네.
 # 장면 3 — 계단 위에서, 눈치
@@ -83,24 +83,24 @@ Linnea|B2|Det finns ett koreanskt ord för precis det vi håller på med, och de
 Oskar|A2|Ett ord till? Som jeong?|단어 하나 더? 정처럼?
 Linnea|A1|Ja. Nunchi.|응. 눈치.
 Oskar|A2|Nuntji? Vad betyder det?|눈치? 무슨 뜻이야?
-Linnea|B1|"Nun" betyder öga. Hela ordet brukar man förklara som ungefär "ögonmått".|'눈'은 눈(eye)이라는 뜻이야. 단어 전체는 보통 '눈으로 재는 것' 정도로 설명해.
+Linnea|B1|”Nun” betyder öga. Hela ordet brukar man förklara som ungefär ”ögonmått”.|'눈'은 눈(eye)이라는 뜻이야. 단어 전체는 보통 '눈으로 재는 것' 정도로 설명해.
 Oskar|B1|Ögonmått? Det är jag bra på. Jag sågar nästan alltid på ögonmått.|눈대중? 그건 내가 잘하지. 나 톱질은 거의 다 눈대중으로 해.
 Linnea|B2|Nunchi är förmågan att läsa av stämningen utan att någon säger något.|(웃으며 고개를 젓고) 눈치는 아무도 말하지 않아도 분위기를 읽어 내는 능력이야.
 Oskar|A2|Ge mig ett exempel.|예를 들어 봐.
 Linnea|B2|Om du kommer in i ett rum där två personer just har grälat, märker du det innan någon har öppnat munnen. Det är nunchi.|방금 두 사람이 싸운 방에 들어가면, 누가 입을 열기도 전에 알아채잖아. 그게 눈치야.
-Oskar|B2|Där jag är uppvuxen pratar folk så lite att man inte skulle överleva utan nunchi. Farmor kan säga tre saker med ett enda "jaha".|내가 자란 데는 사람들이 말을 워낙 안 해서 눈치 없으면 못 살아남아. 할머니는 "그래" 한 마디로 세 가지 말을 해.
+Oskar|B2|Där jag är uppvuxen pratar folk så lite att man inte skulle överleva utan nunchi. Farmor kan säga tre saker med ett enda ”jaha”.|내가 자란 데는 사람들이 말을 워낙 안 해서 눈치 없으면 못 살아남아. 할머니는 "그래" 한 마디로 세 가지 말을 해.
 Linnea|A1|Tre saker?|세 가지?
-Oskar|B1|"Jaha" som i "vad trevligt", "jaha" som i "det tror jag inte på", och "jaha" som i "nu blir det jobbigt".|"그래"는 "참 좋구나"의 그래, "난 안 믿는다"의 그래, 그리고 "이제 골치 아프겠구나"의 그래.
+Oskar|B1|”Jaha” som i ”vad trevligt”, ”jaha” som i ”det tror jag inte på”, och ”jaha” som i ”nu blir det jobbigt”.|"그래"는 "참 좋구나"의 그래, "난 안 믿는다"의 그래, 그리고 "이제 골치 아프겠구나"의 그래.
 Linnea|A2|Då har du mycket nunchi, du också.|(웃음을 터뜨리며) 그럼 너도 눈치 많네.
 Oskar|A2|Kan man ha mycket nunchi?|눈치가 많을 수도 있는 거야?
 Linnea|B1|Man säger att någon har snabb nunchi om den förstår saker direkt. Och den som inte har det saknar nunchi helt.|금방 알아채는 사람한테는 눈치가 빠르다고 해. 그리고 그게 없는 사람은 눈치가 아예 없다고 하고.
 Oskar|A1|Som Ahmed.|아메드처럼.
 Linnea|B1|Nej, Ahmed har massor av nunchi. Han väljer bara att inte använda den.|아니, 아메드는 눈치 엄청 빨라. 안 쓰기로 했을 뿐이지.
 Oskar|B1|Sant. Han märker allt, han låtsas bara inte om det.|맞네. 걘 다 알아채. 모른 척할 뿐이지.
-Linnea|B2|Men det finns en baksida också. "Nunchi boda" betyder ungefär att man hela tiden försöker gissa vad andra tänker, i stället för att våga fråga.|근데 나쁜 면도 있어. "눈치 보다"는 대충, 물어볼 용기는 못 내고 남이 무슨 생각하는지 계속 짐작만 하는 거야.
+Linnea|B2|Men det finns en baksida också. ”Nunchi boda” betyder ungefär att man hela tiden försöker gissa vad andra tänker, i stället för att våga fråga.|근데 나쁜 면도 있어. "눈치 보다"는 대충, 물어볼 용기는 못 내고 남이 무슨 생각하는지 계속 짐작만 하는 거야.
 Oskar|B2|Som vi har gjort hela dagen, i stället för att bara ställa den fråga som vi båda går och bär på.|우리가 오늘 하루 종일 한 것처럼. 둘 다 품고 있는 그 질문 하나를 그냥 묻는 대신에.
 Linnea|B2|Precis. Och jag lovade ju dig på bänken att jag skulle sluta gissa och börja fråga, hur läskigt det än känns.|바로 그거. 그리고 나, 아무리 무서워도 짐작은 그만하고 물어보겠다고 그 벤치에서 너한테 약속했잖아.
-Oskar|A2|I oktober. I regnet.|10월에. 빗속에서.
+Oskar|A2|I oktober. På en blöt bänk.|10월에. 젖은 벤치에서.
 Linnea|B2|Du minns allt jag har sagt, till och med sådant som jag själv har glömt.|넌 내가 한 말을 다 기억하는구나. 나도 잊어버린 것까지.
 Oskar|B2|Om du vill ha ett ord tillbaka har jag ett svenskt som passar vintern bättre, men det får vänta tills det har blivit riktigt mörkt.|단어를 하나 돌려받고 싶으면, 겨울에 더 잘 어울리는 스웨덴어 단어가 하나 있어. 근데 그건 정말 어두워질 때까지 기다려야 해.
 Linnea|A2|Men det är ju mörkt nu!|지금도 어둡잖아!
@@ -114,17 +114,17 @@ Linnea|A2|Är vi… tillsammans nu?|우리… 이제 사귀는 거야?
 Oskar|A2|Jo. Om du vill.|응. 네가 원하면.
 Linnea|A1|Jag vill.|원해.
 Oskar|A1|Bra.|잘됐다.
-Linnea|A2|Bara "bra"? Var det allt?|"잘됐다"가 끝이야? 그게 다야?
+Linnea|A2|Bara ”bra”? Var det allt?|"잘됐다"가 끝이야? 그게 다야?
 Oskar|B2|Jag har velat fråga dig samma sak sedan bron, men allt jag övade på lät som en offert från varvet.|다리 위에서부터 똑같은 걸 묻고 싶었어. 근데 연습한 말이 전부 조선소 견적서처럼 들리더라.
 Linnea|A1|En offert!|(웃음이 터져서) 견적서!
-Oskar|B1|"Arbete: ett förhållande. Beräknad tid: resten av vintern." Ungefär så.|"작업 내용: 연애 한 건. 예상 소요 기간: 남은 겨울 내내." 대충 그런 식.
+Oskar|B1|”Arbete: ett förhållande. Beräknad tid: resten av vintern.” Ungefär så.|"작업 내용: 연애 한 건. 예상 소요 기간: 남은 겨울 내내." 대충 그런 식.
 Linnea|B1|Det är det mest romantiska jag har hört i hela mitt liv.|내 평생 들어 본 말 중에 제일 로맨틱해.
 Oskar|B1|Och nu hann du före mig igen, precis som med telefonsamtalet.|그리고 넌 또 나보다 먼저 해 버렸네. 그 전화 때처럼.
 Linnea|B1|Ida kommer att skrika i telefonen när jag berättar det för henne.|언니한테 얘기하면 전화기 너머로 소리 지를 거야.
 Oskar|B1|Hälsa från mig, men säg åt henne att inte ringa mig än.|내 안부 전해 줘. 근데 아직 나한테 전화하지는 말라고 해 줘.
 Linnea|B1|Hon kommer att vilja träffa dig, det vet du väl? Och då blir det ett förhör.|언니가 너 만나고 싶어 할 거야, 알지? 그럼 아마 심문이 될걸.
 Oskar|A1|Jaha.|그래.
-Linnea|A2|Vilket "jaha" var det där?|그건 어느 "그래"야?
+Linnea|A2|Vilket ”jaha” var det där?|그건 어느 "그래"야?
 Oskar|B1|Det tredje. Det som betyder att det blir jobbigt.|(진지한 얼굴로) 세 번째. 골치 아프겠다는 그래.
 Linnea|A1|Vänta, min telefon.|(웃다가, 주머니 속에서 휴대폰이 진동한다) 잠깐, 내 폰.
 Oskar|B1|Är det Ida? I så fall har hon snabbare nunchi än någon jag har träffat.|이다 씨야? 그렇다면 내가 만난 사람 중에 제일 눈치 빠르시네.
@@ -151,4 +151,4 @@ Linnea|A1|Johan…|(화면을 내려다본 채 그대로 굳는다. 화면에 �
 - **"눈치"와 스웨덴** — 스웨덴어에는 *läsa av stämningen*(분위기를 읽다), *känna av*(감지하다) 같은 표현은 있지만 *눈치*처럼 한 단어로 된 말은 없다. 말을 아끼는 문화로 유명한 노를란드 사람들의 짧은 *jaha*, *jo*, *nä* 속에 많은 뜻이 담긴다는 농담은 스웨덴 안에서도 흔하다.
 
 ## 다음 화 예고 — 2화 *Lucia* (루시아의 날)
-12월 13일, 동트기 전 가장 어두운 새벽. 흰 옷에 촛불을 든 아이들의 행렬 속에, 머리에 은박 장식을 꽂고 잔뜩 긴장한 엘사가 서 있다. *Vad fint!* *Hon sjöng så bra.* 성당 가득 울려 퍼지는 루시아 노래와 사프란 빵 *lussekatt*. 그리고 린네아는 마침내 엘사의 엄마, 사라와 처음으로 마주한다. 누나의 부엌에서 듣게 되는 "누나가 본 오스카르"의 이야기, 그리고 엘사의 폭탄 질문 — "Får Linnea komma på julafton?"
+12월 13일, 동트기 전 가장 어두운 새벽. 흰 옷에 촛불을 든 아이들의 행렬 속에, 머리에 은박 장식을 꽂고 잔뜩 긴장한 엘사가 서 있다. *Vad fint!* *Hon sjöng så bra.* 교회 가득 울려 퍼지는 루시아 노래와 사프란 빵 *lussekatt*. 그리고 린네아는 마침내 엘사의 엄마, 사라와 처음으로 마주한다. 누나의 부엌에서 듣게 되는 "누나가 본 오스카르"의 이야기, 그리고 엘사의 폭탄 질문 — "Får Linnea komma på julafton?"

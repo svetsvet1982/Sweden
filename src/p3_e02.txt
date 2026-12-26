@@ -13,17 +13,17 @@ Linnea|A1|Får jag se?|봐도 돼?
 Oskar|B1|Kan du läsa det högt för mig? Farmors handstil är svår även för folk som inte har dyslexi.|(카드를 내민다. 그가 먼저 부탁한다 — 둘의 약속대로) 소리 내서 읽어 줄래? 할머니 글씨는 난독증 없는 사람한테도 어려워.
 Linnea|B2|Det ser ut som om hon har skrivit det på en båt mitt i en storm, men jag tror att jag kan tyda det.|폭풍 한가운데 배 위에서 쓴 것 같긴 한데, 알아볼 수 있을 것 같아.
 Oskar|A1|Läs.|읽어 봐.
-Linnea|A2|"Våfflor. Tre deciliter vetemjöl, en tesked bakpulver, en nypa salt."|"와플. 밀가루 3데시리터, 베이킹파우더 1티스푼, 소금 한 꼬집."
+Linnea|A2|”Våfflor. Tre deciliter vetemjöl, en tesked bakpulver, en nypa salt.”|"와플. 밀가루 3데시리터, 베이킹파우더 1티스푼, 소금 한 꼬집."
 Oskar|B1|En nypa? Varför kan hon inte skriva hur många gram det är, som en normal människa?|한 꼬집? 왜 몇 그램인지를 안 쓰는 거야, 보통 사람들처럼?
 Linnea|B1|En nypa är så mycket som man kan hålla mellan tummen och pekfingret. Det är inget exakt mått.|한 꼬집은 엄지랑 검지 사이에 집히는 만큼이야. 정확한 단위가 아니라고.
 Oskar|B1|Jag gillar inte mått som inte är exakta. Man mäter två gånger och sågar en gång.|정확하지 않은 단위는 별로야. 두 번 재고 한 번 자르는 거야.
 Linnea|B1|Det här är ingen båt, Oskar. Ingen drunknar för att en våffla blir lite sned.|이건 배가 아니야, 오스카르. 와플 좀 삐뚤어진다고 물에 빠져 죽는 사람 없어.
-Oskar|A2|Jo, jo. Vad står det mer?|그래, 그래. 또 뭐라고 써 있어?
-Linnea|A2|"Fem deciliter mjölk, två ägg och hundra gram smör."|"우유 5데시리터, 달걀 두 개, 버터 100그램."
+Oskar|A2|Jo, jo. Vad står det mer?|그래, 그래. 또 뭐라고 적혀 있어?
+Linnea|A2|”Fem deciliter mjölk, två ägg och hundra gram smör.”|"우유 5데시리터, 달걀 두 개, 버터 100그램."
 Oskar|A2|Smält smöret i den lilla kastrullen. Jag tar mjölet.|버터는 작은 냄비에 녹여. 밀가루는 내가 할게.
 Linnea|A2|Var har du kastrullerna?|냄비는 어디 있어?
 Oskar|A1|Under spisen.|오븐 밑에.
-Linnea|B1|Här står det också: "Vispa mjölet med hälften av mjölken först, så att det inte blir klumpar."|여기 또 써 있다. "가루가 뭉치지 않게 우유 절반만 먼저 넣고 저을 것."
+Linnea|B1|Här står det också: ”Vispa mjölet med hälften av mjölken först, så att det inte blir klumpar.”|여기 또 적혀 있다. "가루가 뭉치지 않게 우유 절반만 먼저 넣고 저을 것."
 Oskar|B2|Så gjorde pappa också. Han vispade som om han skulle ro hem över hela fjärden innan stormen kom.|(거품기를 쥔 손이 잠깐 멈춘다) 아빠도 그렇게 했어. 폭풍 오기 전에 만(灣)을 통째로 노 저어 건너야 하는 사람처럼 저었지.
 Linnea|A2|Gräddade han våfflor?|아빠가 와플을 구우셨어?
 Oskar|B2|Varje år på våffeldagen. Det var den enda dagen på året då han stod vid spisen utan att det handlade om strömming.|해마다 와플의 날에. 일 년 중에 청어 말고 다른 걸로 가스레인지 앞에 선 유일한 날이었어.
@@ -45,7 +45,7 @@ Ahmed|B1|Vi möttes på andra våningen. Hon frågade direkt om jag var han som 
 Linnea|A1|Och?|(웃음을 참으며) 그래서요?
 Ahmed|B2|Jag sa att jag räddade plankan först, eftersom en riktig båtbyggare aldrig överger sitt material. Det är en hederssak.|판자부터 구했다고 했죠. 진짜 배 목수는 절대 자기 재료를 버리지 않으니까. 명예가 걸린 문제라고요.
 Elsa|A2|Morbror sa att du skrek som en mås.|삼촌은 아저씨가 갈매기처럼 소리 질렀다던데요.
-Oskar|B1|Jo. Och sedan klagade han en hel vecka på att vattnet var kallt — i mars.|응. 그러고 일주일 내내 물이 차가웠다고 투덜댔지. 3월에.
+Oskar|B1|Jo. Och sedan klagade han en hel vecka på att vattnet var kallt – i mars.|응. 그러고 일주일 내내 물이 차가웠다고 투덜댔지. 3월에.
 Ahmed|B2|Oskar! Man förstör inte en mans rykte inför hans nyaste beundrare.|오스카르! 남자의 명성을 최신 팬 앞에서 망가뜨리는 거 아니다.
 Linnea|A2|Vad har du i påsen, Ahmed?|아메드 씨, 봉지엔 뭐 들었어요?
 Ahmed|B1|Dadelsirap från mamma. Riktiga våfflor behöver något från Irak, annars är de bara bröd med rutor.|엄마가 준 대추야자 시럽이요. 진짜 와플엔 이라크에서 온 게 들어가야 돼요. 안 그러면 그냥 격자무늬 빵이죠.
@@ -54,7 +54,7 @@ Ahmed|A2|Det är som honung, fast av dadlar. Smaka.|꿀 같은 건데, 대추야
 Elsa|A1|Mm! Gott!|음! 맛있어요!
 Oskar|B2|Farmors våfflor ska smakas med hjortronsylt först. Dadelsirap får man ta efteråt, om man absolut måste. Det är en fråga om respekt.|(브리트가 보낸 클라우드베리 잼 병을 식탁 한가운데에 내려놓는다) 할머니 와플은 클라우드베리 잼으로 먼저 맛보는 거야. 대추야자 시럽은 꼭 먹어야겠으면 그다음에. 예의 문제야.
 Ahmed|B2|Respekt? Du låter som en man som aldrig har vågat blanda två kulturer på samma tallrik.|예의? 넌 한 접시에 두 문화를 섞어 볼 엄두도 못 내 본 남자처럼 말한다.
-Linnea|B2|Jag tycker att var och en ska få välja själv. Det är ju hela poängen med våfflor — de dömer ingen.|다들 알아서 고르면 되잖아요. 그게 와플의 핵심이지 — 와플은 아무도 판단 안 하거든.
+Linnea|B2|Jag tycker att var och en ska få välja själv. Det är ju hela poängen med våfflor – de dömer ingen.|다들 알아서 고르면 되잖아요. 그게 와플의 핵심이잖아요 — 와플은 아무도 판단 안 하거든요.
 Oskar|A2|Elsa, du får pensla järnet med smör.|엘사, 네가 틀에 버터 발라.
 Elsa|A1|Med den här?|이걸로?
 Oskar|B1|Ja. Inte för mycket, men överallt, annars fastnar den första våfflan.|응. 많이 말고 구석구석. 안 그러면 첫 와플이 들러붙어.
@@ -71,7 +71,7 @@ Ahmed|B1|Walla, hon har rätt. Mot sån logik går det inte att argumentera.|와
 Oskar|B1|Ahmed. Du har hällt dadelsirap rakt över hjortronen. Det är ett brott.|아메드. 클라우드베리 위에 대추야자 시럽을 그대로 부었잖아. 이건 범죄야.
 Ahmed|B2|Det är inget brott, det är fusion, len. Om tio år kommer folk att betala tvåhundra spänn för just den här våfflan på Söder.|범죄가 아니라 퓨전이지. 10년 뒤엔 쇠데르에서 딱 이 와플에 200크로나씩 낼 거다.
 Elsa|A2|Får jag smaka? … Det är äckligt gott!|먹어 봐도 돼요? …역겹게 맛있어요!
-Linnea|B1|"Äckligt gott." Det är det bästa omdömet om mat som jag har hört på länge.|"역겹게 맛있다." 오랜만에 들어 본 최고의 음식 평이네.
+Linnea|B1|”Äckligt gott.” Det är det bästa omdömet om mat som jag har hört på länge.|"역겹게 맛있다." 오랜만에 들어 본 최고의 음식 평이네.
 # 장면 3 — 한 번, 두 번, 세 번
 Oskar|A2|Kan du hålla koll på järnet medan jag hämtar mer smör?|(5시 40분. 아메드와 엘사는 접시를 들고 소파로 옮겨 갔다. 아메드가 휴대폰으로 쌍둥이 영상을 보여 주고 있다. 와플 틀 앞엔 두 사람뿐) 버터 더 가져올 동안 틀 좀 봐 줄래?
 Linnea|A2|Oskar? Jag ville säga en sak…|(첫 번째) 오스카르? 나 할 말이 있었는데…
@@ -80,7 +80,7 @@ Linnea|B2|Det handlar om brevet i februari. Jag har vänt och vridit på det var
 Elsa|A1|Morbror! Ahmed äter din våffla!|(소파 쪽에서) 삼촌! 아메드 아저씨가 삼촌 와플 먹어!
 Oskar|B2|Ahmed! Den våfflan hade jag vaktat ända sedan smeten hälldes i järnet.|아메드! 그 와플은 반죽 부을 때부터 내가 지키고 있던 거야.
 Ahmed|B2|Den låg där alldeles ensam och såg så övergiven ut att jag inte hade hjärta att låta den kallna.|혼자 덩그러니 놓여서 너무 버림받은 얼굴이길래, 차마 식게 둘 수가 없었어.
-Elsa|A2|Han åt den på tre tuggor. Jag räknade.|세 입에 먹었어요. 내가 셌어요.
+Elsa|A2|Han åt den på tre tuggor. Jag räknade.|세 입에 먹었어. 내가 셌어.
 Oskar|B2|Då får han vispa nästa omgång grädde. Den som stjäl från kocken får betala med armmusklerna.|그럼 다음 생크림은 쟤가 휘핑하는 걸로. 요리사 거 훔친 놈은 팔 근육으로 갚는 거야.
 Linnea|A1|Sen, då.|(아무도 못 들을 만큼 작게. 둘 사이에서 금지된 그 단어) 그럼… 나중에.
 Ahmed|A2|Okej, okej. Var är vispen?|알았어, 알았어. 거품기 어딨어?
@@ -91,7 +91,7 @@ Linnea|A1|Ja. Det är viktigt.|응. 중요한 거야.
 Oskar|A2|Okej. Vad är det?|(현관, 작업복이 걸린 옷걸이 옆. 타르 냄새) 알았어. 뭔데?
 Linnea|B2|Du vet att jag sa att det var jobb. Det var inte fel, men det var inte heller hela sanningen, och nu har det gått så lång tid att jag inte vet var jag ska börja…|일이라고 했던 거 기억하지. 틀린 말은 아니었는데, 그렇다고 전부 사실도 아니었어. 그리고 이제 시간이 너무 많이 지나서 어디서부터 시작해야 할지…
 Ahmed|B1|Len! Kom och berätta för Elsa om ritningen på kylskåpet. Hon tror inte på mig när jag säger att du har ritat alla spant själv.|(거품기를 든 채 부엌에서 고개를 내민다) 야! 와서 엘사한테 냉장고에 붙은 도면 얘기 좀 해 줘. 늑골 전부 네가 직접 그렸다고 해도 안 믿어.
-Elsa|B1|Morbror ritar ju bara sneda båtar i marginalen! Det har farmor visat mig.|삼촌은 공책 귀퉁이에 삐뚤삐뚤한 배만 그리잖아요! 할머니가 보여 줬어요.
+Elsa|B1|Morbror ritar ju bara sneda båtar i marginalen! Det har gammelmormor visat mig.|삼촌은 공책 귀퉁이에 삐뚤삐뚤한 배만 그리잖아요! 증조할머니가 보여 줬어요.
 Oskar|B1|Med linjal kan jag rita hur raka linjer som helst. Båtarna i marginalen ritade jag på mattelektionerna.|(린네아를 한 번 돌아보고는 부엌으로 간다) 자만 있으면 얼마든지 반듯하게 그려. 공책 귀퉁이 배는 수학 시간에 그린 거고.
 Linnea|B2|Perfekt. Jag har väntat i fem veckor på rätt tillfälle, och så förlorar jag mot en ritning på ett kylskåp.|(현관에 혼자 남아, 거울 속 자기에게) 완벽하네. 딱 맞는 순간을 5주나 기다렸는데, 냉장고에 붙은 도면 한 장한테 지다니.
 Ahmed|B2|Ni två är konstiga i kväll. Ni ser ut som två skådespelare som har glömt vem som ska säga nästa replik.|(6시 20분. 마지막 반죽을 붓는 오스카르와 그 옆의 린네아를 번갈아 본다) 둘 다 오늘 좀 이상해요. 다음 대사를 누가 칠지 까먹은 배우 둘 같아요.
@@ -102,7 +102,7 @@ Linnea|B1|Jag menar… inte i kväll. Elsa, gå och tvätta händerna, du har sy
 Ahmed|B1|Jag måste ringa Leila innan tvillingarna somnar, annars får jag inte höra slutet på sagan.|쌍둥이 자기 전에 레일라한테 전화해야겠다. 안 그러면 동화 결말을 못 들어.
 Linnea|B1|Okej. Nu. Oskar, jag måste berätta något om våren. Nej, om hösten, menar jag. Om hela nästa år.|(세 번째. 엘사는 화장실, 아메드는 창가에서 통화 중. 와플 틀 앞, 마침내 둘뿐) 좋아. 지금. 오스카르, 봄에 대해 할 얘기가 있어. 아니, 가을 말이야. 내년 전체.
 Oskar|B1|Ta det lugnt. Jag har ingenstans att gå, och våfflan klarar sig en minut till.|(뒤집개를 내려놓고 그녀를 본다. 와플 틀 뚜껑은 닫힌 채다) 천천히 해. 나 어디 안 가. 와플도 1분은 더 버텨.
-Linnea|B1|Jag har fått en fråga som… nej, "fråga" är fel ord. Det är mer än en fråga, det är…|나 질문을 하나 받았는데… 아니, '질문'은 틀린 단어야. 질문 이상의 거야, 그러니까…
+Linnea|B1|Jag har fått en fråga som… nej, ”fråga” är fel ord. Det är mer än en fråga, det är…|나 질문을 하나 받았는데… 아니, '질문'은 틀린 단어야. 질문 이상의 거야, 그러니까…
 Elsa|A1|Det ryker!|(화장실에서 뛰어나오며) 연기 나요!
 Oskar|A1|Nej, våfflan!|아, 와플!
 Ahmed|B1|Leila, jag ringer upp! Brandvarnaren går, och Oskar har bränt farmors våffla!|(화재경보기가 비명을 지른다. 아메드가 전화를 끊고 행주를 휘두른다) 레일라, 다시 걸게! 화재경보기 울려, 오스카르가 할머니 와플 태웠어!
@@ -111,15 +111,15 @@ Linnea|B1|Varje gång jag försöker blir vi avbrutna.|(창문을 활짝 열며,
 # 장면 4 — 설거지, 그리고 눈치
 Oskar|A2|Nu är det tyst igen.|(저녁 7시 15분. 사라가 1층에서 엘사를 데려갔고, 아메드는 남은 대추야자 시럽을 '선물'이라며 두고 갔다. 창문은 아직 열려 있고, 탄내가 3월의 찬 공기와 섞인다. 오스카르가 씻고 린네아가 닦는다) 이제 다시 조용하네.
 Linnea|A2|Elsa var så trött. Och så mätt.|엘사 엄청 피곤했나 봐. 배도 엄청 부르고.
-Oskar|B1|Du sa något när brandvarnaren gick. "Varje gång jag försöker."|화재경보기 울릴 때 너 뭐라고 했잖아. "말하려고 할 때마다"라고.
+Oskar|B1|Du sa något när brandvarnaren gick. ”Varje gång jag försöker.”|화재경보기 울릴 때 너 뭐라고 했잖아. "말하려고 할 때마다"라고.
 Linnea|A1|Hörde du det?|그걸 들었어?
 Oskar|B2|Jag hör mer än jag säger. Den som är tyst har ju gott om tid att lyssna.|난 말하는 것보다 더 많이 들어. 조용한 사람은 들을 시간이 넉넉하잖아.
 Linnea|A2|Jag vet. Det har jag märkt.|알아. 그건 나도 알아챘어.
 Oskar|B1|Det är något du inte säger. Det har det varit sedan februari.|(젖은 손으로 접시 하나를 건넨다) 너 말 안 하는 게 있어. 2월부터 그랬어.
 Linnea|B2|Du har lärt dig nunchi bättre än jag trodde.|(행주를 든 손이 멈춘다. 한참 뒤) 눈치를 내가 생각한 것보다 더 잘 배웠네.
-Oskar|B2|Jag har haft en bra lärare. Dessutom tittar du bort varje gång du säger ordet "jobb", som om det vore tyngre än det låter.|선생님이 좋았으니까. 게다가 너, '일'이라는 말 할 때마다 눈을 피해. 그 말이 들리는 것보다 무거운 것처럼.
+Oskar|B2|Jag har haft en bra lärare. Dessutom tittar du bort varje gång du säger ordet ”jobb”, som om det vore tyngre än det låter.|선생님이 좋았으니까. 게다가 너, '일'이라는 말 할 때마다 눈을 피해. 그 말이 들리는 것보다 무거운 것처럼.
 Linnea|A2|Gör jag? Förlåt.|내가? 미안.
-Oskar|B2|Jag hade kunnat fråga Ida. Hon vet säkert, och hon ljuger inte för mig. Men det är inte hennes sak att berätta — jag vill höra det från dig.|이다한테 물어볼 수도 있었어. 분명 알 거고, 나한테 거짓말은 안 하겠지. 근데 그건 이다가 할 얘기가 아니야. 난 너한테서 듣고 싶어.
+Oskar|B2|Jag hade kunnat fråga Ida. Hon vet säkert, och hon ljuger inte för mig. Men det är inte hennes sak att berätta – jag vill höra det från dig.|이다한테 물어볼 수도 있었어. 분명 알 거고, 나한테 거짓말은 안 하겠지. 근데 그건 이다가 할 얘기가 아니야. 난 너한테서 듣고 싶어.
 Linnea|A2|Så du har inte frågat henne?|그럼 언니한테 안 물어본 거야?
 Oskar|A1|Nä.|안 물어봤어.
 Linnea|B1|Okej. Sätt dig. Inga fler våfflor och inga fler brandvarnare. Nu säger jag det.|(행주를 접어 식탁에 놓는다) 좋아. 앉아. 와플도 그만, 화재경보기도 그만. 이제 말할게.
@@ -128,14 +128,14 @@ Linnea|B2|Samma dag som du kom med bokhyllan fick jag ett brev som kan ändra he
 Oskar|A2|Vänta. Båda våra telefoner surrar.|(참나무 식탁 위, 두 사람의 휴대폰이 동시에 진동한다. 한 번, 그리고 또 한 번) 잠깐. 우리 둘 다 휴대폰이 울려.
 Linnea|A2|Det är Maggan. Hon har skickat det till oss båda.|마간이야. 우리 둘한테 다 보냈어.
 Oskar|A1|Läs.|(자기 화면을 보지 않고, 그녀를 본다) 읽어 줘.
-Linnea|A2|"Kan ni komma? Båda två. Det är viktigt."|(화면을 소리 내어 읽는다. 곧이어 두 번째 문자: "Lördag klockan fyra, när jag har stängt. /M" — 마간의 문자에 처음으로 "Kram"이 없다. 두 사람은 동시에 같은 것을 떠올린다. 계산대 맨 위 서랍, 병따개 밑의 봉투. "Uppsägning av lokal." 린네아가 꺼내다 만 문장은 탄 와플 냄새 속에 그대로 떠 있다) "와 줄 수 있겠니? 둘 다. 중요한 일이란다."
+Linnea|A2|”Kan ni komma? Båda två. Det är viktigt.”|(화면을 소리 내어 읽는다. 곧이어 두 번째 문자: "Lördag klockan fyra, när jag har stängt. /M" — 마간의 문자에 처음으로 "Kram"이 없다. 두 사람은 동시에 같은 것을 떠올린다. 계산대 맨 위 서랍, 병따개 밑의 봉투. "Uppsägning av lokal." 린네아가 꺼내다 만 문장은 탄 와플 냄새 속에 그대로 떠 있다) "와 줄 수 있겠니? 둘 다. 중요한 일이란다."
 @@footer
 ## 이번 화의 표현
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A1` | **Mer grädde!** | 생크림 더! | *mer* + 명사 = "~ 더". 셀 수 없는 명사엔 *mer*, 셀 수 있으면 *fler*(*fler våfflor* 와플 더). 오스카르의 *Inga fler våfflor*(와플은 이제 그만)와 짝으로 |
-| `A1` | **Läs.** | 읽어 줘. | 명령형 = 동사 원형에서 *-a*를 뗀 꼴(*läsa → läs*). 1장 첫머리와 마지막 턴에서 같은 한 단어가 다른 무게로 반복된다 |
+| `A1` | **Mer grädde!** | 생크림 더! | *mer* + 명사 = "~ 더". 셀 수 없는 명사엔 *mer*, 셀 수 있으면 *fler*(*fler våfflor* 와플 더). 린네아의 *Inga fler våfflor*(와플은 이제 그만)와 짝으로 |
+| `A1` | **Läs.** | 읽어 줘. | 명령형 = 동사 원형에서 *-a*를 뗀 꼴(*läsa → läs*). 장면 1과 마지막 장면에서 같은 한 단어가 다른 무게로 반복된다 |
 | `A2` | **Jag ville säga en sak…** | 나 할 말이 있었는데… | *ville*는 *vill*의 과거형. 과거형으로 말하면 한 걸음 물러선 조심스러운 말투가 된다. 한국어 "~하려고 했는데"와 비슷 |
 | `A2` | **Smält smöret i den lilla kastrullen.** | 버터는 작은 냄비에 녹여. | 요리 명령형(*smält, häll, vispa*). *den lilla kastrullen*: 형용사가 붙은 한정형은 앞에 *den/det/de* + 형용사 약변화형(*liten → lilla*) + 명사 한정형, 이중 한정 |
 | `B1` | **Varje gång jag försöker blir vi avbrutna.** | 말하려고 할 때마다 누가 끼어들어. | 종속절 *Varje gång jag försöker*가 문장 앞에 오면 주절은 동사부터(V2): *blir vi*. *bli* + 과거분사 *avbrutna*(복수형) = 수동 "방해받다" |

@@ -142,7 +142,7 @@ Radion|B1|…och så vädret för Stockholmstrakten. Det blir kallare under kvä
 | `B1` | **Jag ska tänka på saken.** | 생각해 볼게요. | 직역하면 "그 일에 대해 생각해 보겠다". 정중하게 대답을 미룰 때 쓰는 표현 — 마간처럼 1년을 끌면 곤란하다 |
 | `B1` | **Han väntar som man väntar på att träet ska torka.** | 나무가 마르길 기다리듯 기다려. | *vänta på att* + 절 = ~하기를 기다리다. 전치사 *på* 뒤에 *att*절이 통째로 올 수 있다 |
 | `B2` | **Hade jag väntat ett år till, hade han kanske gift sig med någon annan.** | 1년만 더 기다렸으면, 그 사람은 아마 다른 사람과 결혼했을 거야. | *om*을 생략하고 동사를 맨 앞으로 보낸 과거 사실 반대 가정(*Om jag hade väntat… = Hade jag väntat…*). 문어적이면서도 말로도 자주 쓴다 |
-| `B2` | **Det var det enda i butiken som inte frågade hur jag mådde.** | 가게 안에서 나한테 괜찮냐고 묻지 않는 건 그것뿐이었어. | *det enda … som* = ~하는 유일한 것. 관계절 안의 부정어 *inte*는 동사 앞(*som inte frågade*) |
+| `B2` | **Den var det enda i butiken som inte frågade hur jag mådde.** | 가게 안에서 나한테 괜찮냐고 묻지 않는 건 그것뿐이었어. | *det enda … som* = ~하는 유일한 것. 관계절 안의 부정어 *inte*는 동사 앞(*som inte frågade*) |
 | `B2` | **Livet har en tendens att flytta till Uppsala.** | 인생은 웁살라로 이사 가 버리는 버릇이 있어. | *ha en tendens att* = ~하는 경향(버릇)이 있다. 마간이 자기 이야기를 관용구처럼 비튼 농담 |
 
 ## 문화 메모
@@ -152,4 +152,4 @@ Radion|B1|…och så vädret för Stockholmstrakten. Det blir kallare under kvä
 - **술은 Systembolaget에서** — 스웨덴에서 도수 3.5%를 넘는 술은 국영 주류 판매점 *Systembolaget*에서만 살 수 있다. 영업시간이 짧고 일요일엔 문을 닫기 때문에, 마간처럼 미리 한 병 사 두는 게 스웨덴식 준비성이다.
 
 ## 다음 화 예고 — 14화 *Första snön* (첫눈)
-11월 21일 금요일 밤. 라디오의 예보대로 스톡홀름에 첫눈이 내린다. 마간에게 한 약속을 지키려는 듯, 린네아가 먼저 전화를 건다. "Jag ringde för att jag ville se dig." 혼스툴에서 만난 두 사람은 눈 내리는 베스테르브론 다리를 걸으며 9월의 비 오는 저녁부터 지금까지를 하나씩 되짚는다. 그날 왜 나를 직원이라고 생각했어? 정확한 단어를 찾으려던 린네아는 처음으로 단어 찾기를 포기하고, 오스카르가 말한다. "Ibland behövs inga ord." 1부 가을의 마지막 화.
+11월 21일 금요일 밤. 라디오 예보보다 하루 늦게, 스톡홀름에 첫눈이 내린다. 마간에게 한 약속을 지키려는 듯, 린네아가 먼저 전화를 건다. "Jag ringde för att jag ville se dig." 혼스툴에서 만난 두 사람은 눈 내리는 베스테르브론 다리를 걸으며 9월의 비 오는 저녁부터 지금까지를 하나씩 되짚는다. 그날 왜 나를 직원이라고 생각했어? 정확한 단어를 찾으려던 린네아는 처음으로 단어 찾기를 포기하고, 오스카르가 말한다. "Ibland behövs inga ord." 1부 가을의 마지막 화.

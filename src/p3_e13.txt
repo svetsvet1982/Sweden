@@ -3,7 +3,7 @@
 @meta 날짜|5월 16일 토요일, 저녁 6시 10분 ~ 9시 반쯤 (맑음, 낮엔 영상 18도, 일몰 9시 20분쯤)
 @meta 장소|쇠데르말름 바스투가탄의 서점 Lyktan — 진열대를 벽 쪽으로 밀어붙이고 의자를 늘어놓은 가게 안, 맨 안쪽 어린이 책장 앞, 계산대
 @meta 등장인물|**Linnea** (린네아, 28) · **Oskar** (오스카르, 31) · **Maggan** (마간, 68) · **Ahmed** (아메드, 32) · **Leila** (레일라, 31) · **Ida** (이다, 32) · **Samir** (사미르, 29) · **Elsa** (엘사, 9) · **Sara** (사라, 35) · **Johan** (요한, 30) · 북클럽 **Gunnel**(군넬)·**Viktor**(빅토르)·**Hanna**(한나) · 동네 사람들 — 바리스타 **Mira**(미라), 꽃집 **Bosse**(보세), 피자집 **Giorgos**(요르고스), 단골 **Lena**(레나) · 작가 **Ylva Brandt**(일바 브란트, 50대)
-@intro **지난 이야기** 5월 5일 화요일, 쿵스트레드고르덴 옆 레스토랑 '카스타니엔'. 린네아는 3년 만에 요한에게 그날 밤의 3초를 이야기했다 — 아이를 갖고 싶냐는 질문에 그가 시계를 본 3초, 그리고 키르케고르. 요한은 지루해서가 아니라 겁이 나서였다고 털어놓았다. "Du såg rätt sak den kvällen. Men du läste den fel." 서울 추천은 그녀를 되찾으려던 게 아니라고 — "ingen annan förstår de där texterna som du gör." 생애 첫 악수, "Han är bra för dig." 그리고 돌아서는 린네아의 등 뒤로 요한이 말했다. "Förresten — tidningen vill skriva om Lyktan. Stort reportage."
+@intro **지난 이야기** 5월 5일 화요일, 쿵스트레드고르덴 옆 레스토랑 '카스타니엔'. 린네아는 3년 만에 요한에게 그날 밤의 3초를 이야기했다 — 아이를 갖고 싶냐는 질문에 그가 시계를 본 3초, 그리고 키르케고르. 요한은 지루해서가 아니라 겁이 나서였다고 털어놓았다. "Du såg rätt sak den kvällen. Men du läste den fel." 서울 추천은 그녀를 되찾으려던 게 아니라고 — "ingen annan förstår de där texterna som du gör." 생애 첫 악수, "Han är bra för dig." 그리고 돌아서는 린네아의 등 뒤로 요한이 말했다. "Förresten – tidningen vill skriva om Lyktan. Stort reportage."
 @intro 열하루 뒤, 5월 16일 토요일. 기사는 수요일 아침 조간 문화면에 실렸다 — 제목은 「창가의 등불이 꺼지려 한다」. 그 뒤로 Lyktan의 전화는 쉬지 않고 울렸고, 처음 보는 손님들이 신문을 접어 들고 문을 열었다. 오늘 밤은 스티그가 떠난 뒤 처음 열리는 낭독회다. 가게는 4시에 문을 닫았고, 오스카르는 5시부터 와 있다. 두 시간 일찍.
 # 장면 1 — 쉰세 개의 의자
 Maggan|B1|Femtio stolar. Stig och jag hade aldrig fler än tjugo här inne.|(5월 16일 토요일 저녁 6시 10분, Lyktan. 진열대를 벽 쪽으로 밀어붙인 자리에 의자가 줄지어 있다. 창가 등불은 벌써 켜져 있다) 의자 쉰 개. 스티그랑 나는 여기 스무 개 넘게 놓아 본 적이 없는데.
@@ -21,7 +21,7 @@ Ahmed|B1|Vi hörde det, Maggan. Men vi lovar att låtsas som om vi inte gjorde d
 Linnea|A2|Var är Oskar? Han var här redan klockan fem.|(은방울꽃 양동이를 계산대 위에 내려놓으며) 오스카르는 어디 있어? 다섯 시에 벌써 와 있었는데.
 Ida|B2|I lagret. Han har burit stolar i en timme och sagt exakt tre saker, så antingen övar han eller så håller han på att få panik.|창고에. 한 시간 동안 의자 나르면서 딱 세 마디 했어. 연습 중이거나, 아니면 패닉 직전이거나.
 Linnea|A1|Tre saker?|세 마디?
-Ida|A2|"Jo." "Nä." Och "var ska den här stå?"|"응." "아니." 그리고 "이건 어디 둬요?"
+Ida|A2|”Jo.” ”Nä.” Och ”var ska den här stå?”|"네." "아뇨." 그리고 "이건 어디 둬요?"
 Elsa|A1|Hej! Vi är här!|(문 종이 요란하게 울린다. 노란 원피스에 머리를 두 갈래로 땋은 엘사, 그 뒤로 사라) 안녕하세요! 우리 왔어요!
 Sara|B2|Hon har övat på sin text varje kväll i en vecka, så högt att grannarna förmodligen skulle kunna ta över om hon blev sjuk.|(엘사의 어깨를 붙잡고, 린네아에게) 일주일 내내 매일 저녁 자기 글 연습했어. 얼마나 크게 읽었는지, 얘가 아프기라도 하면 이웃들이 대신 읽어도 될 거야.
 Linnea|A2|Hej, Sara! Och Elsa – vilken fin klänning!|안녕하세요, 사라 씨! 그리고 엘사 — 원피스 너무 예쁘다!
@@ -32,10 +32,10 @@ Oskar|A1|Nä.|아니.
 Linnea|A1|Jo.|(동시에, 작게) 긴장했어.
 Gunnel|B1|Unge man, om du ställer stolen där ser ingen på tredje raden någonting.|(맨 앞줄에 핸드백을 내려놓으며, 사미르에게) 젊은이, 의자를 거기 두면 셋째 줄에선 아무것도 안 보여요.
 Samir|A2|Förlåt. Jag flyttar den.|죄송해요. 옮길게요.
-Johan|B1|Margareta, Ylva Brandt har kommit. Hon vägrade låta förlaget skicka en bil och tog tunnelbanan som alla andra.|(문 쪽을 돌아보며) 마르가레타 씨, 일바 브란트 씨가 오셨습니다. 출판사에서 차를 보내겠다는 것도 마다하고, 다른 사람들처럼 지하철을 타고 오셨어요.
+Johan|B1|Margareta, Ylva Brandt har kommit. Hon vägrade låta förlaget skicka en bil och tog tunnelbanan som alla andra.|(문 쪽을 돌아보며) 마르가레타 씨, 일바 브란트 씨가 오셨습니다. 출판사에서 차를 보내겠다는 것도 마다하고, 다른 사람들처럼 지하철을 타고 오셨습니다.
 Ylva|B2|Förlåt att jag är så tidig. Jag köpte min första diktsamling här när jag var nitton, och jag ville se butiken en gång till innan den fylldes av folk.|(50대 여자. 짧은 은발, 낡은 가죽 가방. 마간에게 손을 내민다) 너무 일찍 와서 죄송해요. 열아홉 살 때 첫 시집을 여기서 샀거든요. 사람들로 꽉 차기 전에 이 가게를 한 번 더 보고 싶었어요.
 Maggan|B2|Då är det ni som stod vid poesihyllan en hel eftermiddag och läste utan att köpa något, tills Stig sålde boken till er för halva priset.|(그 손을 잡은 채, 한참 얼굴을 들여다본다) 그럼 시집 책장 앞에 오후 내내 서서 읽기만 하고 안 사던 그 학생이 당신이군요. 스티그가 반값에 팔 때까지.
-Ylva|B2|Det var jag. Han sa att en bok som någon har läst stående i tre timmar redan tillhör henne.|그게 저예요. 그분이 그러셨죠. 누가 세 시간을 서서 읽은 책이면, 그 책은 이미 그 사람 거라고.
+Ylva|B2|Det var jag. Han sa att en bok som man har stått och läst i tre timmar redan är ens egen.|그게 저예요. 그분이 그러셨죠. 누가 세 시간을 서서 읽은 책이면, 그 책은 이미 그 사람 거라고.
 Maggan|A1|Tack för att ni kom!|(저녁 7시 정각. 꽉 찬 의자, 벽에 기대 선 사람들, 열린 문 밖 보도까지 사람. 마간이 계산대 앞에 서서 손뼉을 두 번 친다. 가게 안이 조용해진다) 와 주셔서 고마워요!
 # 장면 2 — 시인, 소년, 소금, 그리고 아홉 살의 글
 Samir|A2|Hundrafyrtiotvå personer. Och ett tjugotal till ute på trottoaren.|(이다 귀에 대고) 142명이에요. 밖에 보도에도 스무 명쯤 더 있고요.
@@ -45,32 +45,32 @@ Viktor|B2|Det är helt normalt, Hanna. Högläsning aktiverar samma delar av hj�
 Gunnel|A1|Viktor. Tyst.|빅토르. 조용.
 Maggan|B1|Ylva Brandt har bett att få sitta i publiken i kväll, eftersom det här är grannarnas kväll. Så vi börjar med en granne – mig.|일바 브란트 씨는 오늘 밤 관객석에 앉겠다고 하셨어요. 오늘은 이웃들의 밤이니까요. 그러니 이웃부터 시작하죠. 저부터.
 Ahmed|A1|Kör, Maggan!|가자, 마간 씨!
-Maggan|B2|Karin Boye. Stig läste den för mig den första våren vi hade butiken, när vi var skyldiga pengar till alla och inte visste om vi skulle klara oss till sommaren. "Ja visst gör det ont när knoppar brister. Varför skulle annars våren tveka?"|(안경을 고쳐 쓰고, 손때 묻은 얇은 시집을 펼친다) 카린 보예. 가게를 연 첫봄에 스티그가 나한테 읽어 준 시예요. 여기저기 빚만 지고, 여름까지 버틸 수 있을지도 모르던 때였죠. "그래, 물론 아프지, 꽃눈이 터질 때는. 그렇지 않다면 봄이 왜 망설이겠어?"
+Maggan|B2|Karin Boye. Stig läste den för mig den första våren vi hade butiken, när vi var skyldiga pengar till alla och inte visste om vi skulle klara oss till sommaren. ”Ja visst gör det ont när knoppar brister. Varför skulle annars våren tveka?”|(안경을 고쳐 쓰고, 손때 묻은 얇은 시집을 펼친다) 카린 보예. 가게를 연 첫봄에 스티그가 나한테 읽어 준 시예요. 여기저기 빚만 지고, 여름까지 버틸 수 있을지도 모르던 때였죠. "그래, 물론 아프지, 꽃눈이 터질 때는. 그렇지 않다면 봄이 왜 망설이겠어?"
 Lena|B1|Den kan jag. Vi läste den i skolan varje vår, men då trodde jag att den bara handlade om träd.|(뒤쪽 벽 앞에서 일곱 살쯤 된 딸의 어깨를 감싼 채, 작게) 그거 알아요. 학교에서 봄마다 읽었어요. 그땐 그냥 나무 얘긴 줄 알았지만요.
 Maggan|B2|Det gör de flesta. Men man förstår den först när man själv har varit en knopp som inte vågade brista.|대부분 그렇죠. 하지만 그 시는, 자기가 직접 터질 엄두를 못 내던 꽃눈이 돼 봐야 비로소 이해가 돼요.
 Gunnel|B1|Och nu Selma Lagerlöf. Jag har valt början på Nils Holgersson, eftersom ingen bok har lärt fler svenska barn att läsa.|(일어서서, 표지가 닳은 두꺼운 책을 든다) 그럼 이제 셀마 라겔뢰프. 『닐스 홀게르손』 첫머리로 골랐어요. 스웨덴 아이들한테 읽는 법을 그 어떤 책보다 많이 가르친 책이니까.
 Viktor|B2|Den skrevs faktiskt som en läsebok i geografi, på beställning av folkskollärarna.|(손가락을 들며) 사실은 초등학교 교사들의 의뢰로 지리 독본으로 쓰인 책이죠.
 Gunnel|B1|Tack, Viktor. Det är därför jag står här och du sitter där.|고마워요, 빅토르. 그러니까 내가 여기 서 있고 당신은 거기 앉아 있는 거예요.
 Ahmed|B1|Oj. Där fick du, Viktor. Det kommer att svida hela veckan.|오. 한 방 먹었네요, 빅토르 씨. 일주일은 쓰리겠는데요.
-Gunnel|A2|"Det var en gång en pojke." Så börjar den. Lyssna nu.|"옛날에 한 소년이 있었다." 이렇게 시작해요. 이제 들어 봐요.
+Gunnel|A2|”Det var en gång en pojke.” Så börjar den. Lyssna nu.|"옛날에 한 소년이 있었다." 이렇게 시작해요. 이제 들어 봐요.
 Samir|A2|Elva minuter. Ingen hostade en enda gång.|(군넬이 말썽꾸러기 소년이 엄지만 하게 작아지는 대목까지 읽고 책을 덮는다. 박수. 사미르가 다시 이다 귀에 속삭인다) 11분이요. 아무도 기침 한 번 안 했어요.
 Ida|A2|Räknade du hostningar?|기침을 셌어?
 Samir|B1|Jag räknar allt när jag är nervös. Det är lugnare än att prata.|전 긴장하면 뭐든 세요. 말하는 것보다 마음이 편하거든요.
 Johan|B2|Jag lovade Linnea en gång att inte citera någon, så i kväll har jag gjort något dumdristigt i stället. Det här är första sidan i en koreansk roman som ännu inte finns på svenska – i min egen klumpiga översättning från engelskan.|(일어선다. 시계 없는 왼쪽 손목. 종이 한 장) 언젠가 린네아한테 아무도 인용하지 않겠다고 약속한 적이 있습니다. 그래서 오늘은 대신 무모한 짓을 하나 해 봤어요. 아직 스웨덴어판이 없는 한국 소설의 첫 페이지입니다. 영어판에서 제가 서툴게 옮긴 거고요.
 Linnea|A1|Saltets hus?|(맨 뒤 벽에 기대 선 채, 거의 소리 없이) 『소금의 집』?
-Johan|B1|"Saltet kommer alltid tillbaka, sa farmor. Man kan skrapa bort det, men nästa morgon ligger det vitt över saltdammarna igen."|(종이를 내려다보며) "소금은 언제나 돌아온다, 할머니는 말했다. 긁어내도 다음 날 아침이면 다시 염전 위에 하얗게 깔려 있다."
+Johan|B1|”Saltet kommer alltid tillbaka, sa farmor. Man kan skrapa bort det, men nästa morgon ligger det vitt över saltdammarna igen.”|(종이를 내려다보며) "소금은 언제나 돌아온다, 할머니는 말했다. 긁어내도 다음 날 아침이면 다시 염전 위에 하얗게 깔려 있다."
 Viktor|B2|Intressant. Saltet som en metafor för minnet, alltså – något som inte går att tvätta bort.|흥미롭군요. 그러니까 기억의 은유로서의 소금 — 씻어 낼 수 없는 것.
 Johan|B2|Kanske. Men jag ska vara ärlig: i mina händer blir svenskan platt. Det finns bara en person som kan få boken att låta som den gör på koreanska, och hon står längst bak.|그럴지도요. 하지만 솔직히 말씀드리면, 제 손에선 스웨덴어가 납작해집니다. 이 책을 한국어처럼 들리게 할 수 있는 사람은 딱 한 명인데, 그 사람은 맨 뒤에 서 있습니다.
 Linnea|B1|Johan… Det där stod inte i programmet.|(사람들이 일제히 뒤를 돌아본다. 얼굴이 빨개진다) 요한… 그건 순서지에 없었잖아.
 Oskar|A2|Han har rätt.|(린네아 옆, 벽에 기대 서서. 그녀를 보지 않고, 낮게) 맞는 말이야.
 Maggan|A2|Och nu, nummer fyra: Elsa, nio år.|그럼 이제 네 번째. 엘사, 아홉 살.
-Elsa|A2|Jag har skrivit en egen text. Den heter "Min bokhandel".|(의자 위에 올라선다. 사라가 뒤에서 의자를 붙잡는다) 저는 직접 글을 썼어요. 제목은 "나의 서점"이에요.
+Elsa|A2|Jag har skrivit en egen text. Den heter ”Min bokhandel”.|(의자 위에 올라선다. 사라가 뒤에서 의자를 붙잡는다) 저는 직접 글을 썼어요. 제목은 "나의 서점"이에요.
 Ahmed|A1|Heja, Elsa!|엘사, 파이팅!
-Elsa|A2|"Min bokhandel har en lampa i fönstret. Den lyser varje kväll till klockan nio."|(종이를 두 손으로 꼭 쥐고) "나의 서점에는 창가에 등불이 있다. 그 등불은 매일 밤 아홉 시까지 켜져 있다."
+Elsa|A2|”Min bokhandel har en lampa i fönstret. Den lyser varje kväll till klockan nio.”|(종이를 두 손으로 꼭 쥐고) "나의 서점에는 창가에 등불이 있다. 그 등불은 매일 밤 아홉 시까지 켜져 있다."
 Sara|A1|Högre, gumman!|더 크게, 우리 딸!
-Elsa|B1|"Där bor Maggan. Hon vet var alla böcker står, fast hon aldrig letar. Om man är ledsen får man sitta på golvet vid barnhyllan så länge man vill."|(더 크게) "거기에는 마간 할머니가 산다. 할머니는 모든 책이 어디 있는지 안다. 찾아보지도 않는데. 슬플 때는 어린이 책장 앞 바닥에 원하는 만큼 앉아 있어도 된다."
+Elsa|B1|”Där bor Maggan. Hon vet var alla böcker står, fast hon aldrig letar. Om man är ledsen får man sitta på golvet vid barnhyllan så länge man vill.”|(더 크게) "거기에는 마간 할머니가 산다. 할머니는 모든 책이 어디 있는지 안다. 찾아보지도 않는데. 슬플 때는 어린이 책장 앞 바닥에 원하는 만큼 앉아 있어도 된다."
 Hanna|B1|Åh… Nu förstår jag varför min yngsta aldrig vill gå härifrån.|(휴지를 하나 더 뽑으며) 아… 우리 막내가 왜 여기만 오면 집에 안 가려고 하는지 이제 알겠어.
-Elsa|A2|"Jag vill att Lyktan ska finnas kvar när jag blir stor. Slut."|"나는 내가 커서도 Lyktan이 있으면 좋겠다. 끝."
+Elsa|A2|”Jag vill att Lyktan ska finnas kvar när jag blir stor. Slut.”|"나는 내가 커서도 Lyktan이 있으면 좋겠다. 끝."
 Maggan|B1|Kom hit, lilla gumman. Det var det finaste jag har hört på fyrtio år.|(박수 소리 속에서, 의자에서 뛰어내린 엘사를 끌어안는다) 이리 오렴, 우리 꼬마. 40년 동안 들은 것 중에 제일 예쁜 글이었어.
 # 장면 3 — 마지막 순서
 Elsa|A2|Nu är det morbrors tur!|(마간 품에서 빠져나와, 계산대 쪽을 가리키며) 이제 삼촌 차례예요!
@@ -80,7 +80,7 @@ Oskar|A1|Ahmed.|아메드.
 Leila|A2|Sätt dig, älskling. Nu är det hans kväll.|(아메드의 셔츠 자락을 잡아 앉힌다) 앉아, 자기. 지금은 저 사람 시간이야.
 Oskar|A2|Jag skulle läsa ur Ronja. Det var planen.|(계산대 앞에 선다. 손에는 『로냐』, 그 사이에 끼운 네 번 접힌 공책 한 장) 『로냐』를 읽으려고 했어요. 그게 계획이었어요.
 Elsa|A1|Ronja!|로냐!
-Oskar|B1|"Den natten när Ronja föddes…" Nej. Den meningen är Astrid Lindgrens. Jag har en egen i stället.|(책을 펴고 첫 줄에 손가락을 댄다. 그러다 멈춘다) "로냐가 태어나던 그날 밤…" 아니에요. 이 문장은 아스트리드 린드그렌 거예요. 저한텐 제 문장이 있어요.
+Oskar|B1|”Den natten när Ronja föddes…” Nej. Den meningen är Astrid Lindgrens. Jag har en egen i stället.|(책을 펴고 첫 줄에 손가락을 댄다. 그러다 멈춘다) "로냐가 태어나던 그날 밤…" 아니에요. 이 문장은 아스트리드 린드그렌 거예요. 저한텐 제 문장이 있어요.
 Gunnel|A2|Vad sa han? En egen?|(옆자리 한나에게) 뭐라고 했어요? 자기 거?
 Oskar|B1|Men först måste jag säga en sak, annars förstår ni inte varför det går så långsamt.|(책을 덮어 계산대에 내려놓고, 접힌 종이를 편다. 종이 끝이 조금 떨린다) 근데 먼저 하나 말해야 해요. 안 그러면 왜 이렇게 느린지 이해 못 하실 테니까.
 Maggan|A1|Vi har tid.|(작게) 우린 시간 많아요.
@@ -92,17 +92,17 @@ Sara|A1|Oskar…|(셋째 줄, 엘사를 무릎에 앉힌 채. 손으로 입을 �
 Elsa|B1|Det är därför du läser med fingret! Det gjorde jag också när jag gick i ettan.|(엄마 무릎 위에서, 큰 소리로) 그래서 삼촌이 손가락으로 읽는 거구나! 나도 1학년 때 그랬는데!
 Oskar|A2|Jo. Precis som du.|(처음으로 조금 웃는다. 가게 안에 낮은 웃음이 번진다) 응. 너처럼.
 Ylva|B2|Ta all tid du behöver. Ingen av oss skulle vilja vara någon annanstans i kväll.|(맨 앞줄에서, 조용히) 필요한 만큼 시간 쓰세요. 오늘 밤 여기 말고 다른 데 있고 싶은 사람은 아무도 없을 거예요.
-Oskar|B1|"Den kvällen när jag gick in på Lyktan regnade det över Söder."|(종이 위 첫 줄에 검지를 댄다. 천천히, 한 단어씩) "내가 Lyktan에 들어가던 그날 저녁, 쇠데르에 비가 내렸다."
-Gunnel|B2|Bra. Fortsätt. Jag har hört trettio års elever läsa högt, och ingen av dem har någonsin fått ett helt rum att hålla andan.|(안경 너머로, 교단의 목소리로) 좋아요. 계속해요. 30년 동안 학생들 낭독을 들었지만, 방 하나를 통째로 숨죽이게 만든 아이는 하나도 없었어요.
-Oskar|A2|"Det var ett ljus i fönstret. Jag kunde inte läsa skylten."|"창가에 불빛이 있었다. 나는 간판을 읽을 수 없었다."
+Oskar|B1|”Den kvällen när jag gick in på Lyktan regnade det över Söder.”|(종이 위 첫 줄에 검지를 댄다. 천천히, 한 단어씩) "내가 Lyktan에 들어가던 그날 저녁, 쇠데르에 비가 내렸다."
+Gunnel|B2|Bra. Fortsätt. Jag har hört elever läsa högt i trettio år, och ingen av dem har någonsin fått ett helt rum att hålla andan.|(안경 너머로, 교단의 목소리로) 좋아요. 계속해요. 30년 동안 학생들 낭독을 들었지만, 방 하나를 통째로 숨죽이게 만든 아이는 하나도 없었어요.
+Oskar|A2|”Det var ett ljus i fönstret. Jag kunde inte läsa skylten.”|"창가에 불빛이 있었다. 나는 간판을 읽을 수 없었다."
 Maggan|A1|Lampan.|(창가 등불 쪽으로 고개를 돌린다. 아주 작게) 그 등불.
-Oskar|A2|"Där inne stod en tjej i grön kofta. Hon jobbade inte där."|"안에는 초록 카디건을 입은 여자가 서 있었다. 그 사람은 거기서 일하지 않았다."
+Oskar|A2|”Där inne stod en tjej i grön kofta. Hon jobbade inte där.”|"안에는 초록 카디건을 입은 여자가 서 있었다. 그 사람은 거기서 일하지 않았다."
 Ahmed|A2|Det är sant! Hon jobbar fortfarande inte här!|(웃음이 터진 가운데) 진짜예요! 저 사람 아직도 여기서 일 안 해요!
-Oskar|B1|"Jag har varit rädd för bokhandlar hela mitt liv. Det här är den första där jag har slutat vara rädd."|(웃음이 가라앉을 때까지 기다렸다가) "나는 평생 서점이 무서웠다. 여기는 내가 더 이상 무서워하지 않게 된 첫 번째 서점이다."
+Oskar|B1|”Jag har varit rädd för bokhandlar hela mitt liv. Det här är den första där jag har slutat vara rädd.”|(웃음이 가라앉을 때까지 기다렸다가) "나는 평생 서점이 무서웠다. 여기는 내가 더 이상 무서워하지 않게 된 첫 번째 서점이다."
 Elsa|A1|Morbror?|(오스카르가 다음 줄에서 멈춘다. 손가락이 종이 위에서 한 줄 내려갔다가, 다시 올라간다. 5초. 10초. 밖에서 자전거 벨 소리 하나) 삼촌?
 Oskar|A2|Vänta. Raden hoppade.|잠깐만. 줄이 뛰었어.
 Linnea|A1|Vi väntar.|(맨 뒷줄. 입술을 깨물고, 한 발짝도 움직이지 않는다 — 12월의 약속, 단어 하나도 속삭이지 않기) 기다릴게.
-Oskar|B2|"En lampa i ett fönster säger att någon fortfarande är vaken därinne, och att man får knacka på även om man inte vet vad man ska säga. Låt den fortsätta lysa."|(손가락을 다시 줄 첫머리에 댄다. 이번엔 멈추지 않는다) "창가의 등불은 안에 아직 누군가 깨어 있다고 말한다. 무슨 말을 해야 할지 몰라도 문을 두드려도 된다고. 그 불이 계속 켜져 있게 해 주세요."
+Oskar|B2|”En lampa i ett fönster säger att någon fortfarande är vaken därinne, och att man får knacka på även om man inte vet vad man ska säga. Låt den fortsätta lysa.”|(손가락을 다시 줄 첫머리에 댄다. 이번엔 멈추지 않는다) "창가의 등불은 안에 아직 누군가 깨어 있다고 말한다. 무슨 말을 해야 할지 몰라도 문을 두드려도 된다고. 그 불이 계속 켜져 있게 해 주세요."
 Maggan|B2|Det var Stigs ord. Det där om fönstret där någon fortfarande är vaken – det sa han den första kvällen vi tände lampan.|(안경을 벗는다. 목소리가 갈라진다) 스티그가 하던 말이야. 아직 누가 깨어 있는 창문 — 우리가 처음 등불을 켠 날 저녁에 그이가 그렇게 말했지.
 Oskar|B1|Jag vet. Du berättade det i mars, och sedan dess har jag inte kunnat gå förbi fönstret utan att tänka på det.|(종이를 접으며) 알아요. 3월에 말씀해 주셨잖아요. 그 뒤로는 이 창문 앞을 지날 때마다 그 생각이 났어요.
 # 장면 4 — 박수, 메일 한 통, 그리고 문밖
@@ -112,12 +112,12 @@ Samir|B1|Jag har känt honom sedan i vintras och märkte ingenting. Jag trodde b
 Ida|B2|Det var meningen att ingen skulle märka det. Han har dolt det sedan han var liten, och i kväll valde han att sluta – inför hundrafyrtio personer.|아무도 눈치 못 채게 하려고 그랬던 거야. 어릴 때부터 숨겨 왔는데, 오늘 밤 그만두기로 한 거지. 그것도 140명 앞에서.
 Sara|A2|Linnea. Visste du?|(엘사를 안은 채 사람들 사이를 헤치고 와서) 린네아. 너 알고 있었어?
 Linnea|B1|Sedan december. Men det var hans sak att berätta, inte min.|12월부터요. 근데 그건 제가 아니라 오스카르가 말할 일이었어요.
-Sara|B2|Han satt alltid längst bak i klassrummet, och jag trodde att han bara inte brydde sig. Hade jag varit en bättre storasyster hade jag kanske sett det.|걔는 늘 교실 맨 뒷자리에 앉았어. 난 그냥 관심이 없는 줄만 알았지. 내가 좀 더 나은 누나였으면 알아봤을지도 몰라.
+Sara|B2|Han låtsades alltid att han inte hade några läxor, och jag trodde att han bara inte brydde sig. Hade jag varit en bättre storasyster hade jag kanske sett det.|걔는 늘 숙제 없는 척했어. 난 그냥 관심이 없는 줄만 알았지. 내가 좀 더 나은 누나였으면 알아봤을지도 몰라.
 Maggan|A2|Vänta. Jag har fått ett mejl.|(박수가 잦아들 무렵. 계산대 위 마간의 휴대폰이 진동한다. 화면을 보다가 그대로 굳는다) 잠깐. 메일이 왔어.
 Johan|B1|Från vem? Ni ser ut som om ni har sett ett spöke.|누구한테서입니까? 유령이라도 보신 얼굴인데요.
 Maggan|B1|Från fastighetsbolaget. Från vd:n själv, inte från den unge mannen i gymnastikskor.|부동산 회사에서요. 그 운동화 신은 젊은 남자 말고, 대표가 직접.
 Ida|A1|Läs!|읽어 봐요!
-Maggan|B2|"Jag läste artikeln i onsdags och har inte kunnat sluta tänka på lampan i fönstret. Vi har gjort en ny bedömning: hyran ligger kvar på arton tusen kronor i månaden i tre år, utan indexhöjning."|(안경을 다시 쓰고, 천천히. 손이 떨린다) "수요일에 기사를 읽고 창가의 등불 생각을 떨칠 수가 없었습니다. 저희는 다시 검토했습니다. 임대료는 3년 동안 월 1만 8천 크로나로 유지되며, 물가 연동 인상은 없습니다."
+Maggan|B2|”Jag läste artikeln i onsdags och har inte kunnat sluta tänka på lampan i fönstret. Vi har gjort en ny bedömning: hyran ligger kvar på arton tusen kronor i månaden i tre år, utan indexhöjning.”|(안경을 다시 쓰고, 천천히. 손이 떨린다) "수요일에 기사를 읽고 창가의 등불 생각을 떨칠 수가 없었습니다. 저희는 다시 검토했습니다. 임대료는 3년 동안 월 1만 8천 크로나로 유지되며, 물가 연동 인상은 없습니다."
 Elsa|A1|Vad betyder det?|그게 무슨 뜻이에요?
 Oskar|A1|Lyktan stannar.|(계산대 앞에서, 접힌 종이를 쥔 채) Lyktan이 남는다는 거야.
 Gunnel|A2|Då behöver jag inte kedja fast mig vid disken.|그럼 계산대에 사슬로 몸 안 묶어도 되겠네요.

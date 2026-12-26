@@ -10,15 +10,15 @@ Maggan|B1|Välkomna allihop. Det har aldrig varit så mycket folk här innan jag
 Ahmed|A2|Hej! Ahmed. Jag är den som ramlade i havet med en planka.|(두 손으로 마간의 손을 잡고 흔든다) 안녕하세요! 아메드예요. 판자 들고 바다에 빠졌던 그 사람이요.
 Maggan|B1|Jag vet precis vem du är. Oskar har berättat att du skrek som en fiskmås när du föll i.|누군지 정확히 알아요. 빠질 때 갈매기처럼 소리를 질렀다고 오스카르가 그러더군요.
 Ida|B1|Typiskt Ahmed. Han räddar en planka före sig själv.|(커피를 받으며) 아메드답네. 자기보다 판자를 먼저 구하는 거.
-Oskar|A1|Jo.|(창가에 기대 선 채) 응.
+Oskar|A1|Jo.|(창가에 기대 선 채) 네.
 Linnea|A2|Ska vi börja? Klockan är nio.|시작할까요? 아홉 시예요.
 Ida|A2|Ja. Jag har gjort en lista. Vi tar en sak i taget.|(노란 메모장을 탁자에 탁 내려놓는다) 그래. 목록 만들어 왔어. 하나씩 하자.
 Maggan|B2|Sedan breven gick ut efter påsk har telefonen ringt nästan oavbrutet. Gunnel ringde inom en timme och lät mer upprörd än jag någonsin har hört henne.|(앉으며) 부활절 끝나고 편지가 나간 뒤로 전화가 거의 쉬지 않고 울렸어. 군넬은 한 시간도 안 돼서 전화했는데, 그렇게 화난 목소리는 처음 들어 봤단다.
 Linnea|A2|Vad sa hon?|뭐라고 하셨어요?
 Maggan|B2|Att hon hellre kedjar fast sig vid disken än ser ännu en bokhandel bli en kedjebutik.|서점이 또 하나 체인점이 되는 꼴을 보느니, 차라리 계산대에 사슬로 몸을 묶겠대.
 Ahmed|A1|Respekt, Gunnel.|군넬 할머니, 리스펙트.
-Maggan|B2|Men låt mig vara tydlig: jag vill inte att någon ska skänka pengar av medlidande. Den här butiken har klarat sig på egna ben i fyrtio år.|하지만 분명히 해 두마. 누가 날 딱하게 여겨서 돈을 내는 건 싫어. 이 가게는 40년 동안 제 발로 서 왔어.
-Ida|B1|Det är inte medlidande om folk får något tillbaka. Tänk på det som presentkort som man betalar i förväg.|사람들이 뭔가 돌려받으면 동정이 아니죠. 미리 돈 내는 상품권이라고 생각하세요.
+Maggan|B2|Men låt mig vara tydlig: jag vill inte att någon ska skänka pengar av medlidande. Den här butiken har stått på egna ben i fyrtio år.|하지만 분명히 해 두마. 누가 날 딱하게 여겨서 돈을 내는 건 싫어. 이 가게는 40년 동안 제 발로 서 왔어.
+Ida|B1|Det är inte medlidande om folk får något tillbaka. Se det som presentkort som man betalar i förväg.|사람들이 뭔가 돌려받으면 동정이 아니죠. 미리 돈 내는 상품권이라고 생각하세요.
 Maggan|A1|Presentkort?|상품권?
 Ahmed|B1|Aa, typ en insamling på nätet. Man ger tvåhundra kronor och får ett presentkort på tvåhundra. Ingen förlorar.|네, 뭐랄까, 인터넷 모금 같은 거요. 200크로나 내면 200크로나짜리 상품권을 받는 거죠. 아무도 손해 안 봐요.
 Maggan|B1|Så de köper böcker som de inte har valt än. Det kan jag leva med.|(잠시 생각하다가) 그러니까 아직 고르지도 않은 책을 사 두는 셈이구나. 그 정도면 받아들일 수 있겠네.
@@ -39,17 +39,17 @@ Ahmed|B1|Hon menar att jag aldrig läser villkoren. Det stämmer, och det är d�
 Ida|B1|Linnea och Oskar tar namnlistorna runt kvarteret. Maggan, du stannar här och tar emot folk som kommer in.|린네아랑 오스카르는 서명지 들고 동네 한 바퀴. 마간 씨는 여기 계시면서 들어오는 사람들 맞아 주세요.
 Oskar|A2|Och tidningarna? Någon måste berätta om Lyktan.|신문은요? 누군가 Lyktan 얘기를 해야 하잖아요.
 Ida|A1|Sen.|나중에.
-Linnea|A2|Vi säger inte "sen" längre. Det är en lång historia.|(오스카르와 동시에 이다를 쳐다본다) 우리 이제 "나중에"라는 말 안 해. 얘기하자면 길어.
+Linnea|A2|Vi säger inte ”sen” längre. Det är en lång historia.|(오스카르와 동시에 이다를 쳐다본다) 우리 이제 "나중에"라는 말 안 해. 얘기하자면 길어.
 Maggan|B2|Då föreslår jag att vi tar pressen när ni har något att visa upp. Ingen journalist har någonsin blivit rörd av en tom lista.|그럼 언론은 너희가 보여 줄 게 생겼을 때 하자꾸나. 빈 서명지를 보고 감동한 기자는 이제껏 아무도 없었으니까.
 # 장면 2 — 바스투가탄에서 마리아토리에트까지, 서명 한 바퀴
 Linnea|B1|Ursäkta, har du en minut? Vi samlar namn för bokhandeln Lyktan, som kanske måste stänga.|(10시 20분, 바스투가탄. 클립보드 두 개. 유모차를 민 남자에게) 실례합니다, 잠깐 시간 있으세요? 문 닫을지도 모르는 Lyktan 서점을 위해 서명을 받고 있어요.
 Mannen|A1|Nej. Tyvärr. Jag har bråttom.|(걸음을 멈추지 않고) 아뇨. 죄송해요. 바빠서요.
 Oskar|A1|Nästa.|다음.
 Linnea|B1|Det är tredje personen som säger nej. Jag trodde att folk skulle stå i kö.|벌써 세 번째 거절이야. 사람들이 줄 설 줄 알았는데.
-Oskar|B1|Folk har bråttom på lördagar. Vi tar butikerna i stället. De kan inte springa iväg.|토요일엔 다들 바빠. 가게부터 돌자. 가게는 도망 못 가니까.
-Mira|A2|Hej, ni två! Det vanliga? Havrelatte och bryggkaffe?|(카타리나 교회 뒤 골목, 카페 우글란. 바리스타 미라가 카운터 너머로 손을 흔든다) 안녕, 두 분! 늘 드시던 걸로? 귀리 라테랑 드립 커피?
+Oskar|B1|Folk har bråttom på lördagar. Vi tar butikerna i stället. De kan inte springa iväg.|토요일엔 다들 바빠. 대신 가게를 돌자. 가게는 도망 못 가니까.
+Mira|A2|Hej, ni två! Det vanliga? Havrelatte och bryggkaffe?|(카타리나 교회 뒤 골목, 카페 우글란. 바리스타 미라가 카운터 너머로 손을 흔든다) 안녕하세요, 두 분! 늘 드시던 걸로? 귀리 라테랑 드립 커피?
 Linnea|A2|Inte i dag. Vi behöver hjälp.|오늘은 아니에요. 도움이 필요해요.
-Mira|A1|Med vad?|무슨 도움?
+Mira|A1|Med vad?|무슨 도움이요?
 Oskar|A2|Lyktan. Hyran blir dubbelt så hög i sommar.|Lyktan이요. 여름부터 월세가 두 배가 돼요.
 Mira|B1|Va? Men Maggan har ju funnits på gatan längre än någon annan!|뭐라고요? 마간 씨는 이 거리에서 누구보다 오래 계셨잖아요!
 Linnea|A1|Kan du skriva här?|(클립보드를 내민다) 여기 서명해 줄래요?
@@ -69,9 +69,9 @@ Giorgos|B1|Lyktan? Damen med pärlörhängena? Hon köper en margherita här var
 Oskar|A1|Jo. Hon.|네. 그분이요.
 Giorgos|A2|Var skriver jag? Här? Min bror skriver också.|어디에 쓰면 돼요? 여기? 우리 형도 쓸 거예요.
 Linnea|A1|Ja! Båda två.|네! 두 분 다요.
-Gunnel|B2|Jag ser att ni har börjat utan oss. Och jag ser också att någon har skrivit "bok handel" i två ord på er skylt.|(11시 40분, 마리아토리에트 분수 앞. 군넬·빅토르·한나가 각자 서명지를 들고 서 있다. 군넬이 안경 너머로 클립보드에 붙은 작은 포스터를 본다) 우리 빼고 시작했군요. 그리고 누가 포스터에 "서점"을 "서 점"으로 띄어 써 놨네요.
+Gunnel|B2|Jag ser att ni har börjat utan oss. Och jag ser också att någon har skrivit ”bok handel” i två ord på er skylt.|(11시 40분, 마리아토리에트 분수 앞. 군넬·빅토르·한나가 각자 서명지를 들고 서 있다. 군넬이 안경 너머로 클립보드에 붙은 작은 포스터를 본다) 우리 빼고 시작했군요. 그리고 누가 포스터에 "서점"을 "서 점"으로 띄어 써 놨네요.
 Linnea|B1|Ahmed gjorde skylten klockan åtta i morse, innan han hade druckit sitt kaffe.|아메드 씨가 오늘 아침 여덟 시에 만들었어요. 커피도 마시기 전에요.
-Gunnel|B2|Det förklarar saken. Bokhandel är ett ord, precis som kärlek och ansvar — sådant faller isär om man skriver det i två delar.|그럼 설명이 되네요. 서점은 한 단어예요. 사랑이나 책임처럼요. 그런 건 둘로 나눠 쓰면 산산조각이 나요.
+Gunnel|B2|Det förklarar saken. Bokhandel är ett ord, precis som kärlek och ansvar – sådant faller isär om man skriver det i två delar.|그럼 설명이 되네요. 서점은 한 단어예요. 사랑이나 책임처럼요. 그런 건 둘로 나눠 쓰면 산산조각이 나요.
 Viktor|B2|Rent semiotiskt är särskrivningen faktiskt intressant: en bok här, en handel där, och mellan dem ett glapp där marknaden tränger in.|기호학적으로 보면 그 띄어쓰기 오류는 사실 흥미롭죠. 여기엔 책, 저기엔 장사, 그리고 그 사이 틈으로 시장이 비집고 들어오는 거예요.
 Hanna|A2|Viktor. Vi ska samla namn, inte skriva en avhandling.|빅토르. 우리 서명 받으러 온 거지, 논문 쓰러 온 거 아니야.
 Oskar|A1|Hur många har ni?|몇 명 받으셨어요?
@@ -87,11 +87,11 @@ Maggan|B1|Herr Wall. Den här gången hoppas jag att ni har tänkt efter innan n
 Johan|B2|Det har jag, Margareta. Jag har knappt tänkt på något annat sedan den där lördagen, och jag skäms fortfarande när jag går förbi ert fönster.|그렇게 했습니다, 마르가레타. 그 토요일 이후로 다른 생각은 거의 못 했습니다. 지금도 이 가게 창문 앞을 지날 때마다 부끄럽습니다.
 Oskar|A2|Vad vill du?|(계산대 옆에서 일어선다) 원하는 게 뭐예요?
 Johan|B2|Först vill jag be om ursäkt en gång till, och den här gången ordentligt. Det var inte min sak att berätta, och jag gjorde det på sämsta tänkbara sätt.|먼저 한 번 더 사과드리고 싶습니다. 이번엔 제대로요. 제가 말할 일이 아니었고, 그것도 생각할 수 있는 최악의 방식으로 했죠.
-Oskar|B1|Jag vet. Hon har läst brevet för mig nu. I söndags kväll, högt, från början till slut.|알아요. 그 편지, 이제 린네아가 읽어 줬어요. 지난 일요일 저녁에. 소리 내서, 처음부터 끝까지.
+Oskar|B1|Jag vet. Hon har läst brevet för mig nu. På påskdagen, på kvällen, högt, från början till slut.|알아요. 그 편지, 이제 린네아가 읽어 줬어요. 부활절 날 저녁에. 소리 내서, 처음부터 끝까지.
 Johan|A2|Har hon? Då vet du mer än jag trodde.|(아주 잠깐 린네아를 본다) 그랬어요? 그럼 생각보다 많이 아시겠네요.
 Oskar|B1|Jag vet tillräckligt. Det är Linnea och jag som bestämmer om Seoul. Ingen annan.|알 만큼 알아요. 서울은 린네아랑 제가 정해요. 다른 사람 말고.
 Linnea|A1|Precis.|맞아.
-Johan|B2|Det har jag förstått. Jag är inte här för Seoul — jag är här för att jag äntligen har förstått vad en bokhandel som den här betyder, trots att jag själv aldrig gav den en ärlig chans.|그건 알겠습니다. 서울 때문에 온 게 아니에요. 이런 서점이 무슨 의미인지 이제야 알게 돼서 온 겁니다. 정작 저는 한 번도 제대로 기회를 줘 본 적 없으면서요.
+Johan|B2|Det har jag förstått. Jag är inte här för Seoul – jag är här för att jag äntligen har förstått vad en bokhandel som den här betyder, trots att jag själv aldrig gav den en ärlig chans.|그건 알겠습니다. 서울 때문에 온 게 아니에요. 이런 서점이 무슨 의미인지 이제야 알게 돼서 온 겁니다. 정작 저는 한 번도 제대로 기회를 줘 본 적 없으면서요.
 Maggan|B2|Ni stod vid dörren och tittade på klockan i tre år, herr Wall. Jag kan inte minnas att ni köpte en enda bok.|3년 동안 저 문가에 서서 시계만 보셨죠, 발 씨. 책 한 권 사 가신 기억이 없네요.
 Johan|B1|Det stämmer. Det tänker jag ändra på i dag, om ni tillåter.|맞습니다. 허락해 주신다면 오늘 그걸 바꿔 볼 생각입니다.
 Oskar|A2|Och vad kan du göra för Lyktan?|그래서 Lyktan을 위해 뭘 할 수 있는데요?
@@ -99,7 +99,7 @@ Johan|B2|Jag är kanske inte din favoritperson, men jag vet hur man får mediern
 Oskar|A1|Nej. Det är du inte.|아니죠. 안 좋아해요.
 Johan|B2|Ärligt svar. Jag har en vän på kulturredaktionen på en av morgontidningarna, och lokaltidningen svarar alltid när jag ringer. Men de behöver en berättelse, inte bara en hyreshöjning.|(입꼬리가 살짝 올라간다) 솔직한 대답이네요. 조간신문 한 곳 문화부에 친구가 있고, 지역 신문은 제가 전화하면 늘 받아요. 하지만 그쪽엔 이야기가 필요해요. 월세 인상만으론 안 됩니다.
 Linnea|B1|Berättelsen är ju uppenbar: en liten bokhandel som har funnits i fyrtio år och en hyresvärd som inte bryr sig.|이야기야 뻔하잖아. 40년 된 작은 서점, 그리고 신경도 안 쓰는 건물주.
-Johan|B2|Den rubriken har de skrivit hundra gånger förut. Jag behöver något som får en läsare att stanna upp — ett ansikte, ett ögonblick, en detalj som ingen annan bokhandel har.|그런 제목은 이미 백 번은 썼어. 독자가 멈춰 서게 만드는 게 필요해. 얼굴 하나, 순간 하나, 다른 서점엔 없는 디테일 하나.
+Johan|B2|Den rubriken har de skrivit hundra gånger förut. Jag behöver något som får en läsare att stanna upp – ett ansikte, ett ögonblick, en detalj som ingen annan bokhandel har.|그런 제목은 이미 백 번은 썼어. 독자가 멈춰 서게 만드는 게 필요해. 얼굴 하나, 순간 하나, 다른 서점엔 없는 디테일 하나.
 Oskar|B1|Ljuset i fönstret. Jag gick in här för att det lyste. Det regnade, och lampan var det enda jag såg.|(한참 있다가, 창 쪽을 턱으로 가리킨다) 창가의 불빛이요. 불이 켜져 있어서 들어왔어요. 비가 왔는데, 보이는 게 그 등불밖에 없었어요.
 Johan|A2|Lampan? Vilken lampa?|등불이요? 무슨 등불?
 Maggan|B2|Den som Stig köpte på en loppmarknad samma vecka som vi skrev på hyreskontraktet. Den har lyst i fönstret varje kväll till klockan nio sedan dess.|스티그가 임대 계약서에 서명한 그 주에 벼룩시장에서 사 온 등이에요. 그날부터 매일 밤 아홉 시까지 저 창가에서 켜져 있었죠.
@@ -107,27 +107,27 @@ Johan|B2|Där har vi det: lampan som har lyst i fyrtio år och nu kanske släcks
 Oskar|B1|Inga kändisar. Det är grannarna som har skrivit på, så det ska vara grannarna som läser.|유명인은 안 돼요. 서명한 건 이웃들이에요. 그러니까 읽는 것도 이웃들이어야죠.
 Johan|B2|Med all respekt, grannar läser sällan särskilt bra inför publik. Det är kända namn som säljer biljetter.|외람되지만, 이웃들은 사람들 앞에서 그다지 잘 읽지 못합니다. 표를 파는 건 알려진 이름이에요.
 Oskar|B1|En författare. Resten är folk härifrån. Annars är det inte Lyktans kväll längre.|(물러서지 않는다) 작가는 한 명. 나머진 이 동네 사람들. 안 그러면 그건 더 이상 Lyktan의 밤이 아니에요.
-Johan|B1|En, då. Jag skickar ett pressmeddelande i kväll — och den här köper jag, förresten.|(잠시 둘이 서로를 본다. 요한이 먼저 고개를 끄덕인다) 한 명으로 하죠. 오늘 밤에 보도자료 보내겠습니다. 그리고 이건 사 가겠습니다. (기울어진 시집 책장에서 얇은 시집 한 권을 뽑아 계산대에 올려놓는다. 마간의 눈썹이 올라간다)
+Johan|B1|En, då. Jag skickar ett pressmeddelande i kväll – och den här köper jag, förresten.|(잠시 둘이 서로를 본다. 요한이 먼저 고개를 끄덕인다) 한 명으로 하죠. 오늘 밤에 보도자료 보내겠습니다. 그리고 이건 사 가겠습니다. (기울어진 시집 책장에서 얇은 시집 한 권을 뽑아 계산대에 올려놓는다. 마간의 눈썹이 올라간다)
 # 장면 4 — 첫날의 숫자
 Ida|A2|Vi är tillbaka! Ahmed har pratat med varenda människa på Hornsgatan.|(오후 4시 20분. 문 닫은 Lyktan의 종이 울린다. 이다와 아메드가 클립보드를 흔들며 들어온다) 우리 왔어! 아메드가 호른스가탄에 있는 사람이란 사람한테는 다 말 걸었어.
 Ahmed|B1|Inte varenda människa. Bara typ hundra, plus en hund som skällde på mig, walla.|다는 아니고요. 한 백 명쯤? 그리고 나한테 짖은 개 한 마리. 진짜로.
 Samir|A1|Hej.|(둘 뒤에서, 공구 가방을 든 사미르가 꾸벅 고개를 숙인다) 안녕하세요.
 Ahmed|A2|Samir? Vad gör du här? Du går ju aldrig ut.|사미르? 너 여기서 뭐 해? 너 원래 밖에 안 나오잖아.
-Samir|B2|Ida skrev att ni behövde någon som kan räkna, och eftersom jag ändå hade ett jobb på Söder i dag tänkte jag att det vore konstigt att inte… alltså, jag räknar gärna.|이다 씨가 숫자 셀 사람이 필요하다고 문자 하셨어요. 마침 오늘 쇠데르에서 일도 있었고, 그래서 안 오는 게 이상할 것 같아서… 그러니까, 세는 거 좋아해요, 형.
+Samir|B2|Ida skrev att ni behövde någon som kan räkna, och eftersom jag ändå hade ett jobb på Söder i dag tänkte jag att det vore konstigt att inte… alltså, jag räknar gärna.|이다 씨가 숫자 셀 사람이 필요하다고 문자 하셨어요. 마침 오늘 쇠데르에서 일도 있었고, 그래서 안 오는 게 이상할 것 같아서… 그러니까, 세는 거 좋아해요.
 Ahmed|A1|Ida skrev?|이다가 문자를 했다고?
 Ida|B1|Sluta stirra, Ahmed. Han är elektriker, han är bra på siffror, och vi har elva fulla listor.|빤히 보지 마, 아메드. 전기 기사잖아. 숫자에 강하다고. 그리고 꽉 찬 서명지가 열한 장이야.
 Samir|A1|Trehundrafyrtiosju.|(12분 뒤. 서명지를 가지런히 모으며) 347.
 Linnea|A1|Trehundrafyrtiosju namn?|347명?
-Samir|B1|Plus två som har skrivit "Kalle Anka". Dem har jag inte räknat.|거기에 '도널드 덕'이라고 쓴 사람이 두 명 더 있어요. 그건 안 셌어요.
+Samir|B1|Plus två som har skrivit ”Kalle Anka”. Dem har jag inte räknat.|거기에 '도널드 덕'이라고 쓴 사람이 두 명 더 있어요. 그건 안 셌어요.
 Maggan|B2|Trehundrafyrtiosju människor som har stannat på gatan för en gammal kvinnas bokhandel. Jag vet inte riktigt vad jag ska göra med mina händer.|(두 손을 계산대 위에 올렸다가, 내렸다가, 다시 올린다) 늙은 여자의 서점 하나 때문에 길에서 걸음을 멈춘 사람이 347명. 손을 어디다 둬야 할지 모르겠구나.
 Ida|A2|Och insamlingen: trettiofyratusen sjuhundrafemtio kronor. Från tvåhundraelva personer.|(휴대폰 화면을 내민다) 그리고 모금은요. 34,750크로나. 211명이 냈어요.
 Ahmed|A1|På en dag!|하루 만에!
 Maggan|B2|Och folk har visst skrivit hälsningar också. Det är bara det att mina glasögon ligger kvar på köksbordet, där de tydligen trivs bättre än på min näsa.|사람들이 인사말도 남겼나 보네. 그런데 내 안경이 집 식탁 위에 있구나. 아무래도 내 코보다 거기가 더 편한가 봐.
-Oskar|A2|Ge mig telefonen. Jag läser.|(린네아가 대답하기 전에, 손을 내민다) 휴대폰 줘. 내가 읽을게.
+Oskar|A2|Ge mig telefonen. Jag läser.|(린네아가 대답하기 전에, 손을 내민다) 휴대폰 주세요. 제가 읽을게요.
 Ahmed|B1|Han läser. Högt, inför folk. Det har jag aldrig sett förut.|(이다에게, 아주 작게) 쟤가 읽는대. 소리 내서, 사람들 앞에서. 저런 거 처음 봐.
-Oskar|B1|"Här köpte jag min första egna bok när jag var sju år. Nu köper min dotter sina här. Tack, Maggan." Lena, Tavastgatan.|(화면 위에 검지를 대고, 한 줄씩. 천천히. 중간에 한 번 멈췄다가 다시) "여기서 일곱 살 때 처음으로 내 책을 샀어요. 이제는 우리 딸이 여기서 책을 사요. 고마워요, 마간." 레나, 타바스트가탄.
+Oskar|B1|”Här köpte jag min första egna bok när jag var sju år. Nu köper min dotter sina här. Tack, Maggan.” Lena, Tavastgatan.|(화면 위에 검지를 대고, 한 줄씩. 천천히. 중간에 한 번 멈췄다가 다시) "여기서 일곱 살 때 처음으로 내 책을 샀어요. 이제는 우리 딸이 여기서 책을 사요. 고마워요, 마간." 레나, 타바스트가탄.
 Maggan|B2|Lena… Hon hade en röd mössa och vägrade gå hem förrän Stig hade läst klart hela kapitlet för henne.|(가게 안이 조용하다) 레나… 빨간 모자를 쓰고 다녔지. 스티그가 한 장(章)을 끝까지 읽어 주기 전엔 절대 집에 안 가겠다고 버티던 아이였어.
-Linnea|B2|Om vi räknar efter har vi ett datum, en journalist som vi inte riktigt litar på, Bosses blommor och en Gunnel som redan övar på Lagerlöf. Det enda som fattas är de som faktiskt ska stå där framme.|(눈가를 손등으로 훔치고, 일부러 사무적인 목소리로) 정리해 보면, 날짜 있고, 별로 믿음은 안 가는 기자 연줄 있고, 보세 씨 꽃 있고, 벌써 라겔뢰프 연습 중인 군넬 씨 있고. 빠진 건 실제로 저 앞에 서서 읽을 사람들뿐이에요.
+Linnea|B2|Om vi räknar efter har vi ett datum, en presskontakt som vi inte riktigt litar på, Bosses blommor och en Gunnel som redan övar på Lagerlöf. Det enda som fattas är de som faktiskt ska stå där framme.|(눈가를 손등으로 훔치고, 일부러 사무적인 목소리로) 정리해 보면, 날짜 있고, 별로 믿음은 안 가는 기자 연줄 있고, 보세 씨 꽃 있고, 벌써 라겔뢰프 연습 중인 군넬 씨 있고. 빠진 건 실제로 저 앞에 서서 읽을 사람들뿐이에요.
 Maggan|A2|Och vem ska läsa högt?|(어린이 코너, 스티그가 토요일마다 앉던 자리를 본다. 그러고는 천천히 고개를 돌린다) 그럼 누가 소리 내어 읽을까? (아메드, 이다, 린네아, 사미르 — 한 사람씩, 모두의 시선이 휴대폰을 든 채 서 있는 오스카르에게 가 닿는다)
 @@footer
 ## 이번 화의 표현
@@ -142,7 +142,7 @@ Maggan|A2|Och vem ska läsa högt?|(어린이 코너, 스티그가 토요일마�
 | `B1` | **Det är Linnea och jag som bestämmer.** | 정하는 건 린네아랑 나야. | 분열문 *Det är X som…* = ~하는 건 바로 X다. 강조하고 싶은 말을 앞으로 뺀다 |
 | `B1` | **Det kan jag leva med.** | 그 정도면 받아들일 수 있어. | 직역 "그것과 함께 살 수 있다". 완벽하진 않아도 수용할 때. 목적어 *det*가 앞에 나와 V2 어순 |
 | `B2` | **Jag är kanske inte din favoritperson, men jag vet hur man får medierna intresserade.** | 제가 당신이 좋아하는 사람은 아니겠지만, 언론이 관심 갖게 만드는 법은 압니다. | *få + 목적어 + 형용사/동사* = ~를 …하게 만들다. *hur man…* 간접의문문은 평서문 어순 |
-| `B2` | **Den här butiken har klarat sig på egna ben i fyrtio år.** | 이 가게는 40년 동안 제 발로 서 왔어. | *klara sig* = 혼자 해내다(재귀동사), *stå/klara sig på egna ben* = 자립하다 |
+| `B2` | **Den här butiken har stått på egna ben i fyrtio år.** | 이 가게는 40년 동안 제 발로 서 왔어. | *stå på egna ben* = 자립하다(직역: 제 다리로 서다). 현재완료 + *i fyrtio år* = 40년 동안 계속 |
 | `B2` | **Ingen journalist har någonsin blivit rörd av en tom lista.** | 빈 서명지에 감동한 기자는 이제껏 없었어. | 부정 주어 *ingen*과 *någonsin*(한 번이라도)의 조합. *bli rörd* = 감동받다(수동적 상태 변화) |
 
 ## 문화 메모
@@ -152,4 +152,4 @@ Maggan|A2|Och vem ska läsa högt?|(어린이 코너, 스티그가 토요일마�
 - **Selma Lagerlöf** — 『닐스의 신기한 모험』을 쓴 작가로, 1909년 여성 최초로 노벨 문학상을 받았다. 스웨덴의 은퇴한 국어 교사라면 낭독회에서 가장 먼저 떠올릴 법한 이름이다.
 
 ## 다음 화 예고 — 10화 *Svalan och Höga kusten* (스발란과 북쪽의 제안)
-4월 말, 롱홀멘 조선소. 스발란의 선체에 마지막 타르가 스며드는 오후, 오스카르의 휴대폰이 울린다. 회르뇌산드 해양박물관장이다. 회가쿠스텐의 역사적인 범선 복원을 이끌어 달라는, 2년짜리 제안. "Två år?" 아메드는 대패를 내려놓는다. "Det här är ju ditt drömjobb, len!" 이번엔 오스카르가 망설이지 않는다. 그는 곧장 린네아에게 전화를 건다. "Jag ringde dig direkt. Jag ville inte göra samma misstag som du." 처음으로, 두 사람의 꿈이 서로 반대 방향을 가리킨다.
+4월 말, 롱홀멘 조선소. 스발란의 선체에 마지막 타르가 스며드는 오후, 오스카르의 휴대폰이 울린다. 회르뇌산드 해양박물관장이다. 회가쿠스텐의 역사적인 범선 복원을 이끌어 달라는, 2년짜리 제안. "Två år?" 오스카르가 되묻는다. "Det här är ju ditt drömjobb, len!" 아메드가 타르 장갑 낀 손으로 그의 어깨를 붙잡는다. 이번엔 오스카르가 망설이지 않는다. 그는 곧장 린네아에게 전화를 건다. "Jag ringde dig direkt. Jag ville inte göra samma misstag som du." 처음으로, 두 사람의 꿈이 서로 반대 방향을 가리킨다.

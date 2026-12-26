@@ -61,7 +61,7 @@ Oskar|A1|Vet inte.|몰라.
 Ahmed|B1|Vad menar du, vet inte? Du fick väl hennes nummer?|모른다니 무슨 소리야? 번호는 받았겠지?
 Oskar|A1|Nä.|아니.
 Ahmed|B1|Du har ju inte ens frågat om hennes nummer?!|너 설마 번호도 안 물어본 거야?!
-Oskar|B1|Det kändes inte rätt. Vi hade precis träffats, och Maggan som äger bokhandeln stod och lyssnade. I morse ställde hon typ tjugo frågor till mig.|그럴 분위기가 아니었어. 막 만난 사이였고, 서점 주인 마간이 옆에서 다 듣고 있었다고. 오늘 아침엔 나한테 질문을 한 스무 개는 했어.
+Oskar|B1|Det kändes inte rätt. Vi hade precis träffats, och Maggan som äger bokhandeln stod och lyssnade. I morse ställde hon säkert tjugo frågor till mig.|그럴 분위기가 아니었어. 막 만난 사이였고, 서점 주인 마간이 옆에서 다 듣고 있었다고. 오늘 아침엔 나한테 질문을 한 스무 개는 했어.
 Ahmed|A1|Om vad?|뭐에 대해?
 Oskar|B1|Om allt. Hur gammal jag är. Om jag är gift. Om jag har flickvän.|전부 다. 몇 살인지. 결혼했는지. 여자친구 있는지.
 Ahmed|B1|Haha! Hon testar dig, len. Hon kollar om du är bra nog för hennes kompis.|하하! 너 시험당한 거야. 네가 자기 친구한테 어울리는 놈인지 확인한 거지.
@@ -105,7 +105,7 @@ Ida|B1|Då blir det pinsamt. Det har ingen dött av.|그럼 어색한 거지. �
 Linnea|B1|Det säger du som jobbar på akuten.|응급실에서 일하는 사람이 할 말은 아니지 않아?
 Ida|B1|Precis. Därför vet jag. Och en sak till: ta inte på dig den gröna koftan.|그러니까 하는 말이야. 그래서 아는 거고. 그리고 하나 더. 그 초록 카디건 입지 마.
 Linnea|A2|Vad är det för fel på min kofta?|내 카디건이 뭐가 어때서?
-Ida|B2|Ingenting, om man vill se ut som en bibliotekarie som har gett upp om kärleken.|아무 문제 없지. 사랑을 포기한 사서처럼 보이고 싶다면.
+Ida|B2|Ingenting, om man vill se ut som en bibliotekarie som har gett upp hoppet om kärleken.|아무 문제 없지. 사랑을 포기한 사서처럼 보이고 싶다면.
 Linnea|B1|Men det var ju tack vare koftan som han trodde att jag jobbade där!|근데 그 카디건 덕분에 그 사람이 날 직원으로 착각한 거라고!
 # 장면 4 — 교차 편집: 조선소 / 이다의 부엌, 토요일 저녁
 Ahmed|A2|Elvira står på land. Bra jobbat, len. Vad är det där för papper?|(조선소, 해 질 녘) 엘비라 육지에 올렸다. 수고했어. 근데 그 종이는 뭐야?
@@ -137,10 +137,10 @@ Oskar|A1|Fyrahundratolv sidor. På fem dagar.|사백십이 쪽. 닷새 만에.
 | `A1` | **Hur gammal är du?** | 몇 살이에요? | 나이를 묻는 기본 의문문. 대답은 숫자만: *Trettioett.* |
 | `A1` | **Är du gift?** | 결혼했어요? | *är du + 형용사?* 형태의 예/아니오 질문 |
 | `A2` | **Jag glömde boken igår.** | 어제 책을 두고 갔어요. | *glömma → glömde* (과거형), *boken* = 그 책 (한정형) |
-| `A2` | **Vad heter du i efternamn?** | 성이 뭐예요? | *förnamn* 이름 / *efternamn* 성 |
+| `A2` | **Jag var tvungen att hämta en sak först.** | 먼저 뭘 좀 가지러 가야 했어. | *vara tvungen att + 동사* = ~해야 했다 (어쩔 수 없이). *var* = *är*의 과거형 |
 | `B1` | **Hon brukar komma hit på torsdagar.** | 그녀는 목요일마다 여기 오곤 해요. | *bruka + 동사* = ~하곤 하다 (습관). *på torsdagar* = 목요일마다 |
 | `B1` | **Du har ju inte ens frågat om hennes nummer?!** | 너 번호도 안 물어본 거야?! | *ju* (뻔한 걸 강조), *inte ens* = ~조차 안 |
-| `B1` | **Det har ingen dött av.** | 그걸로 죽은 사람은 없어. | "별일 아니야"라는 관용 표현. 목적어 *det*이 문장 앞에 온 V2 어순 |
+| `B1` | **Det har ingen dött av.** | 그걸로 죽은 사람은 없어. | "별일 아니야"라는 관용 표현. 전치사 *av*의 목적어 *det*이 문장 앞에 나오고 *av*는 뒤에 남는 V2 어순 |
 | `B2` | **Det vore synd att låta tillfället gå förbi.** | 기회를 그냥 흘려보내면 아깝잖아요. | *vore* (가정법), *låta + 목적어 + 동사* = ~하게 두다 |
 | `B2` | **Innan jag visste ordet av…** | 정신 차려 보니 / 어느새 | 관용구. 직역하면 "그 말을 알기도 전에" |
 | `B2` | **Om jag hade väntat…, skulle jag fortfarande sitta…** | 내가 기다렸다면 아직도 ~하고 있을 거야 | 과거 사실의 반대 가정: *om + hade + 과거분사, skulle + 동사* |

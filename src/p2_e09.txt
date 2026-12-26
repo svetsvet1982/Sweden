@@ -9,19 +9,19 @@
 Linnea|A1|Nej. Jag är trött.|(1월 18일 일요일 오후 3시 40분. 창밖은 이미 캄캄하다. 계단 네 층을 올라온 오스카르가 문을 두드린 지 한참 만에 문이 열린다. 이불을 머리끝까지 뒤집어쓴 린네아가 서 있다) 아니. 나 피곤해.
 Oskar|A2|Jag har inte frågat något än.|아직 아무것도 안 물어봤는데.
 Linnea|A2|Jag vet. Jag svarar i förväg.|알아. 미리 대답하는 거야.
-Oskar|A2|Det är mörkt här inne. Får jag tända?|(안으로 들어서며) 여기 안 깜깜하다. 불 켜도 돼?
+Oskar|A2|Det är mörkt här inne. Får jag tända?|(안으로 들어서며) 여기 안이 깜깜하네. 불 켜도 돼?
 Linnea|A1|Nej! Inte taklampan.|안 돼! 천장 등은 말고.
 Oskar|A1|Okej.|(불을 켜지 않고, 현관에서 신발을 벗는다) 알았어.
 Linnea|A1|Vad är klockan?|몇 시야?
 Oskar|A1|Kvart i fyra.|네 시 15분 전.
 Linnea|A2|Solen gick ner klockan tre. Klockan tre, Oskar!|(침대로 돌아가 털썩 엎어진다) 해가 세 시에 졌어. 세 시라고, 오스카르!
 Oskar|B1|Jo. Det är januari, och då brukar solen ha bråttom.|응. 1월이잖아. 1월엔 해가 원래 바빠.
-Linnea|B2|Jag har legat här sedan i torsdags, och det värsta är inte att jag inte har jobbat, utan att jag inte ens har orkat ha dåligt samvete för det förrän nu.|목요일부터 여기 누워 있었어. 제일 최악인 건 일을 안 한 게 아니라, 지금까지 그거 때문에 죄책감 느낄 기운조차 없었다는 거야.
+Linnea|B2|Jag har legat här sedan i torsdags, och det värsta är inte att jag inte har jobbat, utan att jag inte ens har orkat ha dåligt samvete för det förrän nu.|목요일부터 여기 누워 있었어. 최악인 건 일을 안 한 게 아니라, 지금까지 그거 때문에 죄책감 느낄 기운조차 없었다는 거야.
 Oskar|A2|Har du fått nåt i dig i dag?|오늘 뭐라도 먹었어?
 Linnea|A2|Nu låter du som din farmor.|지금 너 할머니처럼 말한다.
 Oskar|B1|Hon ringde i morse, som varje söndag, och frågade samma sak. Jag sa att jag skulle gå hit.|아침에 전화하셨어, 일요일마다 그러시잖아. 똑같은 걸 물으셨지. 여기 간다고 했어.
 Linnea|A2|Och vad sa hon?|그래서 뭐라셨어?
-Oskar|A2|"Ta mä dej soppa åt jänta, pojk."|"그 처자한테 수프 가져가라, 얘야."
+Oskar|A2|”Ta mä dej soppa åt jänta, pojk.”|"그 처자한테 수프 가져가라, 얘야."
 Linnea|A1|Har du soppa?|수프 있어?
 Oskar|B1|I väskan. Ärtsoppa. Det är visserligen inte torsdag, men det får gå.|가방에. 완두콩 수프. 목요일은 아니지만, 뭐 봐주자.
 Linnea|B1|Jag är inte hungrig. Jag har inte varit hungrig sedan i torsdags.|배 안 고파. 목요일부터 배고픈 적이 없어.
@@ -43,13 +43,13 @@ Linnea|B2|Jag har suttit med den första meningen i tre dagar. Det finns ett kor
 Oskar|A1|Vilket ord?|무슨 단어?
 Linnea|B2|Pogeunhada. Det beskriver en värme som är mjuk och trygg på samma gång, ungefär som när man kryper ner under ett tjockt täcke en kall kväll.|포근하다. 부드러우면서 동시에 안심이 되는 따뜻함이야. 추운 저녁에 두꺼운 이불 속으로 파고들 때 같은.
 Oskar|A1|Varm, då?|그럼 varm은?
-Linnea|B2|Nej, "varm" är för platt, och "ombonad" låter som en inredningstidning från åttiotalet. Jag hittar inget ord som inte är antingen för litet eller för fint.|아니, varm은 너무 밋밋하고, ombonad는 80년대 인테리어 잡지 같아. 너무 작거나 너무 고상하거나, 둘 중 하나가 아닌 단어가 없어.
+Linnea|B2|Nej, ”varm” är för platt, och ”ombonad” låter som en inredningstidning från åttiotalet. Jag hittar inget ord som inte är antingen för litet eller för fint.|아니, varm은 너무 밋밋하고, ombonad는 80년대 인테리어 잡지 같아. 너무 작거나 너무 고상하거나, 둘 중 하나가 아닌 단어가 없어.
 Oskar|A1|Jaha.|그렇군.
 Linnea|B1|Men det är inte bara ordet. Det är allt. Jag är trött hela tiden, fast jag sover tio timmar.|근데 단어만 문제가 아니야. 전부 다야. 열 시간을 자는데도 계속 피곤해.
 Oskar|B2|Det låter som vintermörkret. När ljuset försvinner så tidigt kommer kroppens klocka i otakt, och då blir man trött hur mycket man än sover.|겨울 어둠 탓 같다. 빛이 그렇게 일찍 사라지면 몸속 시계가 엇나가거든. 그럼 아무리 자도 피곤해.
 Linnea|B1|Ida säger samma sak. Hon har skickat sms varje dag sedan nyår.|이다 언니도 똑같은 말 해. 새해부터 매일 문자 보내.
 Oskar|A2|Vad skriver hon?|뭐라고 보내는데?
-Linnea|B2|"Ta D-vitamin, gå ut mitt på dagen och skyll inte på dig själv – det är inte du som är fel, det är solen som inte gör sitt jobb." Hon låter som en broschyr från vårdcentralen.|"비타민 D 먹고, 한낮에 밖에 나가고, 자기 탓 하지 마. 네가 잘못된 게 아니라 해가 일을 안 하는 거야." 보건소 안내 책자 같아.
+Linnea|B2|”Ta D-vitamin, gå ut mitt på dagen och skyll inte på dig själv – det är inte du som är fel, det är solen som inte gör sitt jobb.” Hon låter som en broschyr från vårdcentralen.|"비타민 D 먹고, 한낮에 밖에 나가고, 자기 탓 하지 마. 네가 잘못된 게 아니라 해가 일을 안 하는 거야." 보건소 안내 책자 같아.
 Oskar|B1|Hon har rätt, fast hon säger det som en sjuksköterska.|맞는 말이야. 간호사처럼 말해서 그렇지.
 Linnea|B2|Jag vet att det finns ett namn för det, årstidsbunden depression, men jag tycker inte att jag har rätt att kalla det så bara för att jag inte orkar översätta en mening.|그런 걸 부르는 이름이 있다는 건 알아. 계절성 우울증. 근데 문장 하나 번역할 기운이 없다고 그렇게 부를 자격이 나한테 있는 것 같지 않아.
 Oskar|A2|Du behöver inte ha rätt. Du är trött.|자격 같은 거 없어도 돼. 넌 피곤한 거야.
@@ -73,7 +73,7 @@ Linnea|A1|Ljug inte.|거짓말하지 마.
 Oskar|A2|Lite. Under allt det andra.|조금. 다른 냄새들 밑에.
 # 장면 3 — 오스카르 선생님의 *mys* 수업
 Linnea|A2|Du är snäll, Oskar.|(식탁 의자에 이불째 앉으며, 작게) 너 착하다, 오스카르.
-Oskar|B1|Kommer du ihåg att jag lovade dig ett ord i december? När det blev riktigt mörkt.|12월에 내가 단어 하나 약속한 거 기억해? 정말 어두워지면 알려 주겠다고.
+Oskar|B1|Kommer du ihåg att jag lovade dig ett ord i december? Ett ord för när det blev riktigt mörkt.|12월에 내가 단어 하나 약속한 거 기억해? 정말 어두워지면 알려 주겠다고.
 Linnea|A1|Ja! Nu?|응! 지금?
 Oskar|B1|Du har inte sett solen på en vecka. Då är det mörkt nog.|너 일주일째 해 못 봤잖아. 그럼 충분히 어두운 거야.
 Linnea|A1|Vilket ord?|무슨 단어?
@@ -93,8 +93,8 @@ Oskar|B2|Svenskar bränner fler stearinljus per person än nästan alla andra i 
 Linnea|A1|Fint.|(창턱의 참나무 등불 옆으로, 책장 위로, 식탁 위로 티라이트가 하나씩 켜진다) 예쁘다.
 Oskar|A2|Lektion tre: filt. Sätt dig i soffan.|3교시: 담요. 소파에 앉아.
 Linnea|B1|Jag har haft filten på mig hela dagen. Är jag redan bäst i klassen?|나 하루 종일 이불 두르고 있었는데. 벌써 반에서 1등이야?
-Oskar|B2|Nej, för du har legat under den och skämts. Det är skillnad på att gömma sig under en filt och att sitta i den för att man vill.|아니. 넌 그 밑에 누워서 자책하고 있었잖아. 이불 밑에 숨는 거랑, 원해서 이불 두르고 앉아 있는 건 달라.
-Linnea|A2|Okej. Det var faktiskt bra sagt.|…그건 진짜 좋은 말이다.
+Oskar|B2|Nej, för du har legat under den och skämts. Det är skillnad på att gömma sig under en filt och att sitta med den om sig för att man vill.|아니. 넌 그 밑에 누워서 자책하고 있었잖아. 이불 밑에 숨는 거랑, 원해서 이불 두르고 앉아 있는 건 달라.
+Linnea|A2|Okej. Det var faktiskt bra sagt.|그래. 그건 진짜 좋은 말이다.
 Oskar|A2|Lektion fyra: ät soppan. Långsamt.|(소파 앞 낮은 탁자에 수프 그릇을 놓는다) 4교시: 수프 먹어. 천천히.
 Linnea|A1|Mm. Gott.|음. 맛있다.
 Oskar|B2|Och nu kommer det svåraste: du får varken prata om jobbet eller ligga och tänka på vad du borde ha gjort i stället.|이제 제일 어려운 거. 일 얘기 금지. 대신 뭘 했어야 했는지 누워서 생각하는 것도 금지.
@@ -104,7 +104,7 @@ Linnea|B2|Men på Instagram handlar det om exakt det: perfekta ljus, perfekta ka
 Oskar|B2|Då är det inte mys längre. Det är tillåtet att bara vara, utan att prestera.|그럼 그건 더 이상 뮈스가 아니야. 그냥 있어도 돼. 뭘 해내지 않아도.
 Linnea|B1|Utan att prestera. Det har ingen sagt till mig förut.|(한참 촛불을 본다) 뭘 해내지 않아도. 그런 말, 아무도 해 준 적 없어.
 Oskar|A2|Inte ens Ida?|이다 언니도?
-Linnea|B2|Ida säger "vila", men hon säger det som om vilan vore ännu en uppgift som man ska bocka av på en lista.|언니는 "쉬어"라고 하는데, 마치 쉬는 것도 리스트에 체크해야 할 일 하나인 것처럼 말해.
+Linnea|B2|Ida säger ”vila”, men hon säger det som om vilan vore ännu en uppgift som man ska bocka av på en lista.|언니는 "쉬어"라고 하는데, 마치 쉬는 것도 리스트에 체크해야 할 일 하나인 것처럼 말해.
 Oskar|A2|Det är ingen uppgift. Du gör det redan.|그건 할 일이 아니야. 넌 지금 벌써 하고 있어.
 Linnea|B1|Vänta. Mysig. Det är ju det ordet jag har letat efter i tre dagar!|(숟가락을 든 채 굳는다) 잠깐. mysig. 내가 사흘 동안 찾던 단어가 그거잖아!
 Oskar|A2|Du pratar om jobbet.|너 일 얘기 한다.
@@ -128,14 +128,14 @@ Oskar|B1|En timme. Jag läste kapitel sex under tiden. Utan din röst.|한 시�
 Linnea|A1|Själv?!|혼자?!
 Oskar|B1|Två sidor. Det tog hela timmen, och jag fick börja om på nästan varje rad. Men ingen läste för mig.|두 쪽. 한 시간 꼬박 걸렸고, 거의 줄마다 처음부터 다시 읽었어. 그래도 아무도 대신 안 읽어 줬어.
 Linnea|A2|Jag är så stolt över dig.|(눈이 젖는다. 이불 속에서 그의 손을 찾아 꼭 쥔다) 너무 자랑스러워.
-Oskar|B1|Isen har lagt sig. Kan du åka skridskor?|(잠깐 쑥스러운 듯 창밖을 보다가, 휴대폰을 꺼내 아메드가 보낸 사진 — 하얗게 얼어붙은 멜라렌 호수 — 을 그녀 앞에 내민다) 얼음이 얼었어. 스케이트 탈 줄 알아?
+Oskar|B1|Isen har lagt sig. Kan du åka skridskor?|(잠깐 쑥스러운 듯 창밖을 보다가, 휴대폰을 꺼내 아메드가 보낸 사진 — 꽁꽁 얼어붙은 멜라렌 호수 — 을 그녀 앞에 내민다) 얼음이 얼었어. 스케이트 탈 줄 알아?
 @@footer
 ## 이번 화의 표현
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
 | `A1` | **Jag är trött.** | 나 피곤해. | *trött* = 피곤한. 복수 주어면 *Vi är trötta.* "지겹다"는 *Jag är trött på det.* (*trött på* + 대상) |
-| `A1` | **Vad är klockan? — Kvart i fyra.** | 몇 시야? — 네 시 15분 전. | *kvart i* = ~시 15분 전, *kvart över* = ~시 15분. *halv fyra*는 3시 반(4시를 향해 절반)이니 주의 |
+| `A1` | **Vad är klockan? – Kvart i fyra.** | 몇 시야? — 네 시 15분 전. | *kvart i* = ~시 15분 전, *kvart över* = ~시 15분. *halv fyra*는 3시 반(4시를 향해 절반)이니 주의 |
 | `A2` | **Solen gick ner klockan tre.** | 해가 세 시에 졌어. | *gå ner – gick ner – har gått ner* (불규칙). 해가 뜨다는 *gå upp*. 시각 앞엔 *klockan* |
 | `A2` | **Har du fått nåt i dig?** | 뭐라도 좀 먹었어? | 직역 "뭔가 몸속에 넣었니?" — 걱정이 담긴 구어 표현. *nåt* = *något*의 구어 |
 | `A2` | **Lektion ett: stäng datorn.** | 1교시: 노트북 덮어. | 명령형 = 동사 어간: *stänga → stäng, tända → tänd, sätta sig → sätt dig, äta → ät* |
@@ -152,4 +152,4 @@ Oskar|B1|Isen har lagt sig. Kan du åka skridskor?|(잠깐 쑥스러운 듯 창�
 - **양초의 나라** — 북유럽은 1인당 양초 소비가 유럽 최상위권이다. 스웨덴에선 10월부터 3월까지 창가와 식탁에 *värmeljus*(티라이트)나 *stearinljus*(양초)를 켜 두는 집이 많고, 수십~백 개짜리 대용량 티라이트 봉지가 마트에서 흔히 팔린다.
 
 ## 다음 화 예고 — 10화 *Långfärdsskridskor* (장거리 스케이트)
-1월 말 토요일, 멜라렌 호수가 하얗게 얼었다. 스웨덴 사람들은 자연 얼음 위를 수십 킬로미터씩 달리는 *långfärdsskridskor*를 탄다. 목에 거는 얼음 송곳(*isdubbar*), 구명 로프, 얼음 두께를 재는 지팡이 — 오스카르의 안전 강의는 길고, 린네아는 일어서자마자 넘어진다. "Jag ramlade igen." 얼음이 내는 소리로 두께를 읽는 법, 보온병 커피, 그리고 얼음 위에 나란히 누워 올려다본 하늘. 그곳에서 처음으로 "미래"라는 단어가 나온다. "Man måste lita på isen, men aldrig blint."
+1월 말 토요일, 멜라렌 호수가 눈 없이 까맣게 얼었다. 스웨덴 사람들은 자연 얼음 위를 수십 킬로미터씩 달리는 *långfärdsskridskor*를 탄다. 목에 거는 얼음 송곳(*isdubbar*), 구명 로프, 얼음 두께를 재는 지팡이 — 오스카르의 안전 강의는 길고, 린네아는 넘어지고 또 넘어진다. "Jag ramlade igen." 얼음이 내는 소리로 두께를 읽는 법, 보온병 커피, 그리고 얼음 위에 나란히 누워 올려다본 하늘. 그곳에서 처음으로 "미래"라는 단어가 나온다. "Man måste lita på isen, men aldrig blint."

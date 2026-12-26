@@ -4,7 +4,7 @@
 @meta 장소|우퇴(Utö) 섬 — 그루브브뤼간(Gruvbryggan) 선착장에서 걸어서 20분, 작은 만 위 언덕의 마간의 빨간 오두막(스티그 집안의 여름 별장): 집 뒤 풀밭 → 마당의 메이폴 → 사과나무 아래 긴 식탁 → 밤의 풀밭과 손님용 오두막
 @meta 등장인물|**Linnea** (린네아, 28) · **Oskar** (오스카르, 31) · **Maggan** (마간, 68) · **Ida** (이다, 32) · **Samir** (사미르, 29) · **Ahmed** (아메드, 32) · **Leila** (레일라, 31) · **Nour** · **Adam** (누르·아담, 4살 쌍둥이) · **Sara** (사라, 35) · **Elsa** (엘사, 9)
 @intro **지난 이야기 — 4부 2화** 6월 13일 토요일, 롱홀멘. 25년 넘게 물에 닿지 않았던 스발란이 마침내 진수했다. 판자 틈으로 물이 새어 들어왔지만 오스카르는 태연했다 — "Hon måste svälla." 그날 저녁 린네아는 처음으로 키를 잡고 베스테르브론 밑을 지나 멜라렌 서쪽까지 나아갔다. 해 질 녘, 오스카르는 돛대 밑 1크로나 동전과 참나무에 새겨진 "H.L. O.L."의 이야기를 들려주었다. "Varje planka jag bytt ut har varit ett sätt att prata med honom." 린네아는 여름 목록 1번에 줄을 그었고, 그 순간 마간의 문자가 왔다. "Midsommar på Utö. Alla är välkomna. Kram, M."
-@intro 엿새 뒤, 미드섬머 이브. 스웨덴 사람들이 1년 중 가장 기다리는 금요일이다. Lyktan 문에는 "Glad midsommar! Stängt till måndag."라는 마간의 손글씨가 붙어 있다. 아침 일찍 통근열차로 베스테르하닝에까지, 버스로 오르스타 브뤼가(Årsta brygga)까지, 거기서 하얀 군도 여객선(Waxholmsbolaget)을 타고 섬과 섬 사이를 한 시간 가까이. 열한 명이 배에서 내린다. 그리고 그들 모두 처음 듣는 이야기 — 마간에게 섬의 여름 집이 있다. 여름 목록 2번, "섬에서 미드섬머". 출국까지 꼭 10주.
+@intro 엿새 뒤, 미드섬머 이브. 스웨덴 사람들이 1년 중 가장 기다리는 금요일이다. Lyktan 문에는 "Glad midsommar! Stängt till måndag."라는 마간의 손글씨가 붙어 있다. 아침 일찍 통근열차로 베스테르하닝에까지, 버스로 오르스타 브뤼가(Årsta brygga)까지, 거기서 하얀 군도 여객선(Waxholmsbolaget)을 타고 섬과 섬 사이를 한 시간 가까이. 열 명이 배에서 내린다. 그리고 그들 모두 처음 듣는 이야기 — 마간에게 섬의 여름 집이 있다. 여름 목록 2번, "섬에서 미드섬머". 출국까지 꼭 10주.
 # 장면 1 — 빨간 오두막과 꽃 핀 풀밭
 Maggan|A1|Glad midsommar! Välkomna till Utö!|(6월 19일 금요일 오전 11시 반. 하얀 모서리 장식을 두른 작은 빨간 오두막, 하얀 나무 대문 앞. 밀짚모자에 앞치마 차림의 마간이 두 팔을 벌린다. 마간은 어제 먼저 섬에 들어왔다) 미드섬머 축하해요! 우퇴에 온 걸 환영해요!
 Elsa|A1|Glad midsommar, Maggan!|(배낭을 멘 채 대문을 향해 달려간다) 미드섬머 축하해요, 마간 할머니!
@@ -24,7 +24,7 @@ Leila|B1|Ja, för att den liknar den vita kragen som präster hade förr. Ser du
 Nour|A2|Jag har en blå! Den ser ut som en liten klocka.|(작은 주먹을 펴 보인다) 나 파란 거 찾았어! 작은 종처럼 생겼어.
 Linnea|B1|Blåklocka, precis. Den har jag älskat sedan jag var lika liten som du.|블로클로카(blåklocka), 맞아. 나 너만 할 때부터 이 꽃 좋아했어.
 Elsa|A2|Och de gula där borta? De glänser som smör.|그럼 저기 노란 건요? 버터처럼 반짝여요.
-Ida|B1|Smörblommor. Om man håller en under hakan på någon och det lyser gult, så betyder det att den personen gillar smör.|미나리아재비(smörblomma)야. 누구 턱 밑에 하나 대 봤는데 노랗게 비치면, 그 사람은 버터를 좋아한다는 뜻이야.
+Ida|B1|Smörblommor. Om man håller en under hakan på någon och det lyser gult, så betyder det att den personen gillar smör.|미나리아재비(smörblomma)야. 누구 턱 밑에 하나 대서 노랗게 비치면, 그 사람은 버터를 좋아한다는 뜻이야.
 Adam|A1|Gör det på mig!|(턱을 쭉 내민다) 나 해 줘!
 Ida|B1|Gult! Det betyder att du gillar smör, precis som jag misstänkte.|(아담의 턱 밑에 꽃을 대고) 노랗다! 버터 좋아한다는 뜻이야. 내 그럴 줄 알았어.
 Elsa|B1|Linnea, mamma berättade i söndags att du ska bo i Korea ett helt år. Är det sant?|(보라색 꽃 한 줄기를 손에 든 채 갑자기 조용해진다) 린네아 언니, 지난 일요일에 엄마가 그러는데, 언니가 한국에서 1년 동안 산대요. 진짜예요?
@@ -42,8 +42,8 @@ Maggan|B2|Stig gjorde den den första sommaren vi firade här, sjuttiosex. Han p
 Samir|B1|Den är tung. Vi behöver minst fyra personer för att resa den, och då räknar jag inte barnen.|무거워요. 세우려면 적어도 네 명은 있어야 돼요. 애들은 빼고 센 거예요.
 Ahmed|A2|Jag tränar ju. Jag tar toppen!|나 요즘 운동하잖아. 꼭대기는 내가 잡는다!
 Leila|B1|Ahmed, nej. Förra gången du lyfte något tungt låg du på soffan i tre dagar.|아메드, 안 돼. 지난번에 뭐 무거운 거 들었다가 사흘 동안 소파에 누워 있었잖아.
-Oskar|A2|Alla tar i. När jag säger nu.|다들 잡아요. 내가 '지금' 하면.
-Ida|A1|Vi är redo!|준비됐어요!
+Oskar|A2|Alla tar i. När jag säger nu.|다들 잡아요. 제가 '지금' 하면.
+Ida|A1|Vi är redo!|준비됐어!
 Oskar|A1|Nu!|지금!
 Elsa|A2|Den står! Den står! Och kransarna sitter kvar!|(기둥이 흔들리다가 똑바로 선다. 양쪽 고리에 매단 화관 두 개가 빙그르 돈다) 섰다! 섰어요! 화관도 그대로 붙어 있어요!
 Maggan|B2|Det är första gången på nio år som den står upp. Stig hade sagt att den aldrig sett bättre ut, och sedan hade han klagat på att den lutar.|(앞치마에 손을 닦으며, 한동안 기둥을 올려다본다) 9년 만에 처음으로 서 있는 거야. 스티그였으면 이렇게 멋진 적이 없었다고 했겠지. 그러고는 기울었다고 투덜댔을 거고.
@@ -56,8 +56,8 @@ Nour|A1|Den hoppar! Den säger kvack!|폴짝 뛰는 거! 개굴개굴 하는 거
 Sara|B2|Man hoppar runt stången som grodor och låtsas att man saknar både öron och svansar, vilket är hela poängen med sången.|(쌍둥이 손을 잡아 원을 만들며) 기둥 둘레를 개구리처럼 뛰면서, 귀도 꼬리도 없는 척하는 거야. 그게 이 노래의 핵심이지.
 Linnea|B2|Asså, jag har översatt romaner på fyrahundra sidor, men jag har aldrig lyckats förklara den här dansen för en enda koreansk vän utan att hen tror att jag skojar.|아니, 나 400쪽짜리 소설도 번역했는데, 이 춤은 한국 친구한테 설명할 때마다 다들 내가 농담하는 줄 알더라.
 Ida|A2|Sluta prata. Sjung!|그만 떠들고. 노래해!
-Elsa|A2|"Små grodorna, små grodorna är lustiga att se!"|(손을 잡은 원이 돌기 시작한다) "작은 개구리들, 작은 개구리들, 보기만 해도 우스워!"
-Ahmed|A2|"Ej öron, ej öron, ej svansar hava de!"|(가사를 반쯤 틀리면서도 제일 크게) "귀도 없고, 귀도 없고, 꼬리도 없다네!"
+Elsa|A2|”Små grodorna, små grodorna är lustiga att se!”|(손을 잡은 원이 돌기 시작한다) "작은 개구리들, 작은 개구리들, 보기만 해도 우스워!"
+Ahmed|A2|”Ej öron, ej öron, ej svansar hava de!”|(가사를 반쯤 틀리면서도 제일 크게) "귀도 없고, 귀도 없고, 꼬리도 없다네!"
 Adam|A1|Kou ack ack ack!|(쪼그려 앉아 폴짝 뛰며) 꾸악 꽉 꽉 꽉!
 Linnea|A2|Oskar, du måste hoppa! Alla hoppar!|(원 밖에서 팔짱을 끼고 서 있는 오스카르를 향해) 오스카르, 너도 뛰어야지! 다 뛰잖아!
 Oskar|A1|Nä.|아니.
@@ -67,7 +67,7 @@ Ahmed|B1|Jag lovar att jag inte filmar. Det är Leila som filmar, och henne våg
 Leila|B1|Redan klart. Jag har filmat sedan första hoppet, så det är för sent.|(휴대폰을 흔들어 보인다) 이미 다 찍었어요. 첫 점프부터 찍고 있었으니까, 이미 늦었어요.
 Samir|A2|Han hoppade högre än alla barnen. Jag tittade noga.|(노래가 끝나고) 형이 애들보다 더 높이 뛰었어요. 제가 잘 봤어요.
 Ida|B1|Samir, du har inte hoppat en enda gång, fast du stod närmast stången hela tiden.|사미르, 너는 내내 기둥 제일 가까이 서 있었으면서 한 번도 안 뛰었잖아.
-Samir|B2|Jag hade tänkt hoppa vid nästa sång, men om ingen annan vågar börja med "Prästens lilla kråka" så får jag väl göra det själv.|(잠깐 망설이다가, 귀까지 빨개져서) 다음 노래 때 뛰려고 했어요. 근데 아무도 '목사님의 작은 까마귀'를 먼저 시작할 용기가 없으면… 제가 해야겠죠, 뭐.
+Samir|B2|Jag hade tänkt hoppa vid nästa sång, men om ingen annan vågar börja med ”Prästens lilla kråka” så får jag väl göra det själv.|(잠깐 망설이다가, 귀까지 빨개져서) 다음 노래 때 뛰려고 했어요. 근데 아무도 '목사님의 작은 까마귀'를 먼저 시작할 용기가 없으면… 제가 해야겠죠, 뭐.
 Linnea|A2|Kom, en gång till! Alla!|(박수를 치며) 자, 한 번 더! 다 같이!
 Adam|A2|Maggan, vi dansade runt stången! Tio gånger!|(반 시간 뒤. 화관이 귀까지 흘러내린 아담이 벤치에 앉은 마간에게 달려온다) 마간 할머니, 우리 기둥 둘레에서 춤췄어! 열 번이나!
 Maggan|B2|Jag såg det. Ni hoppade så att hela ön skakade, och om jag inte tar miste är det nu dags för sill.|봤단다. 섬 전체가 흔들릴 만큼 뛰더구나. 내가 틀리지 않았다면, 이제 청어 먹을 시간이네.
@@ -82,11 +82,11 @@ Ida|B2|Får jag föreslå att vi sjunger innan Maggan håller sitt tal? Annars b
 Maggan|B1|Gärna. Ett tal smakar alltid bättre efter en sång.|좋지요. 연설은 늘 노래 다음에 들어야 맛있는 법이니까.
 Samir|B1|Jag kan börja. Jag har övat hela veckan, eftersom Ida sa att den som inte sjunger måste diska.|(모두가 놀라서 쳐다본다) 제가 시작할게요. 일주일 내내 연습했어요. 노래 안 하는 사람은 설거지해야 한다고 이다 씨가 그래서요.
 Ida|B1|Det är sant, och jag tänker inte ändra regeln bara för att han är söt.|사실이야. 그리고 귀엽다고 규칙 바꿔 줄 생각 없어.
-Samir|A2|"Helan går, sjung hopp faderallan lallan lej!"|(일어서서, 작은 슈냅스 잔을 들고, 생각보다 훨씬 좋은 목소리로) "첫 잔이 간다, 노래하라 홉 파데랄란 랄란 레이!"
-Ahmed|A2|"Helan går, sjung hopp faderallan lej!"|(엘더플라워 음료 잔을 높이 들고, 제일 크게) "첫 잔이 간다, 노래하라 홉 파데랄란 레이!"
-Elsa|B1|Varför sjunger ni om "helan"? Glaset är ju inte helt fullt, det är bara lite längst ner.|(노래가 끝나자) 왜 '헬란(가득 한 잔)'이라고 노래해요? 잔이 꽉 찬 것도 아니고, 바닥에 조금밖에 없잖아요.
-Maggan|B2|"Helan" är den första snapsen och "halvan" den andra. Förr i tiden kunde ett riktigt kalas räkna sig ända upp till "tersen" och "kvarten", men det rekommenderar jag ingen.|'헬란'은 첫 번째 슈냅스고, '할반'이 두 번째란다. 옛날엔 제대로 된 잔치라면 '테르센', '크바르텐'까지 세어 올라가기도 했지. 하지만 아무한테도 권하진 않아.
-Ahmed|B1|Jag dricker fläder, eftersom jag tränar inför Midnattsloppet. Men jag sjunger högst av alla!|저는 엘더플라워 마셔요. 미드나츠롭벳 준비하느라 운동 중이니까요. 그래도 노래는 제일 크게 불러요!
+Samir|A2|”Helan går, sjung hopp faderallan lallan lej!”|(일어서서, 작은 슈냅스 잔을 들고, 생각보다 훨씬 좋은 목소리로) "첫 잔이 간다, 노래하라 홉 파데랄란 랄란 레이!"
+Ahmed|A2|”Helan går, sjung hopp faderallan lej!”|(엘더플라워 음료 잔을 높이 들고, 제일 크게) "첫 잔이 간다, 노래하라 홉 파데랄란 레이!"
+Elsa|B1|Varför sjunger ni om ”helan”? Glaset är ju inte helt fullt, det är bara lite längst ner.|(노래가 끝나자) 왜 '헬란(가득 한 잔)'이라고 노래해요? 잔이 꽉 찬 것도 아니고, 바닥에 조금밖에 없잖아요.
+Maggan|B2|”Helan” är den första snapsen och ”halvan” den andra. Förr i tiden kunde man på ett riktigt kalas räkna ända upp till ”tersen” och ”kvarten”, men det rekommenderar jag ingen.|'헬란'은 첫 번째 슈냅스고, '할반'이 두 번째란다. 옛날엔 제대로 된 잔치라면 '테르센', '크바르텐'까지 세어 올라가기도 했지. 하지만 아무한테도 권하진 않아.
+Ahmed|B1|Jag dricker fläder, eftersom jag tränar inför Midnattsloppet. Men jag sjunger högst av alla!|저는 엘더플라워 마셔요. 미드나츠로페트 준비하느라 운동 중이니까요. 그래도 노래는 제일 크게 불러요!
 Leila|B2|Det gör han alltid. Han har aldrig kunnat en enda text utantill, men det har aldrig hindrat honom från att sjunga högst.|늘 그래요. 가사 하나 제대로 외운 적이 없는데, 그게 제일 크게 부르는 걸 막은 적은 한 번도 없어요.
 Oskar|B1|Skål. För Maggan, som har hållit stången torr i nio år.|건배. 9년 동안 기둥을 마르게 잘 보관해 주신 마간 씨를 위해.
 Maggan|B2|Kära vänner. Jag ska fatta mig kort, vilket alla som känner mig vet är en lögn.|(일어선다. 해가 사과나무 가지 사이로 낮게 비친다. 잔을 들고) 사랑하는 친구들. 짧게 하겠어요. 날 아는 사람은 다 알겠지만, 그건 거짓말이고요.
@@ -97,19 +97,19 @@ Maggan|B2|Jag drömde om honom hela natten, och jag var arg på honom i ett halv
 Ida|B1|Så blommorna hade rätt, fast du gjorde allt för att de inte skulle ha det.|그러니까 꽃들이 맞았네요. 틀리게 만들려고 그렇게 애쓰셨는데도.
 Maggan|B2|Den som drömmer om någon på midsommarnatten sägs få veta vem man ska leva med. Jag vet inte om det är sant. Men jag vet att man inte kan springa ifrån det man redan vet.|미드섬머 밤에 누군가의 꿈을 꾸는 사람은, 평생 함께할 사람이 누군지 알게 된다고들 하지요. 그게 사실인지는 나도 몰라요. 하지만 이미 알고 있는 것에서 도망칠 수는 없다는 건 알아요.
 Sara|A2|Skål för det!|그거에 건배!
-Maggan|B2|Vänta, jag är inte färdig. Det här huset har varit tyst i nio år. I dag har det hört barn skratta, en båtbyggare svära över en stång och en elektriker sjunga. Tack för att ni gav det tillbaka dess röster.|잠깐, 아직 안 끝났어요. 이 집은 9년 동안 조용했어요. 오늘 이 집은 아이들 웃음소리를 들었고, 기둥 때문에 욕하는 배 목수 소리를 들었고, 노래하는 전기 기사 소리를 들었어요. 이 집에 목소리를 돌려줘서 고마워요.
+Maggan|B2|Vänta, jag är inte färdig. Det här huset har varit tyst i nio år. I dag har det hört barn skratta, en båtbyggare svära över en stång och en elektriker sjunga. Tack för att ni gav det dess röster tillbaka.|잠깐, 아직 안 끝났어요. 이 집은 9년 동안 조용했어요. 오늘 이 집은 아이들 웃음소리를 들었고, 기둥 때문에 욕하는 배 목수 소리를 들었고, 노래하는 전기 기사 소리를 들었어요. 이 집에 목소리를 돌려줘서 고마워요.
 Samir|A2|Jag sjöng inte så bra.|(작게) 그렇게 잘 부르진 않았어요.
 Ida|A2|Jo. Du sjöng jättebra.|(식탁 밑에서 그의 손을 잡는다) 아니야. 진짜 잘 불렀어.
 Maggan|B2|Och till dig, lilla vän, som åker i augusti: ett år är inte för alltid, hur långt det än känns i början. Huset står kvar här nästa midsommar också, och då vill jag höra hur det var.|그리고 너, 8월에 떠나는 우리 lilla vän. 1년은 영원이 아니야. 처음엔 아무리 길게 느껴져도. 이 집은 내년 미드섬머에도 여기 있을 거고, 그때 어땠는지 들려 다오.
 Linnea|B1|Nästa midsommar är jag fortfarande i Seoul, Maggan. Jag kommer inte hem förrän i slutet av augusti.|(목이 메어 웃는다) 내년 미드섬머엔 저 아직 서울에 있어요, 마간. 8월 말에나 돌아와요.
-Maggan|B2|Då firar vi midsommar i augusti det året. Stången har väntat i nio år, så en månad till lär den nog klara.|그럼 그해엔 미드섬머를 8월에 하자꾸나. 기둥은 9년이나 기다렸는데, 한 달쯤이야 더 버티겠지.
+Maggan|B2|Då firar vi midsommar i augusti det året. Stången har väntat i nio år, så ett par månader till lär den nog klara.|그럼 그해엔 미드섬머를 8월에 하자꾸나. 기둥은 9년이나 기다렸는데, 두어 달쯤이야 더 버티겠지.
 Oskar|A2|Jag bär ut den. Igen.|제가 또 메고 나올게요.
 Elsa|A2|Får jag ta jordgubbar nu?|(딸기 그릇을 뚫어지게 보며) 이제 딸기 먹어도 돼요?
 Sara|A1|Ta, gumman!|먹어, 우리 딸!
 Nour|A1|Jag också! Med grädde!|나도! 크림이랑!
 Adam|A1|Mer grädde!|크림 더!
 # 장면 4 — 일곱 가지 꽃, 한마디도 없이
-Linnea|A2|Nummer två: "Midsommar på en ö." Nu stryker jag den.|(밤 11시. 해는 졌지만 하늘은 아직 연파랑이다. 베란다 계단에서 노란 노트를 펴고, 2번 줄에 천천히 줄을 긋는다) 2번. "섬에서 미드섬머." 이제 줄 긋는다.
+Linnea|A2|Nummer två: ”Midsommar på en ö.” Nu stryker jag den.|(밤 11시. 해는 졌지만 하늘은 아직 연파랑이다. 베란다 계단에서 노란 노트를 펴고, 2번 줄에 천천히 줄을 긋는다) 2번. "섬에서 미드섬머." 이제 줄 긋는다.
 Oskar|A1|Bra.|(옆에 앉아) 좋아.
 Elsa|A2|Maggan, jag vill också plocka sju blommor. Hur gör man exakt?|(잠옷 위에 카디건을 걸치고 뛰어나온다) 마간 할머니, 저도 꽃 일곱 개 딸래요. 정확히 어떻게 하는 거예요?
 Maggan|B1|Man får inte säga något medan man plockar blommorna. Inte ett ord, inte ens om någon försöker få en att skratta.|꽃을 따는 동안에는 아무 말도 하면 안 돼. 한마디도. 누가 웃기려고 해도 말이야.

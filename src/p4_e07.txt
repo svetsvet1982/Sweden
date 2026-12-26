@@ -6,11 +6,11 @@
 @intro **지난 이야기 — 4부 6화** 여름 목록 4번, 회르뇌산드. 브리트 할머니의 부엌에는 와플 틀이 두 개가 되었고, 스쿨레베리에트 꼭대기에서 린네아는 바다였던 산을 내려다보았다. 그날 밤 오스카르는 할머니에게 처음으로 "dyslexi"라는 단어를 말했다. 할머니는 이름만 몰랐을 뿐 다 알고 있었다. "Jag läste Emil för dej tills du var tolv, pojk. Tror du int att jag såg?" 그리고 린네아는 할아버지 스투레가 바다에서 보낸 편지 363통을 받았다. 타르 먹인 노끈으로 묶은 기다림의 기록. "Ta med dem till Korea. Läs ett om dagen."
 @intro 일주일 뒤, 7월 25일 토요일. 브롬마의 조용한 주택가. 작년 11월 아버지의 날, 라스는 식탁에서 말했다. "언젠가 그 사람 만나서 참나무(*ek*)랑 너도밤나무(*bok*)를 구별할 줄 아는지 봐야겠어." 그 뒤로 여덟 달. 크리스마스도, 서울 결정도, 6월에 린네아가 부엌 식탁에서 직접 털어놓은 소식도 지나갔지만, 린네아의 부모님은 아직 한 번도 오스카르를 직접 본 적이 없다. 여름 목록 5번, "엄마 아빠 집에서 저녁 먹기." 오스카르는 약속 시간보다 15분 일찍 대문 앞에 도착했다. 물론.
 # 장면 1 — 대문 앞, 15분 일찍
-Linnea|B1|Oskar, vi har stått här i tio minuter. Ska vi inte gå in snart?|(오후 2시 45분. 하얀 울타리 앞. 오스카르는 꽃다발과 종이 가방을 든 채 대문 앞을 서성인다) 오스카르, 우리 여기 10분째 서 있어. 이제 들어가야 하지 않아?
-Oskar|A2|Vi sa klockan tre. Den är kvart i.|세 시라고 했잖아. 지금 15분 전이야.
+Linnea|B1|Oskar, vi har stått här i tio minuter. Ska vi inte gå in snart?|(오후 2시 55분. 하얀 울타리 앞. 오스카르는 꽃다발과 종이 가방을 든 채 대문 앞을 서성인다) 오스카르, 우리 여기 10분째 서 있어. 이제 들어가야 하지 않아?
+Oskar|A2|Vi sa klockan tre. Den är fem i.|세 시라고 했잖아. 지금 5분 전이야.
 Linnea|B2|Du seglade genom en storm utan att blinka, men en grind i Bromma får dig att svettas.|폭풍 속에서도 눈 하나 깜짝 안 하고 배를 몰던 사람이, 브롬마 대문 하나 앞에서 땀을 흘리네.
 Oskar|A2|Stormen hade ingen frågesport.|폭풍은 퀴즈를 안 냈잖아.
-Ida|B1|Ni vet väl att mamma har sett er från köksfönstret i en kvart?|(울타리 안쪽 까치밥나무 덤불 뒤에서 이다가 불쑥 고개를 내민다) 엄마가 부엌 창문으로 15분째 너희 보고 있는 거 알지?
+Ida|B1|Ni vet väl att mamma har tittat på er från köksfönstret i tio minuter?|(울타리 안쪽 까치밥나무 덤불 뒤에서 이다가 불쑥 고개를 내민다) 엄마가 부엌 창문으로 10분째 너희 보고 있는 거 알지?
 Linnea|A1|Ida! Vad gör du där?|언니! 거기서 뭐 해?
 Ida|A2|Jag plockar vinbär. Och jag spionerar. Kom in nu.|까치밥 따. 그리고 염탐 중. 이제 들어와.
 Oskar|A1|Hej, Ida.|안녕하세요, 이다 씨.
@@ -18,17 +18,17 @@ Ida|B1|Andas, Oskar. Pappa är mer nervös än du. Han har bytt skjorta två gå
 Karin|A1|Välkomna! Kom in, kom in!|(현관문이 열리고, 정원용 장갑을 낀 카린이 나온다) 어서들 와! 들어와, 들어와!
 Linnea|A2|Mamma, det här är Oskar. Oskar, det här är min mamma, Karin.|엄마, 이쪽은 오스카르. 오스카르, 우리 엄마 카린이야.
 Oskar|A1|Trevligt att träffas.|(손을 내밀려다가, 꽃다발부터 내민다) 만나서 반갑습니다.
-Karin|B1|Detsamma! Vad vackra blommor. Är de från Bosses Blommor vid Lyktan?|(장갑을 벗으며) 나도 반가워! 꽃이 정말 예쁘다. 뤽탄 옆 보세네 꽃집에서 샀니?
-Oskar|B1|Ja. Linnea sa att du tycker om luktärter, men att dina egna aldrig vill klättra.|네. 린네아가 그러는데 스위트피를 좋아하시는데, 정작 키우시는 건 도통 타고 올라가질 않는다고요.
+Karin|B1|Detsamma! Vad vackra blommor. Är de från Bosses Blommor vid Lyktan?|(장갑을 벗으며) 나도 반가워! 꽃이 정말 예쁘다. Lyktan 옆 보세네 꽃집에서 샀니?
+Oskar|B1|Ja. Linnea sa att du tycker om luktärter, men att dina egna aldrig vill klättra.|네. 린네아 말로는 스위트피를 좋아하시는데, 정작 직접 키우시는 건 도통 타고 올라가질 않는다고요.
 Karin|B2|Det stämmer tyvärr. Jag har odlat rosor i trettio år, men luktärterna vägrar ta mig på allvar.|안타깝게도 맞아. 장미는 30년을 키웠는데, 스위트피는 날 영 상대해 주질 않네.
 Lars|A1|Är han här?|(집 안 어딘가에서 큰 소리로) 왔어?
 Ida|A2|Ja, pappa. Han finns på riktigt.|응, 아빠. 진짜로 있는 사람이었어.
-Lars|B1|Äntligen! Jag hade faktiskt börjat tro att Linnea hade hittat på dig.|(반소매 셔츠 차림, 안경을 이마에 올린 채 성큼성큼 걸어 나온다) 드디어! 솔직히 린네아가 자넬 지어낸 줄 알기 시작했다고.
+Lars|B1|Äntligen! Jag hade faktiskt börjat tro att Linnea hade hittat på dig.|(반소매 셔츠 차림, 안경을 이마에 올린 채 성큼성큼 걸어 나온다) 드디어! 솔직히 린네아가 자넬 지어낸 게 아닌가 싶기 시작했다니까.
 Oskar|A1|Nej. Jag finns. Oskar Lund.|아닙니다. 진짜 있어요. 오스카르 룬드입니다.
 Lars|B1|Lars. Välkommen! Vilket handslag. Man märker att du jobbar med händerna.|라스야. 어서 와! 악수 한번 세다. 손으로 일하는 사람인 게 느껴지네.
 Oskar|A2|Det här är till dig. Från varvet.|(종이 가방을 내민다) 이건 드리려고요. 조선소에서요.
 Lars|A1|Vad är det?|뭔데?
-Oskar|B1|En klocka till din frågesport. Foten är gjord av ek som blev över när jag byggde om Svalan.|(가방에서 작은 놋쇠 종이 달린 나무 받침을 꺼낸다) 퀴즈용 종이에요. 받침은 스발란 고칠 때 남은 참나무로 만들었어요.
+Oskar|B1|En klocka till din frågesport. Foten är gjord av ek som blev över när jag byggde om Svalan.|(가방에서 작은 놋쇠 종이 달린 나무 받침을 꺼낸다) 퀴즈 하실 때 치시라고 만든 종이에요. 받침은 스발란 고칠 때 남은 참나무로 만들었어요.
 Lars|B2|En riktig frågesportklocka i ek! Karin, nu kan ingen längre påstå att de inte hörde vem som svarade först.|진짜 참나무 퀴즈 종이네! 카린, 이제 누가 먼저 대답했는지 못 들었다고 우기는 사람은 없겠어.
 Karin|B1|Tack, Oskar. Nu blir det ännu fler frågor i det här huset.|(한숨 섞인 웃음) 고마워, 오스카르. 이제 이 집에 문제가 더 많아지겠네.
 Ida|B1|Det där var ett misstag, Oskar. Nu kommer han att ringa i den varje gång någon tvekar.|그건 실수였어, 오스카르. 이제 누가 조금만 머뭇거려도 저 종을 칠 거야.
@@ -135,13 +135,13 @@ Ahmed|A2|KRÄFTSKIVA hos oss. Hattar obligatoriska.|(단체 문자방. 가재 �
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
 | `A1` | **Trevligt att träffas.** | 만나서 반갑습니다. | 처음 인사할 때 가장 흔한 말. 대답은 *Detsamma!*(저도요!) 또는 *Likaså!* |
-| `A1` | **Lycka till!** | 행운을 빌어! | 시험·면접·발표 앞에서 하는 말. 대답은 보통 *Tack!* |
+| `A1` | **Lycka till.** | 행운을 빌어! | 시험·면접·발표 앞에서 하는 말. 대답은 보통 *Tack!* |
 | `A2` | **Vilket år var det?** | 그게 몇 년도였어? | *vilket* + 중성 명사(*ett år*). 공성 명사 앞에선 *vilken*: *Vilken dag var det?* 복수는 *vilka* |
 | `A2` | **Ta hand om henne. Även på avstånd.** | 그 애 잘 부탁해. 멀리 떨어져 있어도. | *ta hand om* = 돌보다, 챙기다. *på avstånd* = 멀리서, 떨어져서. *även* = ~도(*också*보다 조금 문어적) |
 | `A2` | **Han finns på riktigt.** | 그 사람 진짜로 있어. | *finnas* = 존재하다(-s로 끝나는 동사). *på riktigt* = 진짜로, 정말로 |
 | `B1` | **Hon har alltid varit den som gått sin egen väg.** | 그 애는 늘 자기 길을 가는 아이였어. | *den som* + 동사 = ~하는 사람. 종속절 안의 *har*가 생략된 형태(*som [har] gått*)로, 글이나 차분한 말투에서 자주 쓴다 |
 | `B1` | **Det behöver du inte ens fråga om.** | 그건 물어볼 필요도 없어. | *inte ens* = ~조차 아니다. 목적어(*det*)를 문장 맨 앞에 두면 V2 규칙으로 동사 *behöver*가 두 번째 자리에 온다 |
-| `B2` | **Vi har aldrig sett henne så lugn som hon är med dig.** | 우린 그 애가 너랑 있을 때만큼 차분한 걸 본 적이 없어. | *så* + 형용사 + *som* = ~만큼 ~한. *se någon* + 형용사 = 누가 ~한 상태인 걸 보다 |
+| `B2` | **Vi har aldrig sett henne så lugn som hon är med dig.** | 우린 그 애가 자네랑 있을 때만큼 차분한 걸 본 적이 없어. | *så* + 형용사 + *som* = ~만큼 ~한. *se någon* + 형용사 = 누가 ~한 상태인 걸 보다 |
 | `B2` | **En lärare måste kunna erkänna när eleven vet mer än han.** | 교사는 학생이 자기보다 더 많이 알 때 인정할 줄 알아야 한다. | 조동사 두 개 연결: *måste kunna* + 동사 원형. *erkänna* = 인정하다, 시인하다 |
 | `B2` | **Ibland vinner man på att tro att saker håller.** | 가끔은 뭔가가 버틸 거라고 믿는 쪽이 이긴다. | *vinna på något* = ~로 이득을 보다. *hålla* = 버티다, 견디다(*Isen håller.* 얼음이 버틴다) |
 
@@ -152,4 +152,4 @@ Ahmed|A2|KRÄFTSKIVA hos oss. Hattar obligatoriska.|(단체 문자방. 가재 �
 - **란스캅(landskap)** — 스웨덴에는 행정 구역인 *län*(현재 21개)과 별개로, 역사·문화적 지역 구분인 25개의 *landskap*이 있다. 행정적인 의미는 없지만 사투리, 지역 꽃·동물, 정체성의 단위로 지금도 살아 있다. 회르뇌산드는 *Ångermanland*, 스톡홀름 시내는 *Uppland*와 *Södermanland*에 걸쳐 있다.
 
 ## 다음 화 예고 — 8화 *Kräftskivan* (가재 파티)
-8월 중순, 스판가의 아메드와 레일라네 정원. 줄에 매단 둥근 종이 등불 아래, 모자 필수. 아메드가 칠판까지 세워 놓고 가재 먹는 법을 강의한다. "Man suger ut saften först." 슈냅스 노래 대회에서 누가 가사를 제일 많이 틀릴까. 그리고 등불이 하나둘 켜질 무렵, 마간이 잔을 들고 일어선다. "Jag har funderat på att gå i pension." 린네아를 향한 뜻밖의 제안 — 그리고 달력에 그려진 동그라미 하나. 8월 28일, Arlanda.
+8월 중순, 스판가의 아메드와 레일라네 정원. 줄에 매단 둥근 종이 등불 아래, 모자 필수. 아메드가 칠판까지 세워 놓고 가재 먹는 법을 강의한다. "Man suger ut saften först." 슈냅스 노래 대회에서 누가 가사를 제일 많이 틀릴까. 그리고 등불이 한꺼번에 켜질 무렵, 마간이 잔을 들고 일어선다. "Jag har funderat på att gå i pension." 린네아를 향한 뜻밖의 제안 — 그리고 달력에 그려진 동그라미 하나. 8월 28일, Arlanda.

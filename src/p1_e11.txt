@@ -19,7 +19,7 @@ Oskar|A1|Det här är Linnea. Säg hej.|이쪽은 린네아야. 인사해.
 Nour|A1|Hej! Jag är fyra år.|(손가락 네 개를 쫙 펴 보이며) 안녕! 나 네 살이야.
 Linnea|A2|Fyra år! Då är ni ju nästan stora. Jag har en present till er.|(쪼그려 앉아 눈높이를 맞추며) 네 살! 그럼 거의 다 컸네. 너희 주려고 선물 가져왔어.
 Adam|A1|En present? Till mig?|선물? 나한테?
-Linnea|A2|Till er båda. Två böcker från en bokhandel som heter Lyktan.|너희 둘 다한테. '뤽탄'이라는 서점에서 산 책 두 권이야.
+Linnea|A2|Till er båda. Två böcker från en bokhandel som heter Lyktan.|너희 둘 다한테. 'Lyktan'이라는 서점에서 산 책 두 권이야.
 Ahmed|B1|Böcker! Ser du, Leila? Äntligen nån som tar med sig kultur in i det här huset.|책이다! 봤지, 레일라? 드디어 이 집에 문화를 들고 오는 사람이 생겼어.
 Leila|B1|Nån i det här huset läser för dem varje kväll, Ahmed. Och det är inte du.|(행주를 어깨에 걸친 채 부엌에서 나오며) 이 집에도 매일 밤 애들한테 책 읽어 주는 사람 있거든, 아메드. 그리고 그게 너는 아니고.
 Linnea|A1|Hej! Jag heter Linnea.|안녕하세요! 린네아예요.
@@ -48,17 +48,17 @@ Ahmed|B1|Jo! Han höll tal på vårt bröllop. Han hade tänkt på det i tre må
 Linnea|A2|Fem ord? Vilka då?|다섯 단어요? 뭐였는데요?
 Leila|B1|”Ta hand om varandra. Skål.” Sen satte han sig. Ärligt talat var det kvällens bästa tal.|"서로 잘 챙겨. 건배." 그러고 앉았어요. 솔직히 그날 밤 최고의 축사였어요.
 Linnea|A2|Mer! Jag vill höra mer.|(웃음을 참으며) 더요! 더 듣고 싶어요.
-Ahmed|B2|Okej. Hans första vecka på varvet skulle han bära en lång planka över bryggan. Han gick rakt ut i vattnet – men plankan släppte han inte, walla. Han kom upp med plankan först.|좋아요. 조선소 첫 주에 얘가 긴 판자를 들고 부두를 건너가야 했어요. 그대로 물속으로 걸어 들어갔죠. 근데 진짜, 판자는 안 놓더라고요. 판자부터 먼저 올려놓고 자기가 올라왔어요.
+Ahmed|B2|Okej. Första veckan på varvet skulle han bära en lång planka över bryggan. Han gick rakt ut i vattnet – men plankan släppte han inte, walla. Han kom upp med plankan först.|좋아요. 조선소 첫 주에 얘가 긴 판자를 들고 부두를 건너가야 했어요. 그대로 물속으로 걸어 들어갔죠. 근데 진짜, 판자는 안 놓더라고요. 판자부터 먼저 올려놓고 자기가 올라왔어요.
 Oskar|B1|Det var en fin bit ek. Den hade varit dyr att ersätta.|(무표정하게) 좋은 참나무였어. 새로 사려면 비쌌을 거야.
 Linnea|A1|Var det kallt?|추웠어?
 Oskar|A2|Det var i mars. Det fanns is kvar.|3월이었어. 얼음이 아직 남아 있었어.
 Linnea|A2|Får jag ta lite till?|(웃다가 빈 접시를 내밀며) 조금 더 먹어도 돼요?
 Ahmed|B2|Ta så mycket du orkar! I det här huset gäller en enkel regel: den som tar två gånger är automatiskt bjuden nästa gång också.|먹을 수 있는 만큼 먹어요! 이 집엔 간단한 규칙이 있거든요. 두 번 덜어 먹는 사람은 자동으로 다음에도 초대예요.
-Leila|A2|Den regeln hittade han på nu.|그 규칙, 방금 지어낸 거예요.
+Leila|A2|Den regeln hittade han på just nu.|그 규칙, 방금 지어낸 거예요.
 Ahmed|B1|Men vet du vad det konstigaste är? Att han träffade dig i en bokhandel. Oskar har inte läst en hel roman sedan gymnasiet, för att…|근데 제일 이상한 게 뭔지 알아요? 얘가 린네아를 서점에서 만났다는 거. 오스카르는 고등학교 이후로 소설 한 권을 끝까지 읽은 적이 없거든요. 왜냐하면…
 Oskar|A1|Ahmed.|(조용하지만 단호하게) 아메드.
 Ahmed|B1|…för att han hellre håller på med sina båtar. Det är allt. Båtar, båtar, båtar.|(눈빛을 받고 재빨리) …배 만지는 게 더 좋으니까요. 그게 다예요. 배, 배, 배.
-Linnea|A2|Han läste ju fyrtio sidor av Vinterhamnen. Det räknas.|(두 사람 사이에 오간 눈빛을 봤지만 묻지 않는다. 대신 가볍게) 그래도 『빈테르함넨』 40쪽은 읽었잖아요. 그것도 쳐줘야죠.
+Linnea|A2|Han läste ju fyrtiotvå sidor av Vinterhamnen. Det räknas.|(두 사람 사이에 오간 눈빛을 봤지만 묻지 않는다. 대신 가볍게) 그래도 『빈테르함넨』 42쪽은 읽었잖아요. 그것도 쳐줘야죠.
 Leila|B2|Nu får det räcka med skandaler. Ahmed, om du inte kan säga något snällt om din bästa vän, kan du lika gärna duka av.|이제 스캔들은 그만. 아메드, 제일 친한 친구한테 좋은 말 하나 못 해 줄 거면 그냥 상이나 치워.
 Ahmed|A2|Något snällt? Okej. Jag har en sak.|좋은 말? 좋아. 하나 있지.
 Linnea|A1|Vad då?|뭔데요?
@@ -69,12 +69,12 @@ Leila|B2|Det kan jag intyga. Han kom hem samma kväll och gjorde den där imitat
 Linnea|A2|Oskar? Är det sant?|오스카르? 진짜야?
 Oskar|A2|Han ljuger. Han ljuger alltid.|(린네아의 눈을 피해 물잔을 든다) 거짓말이야. 쟤는 맨날 거짓말해.
 Nour|A1|Pappa ljuger aldrig!|아빠는 거짓말 안 해!
-Adam|A1|Oskar! Berätta en saga!|오스카르 삼촌! 이야기 해 줘!
+Adam|A1|Oskar! Berätta en saga!|오스카르 삼촌! 이야기해 줘!
 Oskar|A2|Okej. Men bara en. Och ni ska ligga i sängen.|(구원받은 얼굴로 벌떡 일어난다) 그래. 근데 딱 하나만. 그리고 침대에 누워서.
 Leila|B2|Han berättar aldrig ur en bok. Han hittar på allt, och slutet blir annorlunda varje kväll, beroende på vad de behöver höra.|(린네아에게) 저 사람은 책 보고 얘기 안 해요. 전부 지어내요. 그리고 결말이 매일 밤 달라요. 애들이 그날 듣고 싶은 게 뭐냐에 따라서.
 Linnea|A1|Precis som mormor.|(아무도 듣지 못할 만큼 작게) 꼭 할머니처럼.
 Oskar|A1|Kom nu. Upp med er.|(쌍둥이를 하나씩 옆구리에 끼고) 자, 가자. 올라가.
-Leila|A2|Jag sätter på teet. Ahmed, du dukar av. Nu.|난 찻물 올릴게. 아메드, 상 치워. 지금.
+Leila|A2|Jag sätter på tevatten. Ahmed, du dukar av. Nu.|난 찻물 올릴게. 아메드, 상 치워. 지금.
 Linnea|B1|Ahmed… Oskar berättade om sin pappa i lördags. Och om släpvagnen.|(접시를 모으는 아메드를 돕다가, 둘만 남자 조용히) 아메드… 오스카르가 지난 토요일에 아버지 얘기를 해 줬어요. 트레일러 얘기도요.
 Ahmed|A2|Jaha. Han berättade det.|(접시를 든 채 잠시 멈춘다) 아… 얘기했구나.
 Linnea|B1|Han sa att du knappt sa något på sex timmar. Tack för att du gjorde det för honom.|여섯 시간 동안 거의 한마디도 안 하셨다고 하더라고요. 오스카르를 위해 그렇게 해 줘서 고마워요.
@@ -101,7 +101,7 @@ Linnea|B2|Så du var översättare innan du ens kunde cykla. Jag fick välja mit
 Leila|B2|Det är nog därför jag blev apotekare. Jag stod så många gånger på apoteket och översatte åt mamma att jag till slut ville vara den som stod bakom disken. Nu jobbar jag på apoteket i Kista.|아마 그래서 약사가 된 것 같아요. 약국에서 엄마 대신 통역을 하도 많이 해서, 결국엔 카운터 안쪽에 서는 사람이 되고 싶어졌거든요. 지금은 시스타에 있는 약국에서 일해요.
 Linnea|B2|Om du fick välja om – skulle du hellre ha vuxit upp med bara ett språk?|다시 고를 수 있다면… 언어 하나만 갖고 자라는 게 나았을 것 같아요?
 Leila|B2|Aldrig. Men jag tänker inte låtsas att det har varit lätt. Att växa upp mellan två språk är både en gåva och en börda.|절대요. 그렇다고 쉬웠던 척은 안 할래요. 두 언어 사이에서 자란다는 건 선물이면서 짐이에요.
-Linnea|B1|Jag lärde mig koreanska som vuxen, och jag kommer aldrig att låta som någon från Seoul. Men ibland känner jag mig inte helt hemma i svenskan heller.|저는 한국어를 어른이 돼서 배웠으니까, 절대 서울 사람처럼 들리진 않을 거예요. 근데 가끔은 스웨덴어 안에서도 완전히 집에 있는 느낌이 안 들어요.
+Linnea|B1|Jag lärde mig koreanska som tonåring, och jag kommer aldrig att låta som någon från Seoul. Men ibland känner jag mig inte helt hemma i svenskan heller.|저는 한국어를 십 대가 돼서야 배웠으니까, 절대 서울 사람처럼 들리진 않을 거예요. 근데 가끔은 스웨덴어 안에서도 완전히 집에 있는 느낌이 안 들어요.
 Leila|B1|Välkommen till klubben. I Beirut tycker kusinerna att min arabiska låter svensk, och här säger folk ”vad bra svenska du pratar” – fast jag är född här.|우리 클럽에 온 걸 환영해요. 베이루트에선 사촌들이 내 아랍어가 스웨덴 사람 같대요. 그리고 여기선 사람들이 "스웨덴어 정말 잘하시네요" 그래요. 여기서 태어났는데도요.
 Linnea|A1|Nej! På riktigt?|말도 안 돼! 진짜요?
 Leila|B1|Varje vecka. Men nog om mig. Får jag säga en sak om Oskar? Han har pratat om dig hela hösten.|매주요. 아무튼 제 얘긴 그만. 오스카르 얘기 하나 해도 돼요? 그 사람, 가을 내내 린네아 얘기만 했어요.
@@ -111,11 +111,11 @@ Oskar|A1|Båda sover.|(부엌 문간에 나타나며. 두 여자가 동시에 �
 # 장면 4 — 시내로 돌아가는 통근열차
 Linnea|A2|Dina vänner är underbara.|(밤 10시 반, 스판가역에서 시내로 가는 통근열차. 창밖으로 어두운 들판과 불 켜진 창문들이 지나간다) 네 친구들 정말 좋다.
 Oskar|A1|Jo. Det är de.|응. 좋은 애들이야.
-Linnea|B1|Nour gav mig en teckning när vi gick. Hon sa att det var jag, men jag tror att det är en häst.|(가방에서 크레용 그림을 꺼내며) 나올 때 누르가 그림을 줬어. 나라는데, 내가 보기엔 말 같아.
+Linnea|B1|Nour gav mig en teckning innan hon gick och lade sig. Hon sa att det var jag, men jag tror att det är en häst.|(가방에서 크레용 그림을 꺼내며) 누르가 자러 가기 전에 그림을 줬어. 나라는데, 내가 보기엔 말 같아.
 Oskar|A2|Det är du. Hon ritar alla som hästar.|너 맞아. 걔는 누구든 말로 그려.
 Linnea|B2|Leila och jag pratade länge i köket. Det kändes som om jag hade känt henne i flera år, fast vi träffades för första gången i kväll.|레일라 씨랑 부엌에서 한참 얘기했어. 오늘 처음 만났는데 몇 년은 알고 지낸 사람 같았어.
 Oskar|B1|Leila är den enda som kan få tyst på Ahmed. Med en enda blick.|레일라는 아메드 입을 다물게 할 수 있는 유일한 사람이야. 눈빛 한 번으로.
-Linnea|B1|Och du berättar sagor för tvillingarna utan bok. Leila sa att slutet blir olika varje kväll.|그리고 너, 쌍둥이한테 책 없이 이야기 해 준다며. 레일라 씨가 그러는데 결말이 매일 밤 다르다고.
+Linnea|B1|Och du berättar sagor för tvillingarna utan bok. Leila sa att slutet blir olika varje kväll.|그리고 너, 쌍둥이한테 책 없이 이야기해 준다며. 레일라 씨가 그러는데 결말이 매일 밤 다르다고.
 Oskar|A2|De vill ha olika slut. Så de får det.|애들이 다른 결말을 원하니까. 그래서 그렇게 해 주는 거야.
 Linnea|B2|Min mormor gjorde precis likadant. Jag tror att hon hade tyckt om dig.|우리 할머니도 똑같이 그러셨어. 할머니가 살아 계셨으면 널 좋아하셨을 거야.
 Oskar|A1|Tror du?|그럴까?
@@ -152,4 +152,4 @@ Oskar|A2|Han ljög inte. Jag övade faktiskt.|(창밖을 본 채, 귀끝이 빨�
 - **아버지의 날(Fars dag)** — 스웨덴의 아버지의 날은 **11월 둘째 일요일**이다. 아이들이 카드를 만들고, 가족이 모여 점심이나 케이크를 먹는 정도의 조용한 기념일이다. (어머니의 날 *Mors dag*는 5월 마지막 일요일.)
 
 ## 다음 화 예고 — 12화 *Fars dag* (아버지의 날)
-11월 9일 일요일, 브롬마의 린네아 부모님 집. "Grattis på fars dag!" 퀴즈광 교사 아빠 라스는 점심 내내 "목수"에 대해 꼬치꼬치 묻고, 엄마 카린은 장미 이야기로 화제를 돌리려 애쓴다. 같은 일요일, 오스카르는 아버지 없는 아버지의 날을 회르뇌산드의 할머니 브리트와 통화하며 보낸다. "Har du fått nå i dej, pojk?" 해 질 녘, 린네아와 아빠 둘만의 산책. "Är han snäll mot dig?" 그리고 저녁, 린네아의 전화를 받은 오스카르가 말한다. "Farmor vill träffa dig."
+11월 9일 일요일, 브롬마의 린네아 부모님 집. "Grattis på fars dag!" 퀴즈광 교사 아빠 라스는 점심 내내 "목수"에 대해 꼬치꼬치 묻고, 엄마 카린은 "애 밥 좀 먹게 둬"라며 남편을 말린다. 같은 일요일, 오스카르는 아버지 없는 아버지의 날을 회르뇌산드의 할머니 브리트와 통화하며 보낸다. "Har du fått nå i dej?" 해 질 녘, 린네아와 아빠 둘만의 산책. "Är han snäll mot dig?" 그리고 저녁, 린네아의 전화를 받은 오스카르가 말한다. "Farmor vill träffa dig."

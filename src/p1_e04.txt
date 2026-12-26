@@ -1,6 +1,6 @@
 @title 1부 4화 — Första fikan
 @subtitle (첫 피카)
-@meta 날짜|10월 5일 일요일 오후 2시 ~ 5시 (시나몬롤의 날 다음 날)
+@meta 날짜|10월 5일 일요일 오후 2시 ~ 저녁 6시경 (시나몬롤의 날 다음 날)
 @meta 장소|쇠데르말름 카타리나 교회 근처의 작은 카페 **Kafé Ugglan** (가상의 가게) → 모세바케 광장(Mosebacke torg) 끝 전망 난간
 @meta 등장인물|**Oskar** (오스카르, 31) · **Linnea** (린네아, 28) · **Barista** (카페 직원)
 @intro **지난 이야기** — 412쪽짜리 소설을 42쪽만 읽은 오스카르는 시나몬롤 열두 개를 들고 북클럽에 나타났다. "Jo… intressant."를 네 번이나 반복하며 버티던 그는 얼음 이야기 하나로 깐깐한 군넬을 감탄시켰고, 결말 질문에 걸려 넘어질 뻔할 때마다 초록 카디건의 린네아가 슬쩍 질문을 가로채 그를 구했다. 문 앞 가로등 아래, "안 읽었죠?" "아뇨." 둘은 웃음을 터뜨렸고, 돌아서는 린네아의 등 뒤로 오스카르가 외쳤다. "언제 피카 할래요? 책 없이."
@@ -63,8 +63,8 @@ Oskar|A1|Är hon snäll?|언니는 착해요?
 Linnea|B2|Snäll är kanske inte rätt ord. Hon är sjuksköterska på akuten, och hon pratar med mig som om jag vore en av hennes patienter.|'착하다'는 딱 맞는 단어가 아닌 것 같아요. 응급실 간호사인데, 저한테 꼭 자기 환자한테 하듯 말해요.
 Oskar|A1|Hur då?|어떻게요?
 Linnea|A2|”Sätt dig. Drick vatten. Gör som jag säger.”|(언니 흉내를 내며) "앉아. 물 마셔. 내 말대로 해."
-Oskar|B1|Då förstår jag varför du pratar så snabbt. Du måste hinna säga allt innan hon avbryter dig.|그래서 말이 그렇게 빠르구나. 언니가 끊기 전에 다 말해야 하니까.
-Linnea|B2|Mamma säger nästan samma sak! Enligt henne pratar jag som någon som är rädd för att bli avbruten.|엄마도 거의 똑같은 말 해요! 엄마 말로는 제가 누가 끼어들까 봐 겁내는 사람처럼 말한대요.
+Oskar|B1|Då förstår jag varför du pratar så snabbt. Du måste hinna säga allt innan hon avbryter dig.|그래서 말이 그렇게 빠른 거군요. 언니가 끊기 전에 다 말해야 하니까요.
+Linnea|B2|Nu låter du precis som mamma! Hon säger ju att jag pratar som någon som är rädd för att bli avbruten.|지금 딱 우리 엄마 같아요! 엄마가 그러잖아요, 제가 누가 끼어들까 봐 겁내는 사람처럼 말한다고.
 Oskar|A2|Och nu bor du i Hornstull. Nästan grannar, sa du.|그리고 지금은 혼스툴에 살고요. 거의 이웃이라고 했잖아요.
 Linnea|A2|Du kommer ihåg det!|그걸 기억하네요!
 Oskar|A1|Jo.|네.
@@ -94,11 +94,11 @@ Oskar|A2|Ett svenskt ord? Du är ju svensk.|스웨덴어 단어요? 린네아도
 Linnea|B1|Ett ord som du skulle vilja förklara för någon som inte är det. Ett som är svårt att översätta.|스웨덴 사람이 아닌 누군가한테 설명해 주고 싶은 단어요. 번역하기 어려운 거.
 Oskar|A1|Lagom.|(한참 생각하다가) 라곰.
 Linnea|A1|Lagom? Seriöst?|라곰이요? 진심이에요?
-Oskar|B1|Lagom betyder ungefär "inte för mycket, inte för lite".|라곰은 대충 "너무 많지도, 너무 적지도 않게"라는 뜻이에요.
+Oskar|B1|Lagom betyder ungefär ”inte för mycket, inte för lite”.|라곰은 대충 "너무 많지도, 너무 적지도 않게"라는 뜻이에요.
 Linnea|B2|Det vet jag ju! Varenda turistbok om Sverige har ett kapitel om lagom. Jag hade hoppats på något lite mer oväntat.|그건 저도 알죠! 스웨덴 관광 책마다 라곰 챕터가 하나씩 있잖아요. 좀 더 뜻밖의 걸 기대했는데.
 Oskar|B2|Vänta. I verkstaden är lagom ingen livsstil, utan ett mått. Drar man åt skruvtvingarna för hårt pressas limmet ut ur fogen, och drar man åt dem för löst håller den inte.|잠깐만요. 작업장에서 라곰은 라이프스타일이 아니라 치수예요. 클램프를 너무 세게 조이면 이음매에서 접착제가 다 밀려 나오고, 너무 느슨하게 조이면 안 붙어요.
 Linnea|A1|Oj.|어머.
-Oskar|B2|Och virket ska vara lagom torrt. Är det för fuktigt krymper det och spricker när det torkar, och är det för torrt sväller det så mycket i vattnet att plankorna trycker sönder varandra.|그리고 목재는 적당히 말라 있어야 해요. 너무 축축하면 마르면서 줄어들고 갈라지고, 너무 바싹 마르면 물에 들어가서 너무 부풀어서 판자끼리 서로 밀어 깨뜨려요.
+Oskar|B2|Och virket ska vara lagom torrt. Är det för fuktigt krymper det och spricker när det torkar, och är det för torrt sväller det så mycket i vattnet att plankorna trycker sönder varandra.|그리고 목재는 적당히 말라 있어야 해요. 너무 축축하면 마르면서 줄어들고 갈라지고, 너무 바싹 마르면 물에 들어갔을 때 지나치게 부풀어서 판자끼리 서로 밀어 깨뜨려요.
 Linnea|B2|Det där står inte i någon turistbok. Du pratar om trä ungefär som andra pratar om människor de har känt länge. Var har du lärt dig allt det?|그런 건 어떤 관광 책에도 안 나와요. 오스카르는 나무 얘기를, 다른 사람들이 오래 알고 지낸 사람 얘기하듯 하네요. 그런 건 다 어디서 배웠어요?
 Oskar|B2|Av en gammal båtbyggare i Härnösand, som lät mig sopa golvet i två somrar innan jag fick röra ett enda verktyg. Han pratade ännu mindre än jag.|회르뇌산드의 나이 든 배 목수한테서요. 연장 하나 만지게 해 주기 전에 두 여름 동안 바닥만 쓸게 하셨죠. 그분은 저보다 말이 더 없었어요.
 Linnea|A1|Omöjligt.|말도 안 돼요.
@@ -136,10 +136,10 @@ Linnea|A1|Visa mig båten.|(오스카르를 똑바로 바라보며) 그 배 보�
 |---|---|---|---|
 | `A1` | **En kaffe, tack.** | 커피 한 잔 주세요. | 주문의 기본형: *en/ett + 명사 + tack*. 카페에서 *kaffe*라고만 하면 보통 드립 커피(*bryggkaffe*)가 나온다 |
 | `A1` | **Har du väntat länge?** | 오래 기다렸어요? | 현재완료 *har + väntat*. 늦게 도착했을 때 건네는 첫마디 |
-| `A2` | **Jag växte upp i Härnösand.** | 회르뇌산드에서 자랐어요. | *växa upp* (자라다) – 과거형 *växte upp*. 불규칙이 아니라 약변화 *-te* |
+| `A2` | **Jag växte upp i Härnösand.** | 회르뇌산드에서 자랐어요. | *växa upp* (자라다) – 과거형 *växte upp*. 과거형은 *-te*지만 완료분사는 *vuxit*인 불규칙 동사(*växa – växte – vuxit*) |
 | `A2` | **Vad får det lov att vara?** | 뭘로 드릴까요? | 가게 직원의 정형화된 공손한 질문. 손님은 *Jag tar…* 또는 *…, tack*로 답한다 |
 | `A2` | **Det var ju jag som valde stället.** | 장소 고른 게 저잖아요. | 강조 구문 *det är/var X som…* (~한 건 X다). *ju* = "알다시피, ~잖아" |
-| `B1` | **Lagom betyder ungefär "inte för mycket, inte för lite".** | 라곰은 대충 "너무 많지도 적지도 않게"라는 뜻이에요. | *ungefär* = 대략. *för mycket / för lite* = 너무 많이/너무 적게 (*för* + 형용사·부사 = 지나치게) |
+| `B1` | **Lagom betyder ungefär ”inte för mycket, inte för lite”.** | 라곰은 대충 "너무 많지도 적지도 않게"라는 뜻이에요. | *ungefär* = 대략. *för mycket / för lite* = 너무 많이/너무 적게 (*för* + 형용사·부사 = 지나치게) |
 | `B1` | **Vi delar på det.** | 반반 내요. | *dela på något* = ~을 나눠 내다/나눠 쓰다. 더치페이 때 자주 쓰는 표현 |
 | `B2` | **Jeong är något man bygger upp med tiden, nästan utan att märka det.** | 정은 시간이 지나면서 쌓아 가는 거예요, 거의 알아차리지도 못하는 사이에. | *bygga upp* = 쌓아 올리다. *utan att* + 부정사 = ~하지 않고, ~도 모르게 |
 | `B2` | **…som om jag vore en av hennes patienter.** | 꼭 자기 환자인 것처럼요. | *som om* + 가정법 *vore* (= *var*의 가정형) = 마치 ~인 것처럼 |
@@ -152,4 +152,4 @@ Linnea|A1|Visa mig båten.|(오스카르를 똑바로 바라보며) 그 배 보�
 - **모세바케와 아프 차프만** — 쇠데르말름 북쪽 언덕의 *Mosebacke torg*는 감라스탄과 시내를 내려다보는 전망으로 유명하다. 맞은편 셰프스홀멘에 정박한 하얀 범선 *af Chapman*은 1888년 영국에서 건조된 강철 선체의 풀리거로, 지금은 유스호스텔로 쓰인다.
 
 ## 다음 화 예고 — 5화 *Varvet på Långholmen* (롱홀멘의 조선소)
-토요일 아침, 낡은 스웨터 차림의 린네아가 롱홀멘 조선소 문을 연다. 그녀를 맞는 건 타르 냄새, 톱밥, 그리고 쉬지 않고 떠드는 아메드. "Vad är det?" 받침대 위에 놓인 썩은 선체 Svalan 앞에서, 말 없던 오스카르가 참나무와 소나무, 리벳과 타르 이야기를 쏟아내기 시작한다. 그리고 린네아는 생애 첫 대패질에 도전하는데…
+토요일 아침, 낡은 스웨터 차림의 린네아가 롱홀멘 조선소 문을 연다. 그녀를 맞는 건 타르 냄새, 톱밥, 그리고 쉬지 않고 떠드는 아메드. "Vad är det?" 받침대 위에 놓인 썩은 선체 Svalan 앞에서, 말 없던 오스카르가 구리 리벳과 썩은 판자, 타르 이야기를 쏟아내기 시작한다. 그리고 린네아는 생애 첫 대패질에 도전하는데…

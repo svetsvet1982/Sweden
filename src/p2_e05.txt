@@ -14,8 +14,8 @@ Ida|B2|Köp en bok till honom då. Ni träffades ju i en bokhandel, så det vore
 Linnea|B1|Nej, ingen bok. Varför får han berätta själv, men tro mig: en bok är fel present just nu.|아니, 책은 안 돼. 왜인지는 그 사람이 직접 말할 일이야. 근데 믿어. 지금은 책이 맞는 선물이 아니야.
 Ida|B2|Nu låter du precis som när du var femton och vägrade säga varför du plötsligt skulle lära dig koreanska.|너 지금 딱 열다섯 살 때 같다. 갑자기 한국어 배운다면서 이유는 죽어도 말 안 하던 그때.
 Linnea|A2|Och det gick ju bra, eller hur?|그래도 그거 잘됐잖아, 안 그래?
-Ida|B1|Okej. Men jag har fortfarande inte träffat honom, och jag är din enda syster.|알았어. 근데 난 아직 그 사람 얼굴도 못 봤어. 내가 너 하나뿐인 언니인데.
-Linnea|B1|Du kommer att förhöra honom som en polis, och han kommer att svara "jo" på allt.|언니는 경찰처럼 심문할 거고, 그 사람은 전부 "응"으로 대답할 거야.
+Ida|B1|Okej. Men jag har fortfarande inte träffat honom, och jag är din enda syster.|알았어. 근데 난 아직 그 사람 얼굴도 못 봤어. 내가 네 하나뿐인 언니인데.
+Linnea|B1|Du kommer att förhöra honom som en polis, och han kommer att svara ”jo” på allt.|언니는 경찰처럼 심문할 거고, 그 사람은 전부 "응"으로 대답할 거야.
 Ida|B1|Perfekt, då går det snabbt. Och på tal om jul: mamma räknar med dig hela julafton, från Kalle Anka till sista sillbiten.|완벽하네. 그럼 금방 끝나겠다. 그리고 크리스마스 얘기가 나와서 말인데, 엄마는 이브 하루 종일 너 올 줄 알아. 도널드 덕부터 마지막 청어 한 조각까지.
 Linnea|B1|Jag kommer. Men jag har lovat Elsa att komma förbi hos Sara på kvällen.|갈 거야. 근데 엘사한테 저녁에 사라 씨네 들르겠다고 약속했어.
 Ida|B2|Så du tänker lämna familjen mitt i julbordet för en niåring och hennes morbror. Mamma kommer att älska det.|그러니까 율보르드 한가운데서 가족을 두고 아홉 살짜리랑 걔네 삼촌한테 가겠다고. 엄마가 아주 좋아하시겠다.
@@ -53,12 +53,12 @@ Oskar|A2|Hon luktar redan gott. Kardemumma.|이미 좋은 냄새 나. 카다몸.
 Ahmed|B1|Vet du vad jag gav Leila vår första jul? En dammsugare. En bra dammsugare, med tre olika munstycken.|우리 첫 크리스마스 때 내가 레일라한테 뭐 줬는지 알아? 청소기. 좋은 청소기였어, 노즐이 세 개나 달린.
 Oskar|A1|Och?|그래서?
 Ahmed|B2|Hon tackade väldigt artigt och använde den samma kväll, och sedan pratade hon inte med mig på två dagar. Jag förstod först i mars vad jag hade gjort fel.|엄청 예의 바르게 고맙다고 하고 그날 밤에 바로 썼어. 그러고는 이틀 동안 나랑 말을 안 했지. 내가 뭘 잘못했는지 3월에야 깨달았다니까.
-Oskar|A2|Hon använder den fortfarande.|아직도 쓰시잖아.
+Oskar|A2|Hon använder den fortfarande.|아직도 쓰잖아.
 Ahmed|B1|Ja, varje gång vi har bråkat. Det är som ett meddelande till mig, len.|그래, 우리 싸우고 나면 꼭. 나한테 보내는 메시지 같은 거야, 야.
 Oskar|A1|Jo.|(손바닥만 한 참나무 조각을 칼로 깎으며, 고개도 들지 않는다) 그렇겠지.
 Ahmed|A2|Vad gör du där, förresten? Du har täljt på den sedan i torsdags.|근데 너 거기서 뭐 해? 목요일부터 그거 깎고 있잖아.
 Oskar|A1|Ingenting.|아무것도.
-Ahmed|B1|"Ingenting." Det sa du om Svalan också, första året, och titta på henne nu.|"아무것도." 스발란 첫해에도 그렇게 말했지. 근데 지금 쟤 좀 봐.
+Ahmed|B1|”Ingenting.” Det sa du om Svalan också, första året, och titta på henne nu.|"아무것도." 스발란 첫해에도 그렇게 말했지. 근데 지금 쟤 좀 봐.
 Oskar|A2|Det är bara en spillbit från spantet.|그냥 늑골 깎고 남은 자투리야.
 Ahmed|A2|Okej, ingenting. Vad har Linnea köpt till dig, då?|좋아, 아무것도라 치자. 그럼 린네아는 너한테 뭐 사 줬는데?
 Oskar|A1|Vet inte.|몰라.
@@ -84,14 +84,14 @@ Oskar|A2|Ek. Från brädan som jag hyvlade i två dagar.|참나무. 내가 이�
 Ahmed|B1|Den som var så slät att man kunde spegla sig i den? Jag trodde att du bara var ledsen.|비칠 만큼 매끈했던 그거? 난 네가 그냥 우울해서 그러는 줄 알았지.
 Oskar|B2|Det blev en bit över när jag sågade till spantet. Ek som har torkat i tio år spricker inte, även om man gör väggarna tunna som ett finger.|늑골을 켜고 나니까 한 토막이 남았어. 10년 마른 참나무는 벽을 손가락만큼 얇게 깎아도 안 갈라져.
 Ahmed|B2|Men varför just en lykta? Om jag hade gett Leila en lykta, hade hon frågat om strömmen hade gått.|근데 왜 하필 등불이야? 내가 레일라한테 등불을 줬으면, 정전됐냐고 물었을 거야.
-Oskar|B1|Bokhandeln heter Lyktan. Maggan har berättat att hennes man köpte lyktan i fönstret på en loppis samma vecka som de skrev på hyreskontraktet.|서점 이름이 Lyktan이잖아. 마간 할머니가 그러셨어. 남편분이 임대 계약서에 서명한 그 주에 벼룩시장에서 창가 등불을 사셨다고.
+Oskar|B1|Bokhandeln heter Lyktan. Maggan har berättat att hennes man köpte lyktan i fönstret på en loppis samma vecka som de skrev på hyreskontraktet.|서점 이름이 Lyktan이잖아. 마간이 그랬어. 남편분이 임대 계약서에 서명한 그 주에 벼룩시장에서 창가 등불을 사셨다고.
 Ahmed|B1|Och? Jag förstår fortfarande inte vad den har med Linnea att göra.|그래서? 그게 린네아랑 무슨 상관인지 아직 모르겠는데.
 Oskar|B2|Den lyser varje kväll till nio, för det var då han brukade stänga. Första kvällen, i regnet, var den det enda jag såg från gatan – skylten kunde jag inte läsa så fort, men ljuset förstod jag.|매일 밤 아홉 시까지 켜져 있어. 그분이 늘 문 닫던 시간이라서. 첫날 밤, 빗속에서 길에서 보인 건 그것뿐이었어. 간판은 그렇게 빨리 못 읽었는데, 불빛은 알아들었어.
 Ahmed|A2|Och fönstren? Är det riktigt glas?|창은? 진짜 유리야?
 Oskar|B2|Från en gammal skeppslanterna som har legat på vinden här i alla år. Jag skar till fyra små rutor och lät dem glida in i spår, så att det inte behövs något lim.|여기 다락에 몇 년째 굴러다니던 낡은 선박용 랜턴에서 뺀 거야. 작은 유리 네 장을 잘라서 홈에 밀어 넣었어. 그러면 접착제가 필요 없거든.
 Ahmed|A2|Och här under? Det står något.|(등불을 조심스럽게 뒤집어 본다) 여기 밑에는? 뭐가 쓰여 있네.
 Oskar|B1|Kan du kolla att det står rätt? Den här gången är det jag som ber om det.|제대로 쓰였는지 봐 줄래? 이번엔 내가 부탁하는 거야.
-Ahmed|A2|"För mörka dagar. Snedstreck O." Ja. Varje bokstav sitter rätt.|"어두운 날들을 위해. 빗금, O." 응. 글자 하나하나 다 맞아.
+Ahmed|A2|”För mörka dagar. Snedstreck O.” Ja. Varje bokstav sitter rätt.|"어두운 날들을 위해. 빗금, O." 응. 글자 하나하나 다 맞아.
 Oskar|B1|Jag ritade bokstäverna med blyerts först. Sedan tog det en hel kväll att skära dem.|먼저 연필로 글자를 그렸어. 그다음에 새기는 데 저녁 하나가 꼬박 걸렸어.
 Ahmed|B2|En present säger mer om givaren än om mottagaren. Det sa Leila efter dammsugaren, och jag har aldrig hört något sannare.|선물은 받는 사람보다 주는 사람에 대해 더 많은 걸 말해 준대. 청소기 사건 뒤에 레일라가 한 말인데, 그보다 맞는 말은 들어 본 적이 없어.
 Oskar|A2|Vad säger den om mig, då?|그럼 이건 나에 대해 뭘 말하는데?
@@ -99,7 +99,7 @@ Ahmed|B2|Att du är en envis norrlänning som hellre skär sig i fingrarna i fyr
 Oskar|A1|Jo.|응.
 Ahmed|A1|Ett glatt jo?|기쁜 "응"이야?
 Oskar|A1|Jo.|(아주 작게, 입꼬리가 올라간다) 응.
-Ahmed|B1|Men varför "mörka dagar"? Jag vet att du åker i morgon. Vet hon det?|근데 왜 "어두운 날들"이야? 너 내일 가는 건 나도 알아. 근데 걔도 알아?
+Ahmed|B1|Men varför ”mörka dagar”? Jag vet att du åker i morgon. Vet hon det?|근데 왜 "어두운 날들"이야? 너 내일 가는 건 나도 알아. 근데 걔도 알아?
 Oskar|B1|Nä. Jag har försökt sedan Lucia. Först kom Johan, sen bron, sen torsdagen. Det har aldrig funnits ett bra läge.|아니. 루시아 때부터 하려고 했어. 근데 요한이 나타나고, 그다음엔 다리, 그다음엔 목요일. 좋은 타이밍이 한 번도 없었어.
 Ahmed|B2|Det finns aldrig ett bra läge, bror. Det finns bara lägen som blir sämre ju längre man väntar. Och Elsa, då?|좋은 타이밍 같은 건 원래 없어, 형제. 미룰수록 나빠지는 타이밍만 있지. 그리고 엘사는?
 Oskar|B1|Sara berättade det för henne i går. Hon grät i tio minuter, och sedan frågade hon om Linnea kommer på julafton ändå.|어제 사라가 말했어. 걔 10분 울더니, 그래도 린네아 언니는 이브에 오냐고 묻더래.
@@ -124,9 +124,9 @@ Linnea|B2|Jag läste om första sidan tjugo gånger, eftersom jag ville att det 
 Oskar|A1|Det är inget fusk.|(헤드폰을 목에 걸고, 손등으로 눈가를 훔친다) 이건 반칙 아니다.
 Linnea|A1|Gråter du?|너 울어?
 Oskar|A1|Nä. Sågspån. Här.|아니. 톱밥 들어가서. (작업대 아래에서 천에 싼 것을 꺼내 건넨다) 여기.
-Linnea|A2|En lykta… Som den i Maggans fönster.|(천을 벗긴다. 작업등 아래, 작은 유리창 네 개가 달린 참나무 등불) 등불… 마간 할머니네 창가에 있는 거처럼.
+Linnea|A2|En lykta… Som den i Maggans fönster.|(천을 벗긴다. 작업등 아래, 작은 유리창 네 개가 달린 참나무 등불) 등불… 마간네 가게 창가에 있는 거처럼.
 Oskar|A1|Titta under.|밑에 봐.
-Linnea|A2|"För mörka dagar. /O." Du har skurit det själv… Men varför mörka dagar?|(등불을 뒤집는다. 눈물이 뚝 떨어진다) "어두운 날들을 위해. /O." 네가 직접 새겼구나… (눈물을 닦지도 않고 웃으며) 근데 왜 어두운 날들이야?
+Linnea|A2|”För mörka dagar. /O.” Du har skurit det själv… Men varför mörka dagar?|(등불을 뒤집는다. 눈물이 뚝 떨어진다) "어두운 날들을 위해. /O." 네가 직접 새겼구나… (눈물을 닦지도 않고 웃으며) 근데 왜 어두운 날들이야?
 Oskar|A2|Jag åker hem till Härnösand i morgon.|(긴 침묵. 증기 상자는 오늘 꺼져 있다) 나 내일 회르뇌산드 집에 가.
 Linnea|A1|Okej…|(등불을 두 손으로 감싼 채) …알았어.
 @@footer

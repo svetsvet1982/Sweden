@@ -27,14 +27,14 @@ Oskar|A1|Jo.|(오스카르가 고개를 끄덕인다. 그 'jo'가 어떤 'jo'였
 Petra|A2|Hej Linnea, det är Petra. Har du en minut?|(여드레 뒤, 2월 24일 화요일 아침 8시 반. 혼스툴 원룸의 식탁. 달빛재단의 편지, 요한이 메일로 보낸 계약서 인쇄본, 식은 커피, 그리고 오스카르의 참나무 등불. 휴대폰이 울린다) 린네아 씨, 페트라예요. 잠깐 시간 돼요?
 Linnea|A1|Ja. Hej.|네. 안녕하세요.
 Petra|B1|Jag ville bara höra hur det går. Johan sa att han har mejlat avtalet till dig.|어떻게 돼 가나 해서요. 요한이 계약서를 메일로 보냈다던데요.
-Linnea|B2|Jag har läst det fyra gånger. "Stipendiaten förbinder sig att vara bosatt i Seoul under minst tio av årets tolv månader." Det låter mer som ett fängelsestraff än som en dröm.|(스피커를 켜고 계약서를 집어 든다) 네 번 읽었어요. "수혜자는 1년 열두 달 중 최소 열 달을 서울에 거주할 의무를 진다." 꿈이라기보다 무슨 징역형처럼 들려요.
+Linnea|B2|Jag har läst det fyra gånger. ”Stipendiaten förbinder sig att vara bosatt i Seoul under minst tio av årets tolv månader.” Det låter mer som ett fängelsestraff än som en dröm.|(스피커를 켜고 계약서를 집어 든다) 네 번 읽었어요. "수혜자는 1년 열두 달 중 최소 열 달을 서울에 거주할 의무를 진다." 꿈이라기보다 무슨 징역형처럼 들려요.
 Petra|B1|Avtalsspråk låter alltid så. Det är skrivet av jurister, inte av poeter.|계약서 말투는 원래 다 그래요. 시인이 아니라 법률가가 쓴 거니까요.
-Linnea|B2|Och här: "Vid förtida avbrott ska stipendiet återbetalas i sin helhet." Om jag åker hem efter fem månader måste jag alltså betala tillbaka allt.|그리고 여기. "중도에 그만둘 경우 체재비는 전액 반환한다." 그러니까 다섯 달 만에 돌아오면 전부 다 돌려줘야 한다는 거예요.
+Linnea|B2|Och här: ”Vid förtida avbrott ska stipendiet återbetalas i sin helhet.” Om jag åker hem efter fem månader måste jag alltså betala tillbaka allt.|그리고 여기. "중도에 그만둘 경우 체재비는 전액 반환한다." 그러니까 다섯 달 만에 돌아오면 전부 다 돌려줘야 한다는 거예요.
 Petra|B1|Det står i nästan alla sådana avtal. Ingen räknar med att man faktiskt åker hem i förtid.|그런 계약서엔 거의 다 들어 있는 조항이에요. 진짜로 중간에 돌아올 거라고 생각하는 사람은 없어요.
 Linnea|A2|Jag vet. Men det låter så slutgiltigt.|알아요. 근데 너무 돌이킬 수 없는 말처럼 들려서요.
 Petra|B1|Egentligen ringer jag om vår egen bok. Henrik har läst din provöversättning, och han vill att du översätter hela romanen.|사실 우리 책 때문에 전화했어요. 헨리크가 린네아 씨 시험 번역을 읽었는데, 소설 전체를 맡기고 싶대요.
 Linnea|A1|Va? Verkligen?|네? 진짜요?
-Petra|B2|Verkligen. Och om du åker till Seoul väntar vi ett år. "Hellre hennes översättning om ett år än någon annans i höst", sa han.|진짜요. 그리고 서울에 가시면 1년 기다릴게요. "가을에 남의 번역을 받느니 1년 뒤에 그 사람 번역을 받겠다." 헨리크가 그랬어요.
+Petra|B2|Verkligen. Och om du åker till Seoul väntar vi ett år. ”Hellre hennes översättning om ett år än någon annans i höst”, sa han.|진짜요. 그리고 서울에 가시면 1년 기다릴게요. "가을에 남의 번역을 받느니 1년 뒤에 그 사람 번역을 받겠다." 헨리크가 그랬어요.
 Linnea|B1|Det gör det inte lättare. Nu finns det inte ens ett praktiskt skäl att tacka nej.|그러니까 더 어려워요. 이제 거절할 현실적인 이유조차 없잖아요.
 Petra|B2|Jag vill inte lägga mig i, men jag minns hur han tittade på dig på julbordet. Vad säger han om det här?|참견하고 싶진 않은데, 율보르드에서 그분이 린네아 씨를 보던 눈빛이 기억나서요. 그분은 뭐래요?
 Linnea|A2|Han vet inte än.|아직 몰라요.
@@ -54,7 +54,7 @@ Linnea|B2|Ett helt år, från september till augusti. Jag skulle bo i ett övers
 Ida|B1|Och det var Johan som kom med det? Vad har han över huvud taget med det här att göra?|근데 그걸 요한이 들고 왔다고? 걔가 이거랑 도대체 무슨 상관인데?
 Linnea|B1|Hans förlag har köpt rättigheterna. Det var han som föreslog mig för stiftelsen.|걔네 출판사가 판권을 샀어. 재단에 날 추천한 것도 걔고.
 Ida|B2|Så mannen som gjorde slut på tre sekunder och lät dig gråta på min soffa i tre veckor vill nu skicka dig till andra sidan jordklotet. Snyggt.|그러니까 3초 만에 헤어지고 너를 내 소파에서 3주 동안 울게 만든 그 인간이, 이제는 너를 지구 반대편으로 보내고 싶으시다. 멋지네.
-Linnea|B1|Det är inte hans resa, Ida. Det är min dröm, och den fanns långt innan jag hade träffat honom.|걔 여행이 아니야, 언니. 내 꿈이야. 걔를 만나기 훨씬 전부터 있던 꿈.
+Linnea|B1|Det är inte hans resa, Ida. Det är min dröm, och den fanns långt innan jag träffade honom.|걔 여행이 아니야, 언니. 내 꿈이야. 걔를 만나기 훨씬 전부터 있던 꿈.
 Ida|A2|Okej. Förlåt. Du har rätt.|(두 손을 든다) 알았어. 미안. 네 말이 맞아.
 Linnea|A1|Tack.|고마워.
 Ida|A2|Vad sa Oskar?|오스카르는 뭐래?
@@ -65,19 +65,19 @@ Ida|A2|Du har vetat i en vecka och inte sagt något?|일주일 동안 알고 있
 Linnea|A1|Åtta dagar.|(작게) 여드레.
 Ida|A1|Säg det!|말해!
 Linnea|A2|Jag har inte bestämt mig.|아직 결정 안 했어.
-Ida|B1|Det spelar ingen roll. Han är din pojkvän, inte en kund som du kan ge besked om sex veckor.|그게 무슨 상관이야. 걔는 네 남자친구야. 6주 뒤에 답 줘도 되는 고객이 아니라.
+Ida|B1|Det spelar ingen roll. Han är din pojkvän, inte en kund som du kan ge besked om fem veckor.|그게 무슨 상관이야. 걔는 네 남자친구야. 5주 뒤에 답 줘도 되는 고객이 아니라.
 Linnea|B1|Jag vill inte att han ska känna sig tvungen att välja.|그 사람이 뭔가를 골라야 한다는 부담을 느끼게 하고 싶지 않아.
 Ida|A2|Välja vad? Mellan vad?|뭘 골라? 뭐랑 뭐 사이에서?
-Linnea|B2|Om jag berättar kommer han att säga "åk", för sådan är han. Och sedan sitter han ensam i Liljeholmen ett helt år och låtsas att det inte gör honom något.|말하면 그 사람은 "가"라고 할 거야. 원래 그런 사람이니까. 그러고는 1년 내내 릴리에홀멘에 혼자 앉아서 아무렇지도 않은 척하겠지.
+Linnea|B2|Om jag berättar kommer han att säga ”åk”, för sådan är han. Och sedan sitter han ensam i Liljeholmen ett helt år och låtsas att det inte gör honom något.|말하면 그 사람은 "가"라고 할 거야. 원래 그런 사람이니까. 그러고는 1년 내내 릴리에홀멘에 혼자 앉아서 아무렇지도 않은 척하겠지.
 Ida|B2|Eller så säger han något helt annat. Du vet inte, för du har inte frågat. Att inte berätta är också ett slags beslut.|아니면 전혀 다른 말을 할 수도 있지. 넌 몰라. 안 물어봤으니까. 말 안 하는 것도 일종의 결정이야.
 Linnea|A2|Aj. Det där gjorde ont.|아야. 그거 아팠어.
 Ida|B1|Jag är sjuksköterska. Jag vet att det ofta gör ont innan det blir bättre.|난 간호사야. 나아지기 전에 원래 아픈 경우가 많다는 거 알아.
-Linnea|B2|Vi lovade varandra i Härnösand att aldrig säga "sen". Första gången löftet verkligen sattes på prov satt jag där med brevet i knät och sa "inte i dag".|우리 회르뇌산드에서 절대 '나중에'라고 하지 않기로 약속했어. 그 약속이 진짜로 시험대에 오른 첫 순간에, 난 편지를 무릎에 올려놓고 앉아서 "오늘은 말고"라고 했어.
+Linnea|B2|Vi lovade varandra i Härnösand att aldrig säga ”sen”. Första gången löftet verkligen sattes på prov satt jag där med brevet i knät och sa ”inte i dag”.|우리 회르뇌산드에서 절대 '나중에'라고 하지 않기로 약속했어. 그 약속이 진짜로 시험대에 오른 첫 순간에, 난 편지를 무릎에 올려놓고 앉아서 "오늘은 말고"라고 했어.
 Ida|A2|Och sen? Vad hände?|그래서? 그다음엔?
 Linnea|B1|Sen kom han in med en bokhylla till Maggan och frågade vad det var för brev. Jag sa att det var jobb.|그다음에 마간한테 줄 책꽂이를 메고 들어와서 그 편지 뭐냐고 물었어. 일이라고 했어.
 Ida|B2|Vilket ju inte ens är en lögn, bara en sanning där nästan allt är utelämnat. Det är nästan värre.|거짓말도 아니네. 그냥 거의 다 빼먹은 진실일 뿐이지. 그게 거의 더 나빠.
 Linnea|A2|Jag vet. Jag har tänkt på det varje kväll.|알아. 매일 밤 그 생각 했어.
-Ida|B1|Kommer du ihåg mitt nyårslöfte? "Jag har bestämt mig för att sluta skjuta upp saker." Det gäller dig också nu.|내 새해 결심 기억나? "미루는 거 그만두기로 결심했어." 이제 그거 너한테도 해당돼.
+Ida|B1|Kommer du ihåg mitt nyårslöfte? ”Jag har bestämt mig för att sluta skjuta upp saker.” Det gäller dig också nu.|내 새해 결심 기억나? "미루는 거 그만두기로 결심했어." 이제 그거 너한테도 해당돼.
 Linnea|A2|Det var ditt löfte, inte mitt.|그건 언니 결심이지, 내 거 아니잖아.
 Ida|B1|Nu är det vårt. Lillasystrar ärver ju allt annat från mig, så varför inte det här också?|이제 우리 거야. 동생은 원래 언니한테 뭐든 물려받잖아. 이것도 물려받으면 되지.
 Linnea|B1|Och du, då? Du har inte sagt ett ord om Samir sedan han lagade ditt kök.|그러는 언니는? 사미르가 부엌 고쳐 준 뒤로 그 사람 얘기는 한마디도 안 했잖아.
@@ -87,13 +87,13 @@ Ida|B1|Ät din gratäng innan den kallnar, och sluta byta ämne. Det är min spe
 Linnea|B1|Lova att du inte säger något till Oskar. Det måste komma från mig, inte från någon annan.|오스카르한테 아무 말도 안 한다고 약속해. 나한테서 나와야 해. 다른 누구한테서가 아니라.
 Ida|B2|Jag lovar. Men om han frågar mig rakt ut tänker jag inte ljuga för honom – det får du i så fall göra själv.|약속할게. 근데 걔가 나한테 대놓고 물어보면 거짓말은 안 할 거야. 그럴 거면 네가 직접 해.
 Linnea|A2|Han kommer inte att fråga.|안 물어볼 거야.
-Ida|B2|Nej, han är alldeles för snäll för att fråga – och det är precis därför du måste berätta. Där. Nu piper den.|(허리춤의 호출기가 울린다. 이다가 쟁반을 들고 일어선다) 그래, 걔는 묻기엔 너무 착하지. 그러니까 더더욱 네가 말해야 하는 거야. 봐. 이제 울린다.
+Ida|B2|Nej, han är alldeles för snäll för att fråga – och det är precis därför du måste berätta. Och där piper den.|(허리춤의 호출기가 울린다. 이다가 쟁반을 들고 일어선다) 그래, 걔는 묻기엔 너무 착하지. 그러니까 더더욱 네가 말해야 하는 거야. 그리고 봐, 울리네.
 # 장면 4 — 오스카르의 전화, 평소와 똑같은 — 혹은 조금 다른
 Oskar|A1|Hej. Det är jag.|(그날 저녁 6시 반. 원룸. 계약서 위에 오스카르의 등불이 켜져 있다. 휴대폰 화면에 "Oskar") 안녕. 나야.
 Linnea|A1|Hej! Var är du?|안녕! 어디야?
 Oskar|B1|På varvet fortfarande. Jag har börjat blanda tjära till Svalan, så jag luktar som en hel båt.|아직 조선소. 스발란에 바를 타르를 섞기 시작해서, 지금 나한테서 배 한 척 냄새 나.
 Linnea|B1|Det låter underbart. Du vet att jag har haft en svaghet för den lukten sedan första gången på varvet.|좋다. 나 조선소 처음 갔을 때부터 그 냄새에 약한 거 알잖아.
-Oskar|B2|Den går inte att spara åt dig. Tjära och linolja kryper in i varenda tråd i tröjan och sitter kvar i en vecka.|그건 남겨 둘 수가 없어. 타르랑 아마인유는 스웨터 실 한 올 한 올까지 스며들어서 일주일은 안 빠져.
+Oskar|B2|Den behöver jag inte spara åt dig. Tjära och linolja kryper in i varenda tråd i tröjan och sitter kvar i en vecka.|그건 따로 남겨 둘 필요도 없어. 타르랑 아마인유는 스웨터 실 한 올 한 올까지 스며들어서 일주일은 안 빠져.
 Linnea|A2|Hur gick det med kapitel tolv?|12장은 어떻게 됐어?
 Oskar|B1|Jag läste fyra sidor i går. Elsa ringde mitt i, så jag läste resten för henne.|어제 네 쪽 읽었어. 중간에 엘사가 전화해서, 나머진 걔한테 읽어 줬어.
 Linnea|A1|Högt?|소리 내서?
@@ -113,7 +113,7 @@ Linnea|A2|Jag vet. Vi hörs i morgon.|(목이 멘다) 알아. 내일 연락하�
 Ida|B1|Nå? Har du sagt det till honom, eller har du bara stirrat på telefonen hela kvällen?|(밤 9시 40분. 근무를 마친 이다가 집에 가는 버스에서 전화를 건다. 린네아는 식탁에 앉아 노란 노트 한가운데에 세로줄을 하나 긋고 있다) 그래서? 말했어? 아니면 저녁 내내 휴대폰만 노려봤어?
 Linnea|A1|Nej.|아니.
 Ida|A1|Linnea!|린네아!
-Linnea|B1|Han ringde och var precis som vanligt. Nästan. Han sa "jaha" på det där sättet som hans farmor gör.|전화 왔는데 평소랑 똑같았어. 거의. 그 사람 할머니처럼 '자하'를 하더라. 그 말투로.
+Linnea|B1|Han ringde och var precis som vanligt. Nästan. Han sa ”jaha” på det där sättet som hans farmor gör.|전화 왔는데 평소랑 똑같았어. 거의. 그 사람 할머니처럼 '자하'를 하더라. 그 말투로.
 Ida|A2|Vad gör du nu, då?|그럼 지금은 뭐 하는데?
 Linnea|B1|Jag skriver en lista. Fördelar på ena sidan, nackdelar på den andra. Som när jag valde universitet.|목록 써. 한쪽엔 장점, 다른 쪽엔 단점. 대학 고를 때처럼.
 Ida|B2|Klassiskt. Så fort du inte vågar känna något förvandlar du det till ett dokument med rubriker.|전형적이네. 넌 뭘 느낄 용기가 안 나면 바로 제목 달린 문서로 만들어 버리지.
@@ -135,8 +135,8 @@ Linnea|A1|God natt.|(전화를 끊는다. 등불 아래 노란 종이. 왼쪽 '�
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A1` | **Säg det!** | 말해! | *säga*(말하다)의 명령형 *säg* + 목적어 *det*. 이다처럼 짧고 강한 명령형은 동사 원형에서 -a를 뗀 형태(*läsa → läs!*, *lyssna → lyssna!*) |
-| `A1` | **Vad var det för brev?** | 그거 무슨 편지였어? | *Vad … för* + 명사 = "어떤 종류의 ~". *Vad är det för bok?*(그거 무슨 책이야?). *för* 뒤의 명사는 관사 없이 쓰는 게 보통 |
+| `A1` | **Säg det!** | 말해! | *säga*(말하다)의 명령형 *säg* + 목적어 *det*. 이다처럼 짧고 강한 명령형은 동사 원형에서 -a를 뗀 형태(*läsa → läs!*). 단, 원형이 자음+-a로 끝나는 1군 동사는 원형 그대로(*lyssna → lyssna!*) |
+| `A2` | **Vad var det för brev?** | 그거 무슨 편지였어? | *Vad … för* + 명사 = "어떤 종류의 ~". *Vad är det för bok?*(그거 무슨 책이야?). *för* 뒤의 명사는 관사 없이 쓰는 게 보통 |
 | `A2` | **Jag har inte bestämt mig.** | 아직 결정 안 했어. | 재귀동사 *bestämma sig*(결심하다). 현재완료에서 *inte*는 *har* 바로 뒤. *Jag har bestämt mig för att…*(~하기로 했어)와 짝으로 익히자 |
 | `A2` | **Det finns bara en.** | 하나밖에 없어. | *det finns* = ~이 있다(존재). *bara*(오직)를 넣어 "~밖에 없다" |
 | `B1` | **Jag vill inte att han ska känna sig tvungen att välja.** | 그 사람이 선택을 강요받는다고 느끼게 하고 싶지 않아. | *vilja att* + 주어 + *ska* = "누가 ~하길 원하다". *känna sig* + 형용사(재귀) = ~하다고 느끼다. *tvungen att* = ~할 수밖에 없는 |
@@ -149,7 +149,7 @@ Linnea|A1|God natt.|(전화를 끊는다. 등불 아래 노란 종이. 왼쪽 '�
 ## 문화 메모
 - **쇠데르병원 (Södersjukhuset, SÖS)** — 쇠데르말름에 있는 스톡홀름의 대형 공공 병원으로, 북유럽에서 가장 큰 응급실 가운데 하나를 운영한다. 스톡홀름 사람들은 흔히 줄여서 *SÖS*라고 부른다. 스웨덴 직장의 점심은 이른 편이라 11시 반~12시 반이 보통이고, 많은 직장에 구내식당이나 도시락을 데워 먹는 *lunchrum*이 있다.
 - **목선의 봄 손질 (*vårrustning*)** — 스웨덴의 배 주인들은 봄이 오면 겨우내 뭍에 올려 둔 배를 손질하는데, 이를 *vårrustning*이라고 한다. 전통 목선에는 소나무 타르(*trätjära*), 아마인유(*linolja*), 테레빈유(*terpentin*)를 섞어 바르는 방식이 오래 쓰였다. 그 냄새는 스웨덴 사람들에게 "봄이 왔다"는 신호 같은 것이다.
-- ***storasyster / lillasyster*** — 스웨덴어엔 "언니·누나·형·오빠" 같은 구분이 없고 *syster*(자매), *bror*(형제)뿐이다. 나이를 밝히고 싶으면 *stora*(큰)와 *lilla*(작은)를 붙여 한 단어로 쓴다: *storasyster*, *lillebror*. 형제자매를 성별 없이 부르는 말은 *syskon*.
+- ***storasyster / lillasyster*** — 스웨덴어엔 "언니·누나·형·오빠" 같은 구분이 없고 *syster*(자매), *bror*(형제)뿐이다. 나이를 밝히고 싶으면 *stora*(큰)와 *lilla*(작은)를 붙여 한 단어로 쓴다: *storasyster*, *lillasyster*. 남자 형제는 흔히 *storebror*, *lillebror*처럼 *-e* 형태를 쓴다. 형제자매를 성별 없이 부르는 말은 *syskon*.
 
 ## 다음 화 예고 — 2화 *Våffeldagen* (와플의 날)
-3월 25일, 스웨덴의 '와플의 날'. 릴리에홀멘의 작은 부엌에 오스카르가 와플 틀을 꺼내고, 반죽 계량부터 서툰 손길이 오간다. 곧 아메드와 엘사가 들이닥치고 잼이냐 크림이냐를 두고 토핑 전쟁이 벌어진다. 린네아는 오늘이야말로 말하려 한다 — 한 번, 두 번, 세 번. 그런데 그때마다 누군가 끼어든다. 그리고 손님들이 돌아간 뒤, 오스카르가 조용히 말한다. "Det är något du inte säger." 그에게도 *눈치*가 생긴 걸까.
+3월 25일, 스웨덴의 '와플의 날'. 릴리에홀멘의 작은 부엌에 오스카르가 와플 틀을 꺼내고, 반죽 계량부터 서툰 손길이 오간다. 곧 아메드와 엘사가 들이닥치고 할머니의 클라우드베리 잼이냐 아메드 엄마의 대추야자 시럽이냐를 두고 토핑 전쟁이 벌어진다. 린네아는 오늘이야말로 말하려 한다 — 한 번, 두 번, 세 번. 그런데 그때마다 누군가 끼어든다. 그리고 손님들이 돌아간 뒤, 오스카르가 조용히 말한다. "Det är något du inte säger." 그에게도 *눈치*가 생긴 걸까.

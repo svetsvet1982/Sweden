@@ -71,14 +71,14 @@ Linnea|B2|Och sedan dök du upp på bokcirkeln med tolv kanelbullar, efter att h
 Oskar|A1|Jo… intressant.|(3화의 그 말투를 그대로 흉내 내며) 음… 흥미롭네요.
 Linnea|A2|Du sa det fyra gånger!|그 말을 네 번이나 했다니까!
 Oskar|B1|Gunnel tror fortfarande att jag är expert på isen i romanen.|군넬 씨는 아직도 내가 그 소설 속 얼음 전문가인 줄 알아.
-Linnea|B2|Och sedan regnet. En hel vecka av regn, när jag inte vågade svara på dina sms, eftersom jag hade dragit fel slutsatser.|그리고 비. 일주일 내내 비가 왔고, 난 멋대로 결론 내려 놓고 네 문자에 답할 엄두도 못 냈지.
+Linnea|B2|Och sedan regnet. Fyra dagar med regn, när jag inte vågade svara på dina sms, eftersom jag hade dragit fel slutsatser.|그리고 비. 나흘 내내 비가 왔고, 난 멋대로 결론 내려 놓고 네 문자에 답할 엄두도 못 냈지.
 Oskar|B2|Fem sms. Jag har sparat dem, fast jag skäms över det sista – det lät som om jag redan hade gett upp.|문자 다섯 통. 다 저장해 뒀어. 마지막 건 좀 창피하지만. 벌써 포기한 사람처럼 들렸잖아.
 Linnea|A1|Förlåt.|미안해.
 Oskar|B1|Du har redan sagt förlåt. Och jag fick ju veta att du åt kanelbullar i fyra dagar.|이미 사과했잖아. 덕분에 네가 나흘 동안 시나몬롤만 먹었다는 것도 알게 됐고.
 Linnea|B1|Jag tror inte att jag kan äta en enda kanelbulle till i hela mitt liv.|평생 시나몬롤은 하나도 더 못 먹을 것 같아.
 Oskar|A2|Jo, det kommer du att göra.|아니, 먹게 될걸.
 # 장면 3 — 다리 한가운데, 단어를 찾다가
-Linnea|B1|Och ärtsoppan. Kastrullen står fortfarande på min diskbänk, fast det har gått tre veckor.|그리고 완두콩 수프. 그 냄비 3주째 아직 우리 집 싱크대에 있다.
+Linnea|B1|Och ärtsoppan. Kastrullen står fortfarande på min diskbänk, fast det har gått tre veckor.|그리고 완두콩 수프. 그 냄비, 3주나 지났는데 아직 우리 집 싱크대에 있어.
 Oskar|B2|Jag vet. Jag har låtit den stå där med flit, så att jag alltid har en ursäkt att komma tillbaka.|알아. 일부러 거기 둔 거야. 다시 갈 핑계가 늘 있게.
 Linnea|A2|Du behöver ingen ursäkt.|핑계 필요 없어.
 Oskar|A1|Bra.|잘됐네.
@@ -110,7 +110,7 @@ Linnea|B2|Jeong byggs upp med tiden, nästan utan att man märker det. Det här 
 Oskar|A2|Då är det kanske både och.|그럼 둘 다인가 보지.
 Linnea|B1|Vänta, jag ska hitta det rätta ordet. Det finns ett, jag vet att det finns ett…|잠깐, 맞는 단어 찾을게. 하나 있어, 분명히 있는데…
 Oskar|A2|Du behöver inte leta.|안 찾아도 돼.
-Linnea|B2|För första gången i mitt liv hittar jag inte rätt ord — och det gör ingenting.|(입을 열었다 닫았다 하다가, 결국 웃음을 터뜨린다) 태어나서 처음으로 맞는 단어를 못 찾겠어. 근데 그래도 괜찮아.
+Linnea|B2|För första gången i mitt liv hittar jag inte rätt ord – och det gör ingenting.|(입을 열었다 닫았다 하다가, 결국 웃음을 터뜨린다) 태어나서 처음으로 맞는 단어를 못 찾겠어. 근데 그래도 괜찮아.
 Oskar|B1|Det är det finaste du har sagt, och du har sagt många fina saker.|네가 한 말 중에 제일 예쁜 말이야. 예쁜 말 많이 했는데도.
 Linnea|A2|Men förstod du vad jag menade?|근데 무슨 말인지 알아들었어?
 # 장면 4 — 눈, 그리고 말 없이
@@ -135,13 +135,13 @@ Oskar|A1|Jo.|(웃음기 섞인 목소리로. 화면이 천천히 어두워지고
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
 | `A1` | **Det snöar!** | 눈 온다! | 날씨 동사는 형식 주어 *det*과 함께: *Det regnar*(비 온다), *Det blåser*(바람 분다). 눈송이는 *en snöflinga*, 첫눈은 *årets första snö* |
-| `A1` | **Nu? — Ja. Nu.** | 지금? — 응. 지금. | 한 단어 대답도 억양만으로 충분하다. *nu*(지금), *sen*(나중에), *i morgon*(내일) — 시간 부사 한 단어로 약속을 잡는 연습 |
+| `A1` | **Nu? – Ja. Nu.** | 지금? — 응. 지금. | 한 단어 대답도 억양만으로 충분하다. *nu*(지금), *sen*(나중에), *i morgon*(내일) — 시간 부사 한 단어로 약속을 잡는 연습 |
 | `A2` | **Jag ringde för att jag ville se dig.** | 너 보고 싶어서 전화했어. | *för att* + 절 = ~해서(이유). 이유를 말하는 *eftersom*보다 구어적. *för att* + 부정사(*för att se dig*)는 "~하려고"(목적)가 되니 구별할 것 |
 | `A2` | **Ibland behövs inga ord.** | 가끔은 말이 필요 없어. | *behövas*(필요하다)는 ‑s 형태로만 쓰는 동사. *Det behövs inte*(그럴 필요 없어). *inga*는 복수 명사 앞의 부정(*inga ord* = 단어가 하나도 없는) |
 | `B1` | **Jag har tänkt på dig varje dag sedan dess.** | 그날 이후로 매일 네 생각 했어. | 과거부터 지금까지 이어지는 일은 현재완료(*har tänkt*). *sedan dess* = 그때 이후로. *tänka på* + 사람 = ~를 생각하다 |
 | `B1` | **Du är inte så svår att läsa som du tror.** | 넌 네가 생각하는 것만큼 읽기 어렵지 않아. | *inte så* + 형용사 + *som* = ~만큼 ~하지 않다. *läsa någon* = 누군가의 마음을 읽다 |
 | `B1` | **Jag sprang in innan du hann säga det.** | 네가 말하기도 전에 들어가 버렸어. | *hinna* + 동사원형 = (시간 안에) ~할 짬이 있다. *innan du hann* = 네가 미처 ~하기 전에. 이번 화 초반의 *Då hann du först*(그럼 네가 먼저네)도 같은 동사 |
-| `B2` | **För första gången i mitt liv hittar jag inte rätt ord — och det gör ingenting.** | 태어나서 처음으로 맞는 단어를 못 찾겠어. 근데 그래도 괜찮아. | 부사구가 문장 맨 앞에 오면 V2 어순으로 동사가 두 번째(*hittar jag*). *det gör ingenting* = 상관없다, 괜찮다 |
+| `B2` | **För första gången i mitt liv hittar jag inte rätt ord – och det gör ingenting.** | 태어나서 처음으로 맞는 단어를 못 찾겠어. 근데 그래도 괜찮아. | 부사구가 문장 맨 앞에 오면 V2 어순으로 동사가 두 번째(*hittar jag*). *det gör ingenting* = 상관없다, 괜찮다 |
 | `B2` | **Av flingorna att döma lär det inte sluta förrän i morgon bitti.** | 눈송이 보니 내일 아침까진 안 그칠 것 같아. | *av X att döma* = X로 판단하건대. *lär* + 동사원형 = ~할 것 같다(추측). *inte … förrän* = ~가 되어서야 비로소 |
 | `B2` | **Jag har låtit den stå där med flit, så att jag alltid har en ursäkt att komma tillbaka.** | 일부러 거기 둔 거야, 다시 갈 핑계가 늘 있게. | *låta* + 목적어 + 동사원형 = ~를 ~하게 두다. *med flit* = 일부러. *så att* + 절 = ~하도록(목적·결과). 냄비 하나에 담긴 오스카르식 고백 |
 
@@ -152,7 +152,7 @@ Oskar|A1|Jo.|(웃음기 섞인 목소리로. 화면이 천천히 어두워지고
 
 ## 1부를 마치며
 - **질문하는 법** — *Ursäkta, jobbar du här?*에서 시작해 마간의 심문(*Hur gammal är du?*), 엘사의 질문 폭탄, 그리고 린네아가 배운 "짐작 대신 물어보기"까지. 의문사 *vad, var, vem, när, hur, varför*와 예/아니오 의문문의 동사 도치를 1부 내내 연습했다.
-- **과거와 현재완료** — *Jag glömde boken igår*(과거)와 *Jag har tänkt på dig varje dag sedan dess*(현재완료)의 차이. "언제"가 정해져 있으면 과거, 지금까지 이어지면 현재완료.
+- **과거와 현재완료** — *Jag glömde boken i går*(과거)와 *Jag har tänkt på dig varje dag sedan dess*(현재완료)의 차이. "언제"가 정해져 있으면 과거, 지금까지 이어지면 현재완료.
 - **종속절 어순과 *inte*의 자리** — *Jag trodde att hon var din flickvän*, *som inte frågade hur jag mådde*. 종속절에서는 *inte*가 동사 앞에 온다.
 - **B2의 맛보기** — *Hade jag väntat ett år till…* 같은 도치 가정문, *Man kan inte tvinga träet…* 같은 비유, 그리고 *det gör ingenting*처럼 짧지만 깊은 관용구.
 - **번역할 수 없는 단어 한 쌍** — 한국어 *정(情)*과 스웨덴어 *lagom*. 2부에서는 *눈치*와 *mys*가 기다린다.

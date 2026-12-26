@@ -22,7 +22,7 @@ Kerstin|B2|Din pappa var med när vi drog upp henne på land. Han bogserade in h
 Oskar|A2|Det visste jag inte.|(아메드가 붓을 든 채 멈춘다. 긴 침묵) 그건 몰랐어요.
 Kerstin|B2|Nu har museet äntligen fått pengar för att restaurera henne ordentligt, och vi söker någon som kan leda arbetet. Ditt namn har kommit upp flera gånger.|이제야 박물관이 그 배를 제대로 복원할 예산을 받았어요. 작업을 이끌 사람을 찾는 중인데, 당신 이름이 여러 번 나왔어요.
 Oskar|A1|Mitt namn? Från vem?|제 이름이요? 누구한테서요?
-Kerstin|B1|Bland annat från din gamla läromästare. Han är åttiosju nu, men han ringde mig själv.|무엇보다 옛 스승님한테서요. 이제 여든일곱이신데, 직접 저한테 전화하셨어요.
+Kerstin|B1|Bland annat från din gamla läromästare. Han är åttiosju nu, men han ringde mig själv.|그중 한 분이 옛 스승님이에요. 이제 여든일곱이신데, 직접 저한테 전화하셨어요.
 Oskar|A2|Ringde han? Han pratar ju aldrig i telefon.|그분이 전화를요? 전화로는 말을 절대 안 하시는데.
 Kerstin|A2|Samtalet tog fyrtio sekunder. Det mesta var ditt namn.|통화는 40초 걸렸어요. 대부분이 당신 이름이었고요.
 Oskar|A1|Jaha.|(입꼬리가 아주 살짝 올라간다) 그렇군요.
@@ -31,10 +31,10 @@ Oskar|A1|Två år?|2년이요?
 Kerstin|B2|Minst. Med ett fartyg i den storleken vet man aldrig vad man hittar när man väl börjar ta loss bordgångarna.|최소요. 그만한 크기의 배는 일단 외판을 뜯기 시작하면 안에서 뭐가 나올지 아무도 몰라요.
 Oskar|A2|När skulle jag börja?|언제부터 시작하게 되나요?
 Kerstin|B2|Helst i höst, men jag ska vara ärlig: de stora pengarna kommer först nästa vår. I höst handlar det mest om att mäta och dokumentera, och det kan vi lösa på annat sätt om det behövs.|가능하면 올가을부터요. 그런데 솔직히 말씀드릴게요. 큰 예산은 내년 봄에야 들어와요. 가을엔 주로 치수 재고 기록하는 일이라, 필요하면 다른 방법으로 해결할 수도 있어요.
-Oskar|B1|Det är bra att veta. Jag har en del saker att tänka på här i Stockholm.|그거 알아 두면 좋겠네요. 여기 스톡홀름에 생각해야 할 일이 좀 있어서요.
+Oskar|B1|Det är bra att veta. Jag har en del saker att tänka på här i Stockholm.|그건 다행이네요. 여기 스톡홀름에 생각해야 할 일이 좀 있어서요.
 Kerstin|B1|Jag mejlar dig avtalet och projektbeskrivningen i kväll. Det är ett dokument på fyrtio sidor, så ta god tid på dig.|오늘 저녁에 계약서랑 프로젝트 설명서를 메일로 보내 드릴게요. 40쪽짜리 문서니까 시간 넉넉히 두고 보세요.
 Oskar|B1|Kan du ringa och gå igenom det med mig i stället? Jag har dyslexi, så jag läser långsamt.|(잠깐 멈춘다. 아메드가 고개를 번쩍 든다) 대신 전화로 같이 짚어 주실 수 있을까요? 제가 난독증이 있어서, 읽는 게 느려요.
-Kerstin|B2|Självklart. Jag kan till och med läsa in alltihop som en ljudfil, om det passar dig bättre — det borde vi egentligen erbjuda alla.|물론이죠. 그게 더 편하시면 아예 전부 음성 파일로 녹음해 드릴게요. 사실 모든 사람한테 그렇게 해 드려야 하는 건데요.
+Kerstin|B2|Självklart. Jag kan till och med läsa in alltihop som en ljudfil, om det passar dig bättre – det borde vi egentligen erbjuda alla.|물론이죠. 그게 더 편하시면 아예 전부 음성 파일로 녹음해 드릴게요. 사실 모든 사람한테 그렇게 해 드려야 하는 건데요.
 Oskar|A2|Tack. Det vore bra.|고마워요. 그러면 좋겠어요.
 Kerstin|B1|Styrelsen träffas i början av juni, så vi behöver ett svar senast sista maj. Och hälsa Britt från mig!|이사회가 6월 초에 열려서, 늦어도 5월 31일까지는 답을 주셔야 해요. 그리고 브리트 할머니께 제 안부 전해 주세요!
 Oskar|A1|Det ska jag.|(통화가 끝난다) 그럴게요.
@@ -56,7 +56,7 @@ Ahmed|A2|Det här är ju ditt drömjobb, len!|(오스카르의 양어깨를 붙�
 Oskar|A1|Jackan.|(자기 어깨를 내려다본다) 재킷.
 Ahmed|B1|Skit i jackan! Du har snackat om att få jobba med ett riktigt stort skepp så länge jag har känt dig, walla.|재킷은 신경 꺼! 너 나랑 알고 지낸 내내 진짜 큰 배 한번 만져 보고 싶다고 했잖아, 진짜로.
 Oskar|B2|Jag vet inte om jag klarar det. Att byta två bordgångar på Svalan är en sak, men att ansvara för tjugo meter ek och furu, med folk som väntar på besked från mig varje morgon, är något helt annat.|해낼 수 있을지 모르겠어. 스발란 판자 두 줄 가는 거랑, 참나무랑 소나무 20미터를 책임지는 건 완전히 달라. 매일 아침 내 지시만 기다리는 사람들까지 있고.
-Ahmed|B1|Och vad sa du nyss i telefon? "Jag har dyslexi." Till en främling. Som om du pratade om vädret.|그리고 방금 전화로 뭐라 그랬어? "제가 난독증이 있어서요." 처음 보는 사람한테. 무슨 날씨 얘기하듯이.
+Ahmed|B1|Och vad sa du nyss i telefon? ”Jag har dyslexi.” Till en främling. Som om du pratade om vädret.|그리고 방금 전화로 뭐라 그랬어? "제가 난독증이 있어서요." 처음 보는 사람한테. 무슨 날씨 얘기하듯이.
 Oskar|A2|Hon frågade inte. Jag sa det bara.|물어본 것도 아니야. 그냥 말했어.
 Ahmed|B2|När du var tjugofyra fick jag boka tid för testet åt dig, eftersom du inte ens kunde säga ordet högt. Och nu säger du det till en museichef innan hon har hunnit fråga.|너 스물넷일 때, 그 단어를 입 밖에도 못 내서 내가 대신 검사 예약해 줬잖아. 근데 지금은 박물관장이 묻기도 전에 먼저 말하네.
 Oskar|B1|Det var lättare i telefon. Hon kunde inte se mitt ansikte.|전화라서 쉬웠어. 내 얼굴을 못 보니까.
@@ -64,7 +64,7 @@ Ahmed|A2|Jag är stolt över dig, len. På riktigt.|자랑스럽다, 야. 진심
 Oskar|A2|Tack. Men du blir ensam här.|고마워. 근데 넌 여기 혼자 남잖아.
 Ahmed|B1|Ja, det har jag tänkt på. I typ fyra sekunder. Sen bestämde jag mig för att vara glad först och ledsen senare.|그래, 그 생각 했지. 한 4초쯤. 그러고 나서 일단 기뻐하고, 슬퍼하는 건 나중에 하기로 했어.
 Oskar|A2|Vem ska du prata med i trailern?|그럼 트레일러에선 누구랑 떠들 건데?
-Ahmed|B2|Med dig har jag aldrig pratat i trailern, jag har pratat bredvid dig. Sex timmar från Nordingrå, och du sa "jo" två gånger. Jag kommer att sakna vartenda ett.|너랑은 트레일러에서 대화한 적 없어. 네 옆에서 나 혼자 떠든 거지. 노르딩그로에서 여섯 시간 오는 동안 너 "응" 두 번 했어. 그 한 마디 한 마디가 다 그리울 거야.
+Ahmed|B2|Med dig har jag aldrig pratat i trailern, jag har pratat bredvid dig. Sex timmar från Nordingrå, och du sa ”jo” två gånger. Jag kommer att sakna vartenda ett.|너랑은 트레일러에서 대화한 적 없어. 네 옆에서 나 혼자 떠든 거지. 노르딩그로에서 여섯 시간 오는 동안 너 "응" 두 번 했어. 그 한 마디 한 마디가 다 그리울 거야.
 Oskar|A1|Tre gånger.|세 번이었어.
 Ahmed|B2|Ser du? Du räknar till och med de få ord du säger. Det är sånt man inte inser att man kommer att sakna förrän det är för sent.|봐? 넌 네가 한 몇 마디까지 세잖아. 그런 건 너무 늦기 전엔 그리워질 줄도 모르는 거라고.
 Oskar|B1|Och Svalan? Jag har lovat att hon ska i sjön i sommar.|그리고 스발란은? 올여름에 물에 띄우기로 약속했는데.
@@ -139,11 +139,11 @@ Linnea|B1|Tänk om vi båda åker?|(그를 돌아본다. 눈이 반짝인다 —
 | `A2` | **Jag ringde dig direkt.** | 바로 너한테 전화했어. | *ringa → ringde* 과거형. *direkt* = 곧장, 지체 없이. 목적어 *dig*가 동사 바로 뒤 |
 | `A2` | **Det här är ju ditt drömjobb!** | 이거 완전 네 꿈의 직장이잖아! | *ju* = "~잖아"(상대도 아는 사실 강조). *dröm + jobb* 복합명사는 붙여 쓴다(*särskrivning* 금지!) |
 | `B1` | **Jag ville inte göra samma misstag som du.** | 너랑 같은 실수를 하고 싶지 않았어. | *samma … som* = ~와 같은 …. *samma* 뒤엔 명사가 미지정형(*samma misstag*, × *misstaget*) |
-| `B1` | **Kan du gå igenom det med mig i stället?** | 대신 같이 짚어 주실 수 있을까요? | *gå igenom* = (문서·내용을) 하나하나 검토하다. *i stället* = 대신에. 업무 통화 단골 표현 |
+| `B1` | **Kan du ringa och gå igenom det med mig i stället?** | 대신 전화로 같이 짚어 주실 수 있을까요? | *gå igenom* = (문서·내용을) 하나하나 검토하다. *i stället* = 대신에. 업무 통화 단골 표현 |
 | `B1` | **Tänk om vi båda åker?** | 우리 둘 다 떠나면 어떨까? | *Tänk om…?* = ~하면 어떨까?(9화의 제안 표현 재등장). *båda* = 둘 다, 주어 뒤에 붙는다 |
 | `B2` | **Det är märkligt hur båda våra drömmar leder bort från varandra.** | 우리 둘의 꿈이 서로한테서 멀어지는 쪽으로만 나 있다는 게 이상하지. | *hur*-간접의문절은 평서문 어순. *leda bort från* = ~에서 멀어지게 이끌다. *varandra* = 서로 |
 | `B2` | **De stora pengarna kommer först nästa vår.** | 큰 예산은 내년 봄에야 들어와요. | 시간 표현 앞의 *först* = "그제야, ~이 되어서야"(*inte förrän*와 같은 뜻). '처음'으로 오해하기 쉬운 함정 |
-| `B2` | **Du hade hellre rott en eka till Åland än sagt det där.** | 그 말 하느니 차라리 나룻배 저어서 올란드까지 갔을 거야. | *hade + 과거분사(supinum)* = 과거 사실의 반대 가정. *hellre … än …* = …보다 차라리 … |
+| `B2` | **…att du för ett halvår sedan hellre hade rott en eka till Åland än sagt det där?** | 반년 전이었으면 그 말 하느니 차라리 나룻배 저어서 올란드까지 갔을 거라는 거. | *hade + supinum* = 과거 사실의 반대 가정. *hellre … än …* = …보다 차라리 …. *att*-종속절이라 부사 *hellre*가 정동사 *hade* 앞에 온다 |
 
 ## 문화 메모
 - **회가쿠스텐(Höga kusten)** — 회르뇌산드 북쪽, 보트니아만을 따라 이어진 '높은 해안'. 마지막 빙하기 이후 육지가 지금도 해마다 약 8mm씩 솟아오르고 있어, 지구에서 육지 융기가 가장 큰 곳 중 하나다. 2000년 유네스코 세계자연유산에 등재되었다(2006년 핀란드 크바르켄 군도와 함께 확장). 노르딩그로, 울롱에르 같은 마을이 이 해안에 있다.
@@ -152,4 +152,4 @@ Linnea|B1|Tänk om vi båda åker?|(그를 돌아본다. 눈이 반짝인다 —
 - **난독증과 '들을 권리'** — 스웨덴에서는 난독증 같은 읽기 장애가 있는 사람이 국가 기관 MTM(접근 가능한 미디어청)의 도서관 서비스 *Legimus*를 통해 오디오북(*talböcker*)을 무료로 빌릴 수 있다. 직장이나 학교에서 문서를 음성으로 받는 것도 흔한 지원 방식이다. 오스카르가 "읽어 주세요"가 아니라 "제가 난독증이 있어서요"라고 먼저 말한 것은, 그래서 더 큰 한 걸음이다.
 
 ## 다음 화 예고 — 11화 *Valborg* (발보리의 밤)
-4월 30일, 스칸센. 언덕 위 모닥불이 겨울을 태워 보내고, 흰 학생 모자를 쓴 합창단이 봄 노래를 부른다. 이다가 사미르의 손을 잡고 나타나자 아메드의 입이 다물어지지 않는다 — "Samir?! Min kusin Samir?!" 불꽃이 잦아들 무렵, 린네아와 오스카르는 처음으로 '만약'이 아니라 '계획'을 이야기한다. 서울과 회르뇌산드, 7시간의 시차, 비행기 값, 그리고 믿음. "Avståndet är inte det farliga — det farliga är att sluta prata med varandra." 그리고 그날 밤, 린네아는 휴대폰을 꺼내 한 사람에게 문자를 보낸다.
+4월 30일, 스칸센. 언덕 위 모닥불이 겨울을 태워 보내고, 흰 학생 모자를 쓴 합창단이 봄 노래를 부른다. 이다가 사미르의 손을 잡고 나타나자 아메드의 입이 다물어지지 않는다 — "Samir?! Min kusin Samir?!" 불꽃이 잦아들 무렵, 린네아와 오스카르는 처음으로 '만약'이 아니라 '계획'을 이야기한다. 서울과 회르뇌산드, 7시간의 시차, 비행기 값, 그리고 믿음. "Avståndet är inte det farliga – det farliga är att sluta prata med varandra." 그리고 그날 밤, 린네아는 휴대폰을 꺼내 한 사람에게 문자를 보낸다.

@@ -10,7 +10,7 @@ Linnea|A1|Linnea Ek. Hallå?|(책상 위 휴대폰이 세 번 울린 뒤에야 �
 Petra|A2|Hej, Linnea! Det är Petra på förlaget. Stör jag?|안녕하세요, 린네아 씨! 출판사 페트라예요. 방해한 건 아니죠?
 Linnea|A1|Nej, nej. Inte alls.|아뇨, 아뇨. 전혀요.
 Petra|B1|Bra. Jag ringer bara för att höra hur det går med manuset. Vi har ju sagt fredag.|다행이네요. 원고 어떻게 돼 가나 해서 전화했어요. 금요일로 얘기했잖아요.
-Linnea|A2|Det går bra. Det går jättebra.|(원고 더미와 빈 커피잔들을 둘러보며) 잘 돼 가요. 아주 잘 돼 가요.
+Linnea|A2|Det går bra. Det går jättebra.|(원고 더미와 빈 커피잔들을 둘러보며) 잘돼 가요. 아주 잘돼 가요.
 Petra|B2|Vad skönt att höra. Du förstår säkert att vi inte har någon marginal kvar, eftersom korrekturläsaren redan är bokad från och med måndag.|듣던 중 반가운 소리네요. 교정자가 월요일부터 이미 잡혀 있어서 여유가 하나도 없다는 건 아시죠?
 Linnea|A1|Ja. Jag vet.|네. 알아요.
 Petra|A2|Hur många sidor har du kvar?|몇 쪽 남았어요?
@@ -76,7 +76,7 @@ Linnea|B2|På koreanska är det en av de varmaste saker man kan säga. Det betyd
 Oskar|B1|Och på svenska låter det som en sjuksköterska.|근데 스웨덴어로는 간호사가 묻는 말 같고.
 Linnea|A2|Precis! Som Ida på akuten.|바로 그거야! 응급실의 이다 언니처럼.
 Oskar|A2|Vad har du provat?|뭐 뭐 해 봤어?
-Linnea|B2|Allt. ”Jag har saknat dig.” ”Förlåt.” Till och med ”Jag älskar dig”, fast ingen mamma i hela boken skulle få ur sig nåt sådant.|다 해 봤지. "보고 싶었다." "미안하다." 심지어 "사랑한다"까지. 이 책에 나오는 엄마라면 절대 그런 말을 입 밖에 못 낼 텐데.
+Linnea|B2|Allt. ”Jag har saknat dig.” ”Förlåt.” Till och med ”Jag älskar dig”, fast mamman i boken aldrig skulle få ur sig nåt sådant.|다 해 봤지. "보고 싶었다." "미안하다." 심지어 "사랑한다"까지. 이 책 속 엄마는 절대 그런 말을 입 밖에 못 낼 텐데.
 Oskar|A1|Nä.|그렇지.
 Linnea|B1|Varje gång jag ändrar den blir den sämre. Jag har tryckt och tryckt, och snart går den sönder.|고칠 때마다 더 나빠져. 밀고 또 밀었더니, 이제 곧 부러질 것 같아.
 Oskar|B1|Det låter som när man bockar ek. Jag ska göra nya spant till Svalan i vinter.|참나무 휠 때랑 비슷하네. 이번 겨울에 스발란 늑골을 새로 만들 거거든.
@@ -85,7 +85,7 @@ Oskar|B2|Man värmer träet i en ånglåda tills fibrerna blir mjuka, och sen b�
 Linnea|A1|En minut?|1분?
 Oskar|A2|Sen blir det hårt igen.|그다음엔 다시 딱딱해져.
 Linnea|B1|Och om man har bråttom? Som jag?|그럼 급하면? 나처럼?
-Oskar|B2|Då spelar det ingen roll hur hårt man trycker. Man kan inte tvinga träet att böja sig åt fel håll — det spricker.|그럼 아무리 세게 눌러도 소용없어. 나무를 엉뚱한 쪽으로 억지로 휘게 할 순 없어. 쪼개져.
+Oskar|B2|Då spelar det ingen roll hur hårt man trycker. Man kan inte tvinga träet att böja sig åt fel håll – det spricker.|그럼 아무리 세게 눌러도 소용없어. 나무를 엉뚱한 쪽으로 억지로 휘게 할 순 없어. 쪼개져.
 Linnea|A1|Det spricker.|(작게 따라 한다) 쪼개진다.
 Oskar|B1|Man måste läsa fibrerna först. Varje bit har sitt eget håll, och det är det hållet man följer.|먼저 결을 읽어야 해. 나무마다 자기 방향이 있고, 그 방향을 따라가는 거야.
 Linnea|B2|Så jag har försökt böja svenskan åt det koreanska hållet, i stället för att leta efter det håll som den redan vill gå åt.|그러니까 나는 스웨덴어를 한국어 쪽으로 휘려고만 했던 거네. 스웨덴어가 원래 가고 싶어 하는 방향을 찾는 대신에.
@@ -114,7 +114,7 @@ Oskar|B1|Jag diskar under tiden. Det verkar som om du har använt varenda kopp i
 Linnea|A2|Inte varenda. Bara nio.|다는 아니야. 아홉 개뿐이야.
 Oskar|B1|Elva. Jag har räknat dem medan du skrev.|열한 개. 너 쓰는 동안 세어 봤어.
 Linnea|B2|Skickat. Klockan är tjugo i tolv, och för första gången på en vecka har jag lämnat in något i tid.|(엔터 키를 누르고 소파에 털썩 몸을 던진다) 보냈어. 열한 시 사십 분. 일주일 만에 처음으로 뭘 제때 냈어.
-Oskar|B1|Grattis. Nu ska du sova, annars somnar du på soffan.|축하해. 이제 자. 안 그러면 소파에서 잠들어 버린다.
+Oskar|B1|Grattis. Nu ska du gå och lägga dig, annars somnar du på soffan.|축하해. 이제 가서 누워. 안 그러면 소파에서 잠들어 버린다.
 Linnea|A2|Jag somnar inte. Jag vilar bara ögonen.|안 자. 그냥 눈만 쉬는 거야.
 Oskar|A1|Jo.|그래, 그래.
 Linnea|B1|Oskar? Tack för att du kom, fast jag inte bad dig.|오스카르? 와 줘서 고마워. 내가 오라고 한 것도 아닌데.
@@ -134,14 +134,14 @@ Linnea|A1|”Soppan finns i kylen. /O”|(담요를 두른 채 부엌으로 가�
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A1` | **Är du hungrig?** | 배고파? | *är* + 주어 + 형용사 의문문. 대답은 *Ja!* / *Väldigt.*(엄청) / *Inte så.*(별로) 목마르다는 *törstig*, 피곤하다는 *trött* |
+| `A1` | **Är du hungrig?** | 배고파? | *är* + 주어 + 형용사 의문문. 대답은 *Ja!* / *Väldigt.*(엄청) / *Inte särskilt.*(별로) 목마르다는 *törstig*, 피곤하다는 *trött* |
 | `A2` | **Jag har inte sovit på tre dagar.** | 사흘째 못 잤어. | 부정문 + *på* + 기간 = "~ 동안 (한 번도) 안 했다". 긍정문의 기간은 *i*: *Jag sov i tio timmar.* (열 시간 잤어.) |
 | `A2` | **Senast klockan nio.** | 늦어도 아홉 시까지. | *senast* = 늦어도, *tidigast* = 빨라도. 마감·약속 말할 때 필수 표현 |
 | `A2` | **Läs du. Jag lyssnar hellre.** | 네가 읽어. 난 듣는 게 좋아. | 명령형 뒤에 *du*를 붙이면 "네가 해" 하고 상대를 콕 집는 말투. *hellre* = (~보다) 차라리, 더 기꺼이 (*gärna – hellre – helst*) |
 | `B1` | **Den här meningen låter fel på svenska.** | 이 문장, 스웨덴어로 하면 이상하게 들려. | *låta* + 형용사 = ~하게 들리다 (*Det låter bra!*). "~어로"는 *på* + 언어: *på svenska, på koreanska* |
 | `B1` | **Har du fått nåt i dig?** | 뭐라도 좀 먹었니? | 소사동사 *få i sig* = (음식을) 뱃속에 넣다. *sig*는 주어에 맞춰 *mig / dig / sig* 로 바뀐다. 구어에서 *något*은 *nåt*, *dig*는 *dej*로 발음 |
 | `B1` | **Tack för att du kom, fast jag inte bad dig.** | 와 줘서 고마워, 내가 오라고 한 것도 아닌데. | *Tack för att* + 절 = ~해 줘서 고마워. 종속절(*fast* …)에서는 *inte*가 동사 앞: *fast jag **inte** bad* |
-| `B2` | **Man kan inte tvinga träet att böja sig åt fel håll — det spricker.** | 나무를 엉뚱한 쪽으로 억지로 휘게 할 순 없어. 쪼개져. | *tvinga* + 목적어 + *att* + 원형 = ~에게 억지로 …하게 하다. *åt fel håll* = 엉뚱한 방향으로. 일반 주어 *man* |
+| `B2` | **Man kan inte tvinga träet att böja sig åt fel håll – det spricker.** | 나무를 엉뚱한 쪽으로 억지로 휘게 할 순 없어. 쪼개져. | *tvinga* + 목적어 + *att* + 원형 = ~에게 억지로 …하게 하다. *åt fel håll* = 엉뚱한 방향으로. 일반 주어 *man* |
 | `B2` | **Om den blir fel, faller hela slutet platt.** | 그게 틀리면 결말 전체가 무너져. | 관용구 *falla platt* = (농담·계획이) 완전히 실패하다. *om*절이 앞에 오면 주절은 동사가 먼저(V2): *faller hela slutet* |
 | `B2` | **Om jag hade väntat på att du skulle be mig, hade jag fortfarande stått nere på gatan.** | 네가 오라고 할 때까지 기다렸으면, 아직 길에 서 있었을 거야. | 과거 사실의 반대 가정. 구어에서는 주절의 *skulle ha* 대신 *hade* + 과거분사를 쓰는 경우가 많다 (*hade jag stått*) |
 
@@ -151,4 +151,4 @@ Linnea|A1|”Soppan finns i kylen. /O”|(담요를 두른 채 부엌으로 가�
 - **portkod (현관 비밀번호)** — 스톡홀름 아파트 건물의 1층 현관문은 대부분 숫자 비밀번호(*portkod*)를 눌러야 열린다. 친구를 처음 초대할 때 주소와 함께 *portkoden*을 알려 주는 것이 일종의 "집에 와도 돼"라는 신호다. 저녁 일정 시간 이후에는 열쇠 태그로만 열리게 바뀌는 건물도 있다.
 
 ## 다음 화 예고 — 10화 *Allhelgona* (만성절)
-11월 1일 토요일 저녁, 스코그스셰르코고르덴(숲의 묘지). 어둠이 내린 소나무 숲 사이로 수천 개의 촛불이 흔들린다. "Det är vackert." 약속대로 오스카르는 "다음에" 더미 맨 위에 올려 두었던 이야기를 꺼낸다 — 회르뇌산드의 바다, 스발란, 그리고 짧은 문장 사이의 긴 침묵. 린네아는 그 답례로 할머니와 낡은 한국 동화책 이야기를, 자신이 번역가가 된 진짜 이유를 들려준다. 1부에서 가장 조용하고 깊은 밤. 돌아오는 길, 두 사람의 손이 처음으로 맞닿는다. "Ska vi gå?" "Inte än."
+11월 1일 토요일 저녁, 스코그스셰르코고르덴(숲의 묘지). 어둠이 내린 소나무 숲 사이로 수천 개의 촛불이 흔들린다. "Det är vackert." 약속대로 오스카르는 "다음에" 더미 맨 위에 올려 두었던 이야기를 꺼낸다 — 회르뇌산드의 바다, 스발란, 그리고 짧은 문장 사이의 긴 침묵. 린네아는 그 답례로 외할머니와 한국 그림책 이야기를, 자신이 번역가가 된 진짜 이유를 들려준다. 1부에서 가장 조용하고 깊은 밤. 돌아오는 길, 두 사람의 손이 처음으로 맞닿는다. "Ska vi gå?" "Inte än."

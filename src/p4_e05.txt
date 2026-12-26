@@ -41,7 +41,7 @@ Linnea|A2|Oskar, titta! Det växer smultron här!|(바위틈 풀숲을 가리키
 Oskar|A1|Jo. Det gör det.|응. 있지.
 Linnea|B1|Får man plocka dem, fast det inte är vår ö?|우리 섬도 아닌데 따도 돼?
 Oskar|B1|Allemansrätten. Man får plocka vilda bär nästan överallt, och blommor också, så länge de inte är fridlysta.|알레만스레텐. 야생 열매는 거의 어디서나 따도 돼. 꽃도, 보호종만 아니면.
-Linnea|B1|Och vi får ligga här med båten, fast någon säkert äger ön?|그리고 배 대 놓고 여기 있어도 돼? 누군가 이 섬 주인이 있을 텐데?
+Linnea|B1|Och vi får ligga här med båten, fast någon säkert äger ön?|그리고 배 대 놓고 여기 있어도 돼? 이 섬도 분명 주인이 있을 텐데?
 Oskar|B2|Ja, ett dygn eller två, om man inte stör och inte går för nära någons hus. Här finns inga hus. Bara fåglar och jag.|응, 하루이틀은. 방해 안 하고 남의 집에 너무 가까이 안 가면. 여긴 집이 없어. 새들이랑 나뿐이야.
 Linnea|A2|Men ingen eld, va?|근데 불은 안 되지?
 Oskar|B2|Aldrig direkt på berget. Hettan får graniten att spricka, och på sommaren är det dessutom ofta eldningsförbud.|바위 위에선 절대. 열 때문에 화강암이 갈라져. 게다가 여름엔 불 피우기 금지인 때가 많아.
@@ -54,13 +54,13 @@ Oskar|A2|Här. Det första strået är ditt.|(산딸기가 줄줄이 꿰인 줄�
 Linnea|B2|Tack. Om någon hade sagt i september att du skulle trä smultron på ett strå åt mig, hade jag skrattat.|고마워. 작년 9월에 누가 네가 나한테 산딸기를 줄기에 꿰어 줄 거라고 했으면, 나 웃었을 거야.
 Oskar|B1|Det här är mitt smultronställe. Vet du vad det betyder?|여기가 내 산딸기 자리야. 무슨 뜻인지 알아?
 Linnea|B1|Jag vet vad det betyder, men jag vill höra hur du förklarar det.|뜻은 알아. 근데 네가 어떻게 설명하는지 듣고 싶어.
-Oskar|B2|Ordagrant är det bara platsen där smultronen växer. Men egentligen betyder det ett ställe som är ditt — som du har hittat själv och inte berättar om för vem som helst.|글자 그대로는 그냥 산딸기가 자라는 자리야. 근데 진짜 뜻은 너만의 장소. 네가 직접 찾아냈고, 아무한테나 말하지 않는 곳.
+Oskar|B2|Ordagrant är det bara platsen där smultronen växer. Men egentligen betyder det ett ställe som är ditt – som du har hittat själv och inte berättar om för vem som helst.|글자 그대로는 그냥 산딸기가 자라는 자리야. 근데 진짜 뜻은 너만의 장소. 네가 직접 찾아냈고, 아무한테나 말하지 않는 곳.
 Linnea|A2|Varför just smultron?|왜 하필 산딸기야?
 Oskar|B2|För att den som hittar ett smultronställe i skogen inte säger det till någon. Då kommer smultronen tillbaka nästa år, och de är fortfarande dina. Farmor visade mig sitt när jag var fem.|숲에서 산딸기 자리를 찾은 사람은 아무한테도 말 안 하거든. 그러면 다음 해에도 산딸기가 다시 나고, 여전히 네 거야. 할머니는 내가 다섯 살 때 할머니 자리를 보여 주셨어.
 Linnea|A1|Var då?|어딘데?
 Oskar|A2|Det säger jag inte. Hon har inte gett mig lov.|그건 말 안 해. 할머니가 허락 안 하셨어.
 Linnea|B2|Visste du att Bergman gjorde en film som heter Smultronstället? Från 1957. Den räknas som en av de största svenska filmerna någonsin.|베리만이 「산딸기(Smultronstället)」라는 영화 만든 거 알았어? 1957년 작. 스웨덴 영화 역사상 최고 걸작 중 하나로 꼽혀.
-Oskar|B1|Jo. Farmor säger att det är den enda Bergmanfilmen som hon inte har somnat framför. Jag minns bara en gammal gubbe i en bil.|응. 할머니 말로는 베리만 영화 중에 앞에서 안 졸고 본 건 그거 하나래. 난 차에 탄 할아버지밖에 기억 안 나.
+Oskar|B1|Jo. Farmor säger att det är den enda Bergmanfilmen som hon inte har somnat framför. Jag minns bara en gammal gubbe i en bil.|응. 할머니 말로는 베리만 영화 중에 안 졸고 끝까지 본 건 그거 하나래. 난 차에 탄 할아버지밖에 기억 안 나.
 Linnea|B2|Han heter Isak Borg, en gammal professor som ska köra bil från Stockholm till Lund för att bli jubeldoktor. På vägen stannar han vid sommarhuset där han tillbringade somrarna som ung.|이사크 보리라는 늙은 교수야. 박사 학위 50주년 기념식에 가려고 스톡홀름에서 룬드까지 차로 가. 가는 길에 어릴 때 여름마다 지냈던 별장에 들러.
 Oskar|A2|Och där växer det smultron.|그리고 거기 산딸기가 있구나.
 Linnea|B2|Precis. Han sätter sig vid smultronstället, och plötsligt ser han sin ungdom framför sig, som om ingen tid hade gått. Det är delvis tack vare filmen som ordet har den betydelsen idag.|맞아. 산딸기 자리에 앉자 갑자기 젊은 날이 눈앞에 펼쳐져. 시간이 하나도 안 흐른 것처럼. 이 단어가 지금 그런 뜻으로 쓰이는 것도 어느 정도는 그 영화 덕이야.
@@ -80,13 +80,13 @@ Linnea|A1|Och seollem.|그리고 설렘.
 Oskar|A1|Säg det igen.|(갑자기 굳은 얼굴로) 다시 말해 봐.
 Linnea|B2|Seol-lem. Varför tittar du på mig som om du hade sett ett spöke?|설-렘. 왜 귀신이라도 본 것처럼 쳐다봐?
 Oskar|A2|Inget. Förklara först.|아무것도 아냐. 먼저 설명해.
-Linnea|B2|Det kommer från verbet seolleda, som ungefär betyder att hjärtat slår lite fortare för att något fint väntar. Det är inte nervositet, och inte riktigt glädje heller — det ligger någonstans mittemellan.|'설레다'라는 동사에서 왔어. 뭔가 좋은 일이 기다리고 있어서 심장이 조금 빨리 뛴다는 뜻이야. 긴장도 아니고, 딱히 기쁨도 아니고, 그 중간 어딘가에 있어.
+Linnea|B2|Det kommer från verbet seolleda, som ungefär betyder att hjärtat slår lite fortare för att något fint väntar. Det är inte nervositet, och inte riktigt glädje heller – det ligger någonstans mittemellan.|'설레다'라는 동사에서 왔어. 뭔가 좋은 일이 기다리고 있어서 심장이 조금 빨리 뛴다는 뜻이야. 긴장도 아니고, 딱히 기쁨도 아니고, 그 중간 어딘가에 있어.
 Oskar|B1|Som kvällen innan man sjösätter en båt?|배 진수하기 전날 밤 같은 거?
 Linnea|B1|Ja! Eller natten före julafton, när man är sju år och inte kan sova.|맞아! 아니면 일곱 살 때 잠 못 드는 크리스마스이브 전날 밤.
 Oskar|A2|Finns det inget svenskt ord?|스웨덴어엔 그런 말 없어?
 Linnea|B2|Förväntan ligger nära, och pirr i magen också. Men förväntan kan vara torr som ett protokoll, och seollem är alltid lite varm och lite darrig.|förväntan(기대)이 가깝고, pirr i magen(배 속 간질간질함)도 그래. 근데 förväntan은 회의록처럼 건조할 수 있고, 설렘은 늘 조금 따뜻하고 조금 떨려.
 Oskar|A2|Pirr i magen. Det tycker jag om.|pirr i magen. 그거 좋다.
-Linnea|B2|Seollem är pirret i magen innan något fint ska hända — och jag har haft det sedan i september.|설렘은 좋은 일이 일어나기 직전의 그 간질간질함이야. 그리고 나, 9월부터 계속 그랬어.
+Linnea|B2|Seollem är pirret i magen innan något fint ska hända – och jag har haft det sedan i september.|설렘은 좋은 일이 일어나기 직전의 그 간질간질함이야. 그리고 나, 9월부터 계속 그랬어.
 Oskar|A1|Sedan i september?|9월부터?
 Linnea|B2|Sedan du kom in genom dörren och frågade om jag jobbade där. Varje gång klockan pinglar på Lyktan får jag det fortfarande, även när det bara är Gunnel som har glömt sina glasögon.|네가 그 문으로 들어와서 나한테 여기서 일하냐고 물었을 때부터. 지금도 Lyktan 문종이 딸랑거릴 때마다 그래. 그냥 군넬 씨가 안경 두고 가서 돌아온 거라도.
 Oskar|A2|Även nu? Efter nio månader och nio dagar?|지금도? 아홉 달하고 9일이 지났는데?
@@ -141,9 +141,9 @@ Oskar|A2|Hon frågade efter dig först. Följ med till Härnösand. Farmor vänt
 | `B1` | **Ingen annan vet om den här platsen.** | 이 장소는 아무도 몰라. | *veta om* = ~의 존재를 알다. *ingen annan* = 다른 누구도 ~않다. *den här platsen* = 이 장소(지시어 + 한정형) |
 | `B1` | **Får man plocka dem, fast det inte är vår ö?** | 우리 섬도 아닌데 따도 돼? | *får man…?* = ~해도 되나요?(일반 규칙을 물을 때). 종속절에선 *inte*가 동사 앞: *fast det inte är* |
 | `B1` | **Man trär dem på ett strå.** | 풀줄기에 꿰는 거야. | *trä*(꿰다) — 실을 바늘에 꿸 때도 쓴다(*trä en nål*). 산딸기를 풀줄기에 꿰는 건 스웨덴 아이들의 여름 풍경 |
-| `B2` | **Seollem är pirret i magen innan något fint ska hända — och jag har haft det sedan i september.** | 설렘은 좋은 일이 일어나기 직전의 그 간질간질함이야. 그리고 나, 9월부터 계속 그랬어. | *pirr i magen* = 배 속이 간질간질한 설렘(직역 "배 속의 떨림"). *sedan i september* = 9월부터 쭉. *har haft* 현재완료가 '지금까지 계속'을 나타낸다 |
-| `B2` | **Du pratar om ön som om den vore en gammal vän.** | 너 이 섬 얘기를 오랜 친구처럼 한다. | *som om* + 가정법 *vore*(*vara*의 가정법 과거) = 마치 ~인 것처럼. 구어에선 *som om den var*도 흔하다 |
-| `B2` | **Om någon hade sagt det i september, hade jag skrattat.** | 9월에 누가 그렇게 말했으면 난 웃었을 거야. | 과거 사실의 반대 가정: *om* + *hade sagt*, 주절 *hade jag skrattat*. *om*절이 앞에 오면 주절은 동사부터(V2) |
+| `B2` | **Seollem är pirret i magen innan något fint ska hända – och jag har haft det sedan i september.** | 설렘은 좋은 일이 일어나기 직전의 그 간질간질함이야. 그리고 나, 9월부터 계속 그랬어. | *pirr i magen* = 배 속이 간질간질한 설렘(직역 "배 속의 떨림"). *sedan i september* = 9월부터 쭉. *har haft* 현재완료가 '지금까지 계속'을 나타낸다 |
+| `B2` | **Du pratar om ön som om den vore en gammal vän som du hälsar på varje sommar.** | 너 이 섬 얘기를 무슨 여름마다 찾아가는 오랜 친구처럼 한다. | *som om* + 가정법 *vore*(*vara*의 가정법 과거) = 마치 ~인 것처럼. 구어에선 *som om den var*도 흔하다 |
+| `B2` | **Om någon hade sagt i september att du skulle trä smultron på ett strå åt mig, hade jag skrattat.** | 작년 9월에 누가 네가 나한테 산딸기를 줄기에 꿰어 줄 거라고 했으면, 나 웃었을 거야. | 과거 사실의 반대 가정: *om* + *hade sagt*, 주절 *hade jag skrattat*. *om*절이 앞에 오면 주절은 동사부터(V2) |
 
 ## 문화 메모
 - **알레만스레텐(Allemansrätten, 만인의 권리)** — 스웨덴에서는 남의 땅이라도 자연을 거닐고, 수영하고, 야생 열매·버섯·(보호종이 아닌) 꽃을 따고, 하루이틀 텐트를 치거나 배를 대고 머물 수 있다. 대신 원칙은 "방해하지 말고, 망가뜨리지 말 것(*inte störa – inte förstöra*)". 남의 집 마당(*tomt*)에 너무 가까이 가면 안 되고, 바위 위에서 불을 피우면 돌이 갈라지므로 금지에 가깝다. 건조한 여름에는 지역 전체에 불 피우기 금지(*eldningsförbud*)가 자주 내려진다.
@@ -152,4 +152,4 @@ Oskar|A2|Hon frågade efter dig först. Följ med till Härnösand. Farmor vänt
 - **7월의 발트해** — 스톡홀름 군도의 바닷물은 7월 초에 보통 17~19도 안팎이다. 맑고 잔잔한 날엔 수면이 금방 데워지지만, 바람이 바뀌어 깊은 곳의 찬물이 올라오면(*upwelling*) 하룻밤 사이에 10도 가까이 떨어지기도 한다. 그래서 스웨덴 사람들은 수영 뒤 햇볕에 데워진 화강암 바위(*klippor*) 위에 눕는 걸 여름의 가장 큰 사치로 친다.
 
 ## 다음 화 예고 — 6화 *Höga kusten* (회가쿠스텐)
-7월 중순, 린네아는 처음으로 여름의 북쪽에 간다. 기차로 다섯 시간, 겨울엔 영하 24도였던 회르뇌산드는 이제 해가 거의 지지 않는다. 부엌 창으로 만이 보이는 집, 장작 더미, 그리고 문간에 선 할머니 브리트. "Välkommen, jänta!" 바다 위로 솟은 스쿨레베리에트 산에 오른 다음 날, 브리트는 오스카르를 내보내고 린네아와 단둘이 마주 앉는다. 바다로 간 사람을 기다리며 보낸 세월에 대하여 — 그리고 서랍 깊숙이 넣어 두었던 편지 다발에 대하여.
+7월 중순, 린네아는 처음으로 여름의 북쪽에 간다. 기차로 다섯 시간, 겨울엔 영하 24도였던 회르뇌산드는 이제 해가 거의 지지 않는다. 부엌 창으로 만이 보이는 집, 장작 더미, 그리고 문간에 선 할머니 브리트. "Kom hit, jänta." 바다 위로 솟은 스쿨레베리에트 산에 오른 날 저녁, 브리트는 오스카르를 내보내고 린네아와 단둘이 마주 앉는다. 바다로 간 사람을 기다리며 보낸 세월에 대하여 — 그리고 낡은 나무 상자에 넣어 두었던 편지 다발에 대하여.
