@@ -111,7 +111,7 @@ Amira|B1|Inte på redaktionens nät. Ta gästnätet, annars hamnar forumet i vå
 Noah|A1|Klart. Den finns inte längre.|끝. 이제 없어요.
 Viktor|B2|Det var nio år av ditt liv, Noah. Jag vet att det bara var ett namn, men det var ditt namn långt innan det blev en misstanke.|9년이었잖아, 노아. 그냥 이름인 거 알아. 근데 의심이 되기 훨씬 전부터 네 이름이었지.
 Noah|B1|Kapten Krok fick gå i pension. Det känns faktiskt rätt, med tanke på vad ordet Kapten betyder här nere nu.|후크 선장은 은퇴해야죠. 사실 맞는 것 같아요. 여기서 Kapten이란 말이 이제 무슨 뜻인지 생각하면.
-Sofia|B2|Och nu det viktigaste. I dag flyttade vi Brevlådan från Kommundata till vår egen server, i ett låst rum här i källaren, och ingen leverantör loggar någonting längre.|그리고 이제 제일 중요한 것. 오늘 Brevlådan을 Kommundata에서 우리 자체 서버로 옮겼어. 여기 지하의 잠긴 방으로. 이제 어떤 공급업체도 아무것도 기록하지 않아.
+Sofia|B2|Och nu det viktigaste. I dag flyttade vi Brevlådan från Kommundata till vår egen server, i ett låst rum här i källaren, och ingen leverantör loggar någonting längre.|그리고 이제 제일 중요한 겁니다. 오늘 Brevlådan을 Kommundata에서 우리 자체 서버로 옮겼습니다. 여기 지하의 잠긴 방으로요. 이제 어떤 공급업체도 아무것도 기록하지 않습니다.
 Amira|B1|Det finns tre fysiska nycklar. En har Sofia, en har jag, och den tredje ligger här på bordet.|물리 키는 세 개야. 하나는 소피아, 하나는 나, 세 번째는 여기 탁자 위에 있어.
 Noah|A2|Till mig? Efter allt det här?|저한테요? 이 모든 일 뒤에?
 Sofia|B2|Just därför. Du har lärt dig den hårda vägen vad en enda logg kan göra med en människa, och jag vill att den som bär nyckeln aldrig glömmer det.|바로 그래서야. 로그 하나가 사람한테 무슨 짓을 할 수 있는지 너는 힘들게 배웠잖아. 키를 가진 사람은 그걸 절대 잊지 않았으면 해.
@@ -137,20 +137,20 @@ Maria|B1|Den är avstängd. Operatören svarade på en snabbfråga: den försvan
 Viktor|A1|Tjugo över tio.|10시 20분.
 Maria|B1|Motorhuven var fortfarande varm när den första patrullen kom. Bilen kan inte ha stått här mer än några minuter.|첫 순찰차가 왔을 때 보닛이 아직 따뜻했어. 차가 여기 서 있었던 건 몇 분 이상일 수 없어.
 Viktor|B2|Då dog telefonen ungefär fyrtio minuter innan bilen kom till bron. Och sedan lade någon den på sätet, med skärmen uppåt, så att den som först öppnar dörren ser den.|그럼 폰은 차가 다리에 오기 한 40분 전에 꺼진 거네. 그리고 누군가 그걸 좌석에 화면이 위로 가게 놓았어. 문을 제일 먼저 여는 사람이 보도록.
-Elin|B1|Du menar att han ville att vi skulle hitta den.|그 사람이 우리가 그걸 찾길 원했다는 거야?
+Elin|B1|Du menar att han ville att vi skulle hitta den.|그 사람이 우리가 그걸 찾길 원했다는 거예요?
 Maria|B2|Eller att någon annan ville det. Och att inte vilja bli hittad är inte samma sak som att vara död, Elin.|아니면 다른 누군가가 그걸 원했거나. 그리고 찾아지길 원하지 않는 것과 죽은 건 같은 게 아니야, 엘린.
 Viktor|A2|Vad mer vet ni, Maria?|또 뭘 알아, 마리아?
 Maria|B2|En sak till, och den stannar mellan oss. Eftersom en människa kan vara i fara frågade vi hans bank direkt, och de kunde säga en enda sak: kontot tömdes i dag på förmiddagen.|하나 더. 이건 우리끼리만이야. 사람이 위험할 수 있으니까 그 사람 은행에 바로 물어봤는데, 딱 하나만 말해 줄 수 있었어. 계좌가 오늘 오전에 비워졌대.
 Viktor|A1|Tömdes? Helt?|비워졌다고? 전부?
 Maria|B1|Helt. Vart pengarna tog vägen får vi veta tidigast i morgon, med ett beslut från åklagaren.|전부. 돈이 어디로 갔는지는 빨라야 내일, 검사 결정이 나와야 알 수 있어.
 Viktor|B1|Det här är för prydligt, Maria. Någon har ställt i ordning.|너무 깔끔해, 마리아. 누가 정리해 놓은 거야.
-Elin|B2|Eller så har en människa som har burit på en lögn i sju år inte orkat längre. Vi vet inte, Viktor, och vi får inte låtsas att vi vet.|아니면 7년 동안 거짓말을 지고 온 사람이 더는 못 버틴 거거나. 우린 몰라, 빅토르. 아는 척하면 안 돼.
+Elin|B2|Eller så har en människa som har burit på en lögn i sju år inte orkat längre. Vi vet inte, Viktor, och vi får inte låtsas att vi vet.|아니면 7년 동안 거짓말을 지고 온 사람이 더는 못 버틴 거거나요. 우린 몰라요, 빅토르. 아는 척하면 안 돼요.
 Viktor|B2|Jag vet. Och om han lever, vill jag att han fortsätter leva. Det är det konstiga, Elin – efter allt han har gjort är det det enda jag vill i natt.|알아. 그리고 그가 살아 있다면, 계속 살아 있었으면 좋겠어. 그게 이상한 거야, 엘린. 그가 한 모든 짓 뒤에도, 오늘 밤 내가 바라는 건 그것뿐이야.
 Maria|B2|Ingen efterlysning än, ingen presstext och inga namn. Det första dygnet handlar om att hitta honom, inte om att förklara honom.|아직 실종자 공개 수배 없어. 보도자료도, 이름도 없고. 첫 24시간은 그를 찾는 거지, 그를 설명하는 게 아니야.
 Elin|A2|Låg det något brev i bilen?|차에 편지 같은 건 있었어요?
 Maria|A1|Ingenting. Bara telefonen.|아무것도. 휴대폰뿐이야.
 Viktor|B2|Den Fredrik jag har känt i alla år skulle ha skrivit något till sin son. Han lämnar en lapp på skrivbordet när han lånar en laddare.|내가 오랫동안 알아 온 프레드릭이라면 아들한테 뭐라도 썼을 거야. 그 사람은 충전기 하나 빌려도 책상에 쪽지를 남겨.
-Elin|A2|Din telefon. Det är Sofia.|네 전화. 소피아야.
+Elin|A2|Din telefon. Det är Sofia.|전화 왔어요. 소피아예요.
 Sofia|B1|Viktor, Agnes ringde. En läsare har skickat en bild på en avspärrning på Lidingöbron till tipsadressen. Är du där?|빅토르, 아그네스가 전화했어. 어떤 독자가 리딩외 다리의 통제선 사진을 제보 주소로 보냈대. 거기 있어?
 Viktor|A1|Ja. Jag står här.|응. 여기 서 있어.
 Sofia|B2|Då säger jag det innan någon på desken hinner fråga: vi publicerar ingenting i natt. Inte bron, inte bilen, inte ett namn. Om det är den vi tror, ska hans familj få veta det från polisen och inte från oss.|그럼 데스크에서 누가 묻기 전에 말할게. 오늘 밤엔 아무것도 안 내보내. 다리도, 차도, 이름도. 우리가 생각하는 그 사람이라면, 가족은 우리가 아니라 경찰한테서 들어야 해.
