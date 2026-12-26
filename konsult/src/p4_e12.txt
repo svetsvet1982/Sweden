@@ -8,7 +8,7 @@
 @intro **지난 이야기** — 8월 3일 아침, 엘린은 2,900크로나짜리 기부금 예순네 건, 합계 18만 5,600크로나가 한 건설 회사 Hellsing Bygg으로 이어진다는 것을 보여 주었다. "회사에서 돌려준대요"라는 메일에 울프는 같은 날 영수증을 보냈다. 마티아스는 덮자고 했고, 요나스는 타이밍을 계산했고, 베르틸은 전화로 말했다. "침묵은 청구서를 결코 침묵한 사람한테 보내지 않는다." 8월 5일 기자회견에서 안니카는 전액 반환과 근거 자료 공개를 약속했고, 울프는 재무 담당직에서 물러났다. 이튿날 조사는 3.2%. 마티아스는 점심 전에 시나몬롤을 먹으며 말했다. "축하해요. 옳은 일을 했군요. 그리고 우린 또 의회 밖에 남겠죠."
 @intro 8월 8일 토요일, 안니카는 외레브로 스토르토리에트에서 원고를 한 줄도 고치지 않고 여름 연설을 했다. 11분 52초. 일바는 광장 뒤편에 서서 들었다. 18만 5,600크로나는 여전히 당이 손대지 않는 별도 계좌에 있고, 캄마르콜레기에트의 답은 아직 오지 않았다. 선거일 9월 13일까지 3주 남짓, 사전투표가 시작되는 8월 26일 수요일까지는 엿새. 8월 20일 목요일 아침 7시 30분, 새 여론조사가 발표된다.
 # 장면 1 — 쿵스홀멘 당사 '큰 방', 8월 20일 목요일 아침 7시 25분
-Amir|A2|Fem minuter kvar. Alla lägger ifrån sig mobilerna, okej?|5분 남았어요. 다들 휴대폰 내려놔요, 알았죠? (8월 20일 목요일 아침 7시 25분. 당사 '큰 방'. 2018년 지도 옆 화이트보드 필름에 아미르가 그어 놓은 빨간 4% 선, 그 아래 지난 조사의 점 두 개: 3.6, 3.2. 노라가 크루아상 봉지를, 마티아스가 커피 보온병을 들고 있다. 요나스는 창가에, 안니카는 문간에 서 있다. 목요일이라 엘린은 집에 있다)
+Amir|A2|Fem minuter kvar. Alla lägger ifrån sig mobilerna, okej?|5분 남았어요. 다들 휴대폰 내려놔요, 알았죠? (8월 20일 목요일 아침 7시 25분. 당사 '큰 방'. 2018년 지도 옆 화이트보드 필름에 아미르가 그어 놓은 빨간 4% 선, 그 아래 지난 조사의 점 두 개: 3.6, 3.2. 노라가 시나몬롤 봉지를, 마티아스가 커피 보온병을 들고 있다. 요나스는 창가에, 안니카는 문간에 서 있다. 목요일이라 엘린은 집에 있다)
 Nora|A2|Varför då? Det är ju bara en siffra.|왜? 그냥 숫자 하나잖아.
 Amir|B1|För att jag vill se era ansikten när den kommer. Jag har väntat på det här sedan mars.|숫자 나올 때 다들 표정을 보고 싶으니까. 3월부터 이거 기다렸단 말이야.
 Mattias|B1|Siffror kommer och går. Den förra var tre komma två, och då var det ingen som ville se mitt ansikte.|숫자는 왔다 가는 거예요. 지난번엔 3.2였는데, 그땐 아무도 내 표정 보고 싶어 하지 않던데요.
@@ -30,7 +30,7 @@ Elin|B1|Ni får glädjas hela förmiddagen. Det gör jag också, med en sked i h
 Amir|B2|Det intressanta är inte bara siffran. Andelen som säger att de har "stort förtroende" för Annika har gått från elva till sjutton procent sedan presskonferensen.|흥미로운 건 숫자만이 아니에요. 안니카 씨를 '크게 신뢰한다'는 응답이 기자회견 이후 11%에서 17%로 올랐어요.
 Jonas|B2|Det är den andra vågen. Folk straffade oss för att vi hade ett problem och belönade oss för att vi berättade om det själva.|그게 두 번째 물결이에요. 사람들은 문제가 있었다고 우리를 벌하고, 그걸 스스로 말했다고 상을 준 거예요.
 Annika|B2|Och för att talet blev av. På Stortorget kom folk fram efteråt och pratade om Ylva, inte om Ulf.|그리고 연설을 했으니까요. 스토르토리에트에서 사람들이 끝나고 다가와서 울프가 아니라 일바 얘기를 했어요.
-Nora|B2|Men tre komma åtta är också farligt. Nu börjar alla räkna på oss, och de som räknar vill sällan oss väl.|근데 3.8은 위험하기도 해요. 이제 다들 우리를 계산에 넣기 시작할 거고, 계산하는 사람들은 대개 우리 잘되길 바라지 않거든요.
+Nora|B2|Men tre komma åtta är också farligt. Nu börjar alla räkna på oss, och de som räknar vill oss sällan väl.|근데 3.8은 위험하기도 해요. 이제 다들 우리를 계산에 넣기 시작할 거고, 계산하는 사람들은 대개 우리 잘되길 바라지 않거든요.
 Mattias|B2|Hon har rätt. 2022 låg vi på tre komma nio i en mätning i augusti. Sedan sa alla att en röst på oss var en bortkastad röst.|노라 말이 맞아요. 2022년에도 8월 조사 하나에서 3.9가 나왔어요. 그러고 나서 다들 우리 찍는 건 사표라고 했죠.
 Elin|C1|Det är just det som gör mig nervös. Två tiondelar under spärren är det mest utsatta läget i en valrörelse: nära nog för att alla ska räkna på oss, men inte nära nog för att någon ska behöva ta hänsyn till oss.|바로 그게 날 불안하게 해요. 기준선에서 0.2포인트 아래는 선거전에서 가장 취약한 자리예요. 다들 우리를 계산에 넣을 만큼은 가깝지만, 누구도 우리를 신경 써야 할 만큼 가깝지는 않은 자리.
 Jonas|C1|Eller det mest eftertraktade. Tre komma åtta betyder att vi plötsligt är värda något för någon annan – och det är sällan gratis att vara värd något.|아니면 가장 탐나는 자리든가. 3.8이란 건 갑자기 우리가 다른 누군가에게 값어치가 생겼다는 뜻이야. 그리고 값어치가 있다는 건 대개 공짜가 아니지.
@@ -100,9 +100,9 @@ Elin|B1|Det har jag aldrig behövt oroa mig för. Jag skriver bättre än du pra
 Amir|A2|Ni låter som mina föräldrar.|두 분 꼭 우리 엄마 아빠 같아요. (노라가 웃음을 참지 못한다)
 # 장면 4 — 당사 '큰 방', 8월 25일 화요일 저녁 7시
 Annika|B1|Jag har läst din sida tre gånger, Elin. Den är rättvis mot båda förslagen, och det gör det svårare.|엘린 씨가 쓴 한 장, 세 번 읽었어요. 두 안 모두에 공정해요. 그래서 더 어려워요. (8월 25일 화요일 저녁 7시. 당사 '큰 방'. 화이트보드 필름에 아미르의 숫자 두 개: '1/3'과 '6/10'. 열린 창으로 안뜰에서 누가 자전거를 묶는 소리. 안니카가 엘린의 A4 한 장을 들고 있다. 요나스, 엘린, 노라, 마티아스가 둘러앉아 있다)
-Mattias|B2|För en gångs skull håller jag med konsulten. Om det finns ett sätt att ta sig in, och det är lagligt, så tycker jag att vi ska ta det. Jag har stått i en hyrd lokal med en tårta som det stod fyra på.|이번만큼은 저도 컨설턴트 말에 동의해요. 들어갈 방법이 있고 그게 합법이라면 잡아야 한다고 봐요. 난 '4'가 꽂힌 케이크를 들고 빌린 홀에 서 있어 본 사람이에요.
+Mattias|B2|För en gångs skull håller jag med konsulten. Om det finns ett sätt att ta sig in, och det är lagligt, så tycker jag att vi ska ta det. Jag har stått i en hyrd lokal med en tårta som det stod fyra på.|이번만큼은 저도 컨설턴트 말에 동의해요. 들어갈 방법이 있고 그게 합법이라면 잡아야 한다고 봐요. 전 '4'가 꽂힌 케이크를 들고 빌린 홀에 서 있어 본 사람이에요.
 Elin|B2|Det är lagligt. Det är inte det som är frågan. Frågan är vad Annika kan säga till väljarna den dag talmannen ringer.|합법이에요. 그게 문제가 아니에요. 문제는 의장이 전화하는 날 안니카 씨가 유권자들한테 뭐라고 말할 수 있느냐예요.
-Jonas|C1|Jag har lagt fram förslaget, så låt mig också säga vad det kostar. Vi skulle gå till val som ett parti som säger sig bygga broar, fast vi redan i hemlighet har lagt ut en väg till den ena stranden.|제안을 내놓은 건 저니까, 그 비용도 제가 말할게요. 우린 다리를 놓는다고 말하는 정당으로 선거에 나가면서, 이미 한쪽 강변으로 몰래 길을 깔아 둔 셈이 돼요.
+Jonas|C1|Jag har lagt fram förslaget, så låt mig också säga vad det kostar. Vi skulle gå till val som ett parti som säger sig bygga broar, fast vi redan i hemlighet har byggt en väg till den ena stranden.|제안을 내놓은 건 저니까, 그 비용도 제가 말할게요. 우린 다리를 놓는다고 말하는 정당으로 선거에 나가면서, 이미 한쪽 강변으로 몰래 길을 깔아 둔 셈이 돼요.
 Nora|C1|Och folk kommer att märka det. Kanske inte i september, men i oktober, när någon frågar varför våra fjorton röster alltid råkar hamna på samma sida – och då har vi inget svar som inte låter som en ursäkt.|그리고 사람들은 눈치챌 거예요. 9월엔 아닐지 몰라도, 10월에 누가 왜 우리 14표는 늘 공교롭게 같은 쪽에 가 있냐고 물을 때요. 그땐 변명처럼 안 들리는 답이 하나도 없을 거예요.
 Annika|C1|I åtta år har jag sagt att vi inte tillhör något block. Om jag nu, tre veckor före valet, säljer det på ett kafé för några tiotusen stödröster, så var det aldrig sant. Då var det bara ett pris som vi väntade på att någon skulle bjuda.|8년 동안 저는 우리가 어느 블록에도 속하지 않는다고 말해 왔어요. 그런데 지금, 선거 3주 전에, 카페에서 지지표 몇만 장에 그걸 판다면 그건 처음부터 사실이 아니었던 거예요. 누군가 값을 불러 주기를 기다리던 가격이었을 뿐이죠.
 Mattias|B1|Och om vi hamnar på tre komma nio?|그럼 3.9에 머무르면?
@@ -125,11 +125,11 @@ Solveig|B1|Inte än. Jag röstar alltid första dagen, innan det blir trångt. V
 Nora|B1|Valsedlar från Brobyggarna. Men där inne tar du vilka du vill, bakom en skärm. Ingen ser vad du väljer.|브로비가르나 투표용지요. 그래도 안에서는 칸막이 뒤에서 원하시는 걸 고르시면 돼요. 뭘 고르시는지 아무도 못 봐요.
 Solveig|B2|Jag hörde er partiledare på radion i morse. "Låna oss inte din röst." Det har jag aldrig hört en politiker säga förut.|오늘 아침 라디오에서 당신네 대표 말을 들었어요. "당신의 표를 빌려주지 마세요." 정치인이 그런 말 하는 건 처음 들어 봤어요.
 Annika|A2|Tack. Det betyder mycket.|고맙습니다. 큰 힘이 돼요. (줄 뒤쪽에서 신분증을 손에 든 안니카가 돌아본다. 주민 등록은 외레브로지만, 사전투표는 전국 어느 사전투표소에서나 할 수 있다)
-Solveig|A2|Oj! Står du också i kön?|어머! 당신도 줄 서 있어요?
+Solveig|A2|Oj! Står du också i kön?|어머! 대표님도 줄 서 계세요?
 Annika|B1|Alla står i samma kö. Röstkort och legitimation, och sedan tre valsedlar: en gul, en blå och en vit.|다들 같은 줄에 서요. 투표 카드랑 신분증, 그다음엔 투표용지 세 장이요. 노란 것, 파란 것, 하얀 것.
 Elin|B2|Jag röstar också i dag, så att söndagen den trettonde bara handlar om att vänta. Maja tror att röstningslokalen är ett bibliotek där man inte får låna någonting.|저도 오늘 투표해요. 13일 일요일엔 기다리기만 하면 되게요. 마야는 투표소가 아무것도 못 빌리는 도서관인 줄 알아요. (수요일. 엘린은 출근 전에 들렀다)
 Nora|B1|Mina volontärer står utanför sex röstningslokaler i Järva från klockan tio. Jag åker dit så fort Annika har röstat.|제 자원봉사자들이 10시부터 야르바 사전투표소 여섯 곳 앞에 서요. 안니카 씨 투표 끝나는 대로 저도 그리로 가요.
-Elin|C1|Det är den finaste sortens valarbete: att se till att folk röstar, och sedan inte fråga på vad.|그게 가장 멋진 종류의 선거 운동이야. 사람들이 투표하게 하고, 그다음엔 뭘 찍었는지 묻지 않는 것.
+Elin|C1|Det är den finaste sortens valarbete: att se till att folk röstar, och sedan inte fråga vad de röstade på.|그게 가장 멋진 종류의 선거 운동이야. 사람들이 투표하게 하고, 그다음엔 뭘 찍었는지 묻지 않는 것.
 Nora|B2|Regel tre, Elin. Vi skriver aldrig ner hur någon tänker rösta, och det gäller i synnerhet de dagar då det faktiskt händer.|규칙 셋이에요, 엘린 씨. 누가 어떻게 투표할지는 절대 적지 않아요. 그리고 그건 실제로 투표하는 날에 특히 그래요.
 Amir|A2|"Daniyal förtidsröstade idag. Första gången. Han skickade en selfie."|(문자) "다니얄이 오늘 사전투표 했어요. 처음으로. 셀카 보냈어요." (정오 무렵, 팀 단체방에 아미르의 문자. 사진 속 다니얄은 알뷔의 사전투표소 문 밖에서 신분증을 든 채 웃고 있다. 칸막이 안이 아니라, 문 밖에서)
 @@footer
@@ -138,7 +138,7 @@ Amir|A2|"Daniyal förtidsröstade idag. Första gången. Han skickade en selfie.
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
 | `A2` | **Har du förtidsröstat?** | 사전투표 했어요? | *förtidsrösta* (사전투표하다)의 완료형. 명사는 *förtidsröstning*, 사전투표소는 *röstningslokal*, 선거일 투표소는 *vallokal*. 선거철 인사처럼 쓰인다 |
-| `A2` | **Står du också i kön?** | 당신도 줄 서 있어요? | *stå i kö* = 줄을 서다. 정관사형 *kön* (그 줄). 스웨덴의 번호표 문화(*ta en kölapp*)와 함께 기억 |
+| `A2` | **Står du också i kön?** | 대표님도 줄 서 계세요? | *stå i kö* = 줄을 서다. 정관사형 *kön* (그 줄). 스웨덴의 번호표 문화(*ta en kölapp*)와 함께 기억 |
 | `B1` | **Vi lovar inte någon av sidorna något före valet.** | 선거 전엔 어느 쪽에도 약속하지 않아요. | *lova någon något* = 누구에게 무엇을 약속하다(간접목적어 + 직접목적어). *inte någon … något* 는 *ingen … ingenting* 보다 또렷하고 강조하는 느낌. *sidorna* = 양쪽(블록) |
 | `B1` | **Hur lång tid har vi på oss?** | 우리한테 시간이 얼마나 있어요? | *ha tid på sig* = (어떤 일에 쓸) 시간이 있다. 재귀형 *på oss / på dig*. 마감을 확인하는 가장 자연스러운 질문 |
 | `B1` | **Kan vi få det på papper?** | 그걸 문서로 받을 수 있을까요? | *på papper* = 문서로, 서면으로. *svart på vitt* (흑백으로 = 확실한 글로)도 같은 뜻의 관용구 |

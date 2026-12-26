@@ -6,7 +6,7 @@
 @meta 이번 화의 도구|어젠다 세팅 (Dagordningsmakt) — "남의 무대 대신 우리 무대". 엘린의 위험 계산(확률 × 결과)으로 두 개의 나쁜 답(가면 사진, 안 가면 '산업계를 피하는 당')을 확인한 뒤, 대화가 열리는 장소와 조건을 우리가 정해 세 번째 답을 만든다
 @meta 스웨덴 현안|알메달렌 주간(Almedalsveckan)과 로비 문화 — 정당 대표 연설 옆에서 기업·단체·로비스트가 수천 개의 행사를 여는 '정치의 박람회' · 남부 전기요금과 새 원전 건설의 위험 분담 논쟁
 @intro **지난 이야기** — 5월 25일 새벽, 안니카가 교외 주민들을 깔보는 듯한 42초짜리 가짜 음성이 퍼졌다. 사과 영상의 목소리를 학습한 딥페이크였다. 팀은 위기 대응 매트릭스로 '입을 열 문턱'을 미리 정해 두고 기다렸고, 심리방위청 분석관은 자기 기관이 할 수 없는 일을 하나하나 꼽아 주었다. 흐름을 바꾼 건 링케뷔의 마흐무드와 텐스타의 라이야가 스스로 찍어 올린 영상이었다. "그 목소리는 그 사람이 아니에요." 그리고 수요일 밤, 아미르는 요나스에게만 말했다. 네트워크에서 가장 오래된 계정의 첫 팔로워들 가운데 Rosenstam Advisory의 회사 계정이 있다고.
-@intro 한 달 뒤. 안니카는 하지 전 주에 약속대로 카메라 없이 링케뷔에 가서 마흐무드에게 귤값을 치렀다. 5월 여론조사는 3.0%. 하지가 지나자 엘린과 다니엘은 '풀이 과정이 보이게' 다시 계산했고, 알메달렌에는 사흘이 배정되었다. 6월 22일 월요일, 브로뷔가르나는 처음으로 알메달렌 주간의 비스뷔에 내린다. 원내 정당이 아니니 정당의 날도 공원 무대도 없다. 예산은 배삯을 포함해 6만 크로나. 그리고 요나스는 그 회사 이름을 아직 아무에게도 — 엘린에게도 — 말하지 않았다.
+@intro 한 달 뒤. 안니카는 하지 전 주에 약속대로 카메라 없이 링케뷔에 가서 마흐무드에게 귤값을 치렀다. 5월 여론조사는 3.0%. 하지가 지나자 엘린과 다니엘은 '풀이 과정이 보이게' 다시 계산했고, 알메달렌에는 사흘이 배정되었다. 6월 22일 월요일, 브로비가르나는 처음으로 알메달렌 주간의 비스뷔에 내린다. 원내 정당이 아니니 정당의 날도 공원 무대도 없다. 예산은 배삯을 포함해 6만 크로나. 그리고 요나스는 그 회사 이름을 아직 아무에게도 — 엘린에게도 — 말하지 않았다.
 # 장면 1 — 고틀란드 비스뷔 항구 → 스토라 토리에트, 6월 22일 월요일 오전 10시 40분
 Sofia|A2|Där är den! Ringmuren. Har ni varit i Visby förut?|저기 있어요! 성벽이요. 다들 비스뷔 와 본 적 있어요? (6월 22일 월요일 오전 10시 40분. 고틀란드 비스뷔 항구. 뉘네스함에서 세 시간 남짓 배를 타고 온 팀이 부두로 내린다. 자전거 대여소, 로고가 찍힌 천 가방, 목에 건 이름표들. 그 너머로 중세 성벽이 도시를 감싸고 있다)
 Annika|A2|En gång, på semester. Det regnade hela veckan.|한 번요, 휴가로. 일주일 내내 비가 왔어요.
@@ -17,7 +17,7 @@ Elin|B2|Ulf godkände sextiotusen kronor för hela veckan, färjan inräknad. Ha
 Jonas|B1|Det är billigare än en enda helsida i en tidning. Och här kommer journalisterna till oss, inte tvärtom.|신문 전면 광고 한 번보다 싸잖아요. 그리고 여기선 기자들이 우리한테 와요. 반대가 아니라.
 Annika|A2|Titta. Alla har en tygpåse.|저것 봐요. 다들 천 가방을 들고 있어요.
 Sofia|B1|Det är Almedalens uniform: tygpåse, namnbricka och en kaffe som någon annan har betalat.|그게 알메달렌 교복이에요. 천 가방, 이름표, 그리고 남이 계산한 커피 한 잔.
-Kasia|A2|Hej! Ursäkta, är ni från Brobyggarna? Jag heter Kasia och jag är volontär. Nora skickade mig.|안녕하세요! 실례지만 브로뷔가르나 분들이세요? 저는 카샤고, 자원봉사자예요. 노라 씨가 보냈어요. (노란 조끼를 입은 젊은 여자가 손을 흔들며 달려온다. 카타지나 '카샤' 노바크, 24)
+Kasia|A2|Hej! Ursäkta, är ni från Brobyggarna? Jag heter Kasia och jag är volontär. Nora skickade mig.|안녕하세요! 실례지만 브로비가르나 분들이세요? 저는 카샤고, 자원봉사자예요. 노라 씨가 보냈어요. (노란 조끼를 입은 젊은 여자가 손을 흔들며 달려온다. 카타지나 '카샤' 노바크, 24)
 Annika|A2|Hej, Kasia! Vad roligt. Var kommer du ifrån?|안녕, 카샤! 반가워. 어디서 왔어?
 Kasia|B1|Från Gdańsk från början, men nu bor jag i Örebro. Jag pluggar till undersköterska på komvux, så jag har hört dig prata om nattskiften.|원래는 그단스크에서요. 지금은 외레브로에 살아요. 성인교육원에서 간호조무사 공부를 하고 있어서, 대표님이 야간 근무 얘기하시는 거 들었어요.
 Annika|C1|Då vet du mer om nattskiften än de flesta som kommer att tala om vården här i veckan – och de är fler än man skulle kunna tro.|그럼 이번 주에 여기서 의료를 두고 떠들 사람들 대부분보다 네가 야간 근무를 더 잘 알겠네. 그리고 그런 사람들, 생각보다 훨씬 많아.
@@ -43,7 +43,7 @@ Jonas|B2|"Andra sidan." Det är ett intressant uttryck från någon som alltid h
 Henrik|C1|Det finns fortfarande bara kunder. Skillnaden är att kunderna i politiken betalar med något som är dyrare än pengar, nämligen tid som aldrig kommer tillbaka. Hur många veckor har ni kvar nu?|여전히 고객밖에 없어. 다른 점은, 정치에선 고객이 돈보다 비싼 걸로 값을 치른다는 거지. 다시는 돌아오지 않는 시간으로. 너희 이제 몇 주 남았지?
 Jonas|B2|Knappt tolv. Och vi låg på tre procent i den senaste mätningen, men det vet du redan. Vad vill du, Henrik?|열두 주 조금 못 돼. 그리고 지난 조사에서 3%였어. 근데 그건 이미 알잖아. 원하는 게 뭐야, 헨리크?
 Henrik|B2|Jag såg hur ni hanterade ljudfilen i maj. Snyggt. Grannarna, de tjugofyra sekunderna på trappan. Någon hos er har förstått hur det här fungerar.|5월에 너희가 그 음성 파일 처리하는 거 봤어. 깔끔하더라. 이웃들, 계단 앞 24초. 너희 쪽에 이게 어떻게 돌아가는지 아는 사람이 있더군.
-Jonas|C1|Det är intressant att du följde det så noga. De flesta konsulter jag känner skulle inte ens slösa en blick på ett parti som ligger under spärren.|그걸 그렇게 꼼꼼히 지켜봤다니 흥미롭네. 내가 아는 컨설턴트들은 대부분 기준선 아래 정당엔 눈길 한 번 아까워하거든. (헨리크의 얼굴을 본다. 헨리크는 잔만 천천히 돌린다)
+Jonas|C1|Det är intressant att du följde det så noga. De flesta konsulter jag känner skulle inte ens kasta en blick på ett parti som ligger under spärren.|그걸 그렇게 꼼꼼히 지켜봤다니 흥미롭네. 내가 아는 컨설턴트들은 대부분 기준선 아래 정당엔 눈길 한 번 안 주거든. (헨리크의 얼굴을 본다. 헨리크는 잔만 천천히 돌린다)
 Henrik|C1|Jag följer allt som kan avgöra vem som får bilda regering. Ett parti på fyra komma noll kan väga tyngre än ett på tjugo, om det hamnar på rätt ställe. Det är inte sentimentalitet, Jonas. Det är aritmetik.|누가 정부를 꾸리게 될지 좌우할 수 있는 건 다 지켜봐. 4.0%짜리 정당도 제자리에만 떨어지면 20%짜리보다 무거울 수 있어. 감상이 아니야, 요나스. 산수지.
 Jonas|C1|Så det är av ren aritmetik som du sitter här vid hamnen med ett glas rosé och väntar på att jag ska gå förbi.|그러니까 순전히 산수 때문에 항구에 로제 한 잔 놓고 앉아서 내가 지나가길 기다리고 있었다는 거네.
 Henrik|B2|Jag väntar inte på någon. Men när du ändå är här: Nordisk Kraftallians har en middag i morgon kväll. Tio personer, ett gammalt packhus på Strandgatan, bra fisk. De skulle gärna träffa Annika.|난 누굴 기다리지 않아. 근데 기왕 왔으니 말인데, 노르딕 크라프트알리안스가 내일 저녁에 만찬을 해. 열 명, 스트란드가탄의 오래된 창고 건물, 생선 요리가 좋아. 안니카를 꼭 만나고 싶어 하더라. (가상의 에너지 업계 단체)
@@ -74,7 +74,7 @@ Jonas|C1|Så fotografen är redan bokad, och bildtexterna är förmodligen skriv
 Elin|B2|Och gästlistan. Utöver kraftbolagen sitter där en byggherre, Rikard Hellsing från Hellsing Bygg. Han vill bygga industriområden nära nya kraftverk och behöver ändrade tillståndsregler.|그리고 손님 명단. 전력 회사들 말고 건설 개발업자도 한 명 있어. 헬싱 뷔그의 리카르드 헬싱. 새 발전소 근처에 산업 단지를 짓고 싶어 하고, 그러려면 인허가 규정이 바뀌어야 해. (가상 인물·가상 회사. 엘린이 노란 노트에 이름을 적는다)
 Annika|B1|Men jag har ju inte lovat dem någonting. Kan man inte bara äta och lyssna?|그래도 저는 그 사람들한테 아무것도 약속 안 했잖아요. 그냥 먹고 듣기만 하면 안 돼요?
 Elin|C1|Jo, men bilden frågar inte vad du sa. Den visar bara vem du satt bredvid, och i en valrörelse räcker det för att någon annan ska skriva resten av berättelsen åt dig.|되죠. 그런데 사진은 대표님이 무슨 말을 했는지 묻지 않아요. 누구 옆에 앉았는지만 보여 주죠. 그리고 선거철엔 그걸로 충분해요. 나머지 이야기는 다른 누군가가 대신 써 주니까요.
-Sofia|B1|Tänk på rubriken: "Brobyggarna – lobbyisternas nya bro." Den skriver sig själv.|헤드라인을 생각해 보세요. '브로뷔가르나 — 로비스트들의 새 다리.' 저절로 써지잖아요.
+Sofia|B1|Tänk på rubriken: "Brobyggarna – lobbyisternas nya bro." Den skriver sig själv.|헤드라인을 생각해 보세요. '브로비가르나 — 로비스트들의 새 다리.' 저절로 써지잖아요.
 Annika|A2|Usch. Den är faktiskt bra.|으. 그거 진짜 잘 지었네요.
 Elin|B2|Jag räknar som jag alltid gör: sannolikhet gånger konsekvens. Sannolikheten att det tas en bild är nästan hundra procent. Konsekvensen beror på vem som sprider den, och när.|늘 하던 대로 계산해 봤어요. 확률 곱하기 결과. 사진이 찍힐 확률은 거의 100%예요. 결과는 누가, 언제 그걸 퍼뜨리느냐에 달렸고요.
 Jonas|B1|Och i värsta fall? Vad händer då?|최악의 경우엔? 그럼 어떻게 되는데?
@@ -119,7 +119,7 @@ Jonas|C1|Henrik ville att vi skulle spela på hans bana. I kväll fick han se os
 # 장면 5 — 알메달렌 공원 가장자리 잔디밭, 6월 24일 수요일 아침 8시 반
 Sofia|A2|Sju minuter. Inte åtta. Jag håller upp handen vid sex.|7분이에요. 8분 아니고요. 6분에 손 들게요. (6월 24일 수요일 아침 8시 반. 알메달렌 공원 가장자리 잔디밭. 공식 무대도, 공식 일정도 아니다. 카페에서 빌린 나무 상자 하나와 휴대용 스피커. 백오십 명쯤이 모였다)
 Annika|B1|Jag har inga kort i dag. Bara tre ord på handen.|오늘은 카드 없어요. 손등에 세 단어만. (손등에 볼펜으로 'Jag är här.')
-Jonas|B1|1968 stod ett ungt statsråd på ett lastbilsflak här och talade. Allt det här började med ett flak. Du har en trälåda. Det räcker.|1968년에 젊은 장관 하나가 여기서 트럭 짐칸에 올라가 연설했어요. 이 모든 게 짐칸 하나에서 시작됐죠. 대표님한텐 나무 상자가 있잖아요. 그거면 충분해요.
+Jonas|B1|1968 stod ett ungt statsråd på ett lastbilsflak här och talade. Allt det här började med ett flak. Du har en trälåda. Det räcker.|1968년에 젊은 장관 하나가 여기서 트럭 짐칸에 올라가 연설했어요. 이 모든 게 짐칸 하나에서 시작됐죠. 안니카 씨한텐 나무 상자가 있잖아요. 그거면 충분해요.
 Annika|C1|God morgon. Vi har ingen egen dag här i Almedalen, för vi sitter inte i riksdagen. Vi har sju minuter, en lånad trälåda och er. I går kväll satt en bagare från Hässleholm och en lobbyist från kraftindustrin på samma gård och pratade om samma elräkning. Det är så jag vill att politik ska se ut.|좋은 아침입니다. 저희는 원내 정당이 아니라서 여기 알메달렌에 저희 날이 없습니다. 있는 건 7분, 빌린 나무 상자 하나, 그리고 여러분입니다. 어젯밤 회슬레홀름의 제빵사와 전력 업계 로비스트가 같은 안뜰에 앉아 같은 전기요금 얘기를 했습니다. 저는 정치가 그런 모습이었으면 합니다. (나무 상자 위에 올라선다)
 Kasia|A2|Titta. Folk stannar på cyklarna.|봐요. 사람들이 자전거를 세워요. (소피아에게 작게)
 Annika|C1|Jag var sjuksköterska i femton år. Klockan tre på natten frågar ingen patient vilket block man tillhör. Patienten frågar bara: är du här? Jag är här. Jag går inte. Och jag tänker inte låta någon annan bestämma i vilket rum jag får säga det.|저는 15년 동안 간호사였습니다. 새벽 3시에 어느 블록 소속이냐고 묻는 환자는 없습니다. 환자는 이것만 묻습니다. 거기 있어요? 저는 여기 있습니다. 가지 않습니다. 그리고 그 말을 어느 방에서 해도 되는지, 다른 누가 정하게 두지 않겠습니다. (연설 5분째. 문장 중간에 박수가 터진다)
@@ -129,7 +129,7 @@ Annika|B2|Sju minuter och tolv sekunder. Jag såg din hand, Sofia, men jag ville
 Henrik|B2|Snyggt, Jonas. Seminariet i går, trälådan i dag. Fredrik kom till middagen fyrtio minuter för sent och pratade om en bagare hela kvällen.|깔끔하네, 요나스. 어제는 세미나, 오늘은 나무 상자. 프레드리크는 만찬에 40분 늦게 와서 저녁 내내 제빵사 얘기만 하더라. (잔디밭 끝, 커피 컵을 든 헨리크가 다가온다)
 Jonas|B2|Och bilderna från middagen? Jag har letat i morse men inte hittat några.|그럼 만찬 사진은? 아침에 찾아봤는데 하나도 없던데.
 Henrik|B1|Det blev inga bilder. Halva bordet var tomt, och Kustlinje tyckte inte att det var värt det.|사진은 없어. 테이블 절반이 비어서, 쿠스트리녜가 올릴 가치가 없다고 봤지.
-Elin|C1|Inga bilder alls? Då har Kustlinje betalat för den dyraste middag som ingen någonsin kommer att få se. Det är nästan poetiskt.|사진이 한 장도 없다고? 그럼 쿠스트리녜는 아무도 영영 못 볼 가장 비싼 저녁값을 낸 거네. 거의 시적이야.
+Elin|C1|Inga bilder alls? Då har Kraftalliansen betalat för den dyraste middag som ingen någonsin kommer att få se. Det är nästan poetiskt.|사진이 한 장도 없다고? 그럼 크라프트알리안스는 아무도 영영 못 볼 가장 비싼 저녁값을 낸 거네. 거의 시적이야.
 Jonas|B2|Henrik. Det finns en sak som jag skulle vilja fråga dig om. Men inte här, och inte i dag.|헨리크. 너한테 묻고 싶은 게 하나 있어. 근데 여기선 말고. 오늘도 말고. (주머니 속 휴대폰. 엘린이 요나스를 쳐다본다. 엘린은 아직 아무것도 모른다)
 Henrik|B2|Ni har lärt er spela, Jonas. Men jag har spelat det här spelet längre.|게임하는 법을 배웠군, 요나스. 하지만 난 이 게임을 더 오래 했어. (선글라스를 내리고 돌아선다. 성벽 쪽으로 멀어지는 리넨 셔츠. 요나스는 그 등을 끝까지 바라본다)
 @@footer

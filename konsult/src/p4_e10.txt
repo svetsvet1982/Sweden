@@ -29,7 +29,7 @@ Annika|B2|En mening. Jag har skrivit tal i tjugo år, och de har alltid haft min
 Sofia|B1|Det är därför vi har en hel vecka. Jonas kommer vid elva med de första utkasten.|그래서 일주일을 통째로 잡은 거예요. 요나스 씨가 11시에 첫 초고들을 들고 와요.
 Annika|A2|Ska vi ta en kopp kaffe till innan han kommer?|그 사람 오기 전에 커피 한 잔 더 할까요?
 Per|B1|Det finns mer kaffe! Och jag har bakat bullar, men de blev inte så snygga.|커피 더 있어요! 빵도 구웠는데, 모양이 좀 별로예요. (부엌 창문으로 고개를 내밀고)
-Sofia|A2|Bullar är aldrig fula. De är bara olika.|빵은 절대 못생기지 않았어요. 그냥 저마다 다를 뿐이죠.
+Sofia|A2|Bullar är aldrig fula. De är bara olika.|못생긴 빵은 없어요. 그냥 저마다 다를 뿐이죠.
 Annika|B2|Per har bakat varje gång jag har haft något svårt framför mig. Första gången var när jag skulle ta studenten, och bullarna har inte blivit snyggare sedan dess.|페르는 저한테 어려운 일이 닥칠 때마다 빵을 구웠어요. 처음이 제 고등학교 졸업 때였는데, 빵 모양은 그때부터 하나도 안 나아졌어요.
 Per|B1|Det hörde jag! Bullarna blir bättre när ingen tittar.|다 들었어! 빵은 아무도 안 볼 때 더 잘 구워진다고.
 Sofia|C1|Det är faktiskt en ganska bra beskrivning av hur man skriver tal också – det mesta av arbetet görs där ingen ser det, och ingen ska märka hur mycket som har strukits.|그거 사실 연설문 쓰는 법에 대한 꽤 좋은 설명이기도 해요. 일의 대부분은 아무도 안 보는 데서 하고, 얼마나 많이 지웠는지는 아무도 눈치채면 안 되거든요.
@@ -40,7 +40,7 @@ Jonas|B2|Jag har med mig tre utkast. Alla bygger på samma struktur: berättelse
 Sofia|B1|Vi säger berättelse, problem, lösning och uppmaning. Annika ska inte låta som en konsult.|이야기, 문제, 해법, 요청이라고 해요. 안니카 씨가 컨설턴트처럼 들리면 안 되니까요.
 Jonas|B2|Utkast ett börjar så här: "Våren 2020. Klockan tre på natten håller jag upp en surfplatta framför en man i respirator, så att hans dotter kan säga hej då."|초고 1은 이렇게 시작해요. "2020년 봄. 새벽 3시, 저는 인공호흡기를 단 남자 앞에 태블릿을 들고 서 있습니다. 그의 딸이 작별 인사를 할 수 있도록."
 Annika|B1|Nej. Det där vill jag inte.|아니요. 그건 싫어요. (커피 잔을 내려놓는다)
-Jonas|B2|Hör på mig först. När Amir testade klippen från Visby stannade folk kvar längst vid just sjuksköterskedelen. Det är där människor känner igen dig, och det är där vi behöver en känslopunkt.|일단 들어 봐요. 아미르가 비스뷔 클립들을 테스트해 봤더니, 사람들이 제일 오래 머문 게 바로 간호사 대목이었어요. 사람들이 대표님을 알아보는 데가 거기예요. 감동 포인트가 필요한 데도 거기고요.
+Jonas|B2|Hör på mig först. När Amir testade klippen från Visby stannade folk kvar längst vid just sjuksköterskedelen. Det är där människor känner igen dig, och det är där vi behöver en känslopunkt.|일단 들어 봐요. 아미르가 비스뷔 클립들을 테스트해 봤더니, 사람들이 제일 오래 머문 게 바로 간호사 대목이었어요. 사람들이 안니카 씨를 알아보는 데가 거기예요. 감동 포인트가 필요한 데도 거기고요.
 Annika|B1|Jag vill inte använda patienterna för att vinna röster.|환자들을 표 얻는 데 이용하고 싶지 않아요.
 Jonas|C1|Jag förstår det, och jag skulle inte föreslå det om jag inte trodde att det var sant. Men ett tal utan en enda människa i blir ett budgetdokument med applådpauser.|이해해요. 그리고 그게 진짜라고 믿지 않았다면 제안하지도 않았을 거예요. 하지만 사람이 한 명도 안 나오는 연설은 박수 칠 틈이 끼워진 예산 문서가 돼요.
 Sofia|B2|Det handlar inte om huruvida berättelsen är sann. Frågan är vems den är. Mannen i respiratorn har aldrig sagt ja till att bli en del av en valrörelse.|이야기가 진짜냐 아니냐의 문제가 아니에요. 그게 누구의 이야기냐가 문제죠. 인공호흡기를 단 그 남자는 선거운동의 일부가 되겠다고 한 적이 없어요.
@@ -54,7 +54,7 @@ Per|B1|Jag hörde det från köket. Jag somnade också, och jag stod upp och dis
 Jonas|C1|Där har vi problemet i ett nötskal. Siffror utan människor somnar man till, och människor utan siffror tror ingen på när de väl har kommit hem från torget.|거기 문제가 한마디로 다 들어 있네요. 사람 없는 숫자엔 잠이 오고, 숫자 없는 사람은 광장에서 집에 돌아가는 순간 아무도 안 믿어요.
 Sofia|B2|Utkast tre försöker göra båda. Annika berättar om sitt första nattpass, och sedan kommer siffrorna.|초고 3은 둘 다 하려고 해요. 안니카 씨가 첫 야간 근무 얘기를 하고, 그다음에 숫자가 나와요.
 Annika|B2|Och då handlar talet om mig igen. Jag, jag, jag – och sist en siffra som ska bevisa att jag hade rätt.|그럼 연설이 또 제 얘기가 되잖아요. 나, 나, 나. 그리고 마지막에 제가 옳았다는 걸 증명할 숫자 하나.
-Jonas|B1|Men det är du som står på lådan. Folk vill veta vem du är.|그래도 상자 위에 서는 건 대표님이에요. 사람들은 대표님이 누군지 알고 싶어 해요.
+Jonas|B1|Men det är du som står på lådan. Folk vill veta vem du är.|그래도 상자 위에 서는 건 안니카 씨예요. 사람들은 안니카 씨가 누군지 알고 싶어 해요.
 Annika|C1|Det vet de redan. I tre veckor efter Visby har jag fått mejl från människor som tackar mig för något jag gjorde för sex år sedan. Ingen av dem frågar vad jag tänker göra nu.|그건 벌써 알아요. 비스뷔 이후 3주 동안 제가 6년 전에 한 일 때문에 고맙다는 메일을 받았어요. 그런데 이제 뭘 할 거냐고 묻는 사람은 한 명도 없었어요.
 Sofia|B2|Det är en viktig varningssignal. Om publiken bara minns din bakgrund har talet misslyckats med det enda det ska göra – att få dem att rösta.|그거 중요한 경고 신호예요. 청중이 대표님의 이력만 기억한다면, 그 연설은 해야 할 단 하나의 일에 실패한 거예요. 사람들이 투표하게 만드는 일이요.
 Jonas|B2|Så vad är frågan bakom frågan? Det är inte vilken berättelse vi ska välja, utan vems berättelse det här talet egentligen är.|그럼 질문 뒤의 질문은 뭘까요? 어떤 이야기를 고르느냐가 아니라, 이 연설이 사실 누구의 이야기냐는 거예요.
@@ -71,10 +71,10 @@ Ylva|B2|Jag vet vilka de är. Jag såg dig på tv i maj, när du inte kunde svar
 Jonas|B1|Det gjorde vi också. Tack för att du tar emot oss.|저희도 그랬어요. 만나 주셔서 감사해요.
 Ylva|B2|Jag har en halvtimme. In i patientsalarna går vi inte, men korridoren och personalrummet kan jag visa. Det var där det hände, våren 2020.|30분 있어요. 병실엔 안 들어가지만, 복도랑 휴게실은 보여 드릴 수 있어요. 2020년 봄에 일이 벌어진 데가 거기니까.
 Sofia|B1|Vad hände här då? Berätta bara det du vill.|그때 여기서 무슨 일이 있었어요? 하고 싶은 얘기만 해 주세요.
-Ylva|C1|Allt hände på en gång. Vi gick från tio vårdplatser till tjugotvå på några veckor. Uppvaket blev intensivvårdsavdelning, operationssjuksköterskor lärde sig sköta respiratorer på två dagar, och vi som hade jobbat i trettio år fick plötsligt handleda halva sjukhuset.|모든 게 한꺼번에 일어났죠. 몇 주 만에 병상이 열 개에서 스물두 개가 됐어요. 회복실이 중환자실이 됐고, 수술실 간호사들은 이틀 만에 인공호흡기 다루는 법을 배웠고, 30년 일한 우리는 갑자기 병원 절반을 가르치게 됐어요. (복도를 걸으며. 벽에는 손 소독제 거치대와 빈 액자 고리 하나)
+Ylva|C1|Allt hände på en gång. Vi gick från tio vårdplatser till tjugotvå på några veckor. Uppvaket blev intensivvårdsavdelning, operationssjuksköterskor lärde sig sköta respiratorer på två dagar, och vi som hade jobbat i årtionden fick plötsligt handleda halva sjukhuset.|모든 게 한꺼번에 일어났죠. 몇 주 만에 병상이 열 개에서 스물두 개가 됐어요. 회복실이 중환자실이 됐고, 수술실 간호사들은 이틀 만에 인공호흡기 다루는 법을 배웠고, 수십 년 일한 우리는 갑자기 병원 절반을 가르치게 됐어요. (복도를 걸으며. 벽에는 손 소독제 거치대와 빈 액자 고리 하나)
 Annika|B2|Och jag kom tillbaka. Jag hade inte jobbat på avdelningen på fyra år, men min legitimation var kvar och ni behövde händer.|그리고 내가 돌아왔지. 4년 동안 병동에서 일을 안 했지만 면허는 남아 있었고, 너희는 일손이 필요했으니까.
 Ylva|B2|Tolv veckor. Du kom i mars och gick i juni. Jag minns det, för du tog med dig en hel låda kanelbullar första natten.|12주. 3월에 와서 6월에 갔지. 기억해. 첫날 밤에 시나몬롤을 한 상자 가득 들고 왔잖아.
-Jonas|B2|Hur var det att jobba med henne? Ärligt talat.|대표님이랑 일하는 건 어땠어요? 솔직하게요.
+Jonas|B2|Hur var det att jobba med henne? Ärligt talat.|안니카 씨랑 일하는 건 어땠어요? 솔직하게요.
 Ylva|B1|Hon pratade för mycket. Men hon var aldrig rädd för att stanna kvar en timme extra.|말이 너무 많았죠. 그래도 한 시간 더 남는 걸 겁낸 적은 한 번도 없었어요.
 Annika|B2|Det var inte så modigt som det låter. Hemma satt jag ju ändå bara och följde smittkurvorna på nätet.|그렇게 용감한 것도 아니었어. 집에 있었어도 어차피 인터넷으로 감염 곡선만 쳐다보고 있었을 테니까.
 Ylva|C1|Det var just därför vi behövde dig. De som satt hemma och följde kurvorna kunde inte hjälpa oss – och de flesta som kunde hjälpa var redan så trötta att de inte orkade läsa dem.|바로 그래서 네가 필요했던 거야. 집에서 곡선을 보는 사람들은 우릴 도울 수 없었고, 도울 수 있는 사람들은 대부분 너무 지쳐서 그걸 읽을 기운도 없었으니까.
@@ -105,7 +105,7 @@ Annika|C1|"Våren 2020 kallade vi dem hjältar. Vi applåderade dem från balkon
 Sofia|C1|Där. Den meningen kommer folk att ta med sig hem. Den pekar inte ut någon särskild, och just därför kan alla känna sig träffade – också vi som stod på balkongerna.|거기요. 그 문장은 사람들이 집에 가져갈 거예요. 누구 한 사람을 지목하지 않아요. 바로 그래서 모두가 찔리는 거죠. 발코니에 서 있던 우리까지요.
 Jonas|B2|Jag hörde den sista meningen från stigen. Får jag sätta mig, eller stör jag?|마지막 문장 오솔길에서 들었어요. 앉아도 돼요, 아니면 방해되나요? (손님 오두막에서 후드티 차림으로 내려온 요나스)
 Annika|B2|Sätt dig. Men du får inte säga ordet "känslopunkt".|앉아요. 대신 '감동 포인트'라는 말은 하면 안 돼요.
-Jonas|C1|Jag lovar. Jag tänkte faktiskt säga motsatsen: i måndags ville jag låna en patients sista minuter, och i dag har du skrivit något som inte lånar någonting av någon.|약속할게요. 사실 정반대 얘기를 하려던 참이에요. 그저께 저는 한 환자의 마지막 몇 분을 빌려 오려고 했는데, 오늘 대표님은 누구한테서도 아무것도 빌리지 않은 글을 썼어요.
+Jonas|C1|Jag lovar. Jag tänkte faktiskt säga motsatsen: i måndags ville jag låna en patients sista minuter, och i dag har du skrivit något som inte lånar någonting av någon.|약속할게요. 사실 정반대 얘기를 하려던 참이에요. 그저께 저는 한 환자의 마지막 몇 분을 빌려 오려고 했는데, 오늘 안니카 씨는 누구한테서도 아무것도 빌리지 않은 글을 썼어요.
 Sofia|C1|Nu har vi berättelsen och problemet. Men ett tal som stannar där blir en klagosång, hur vacker den än är. Vad är lösningen, Annika?|이제 이야기와 문제는 있어요. 하지만 거기서 멈추는 연설은 아무리 아름다워도 넋두리가 돼요. 해법은 뭐예요, 안니카 씨?
 Annika|C1|"Vi kommer inte att lova att allt blir bra. Vi lovar en sak: klockan tre på natten ska det finnas en till på avdelningen. Det kostar ungefär tre miljarder kronor om året. Det är mycket pengar. Men fråga vilken sjukhuschef som helst vad det kostar att ersätta en intensivvårdssjuksköterska som har gått."|"모든 게 좋아질 거라고 약속하지 않겠습니다. 한 가지만 약속합니다. 새벽 3시, 병동에 한 사람이 더 있게 하겠습니다. 1년에 약 30억 크로나가 듭니다. 큰돈입니다. 하지만 아무 병원장에게나 물어보십시오. 떠나 버린 중환자실 간호사 한 명을 대신할 사람을 구하는 데 얼마가 드는지."
 Jonas|B2|Elins siffra, och rätt siffra den här gången. Tre komma en miljarder. Säg "ungefär tre", så har du marginal om någon räknar efter.|엘린의 숫자네요. 이번엔 맞는 숫자고요. 31억. '약 30억'이라고 하면 누가 다시 계산해도 여유가 있어요.
@@ -116,8 +116,8 @@ Jonas|C1|Då ber du om något annat än rösten. Be dem tänka på en enda perso
 Annika|C1|"Tänk på någon du känner som fortfarande står kvar. Hon behöver inte era applåder. Hon behöver att ni går och röstar den trettonde september, som om det vore hennes nattpass det gällde."|"아직 남아 있는, 여러분이 아는 누군가를 떠올려 보십시오. 그 사람에게 필요한 건 여러분의 박수가 아닙니다. 9월 13일에 투표하러 가 주는 것입니다. 그것이 그 사람의 야간 근무가 걸린 일인 것처럼."
 Sofia|B2|Det är bättre än något av de tre utkasten. Och det tog dig en natt, inte en vecka.|초고 세 개 중 어느 것보다 나아요. 그리고 일주일이 아니라 하룻밤 걸렸네요.
 Annika|C1|Det tog mig sex år, Sofia. Jag har bara inte vågat skriva ner det förrän nu – för då måste jag erkänna att jag också var en av dem som gick.|6년 걸렸어요, 소피아 씨. 지금까지 적을 용기가 없었을 뿐이에요. 적으면 저도 떠난 사람 중 하나였다는 걸 인정해야 하니까요.
-Jonas|B2|Du gick för att försöka ändra det som fick Ylva att gå ner till åttio procent. Det är inte samma sak som att ge upp.|대표님은 일바 씨를 80%로 줄이게 만든 그걸 바꿔 보려고 떠난 거예요. 포기한 거랑은 달라요.
-Annika|C1|Kanske inte. Men om jag säger det från scenen låter det som ett försvarstal. Jag låter Ylva vara kvar i talet och tar själv ett steg tillbaka – det är det enda sätt jag kan stå där med gott samvete.|그럴지도요. 하지만 그걸 무대에서 말하면 변명처럼 들려요. 일바는 연설 속에 남겨 두고 저는 한 발 물러설게요. 그래야만 떳떳하게 거기 설 수 있어요.
+Jonas|B2|Du gick för att försöka ändra det som fick Ylva att gå ner till åttio procent. Det är inte samma sak som att ge upp.|안니카 씨는 일바 씨를 80%로 줄이게 만든 그걸 바꿔 보려고 떠난 거예요. 포기한 거랑은 달라요.
+Annika|C1|Kanske inte. Men om jag säger det från scenen låter det som ett försvarstal. Jag låter Ylva vara kvar i talet och tar själv ett steg tillbaka – det är det enda sättet för mig att stå där med gott samvete.|그럴지도요. 하지만 그걸 무대에서 말하면 변명처럼 들려요. 일바는 연설 속에 남겨 두고 저는 한 발 물러설게요. 그래야만 떳떳하게 거기 설 수 있어요.
 Sofia|C1|Då har talet äntligen hittat sin huvudperson. Och det är första gången på sju månader som jag inte behöver stryka ett enda ord av det du har skrivit.|그럼 이 연설은 드디어 주인공을 찾았네요. 그리고 7개월 만에 처음으로, 대표님이 쓴 글에서 한 단어도 지울 필요가 없어요.
 # 장면 5 — 같은 부두, 마지막 리허설, 8월 2일 일요일 저녁 7시 반
 Per|A2|Var ska jag sitta? Här på båthuset?|나 어디 앉으면 돼요? 여기 보트 창고 위?
@@ -129,9 +129,9 @@ Annika|C1|"… Tänk på någon du känner som fortfarande står kvar. Hon behö
 Sofia|B2|Elva minuter och fyrtio sekunder – under tolv för första gången. Per, du har hört alla versioner. Vad tyckte du?|11분 40초. 처음으로 12분 안에 들어왔어요. 페르 씨, 모든 버전을 다 들으셨잖아요. 어땠어요?
 Per|B2|Du lät som när du kom hem efter ett nattpass och berättade vem som hade klarat sig. Det har jag inte hört på sex år.|야간 근무 끝나고 집에 와서 누가 살아났는지 얘기해 주던 그때 목소리 같았어. 그 목소리, 6년 동안 못 들었어.
 Annika|C1|Det är det finaste du kunde ha sagt. Och det värsta – för nu vet jag hur länge jag har låtit som någon annan.|당신이 할 수 있는 가장 아름다운 말이야. 그리고 가장 아픈 말이고. 내가 얼마나 오랫동안 다른 사람처럼 말해 왔는지 이제 알겠으니까. (그때 부두 위에 엎어 둔 안니카의 휴대폰이 진동한다)
-Jonas|B2|Din telefon. Det är Elin – kvart i tio en söndagskväll. Hon brukar aldrig ringa så här dags.|대표님 전화요. 엘린이에요. 일요일 밤 9시 45분인데. 이 시간엔 절대 전화 안 하는 사람이에요. (화면을 보고 휴대폰을 건넨다)
+Jonas|B2|Din telefon. Det är Elin – kvart i tio en söndagskväll. Hon brukar aldrig ringa så här dags.|안니카 씨 전화요. 엘린이에요. 일요일 밤 9시 45분인데. 이 시간엔 절대 전화 안 하는 사람이에요. (화면을 보고 휴대폰을 건넨다)
 Annika|A2|Hej, Elin. Är allt bra?|안녕하세요, 엘린 씨. 별일 없죠?
-Elin|B1|Annika, jag har hittat något i bokföringen. Vi måste ses i morgon. Utan Ulf.|안니카 씨, 회계에서 뭔가 찾았어요. 내일 만나요. 울프 씨 빼고요. (스피커 너머 엘린의 목소리 뒤로 종이 넘기는 소리. 안니카는 일어서지 못한다. 요나스가 계단에서 천천히 일어선다)
+Elin|B1|Annika, jag har hittat något i bokföringen. Vi måste ses i morgon. Utan Ulf.|안니카 씨, 회계에서 뭔가 찾았어요. 내일 만나야 해요. 울프 씨 빼고요. (스피커 너머 엘린의 목소리 뒤로 종이 넘기는 소리. 안니카는 일어서지 못한다. 요나스가 계단에서 천천히 일어선다)
 @@footer
 ## 이번 화의 표현
 
@@ -159,4 +159,4 @@ Elin|B1|Annika, jag har hittat något i bokföringen. Vi måste ses i morgon. Ut
 - **"이 이야기는 누구의 것인가"** — 이야기를 고를 때의 첫 질문은 "효과가 있나"가 아니라 "말할 권리가 누구에게 있나"다. 남의 가장 아픈 순간을 빌린 이야기는 들키는 순간 메시지 전체를 무너뜨린다. 그 사람의 허락을, 그 사람이 정한 조건으로 받는 것(일바: "내가 아직 여기 있다고 말할 거면")이 진정성의 최소 조건이다.
 
 ## 다음 화 예고 — Kassaskåpet
-**4부 11화.** 8월 3일 월요일 아침, 쿵스홀멘 당사의 좁은 재무실. 엘린의 노란 노트에는 1월부터 이어 온 기부금 점검의 줄이 빼곡하다. 서로 다른 이름으로 들어온 여러 건의 '소액 기부'가 하나의 출처로 이어진다. "Vem har gett pengarna?" 30년 동안 당의 금고를 지켜 온 울프는 기준선만 넘으면 선거 끝나고 정리하면 된다고 말하고, 마티아스는 덮자고 하고, 요나스는 지지율로 타이밍을 계산한다. 그리고 엘린은 3부의 자신에게로 돌아간다. "Vi granskar oss själva först." 전화기 너머 베르틸은 1991년, 자신이 침묵했던 값을 이야기한다.
+**4부 11화.** 8월 3일 월요일 아침, 쿵스홀멘 당사의 좁은 재무실. 엘린의 노란 노트에는 1월부터 이어 온 기부금 점검의 줄이 빼곡하다. 서로 다른 이름으로 들어온 여러 건의 '소액 기부'가 하나의 출처로 이어진다. "Vem har gett pengarna?" 창당 때부터 당의 금고를 지켜 온 울프는 기준선만 넘으면 선거 끝나고 정리하면 된다고 말하고, 마티아스는 덮자고 하고, 요나스는 지지율로 타이밍을 계산한다. 그리고 엘린은 3부의 자신에게로 돌아간다. "Vi granskar oss själva först." 전화기 너머 베르틸은 1991년, 자신이 침묵했던 값을 이야기한다.
