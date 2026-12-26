@@ -9,7 +9,7 @@
 Elin|A2|Klockan är tjugo över tre. Hon slutar halv fyra, sa du?|3시 20분이에요. 세 시 반에 끝난다고 하셨죠?
 Viktor|A1|Halv fyra. Om hon kommer.|세 시 반. 온다면.
 Elin|B1|Läs meddelandet igen. Jag vill höra exakt hur det stod.|메시지 다시 읽어 주세요. 정확히 어떻게 적혀 있었는지 듣고 싶어요.
-Viktor|A2|Brevlådan, fredag kväll. En enda rad: "Telefonen som beställde Husby ringde inifrån."|브레블로단, 금요일 밤. 딱 한 줄. "후스뷔를 주문한 전화는 안에서 걸었다."
+Viktor|A2|Brevlådan, fredag kväll. En enda rad: ”Telefonen som beställde Husby ringde inifrån.”|브레블로단, 금요일 밤. 딱 한 줄. "후스뷔를 주문한 전화는 안에서 걸었다."
 Elin|A1|Inifrån vad?|뭐 안에서요?
 Viktor|B2|Det visste vi inte, förrän Amira lade tiderna från Marias jämförelse bredvid varandra. Varje meddelande till pojken skickades efter sju på kvällen, som om någon hade en stämpelklocka.|그건 몰랐지, 아미라가 마리아의 비교 자료에 있던 시각들을 나란히 놓기 전까진. 그 애한테 간 메시지는 전부 저녁 7시 이후에 보내졌어. 누가 출퇴근 기록기라도 찍는 것처럼.
 Elin|A2|Folk skriver väl på kvällen. Det gör jag också.|사람들은 원래 저녁에 쓰잖아요. 저도 그래요.
@@ -95,7 +95,7 @@ Elin|B1|Jag vet om telefonerna på B. Jag vet inte varför, och det är det jag 
 Oliver|A2|Vem har sagt det? Är det… är det Kicki?|누가 그래요? 그거… 키키예요?
 Elin|B1|Jag säger aldrig vem jag har pratat med. Inte om dig heller, om du pratar med mig.|전 누구랑 얘기했는지 절대 말 안 해요. 당신이 저랑 얘기해도, 당신에 대해서도 마찬가지고요.
 Oliver|A2|Det spelar ingen roll. De vet ändå allt.|상관없어요. 걔들은 어차피 다 알아요.
-Elin|A1|Vilka "de"?|"걔들"이 누군데요?
+Elin|A1|Vilka ”de”?|"걔들"이 누군데요?
 Oliver|A2|Jag vet inte. Jag har aldrig sett dem.|몰라요. 한 번도 본 적 없어요.
 Elin|A2|Hur började det?|어떻게 시작됐어요?
 Oliver|B1|Jag hade lån. Snabblån, för bilen och… sånt. I våras var det uppe i hundratio tusen, och de ringde varje dag.|빚이 있었어요. 소액 대출이요, 차 때문에, 그리고… 이것저것. 봄에 11만까지 불었고, 매일 독촉 전화가 왔어요.
@@ -112,7 +112,7 @@ Oliver|A2|En gång. I september. Jag skrev att jag inte ville mer.|한 번요. 9
 Elin|A2|Och vad gjorde de då?|그래서 걔들이 어떻게 했어요?
 Oliver|A2|Jag… jag vet inte. De har bilder på mammas ytterdörr, fattar du?|나… 모르겠어요. 걔들이 우리 엄마 집 현관 사진을 갖고 있다고요, 알아요?
 Elin|B1|Visa mig. Jag tar ingen bild, jag vill bara se.|보여 줘요. 사진은 안 찍어요. 보기만 할게요.
-Oliver|A2|Här. "Fin dörr. Hälsa mamma." Hon bor i Bålsta. Ensam.|여기요. "문 예쁘네. 엄마한테 안부 전해." 엄마는 볼스타에 살아요. 혼자.
+Oliver|A2|Här. ”Fin dörr. Hälsa mamma.” Hon bor i Bålsta. Ensam.|여기요. "문 예쁘네. 엄마한테 안부 전해." 엄마는 볼스타에 살아요. 혼자.
 Elin|B2|Lyssna på mig nu. Det jag har sett stannar i mitt huvud, och ditt namn kommer inte att stå i någon text. Men du måste prata med en advokat, för ingen journalist i världen kan skydda din mamma.|이제 제 말 들어요. 제가 본 건 제 머릿속에만 남고, 당신 이름은 어떤 기사에도 안 나와요. 하지만 변호사랑 얘기해야 해요. 세상 어떤 기자도 당신 어머니를 지켜 줄 순 없으니까요.
 Oliver|A2|Om jag pratar, då… då vet de det.|내가 말하면… 그럼 걔들이 알 텐데.
 Elin|B2|De vet redan att du är rädd, och det är därför de äger dig. Det enda de inte vet är att du har börjat tänka på en väg ut.|걔들은 당신이 겁먹은 걸 이미 알아요. 그래서 당신을 쥐고 있는 거고요. 걔들이 모르는 건 딱 하나, 당신이 빠져나갈 길을 생각하기 시작했다는 거예요.
@@ -150,7 +150,7 @@ Lars|B1|Och ni ger Kriminalvården chansen att svara. Men ställ frågorna brett
 Amira|B1|För att bara en handfull människor har sett just de siffrorna.|그 숫자를 본 사람이 손에 꼽을 만큼밖에 없으니까요.
 Lars|B2|Exakt. En fråga kan peka ut en källa lika tydligt som ett namn. Lagen förbjuder dem att leta, men den hindrar inte en klumpig journalist från att visa dem vägen.|바로 그거예요. 질문 하나가 이름만큼 분명하게 취재원을 가리킬 수 있어요. 법은 그들이 찾는 걸 금지하지만, 서툰 기자가 그들에게 길을 알려 주는 것까지 막아 주진 못해요.
 Viktor|A1|Förstått.|알겠습니다.
-Amira|B1|En sak till, och den gillar jag inte. Poolbilen till Enköping låg i deskens gemensamma kalender i går: "Holm, Sjöqvist, heldag". Alla vid desken kan se den.|하나 더요, 이건 맘에 안 들어요. 엔셰핑 가는 공용차가 어제 데스크 공용 캘린더에 올라 있었어요. "홀름, 셰크비스트, 종일." 데스크에 있는 사람은 누구나 볼 수 있어요.
+Amira|B1|En sak till, och den gillar jag inte. Poolbilen till Enköping låg i deskens gemensamma kalender i går: ”Holm, Sjöqvist, heldag”. Alla vid desken kan se den.|하나 더요, 이건 맘에 안 들어요. 엔셰핑 가는 공용차가 어제 데스크 공용 캘린더에 올라 있었어요. "홀름, 셰크비스트, 종일." 데스크에 있는 사람은 누구나 볼 수 있어요.
 Elin|B1|Det står inte Granhed där, bara Enköping. Hur mycket kan man gissa utifrån det?|거기 그란헤드라고 적힌 건 아니잖아요, 엔셰핑뿐이지. 그걸로 얼마나 짐작할 수 있겠어요?
 Viktor|B2|Tillräckligt, om man redan vet vad vi letar efter. Och Fredrik har skrivit till mig två gånger sedan i går och frågat vem vakten är — för planeringen, säger han. Han får samma svar som alla andra: desken får veta när det finns en text.|우리가 뭘 찾는지 이미 안다면 충분하지. 그리고 프레드릭이 어제부터 두 번이나 문자로 그 교도관이 누구냐고 물었어 — 지면 기획 때문이래. 다른 모두랑 똑같은 답을 받을 거야. 데스크는 기사가 나오면 알게 된다고.
 Amira|B1|Han är nyhetschef, Viktor. Han frågar alla om allt, det har han alltid gjort.|그 사람 뉴스 데스크장이잖아, 빅토르. 누구한테나 다 물어봐. 늘 그래 왔어.

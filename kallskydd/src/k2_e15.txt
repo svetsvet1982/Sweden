@@ -2,7 +2,7 @@
 @subtitle (후폭풍)
 @meta 날짜|2026년 3월 16일 월요일 오전 10시 ~ 3월 17일 화요일 밤 11시 55분경
 @meta 장소|노르비크 시청 의회실과 복도 (3월 16일 오전 10시) → 노르비크, 베니의 아파트 (3월 17일 오전 7시 40분) → 쿵스홀멘 Stockholmsposten 지하 "Källaren" (오후 2시) → 같은 Källaren, 돈의 지도 앞 (밤 11시) → 빅토르의 휴대폰 너머, 고틀란드 류가른 군나르의 부엌 (밤 11시 52분)
-@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Linus** (리누스 에크, 29, 노르비크 시의회 의장 정무비서) · **Sandell** (페테르 산델, 55, 노르비크 시의회 의장) · **Agneta** (아그네타, 61, 노르비크 시청 기록관) · **Monika** (모니카 란츠, 61, 베니의 어머니) · **Elin** (엘린 셰크비스트, 28, 잠입 기자 — 부목을 막 풀었다) · **Benny** (베니 란츠, 34, 전 Trygga Händer 이용자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 인턴) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Tuul** (투울 바트바야르, 31, 청소 노동자 — 문자)
+@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Linus** (리누스 에크, 29, 노르비크 시정위원 정무비서) · **Sandell** (페테르 산델, 55, 노르비크 시정위원) · **Agneta** (아그네타, 61, 노르비크 시청 기록관) · **Monika** (모니카 란츠, 61, 베니의 어머니) · **Elin** (엘린 셰크비스트, 28, 잠입 기자 — 부목을 막 풀었다) · **Benny** (베니 란츠, 34, 전 Trygga Händer 이용자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 인턴) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Tuul** (투울 바트바야르, 31, 청소 노동자 — 문자)
 @intro **지난 이야기** — 공동 보도가 나간 다음 날 아침 9시, Omsorgia CEO 울리카 펠트는 질문 하나 받지 않고 사임했다. 방송에서 얼굴과 실명을 드러낸 베니는 "나는 사건 번호가 아니다"라고 말했고, 기자회견장 뒤 복도에서 에크발은 웃으며 빅토르에게 체스 이야기를 했다: 판을 이기려면 비숍 하나쯤은 내주는 거라고.
 @intro 나흘 뒤, 3월 16일 월요일 오전. 금요일 오후 감독기관 IVO가 Trygga Händer에 임시 영업 금지를 내렸고, 같은 날 사회보험청은 지급을 멈췄다. 노르비크 시청 의회실에는 카메라 여섯 대와 성명서 한 장이 기다리고 있다. 헨릭은 오늘 저녁 배로 고틀란드에 간다.
 # 장면 1 — 3월 16일 월요일 오전 10시 10분, 노르비크 시청 의회실 → 복도 (카메라 여섯 대, 빈 단상, 리누스가 문 앞에서 나눠 준 한 문장짜리 보도자료, 기록관의 갈색 봉투)
@@ -12,7 +12,7 @@ Henrik|A2|Lokalradion, två tv-team och vi. Så mycket folk har sessionssalen in
 Viktor|B2|Hans fru lämnade styrelsen i Omsorgia Hemtjänst Norr i fredags, och åklagaren har inlett en förundersökning om mutbrott. Det enda som saknas här är han själv.|부인은 금요일에 Omsorgia Hemtjänst Norr 이사회에서 물러났고, 검찰은 뇌물 혐의로 예비수사에 들어갔어. 여기 빠진 건 본인뿐이야.
 Henrik|A1|Där kommer han.|저기 오네.
 Linus|A2|Kommunalrådet läser ett uttalande. Inga frågor efteråt.|의장님이 성명을 읽으십니다. 끝나고 질문은 없습니다.
-Sandell|B1|Jag har i dag lämnat mitt uppdrag som kommunalråd. Jag kommer inte att svara på frågor.|저는 오늘 시의회 의장직에서 물러났습니다. 질문은 받지 않겠습니다.
+Sandell|B1|Jag har i dag lämnat mitt uppdrag som kommunalråd. Jag kommer inte att svara på frågor.|저는 오늘 시정위원직에서 물러났습니다. 질문은 받지 않겠습니다.
 Viktor|A1|Vem betalade båten?|요트 값은 누가 냈습니까?
 Sandell|A2|Jag har sagt det jag ska säga.|할 말은 다 했습니다.
 Viktor|A2|Ni svarade aldrig på våra tolv frågor.|저희 질문 열두 개에는 끝내 답하지 않으셨습니다.

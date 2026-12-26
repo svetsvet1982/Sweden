@@ -34,7 +34,7 @@ Amira|A1|Åttahundrasjuttio?|87만이요?
 Yvonne|B2|Med räntor och avgifter, ja. Det finns också ett brev från honom själv i akten, där han ber om en avbetalningsplan. En mening om hans hälsa har jag maskat, eftersom den omfattas av sekretess.|이자랑 수수료까지 해서요. 사건 파일엔 본인이 쓴 편지도 한 통 있어요. 분할 상환을 요청하는 편지요. 건강에 관한 한 문장은 가렸어요. 비밀 보호 대상이라서요.
 Viktor|A2|Får jag läsa resten?|나머지는 읽어 봐도 될까요?
 Yvonne|A2|Varsågod. Kopian får ni behålla.|그러세요. 사본은 가져가셔도 돼요.
-Viktor|B2|"Jag har stängt av mig från alla nätcasinon och ber om tid att betala tillbaka det jag har förlorat." Oktober 2018.|"모든 온라인 카지노에서 스스로 이용 정지를 했으며, 잃은 돈을 갚을 시간을 요청합니다." 2018년 10월.
+Viktor|B2|”Jag har stängt av mig från alla nätcasinon och ber om tid att betala tillbaka det jag har förlorat.” Oktober 2018.|"모든 온라인 카지노에서 스스로 이용 정지를 했으며, 잃은 돈을 갚을 시간을 요청합니다." 2018년 10월.
 Amira|B1|Nätcasino. Då vet vi vart pengarna tog vägen. Men inte var de nya kom ifrån.|온라인 카지노. 그럼 돈이 어디로 갔는지는 알겠네. 근데 새 돈이 어디서 왔는지는 모르고.
 Yvonne|B2|I översikten står bara att samtliga mål avslutades under 2019 och att skulden betalades i sin helhet. Själva datumet finns i akten som ligger i arkivet.|개요에는 모든 사건이 2019년에 종결됐고 빚이 전액 상환됐다고만 나와요. 정확한 날짜는 보관소에 있는 파일에 있어요.
 Viktor|A2|Står det vem som betalade?|누가 갚았는지도 나와 있나요?
@@ -70,7 +70,7 @@ Leif|B2|Nyfiken, jo. Men om man frågade alla båtägare i Saltsjöbaden var pen
 Viktor|B1|Skrev du upp något om köpet? Ett kvitto, en anteckning?|그 거래에 대해 적어 두신 게 있나요? 영수증이나 메모 같은 거요?
 Leif|A2|Allt står i pärmen. Jag är gammaldags.|전부 파일철에 있어. 내가 옛날 사람이라.
 Elin|B1|Får jag se? Pappa vill veta hur kontrakten ser ut innan han bestämmer sig.|봐도 돼요? 아빠가 정하기 전에 계약서가 어떻게 생겼는지 알고 싶어 하셔서요.
-Leif|B1|Titta du. Här: "Frihet, ny ägare F. Wahl, från och med den 23 november 2019." Och där har han skrivit under själv.|봐. 여기. "프리헤트, 새 소유자 F. 발, 2019년 11월 23일부터." 그리고 여기 본인이 직접 서명했고.
+Leif|B1|Titta du. Här: ”Frihet, ny ägare F. Wahl, från och med den 23 november 2019.” Och där har han skrivit under själv.|봐. 여기. "프리헤트, 새 소유자 F. 발, 2019년 11월 23일부터." 그리고 여기 본인이 직접 서명했고.
 Viktor|A2|Kan jag ta en bild på sidan?|그 페이지 사진 한 장 찍어도 될까요?
 Elin|B1|Ta den med min gamla kamera, Viktor. Den har inget moln.|제 옛날 카메라로 찍으세요, 빅토르. 그건 클라우드가 없어요.
 Leif|A2|Ta bild, ni. Det är bara en pärm.|찍어, 찍어. 그냥 파일철인데 뭐.
@@ -125,7 +125,7 @@ Elin|B1|Han slutar klockan tre på torsdagar de veckor han har Ville. Vid fem br
 Viktor|A1|Hur vet du det?|그걸 어떻게 알아?
 Elin|B1|Deskens schema. Alla kan se det, och jag har läst det i två veckor. Det är inte heller något jag är stolt över.|데스크 근무표요. 누구나 볼 수 있어요. 2주 동안 그걸 들여다봤어요. 그것도 자랑스러운 일은 아니고요.
 Viktor|B2|Hedvig rapporterar till ägarna, och Staffan på Säpo har redan frågat Sofia om vi har ordning i huset. Ingen utanför den här bilen får veta något förrän vi vet själva.|헤드비그는 사주한테 보고하고, Säpo의 스타판은 벌써 소피아한테 우리 집안 정리가 됐냐고 물었어. 우리가 먼저 알기 전까진 이 차 밖의 누구도 아무것도 알면 안 돼.
-Elin|B2|Oliver på Granhed fick sin skuld struken av en "kusin" på en vecka, och Hanna på Försäkringskassan fick hela sin skuld betald på en dag. Janne sa att pojkarna på Björkbacken lämnar stället med skulder. Det är samma sak varje gång.|그란헤드의 올리버는 "사촌"이 일주일 만에 빚을 지워 줬고, 사회보험청의 한나는 하루 만에 빚을 전부 갚았죠. 야네는 비외르크바켄 애들이 빚을 지고 시설을 나간다고 했고요. 매번 똑같아요.
+Elin|B2|Oliver på Granhed fick sin skuld struken av en ”kusin” på en vecka, och Hanna på Försäkringskassan fick hela sin skuld betald på en dag. Janne sa att pojkarna på Björkbacken lämnar stället med skulder. Det är samma sak varje gång.|그란헤드의 올리버는 "사촌"이 일주일 만에 빚을 지워 줬고, 사회보험청의 한나는 하루 만에 빚을 전부 갚았죠. 야네는 비외르크바켄 애들이 빚을 지고 시설을 나간다고 했고요. 매번 똑같아요.
 Viktor|B2|De köper ingen med pengar i handen. De stryker en skuld, och sedan behöver de aldrig betala igen.|그 사람들은 손에 돈을 쥐여 주고 사람을 사는 게 아니야. 빚을 지워 주는 거지. 그러고 나면 다시는 돈을 낼 필요가 없어.
 Elin|A1|Där. Hissen.|저기요. 엘리베이터.
 Viktor|A1|Ensam?|혼자야?

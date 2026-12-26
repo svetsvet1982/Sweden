@@ -57,7 +57,7 @@ Jukka|A2|Vi har kontaktat flaggstaten. Inget svar än. Tack.|선적국에 연락
 Ann-Sofie|B2|Där har ni honom. Han gick som katten kring het gröt i tio minuter, och det enda nya han sa var att Gabon int svarar i telefon.|저게 저 사람이에요. 10분 동안 빙빙 돌려 말하기만 하고, 새로 한 말이라곤 가봉이 전화를 안 받는다는 것뿐이에요.
 Viktor|B2|Tre frågor och ett svar – men det han vägrade svara på säger ofta mer än det han läste innantill.|질문 셋에 대답 하나. 그래도 대답을 거부한 게, 원고 보고 읽은 것보다 더 많은 걸 말해 줄 때가 많아요.
 Ann-Sofie|B2|Gränsbevakningen stoppar fartyget, men det är Centralkriminalpolisen som utreder och åklagaren som avgör om det blir åtal. Så Lehtonen har i praktiken ingenting han får säga.|국경경비대는 배를 세우는 데까지고, 수사는 중앙범죄수사국이, 기소할지는 검사가 정해요. 그러니까 레흐토넨은 사실상 말해도 되는 게 하나도 없는 거예요.
-Sasha|B1|Men han sa "i Finlands ekonomiska zon". Inte territorialvatten. Det ordet valde han noga.|그래도 '핀란드 배타적경제수역에서'라고 했어요. 영해가 아니라. 그 단어는 신중하게 골랐어요.
+Sasha|B1|Men han sa ”i Finlands ekonomiska zon”. Inte territorialvatten. Det ordet valde han noga.|그래도 '핀란드 배타적경제수역에서'라고 했어요. 영해가 아니라. 그 단어는 신중하게 골랐어요.
 Amira|A1|Viktor? Hör du mig?|빅토르? 들려?
 Viktor|A2|Vi står i korridoren. Säg.|우리 복도에 있어. 말해.
 Amira|B1|Jag har lagt AIS-datan från Finska viken bredvid nätbolagets störningslogg. Göttigt, faktiskt – allt stämmer på minuten.|핀란드만 AIS 데이터를 송전망 회사 장애 기록 옆에 나란히 놔 봤어. 끝내주더라, 진짜. 전부 분 단위로 맞아.

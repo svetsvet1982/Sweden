@@ -2,7 +2,7 @@
 @subtitle (방송)
 @meta 날짜|2026년 3월 10일 화요일 오전 9시 ~ 3월 12일 목요일 오전 9시경. 공동 엠바고는 3월 11일 수요일 21:00
 @meta 장소|Kanal Sverige 편집실, 유리벽 회의실 (3월 10일 오전 9시) → Stockholmsposten, 소피아의 사무실 (오후 3시 10분 ~ 밤) → 쿵스홀름스 스트란드, Omsorgia 본사 로비와 5층 회의실 (3월 11일 오전 9시 50분) → Kanal Sverige 대기실과 생방송 스튜디오 (저녁 8시 40분 ~ 9시 20분) → Omsorgia 본사 기자회견실과 뒤 복도 (3월 12일 오전 9시)
-@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Johanna** (조안나 베리, 45, Kanal Sverige 탐사 프로듀서) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장) · **Lars** (라르스 몰린, 62, 법률고문) · **Annika** (아니카 산델, 53, 시의회 의장 산델의 아내, Omsorgia Hemtjänst Norr AB 이사) · **Tove** (토베, 30대, Omsorgia 공보 담당) · **Ulrika** (울리카 펠트, 49, Omsorgia CEO) · **Elin** (엘린 셰크비스트, 28, 잠입 기자 — 왼쪽 손목에 부목) · **Benny** (베니 란츠, 34, Trygga Händer 이용자 — 방송 출연) · **Petra** (페트라, 40대, Kanal Sverige 진행자) · **Ekwall** (마그누스 에크발, 58, Nordhavn Strategi 창업자, Omsorgia 홍보 고문)
+@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Johanna** (조안나 베리, 45, Kanal Sverige 탐사 프로듀서) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장) · **Lars** (라르스 몰린, 62, 법률고문) · **Annika** (아니카 산델, 53, 시정위원 산델의 아내, Omsorgia Hemtjänst Norr AB 이사) · **Tove** (토베, 30대, Omsorgia 공보 담당) · **Ulrika** (울리카 펠트, 49, Omsorgia CEO) · **Elin** (엘린 셰크비스트, 28, 잠입 기자 — 왼쪽 손목에 부목) · **Benny** (베니 란츠, 34, Trygga Händer 이용자 — 방송 출연) · **Petra** (페트라, 40대, Kanal Sverige 진행자) · **Ekwall** (마그누스 에크발, 58, Nordhavn Strategi 창업자, Omsorgia 홍보 고문)
 @intro **지난 이야기** — 리마솔에서 빅토르와 아미라는 Steget Vidare의 돈이 흘러간 Eventide Holdings의 이사가 회사 300개의 명의 이사 안드레아스 미하일이라는 것을 확인했다. 마지막 밤, 현지 기자 엘레니가 가져온 등기 사본 3쪽에는 같은 이름이 선박관리 회사에도 올라 있었고, 그 회사가 관리하는 유조선 하나의 이름은 Eventide Star였다.
 @intro 닷새 뒤, 3월 10일 화요일 아침. 미하일은 월요일 12시 답변 기한을 한마디 없이 넘겼다. Stockholmsposten과 방송사 Kanal Sverige는 수요일 밤 9시 동시 보도를 앞두고 첫 공동 편집 회의를 연다. 오늘 오전 10시, Omsorgia에 질문 스물세 개가 나간다.
 # 장면 1 — 3월 10일 화요일 오전 9시, Kanal Sverige 편집실의 유리벽 회의실 (두 편집국의 화이트보드 — 신문 기사 세 꼭지와 방송 7분, 벽시계, 종이컵 커피, 질문 스물세 개의 인쇄본)
@@ -11,7 +11,7 @@ Viktor|A1|Det duger.|그거면 돼.
 Johanna|B1|Då kör vi. Vi sänder i morgon klockan nio, och embargot gäller båda redaktionerna, så ingenting ligger på webben före 21.00.|그럼 시작하죠. 내일 밤 9시 방송이고, 엠바고는 두 편집국 모두에 적용돼요. 21시 전엔 웹에 아무것도 안 올라가요.
 Sofia|B2|Och tidningen går i tryck strax efter, så att papperet säger exakt samma sak som skärmen när folk vaknar på torsdag.|그리고 신문은 그 직후에 인쇄에 들어가요. 목요일에 사람들이 일어났을 때 종이가 화면과 정확히 같은 말을 하도록요.
 Johanna|A2|Bra. Titta på tavlan nu.|좋아요. 이제 화이트보드 보세요.
-Viktor|B1|Ni har en enda ruta och vi har tre texter: spöktimmarna, mannen på nittiotvå och kommunalrådet.|그쪽은 칸 하나, 우린 기사 세 꼭지야. 유령 시간, 아흔두 살 남자, 그리고 시의회 의장.
+Viktor|B1|Ni har en enda ruta och vi har tre texter: spöktimmarna, mannen på nittiotvå och kommunalrådet.|그쪽은 칸 하나, 우린 기사 세 꼭지야. 유령 시간, 아흔두 살 남자, 그리고 시정위원.
 Johanna|A2|Vi har sju minuter, inte sjutton.|우린 7분이야, 17분이 아니라.
 Fredrik|B1|Sju minuter i bästa sändningstid är mer än de flesta reportrar får på ett helt år, Viktor.|황금시간대 7분이면 대부분 기자가 1년 내내 받는 것보다 많은 거야, 빅토르.
 Johanna|A2|Tre bilder, en röst, en siffra. Mer ryms inte på sju minuter.|그림 셋, 목소리 하나, 숫자 하나. 7분엔 그 이상 안 들어가.
@@ -74,7 +74,7 @@ Lars|B1|Med det här. Varje mening i era tre texter har fått ett dokumentnummer
 Amira|A2|Hela natten? Du är sextiotvå, Lars.|밤새요? 예순둘이시잖아요, 라르스.
 Lars|B1|Därför sover jag inte så mycket längre. Mening fjorton: ”Sex av registreringarna gjordes efter klockan elva på kvällen.” Dokument 31 till 36, Bolagsverkets ärendehandlingar med klockslag.|그래서 이제 잠을 별로 안 잡니다. 14번 문장. "등록 중 여섯 건은 밤 11시 이후에 이뤄졌다." 문서 31번부터 36번, 시각이 찍힌 기업등기청 접수 서류.
 Viktor|A1|Det stämmer.|맞아요.
-Lars|B2|Mening tjugo: ”Kommunalrådets fru satt i styrelsen.” Dokument 52 från Bolagsverket och 53, protokollet från den elfte juni 2024, där det inte finns någon jävsanmälan. Ordet ”muta” skriver vi inte, eftersom vi inte kan visa en muta.|20번 문장. "시의회 의장의 아내가 이사회에 있었다." 기업등기청 문서 52번, 그리고 53번, 이해충돌 신고가 없는 2024년 6월 11일 회의록. "뇌물"이라는 단어는 쓰지 않습니다. 뇌물을 보여 줄 수 없으니까요.
+Lars|B2|Mening tjugo: ”Kommunalrådets fru satt i styrelsen.” Dokument 52 från Bolagsverket och 53, protokollet från den elfte juni 2024, där det inte finns någon jävsanmälan. Ordet ”muta” skriver vi inte, eftersom vi inte kan visa en muta.|20번 문장. "시정위원의 아내가 이사회에 있었다." 기업등기청 문서 52번, 그리고 53번, 이해충돌 신고가 없는 2024년 6월 11일 회의록. "뇌물"이라는 단어는 쓰지 않습니다. 뇌물을 보여 줄 수 없으니까요.
 Sofia|B1|Om vi har fel kan de stämma oss för förtal, men vi har dokumenten.|우리가 틀렸다면 명예훼손으로 고소할 수 있겠지. 하지만 우린 문서가 있어.
 Viktor|A2|Och brevet? Svarar vi?|그 편지는? 답해?
 Sofia|B2|Vi svarar att vi har tagit del av det, och att Omsorgia, Fält och Ekwall är välkomna med ett genmäle i tidningen samma dag som de vill. Mer än så får de inte.|잘 받았다고, 그리고 Omsorgia든 펠트든 에크발이든 원하는 날 우리 신문에 반론문을 실어도 된다고 답할 거야. 그 이상은 없어.
@@ -109,7 +109,7 @@ Viktor|A2|Det var inte min fråga.|그건 제 질문이 아니었습니다.
 Johanna|A1|Sexton minuter.|16분.
 Viktor|B1|Den sista registreringen gjordes tio minuter över ett på natten, och nattpersonalen har en egen nyckel till lådan. Vem var vaken då?|마지막 등록은 새벽 1시 10분이었고, 야간 근무자는 그 서랍 열쇠를 따로 갖고 있습니다. 그 시간에 누가 깨어 있었습니까?
 Ulrika|B2|Vi har inlett en intern granskning, och jag tänker inte föregripa den genom att peka ut anställda i ett tv-program.|내부 조사를 시작했고, TV 프로그램에서 직원을 지목해 그 결과를 앞지를 생각은 없습니다.
-Viktor|B1|Annika Sandell gick precis ut genom er sidodörr. Varför satt kommunalrådets fru i styrelsen när ert bolag vann upphandlingen i Norrvik?|아니카 산델이 방금 귀사 옆문으로 나갔습니다. 귀사가 노르비크 조달을 따냈을 때 왜 시의회 의장의 아내가 이사회에 있었습니까?
+Viktor|B1|Annika Sandell gick precis ut genom er sidodörr. Varför satt kommunalrådets fru i styrelsen när ert bolag vann upphandlingen i Norrvik?|아니카 산델이 방금 귀사 옆문으로 나갔습니다. 귀사가 노르비크 조달을 따냈을 때 왜 시정위원의 아내가 이사회에 있었습니까?
 Ulrika|B2|Annika Sandell har trettio års erfarenhet av omsorg. Upphandlingar avgörs av kommunens tjänstemän, inte av oss och inte av hennes man.|아니카 산델은 돌봄 분야 경력이 30년입니다. 조달은 시 공무원이 결정합니다. 저희도, 그분 남편도 아니고요.
 Viktor|A2|Hennes man ledde mötet.|그분 남편이 그 회의를 주재했습니다.
 Ulrika|A2|Det känner jag inte till.|그건 제가 아는 바가 없습니다.

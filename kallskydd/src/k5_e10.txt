@@ -87,7 +87,7 @@ Ida|A1|Theo. Tavlan.|테오. 보드.
 Theo|A2|Jag vet. Jag suddar nu.|알아. 지금 지울게.
 Ida|A2|Moa. Gå hem nu. Släck skärmen.|모아. 이제 집에 가. 화면 끄고.
 # 장면 3 — 9월 1일 화요일 오전 9시 5분 ~ 11시 반, 같은 사무실, 이다의 책상 (회색 플라스틱 바구니, 사물함에서 꺼내 온 휴대폰들, 지운 자국이 희미하게 남은 유리방 화이트보드, 문가에 선 테오의 커피잔)
-Theo|B2|Godmorgon, familjen. Innan någon får panik: det här är rutin, och vi hade gjort exakt samma sak även om allt vore lugnt.|좋은 아침, 가족 여러분. 누가 겁먹기 전에 말해 둘게. 이건 절차야. 모든 게 평온했어도 똑같이 했을 거야.
+Theo|B2|God morgon, familjen. Innan någon får panik: det här är rutin, och vi hade gjort exakt samma sak även om allt vore lugnt.|좋은 아침, 가족 여러분. 누가 겁먹기 전에 말해 둘게. 이건 절차야. 모든 게 평온했어도 똑같이 했을 거야.
 Ida|A2|Alla måste lämna sina mobiler före lunch. Hämta dem i skåpen nu.|모두 점심 전까지 휴대폰 제출해. 지금 사물함에서 가져와.
 Albin|A1|Våra privata?|개인 폰도요?
 Ida|B1|Allt som har varit i det här huset sedan juli. Det här är valrörelsens slutspurt, och ingenting får läcka nu.|7월 이후 이 건물에 들어온 건 전부. 지금은 선거운동 막판 스퍼트야. 이제는 아무것도 새면 안 돼.

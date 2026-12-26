@@ -30,8 +30,8 @@ Raj|B1|I get eight hundred and fifty dollars a month, and I send six hundred. Bu
 Sasha|B2|Ingen lön sedan februari. Det är vanligt på sådana fartyg: man håller kvar besättningen med pengar som man är skyldig dem, för den som går i land utan lön får aldrig se pengarna.|2월부터 월급이 없대요. 그런 배에선 흔한 일이에요. 줘야 할 돈으로 선원들을 붙잡아 두는 거죠. 월급 못 받고 배에서 내리는 사람은 그 돈을 영영 못 보니까요.
 Viktor|B1|Fråga hur han hamnade på just Eventide Star.|어떻게 하필 Eventide Star에 타게 됐는지 물어봐.
 Raj|B1|An agent in Mumbai. He took two months' salary for the job, and in January I flew to St Petersburg and took a bus to the ship in Primorsk.|(영어로) 뭄바이의 에이전트요. 일자리 값으로 두 달 치 월급을 가져갔어요. 1월에 상트페테르부르크로 날아가서 버스를 타고 프리모르스크에 있는 배로 갔어요.
-Sasha|A1|You said "tack". Swedish?|(영어로) 아까 '탁'이라고 했지. 스웨덴어야?
-Raj|B1|Before this ship I was two years on a tanker with a chief officer from Göteborg. He taught me "tack", "fika" and "lugnt" – and some bad words.|(영어로) 이 배 전에 예테보리 출신 일등항해사가 있는 유조선에서 2년 일했어요. 그 사람이 '탁(고마워)', '피카(커피 타임)', '루그트(괜찮아)'를 가르쳐 줬어요. 나쁜 말도 몇 개요.
+Sasha|A1|You said ”tack”. Swedish?|(영어로) 아까 '탁'이라고 했지. 스웨덴어야?
+Raj|B1|Before this ship I was two years on a tanker with a chief officer from Göteborg. He taught me ”tack”, ”fika” and ”lugnt” – and some bad words.|(영어로) 이 배 전에 예테보리 출신 일등항해사가 있는 유조선에서 2년 일했어요. 그 사람이 '탁(고마워)', '피카(커피 타임)', '루그트(괜찮아)'를 가르쳐 줬어요. 나쁜 말도 몇 개요.
 Viktor|A1|Lugnt. Ett bra ord.|'루그트'. 좋은 말이죠.
 Raj|A1|Jag är rädd.|(스웨덴어로) 저… 무서워요.
 Mikaela|B2|Det lärde han sig av mig i torsdags. Han frågade hur man säger det på svenska, som om det skulle bli lättare att bära om det fanns på ett språk till.|그건 목요일에 저한테 배운 거예요. 스웨덴어로 어떻게 말하냐고 묻더라고요. 언어 하나에 더 담아 두면 견디기가 좀 쉬워지기라도 할 것처럼요.
@@ -48,8 +48,8 @@ Viktor|A1|När?|언제?
 Raj|A2|The third of March. The ship was empty. The captain said they were security from the charterer.|(영어로) 3월 3일이요. 배는 비어 있었어요. 선장이 그러는데 용선주 쪽에서 보낸 보안요원이래요.
 Sasha|B2|Säkerhetsvakter från den som hyr fartyget, sa kaptenen. Men ett tomt fartyg har ingen last att vakta, så antingen skulle de vakta något annat – eller någon.|배를 빌린 쪽에서 보낸 보안요원이라고 선장이 그랬대요. 근데 빈 배엔 지킬 화물이 없잖아요. 그럼 다른 무언가를 지키러 온 거죠. 아니면 누군가를요.
 Viktor|B1|Fråga honom om Pavel är hans riktiga namn, eller bara något han säger.|파벨이 진짜 이름인지, 아니면 그냥 그렇게 부르라는 건지 물어봐.
-Raj|B1|He said, "Call me Pavel." The bosun laughed and said that on ships like ours everybody is called Pavel.|(영어로) "파벨이라고 불러"라고 했어요. 갑판장이 웃으면서, 우리 같은 배에선 다들 이름이 파벨이라고 하더라고요.
-Viktor|B2|Då skriver jag "Pavel" inom citattecken. Det är vad han kallade sig, inte nödvändigtvis vem han är, och den skillnaden måste synas i varje mening vi skriver.|그럼 '파벨'은 따옴표 안에 쓸게. 그건 그 사람이 자칭한 이름이지, 꼭 그 사람이 누군지는 아니니까. 그 차이는 우리가 쓰는 문장마다 드러나야 해.
+Raj|B1|He said, ”Call me Pavel.” The bosun laughed and said that on ships like ours everybody is called Pavel.|(영어로) "파벨이라고 불러"라고 했어요. 갑판장이 웃으면서, 우리 같은 배에선 다들 이름이 파벨이라고 하더라고요.
+Viktor|B2|Då skriver jag ”Pavel” inom citattecken. Det är vad han kallade sig, inte nödvändigtvis vem han är, och den skillnaden måste synas i varje mening vi skriver.|그럼 '파벨'은 따옴표 안에 쓸게. 그건 그 사람이 자칭한 이름이지, 꼭 그 사람이 누군지는 아니니까. 그 차이는 우리가 쓰는 문장마다 드러나야 해.
 Sasha|A1|And the tenth of March?|(영어로) 그럼 3월 10일은?
 Raj|B1|East of Gotland we stopped for six hours. We put the anchor down and up again, two times, and Pavel wrote numbers in a small book.|(영어로) 고틀란드 동쪽에서 여섯 시간 멈췄어요. 닻을 내렸다 올렸다 두 번 했고, 파벨이 작은 수첩에 숫자를 적었어요.
 Sasha|B2|Generalrepetitionen, alltså. Jag sa det i Stockholm: man mäter djupet och provar kättingen en vecka innan man gör det på riktigt.|그러니까 예행연습이었네요. 스톡홀름에서 제가 말했잖아요. 진짜로 하기 일주일 전에 수심을 재고 사슬을 시험해 보는 거라고.
@@ -60,7 +60,7 @@ Sasha|A2|And the screen? What did it show?|(영어로) 화면은? 뭐가 보였�
 Raj|B1|Our ship, going fast to the north. But we were not moving – I looked out of the window, and the sea was flat.|(영어로) 우리 배요. 북쪽으로 빠르게 가는. 근데 우린 안 움직이고 있었어요. 창밖을 봤는데 바다가 잔잔했어요.
 Sasha|B2|Två fartyg, ett på skärmen och ett i vattnet – precis det som Amira hittade i loggarna, och precis det som ingen hade kunnat ordna utan en dator på bryggan.|배가 두 척인 거죠. 화면에 한 척, 물 위에 한 척. 아미라가 로그에서 찾아낸 거랑 똑같아요. 그리고 브리지에 컴퓨터 없이는 아무도 못 꾸미는 거고요.
 Viktor|A2|Och ankaret? När kom ordern?|그럼 닻은? 명령은 언제 내려왔어?
-Raj|B1|Later. Pavel told the captain: starboard anchor, let it go, and keep going slowly, like nothing happened. The captain shouted "nelzja, nelzja" – that is Russian for no.|(영어로) 나중에요. 파벨이 선장한테 그랬어요. 우현 닻, 내려, 그리고 아무 일 없는 것처럼 천천히 계속 가. 선장은 "넬쟈, 넬쟈" 하고 소리를 질렀어요. 러시아어로 안 된다는 뜻이에요.
+Raj|B1|Later. Pavel told the captain: starboard anchor, let it go, and keep going slowly, like nothing happened. The captain shouted ”nelzja, nelzja” – that is Russian for no.|(영어로) 나중에요. 파벨이 선장한테 그랬어요. 우현 닻, 내려, 그리고 아무 일 없는 것처럼 천천히 계속 가. 선장은 "넬쟈, 넬쟈" 하고 소리를 질렀어요. 러시아어로 안 된다는 뜻이에요.
 Sasha|B1|Han sa att de skulle släppa ankaret och sedan fortsätta som om ingenting hade hänt.|파벨이 그랬대요. 닻을 내리고, 그다음엔 아무 일도 없었던 것처럼 계속 가라고.
 Viktor|A1|Och sedan?|그다음엔?
 Raj|B1|Then Pavel spoke to him very quietly, very close. After that the captain said to us: do what the man says, I have a family.|(영어로) 그러자 파벨이 아주 가까이 붙어서 조용히 뭐라고 했어요. 그 뒤로 선장이 우리한테 그랬어요. 저 사람 말대로 해, 나도 가족이 있어.
@@ -140,7 +140,7 @@ Viktor|B2|Ja. Det är en väns. Jag håller i det när jag behöver påminna mig
 Alva|A2|Du tänker för mycket. Glad påsk, pappa.|아빠는 생각이 너무 많아. 즐거운 부활절 보내, 아빠.
 Viktor|A1|Glad påsk, gumman.|즐거운 부활절, 우리 딸.
 Sasha|B1|Din telefon surrade två gånger medan du pratade med henne. Jag tittade inte.|알바랑 통화하는 동안 휴대폰이 두 번 울렸어요. 전 안 봤어요.
-Viktor|B1|Från honom, 17.10: "Passport OK. Hotel, room 312. I write you at seven." Då är han i land, med passet i handen.|그 사람한테서, 17시 10분. "여권 OK. 호텔 312호. 7시에 연락할게요." 그럼 육지에 있는 거네. 여권 들고.
+Viktor|B1|Från honom, 17.10: ”Passport OK. Hotel, room 312. I write you at seven.” Då är han i land, med passet i handen.|그 사람한테서, 17시 10분. "여권 OK. 호텔 312호. 7시에 연락할게요." 그럼 육지에 있는 거네. 여권 들고.
 # 장면 5 — 저녁 7시 40분, 선원 호텔 3층 (복도의 형광등, 활짝 열린 312호 문, 반듯하게 정리된 침대, 탁자 위의 인도 여권)
 Sasha|B1|Tjugo i åtta. Han skulle skriva klockan sju, och han har inte ens läst ditt senaste meddelande.|8시 20분 전이에요. 7시에 연락한다더니, 당신이 보낸 마지막 메시지도 안 읽었어요.
 Ann-Sofie|A2|Viktor, det är Ann-Sofie. Kom till sjömanshotellet. Nu.|빅토르, 안소피예요. 선원 호텔로 와요. 지금.

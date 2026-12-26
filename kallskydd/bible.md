@@ -102,7 +102,7 @@
 | **Magnus Ekwall** | 58 | 전 차관(statssekreterare), PR·로비 회사 **Nordhavn Strategi** 창업자. 최종 보스. 매끄러운 B2, 상대를 "du"로 낮춰 부르는 친근함 | 2부 3화 |
 | **Robin "Kungen" Saarinen** | 31 | 갱 네트워크 **Zenit**의 두목. 스웨덴-핀란드계, 두바이→이스탄불 체류. 소년들을 텔레그램으로 고용 | 1부 6화 |
 | **Ulrika Fält** | 49 | 복지 대기업 **Omsorgia**(개인보조·사립학교·요양원) CEO | 2부 3화 |
-| **Peter Sandell** | 55 | 가상 지자체 **Norrviks kommun** 시의회 의장(kommunalråd), Arbetarpartiet | 2부 10화 |
+| **Peter Sandell** | 55 | 가상 지자체 **Norrviks kommun** 시정위원(kommunalråd), Arbetarpartiet | 2부 10화 |
 | **Theo Malm** | 36 | **Hemlandspartiet** 커뮤니케이션 책임자, 트롤 공장 운영 | 5부 1화 |
 | **Han Weiguo** | 52 | 희토류·배터리 투자사 **Arktis Mineral AB**의 실소유주 | 4부 4화 |
 | **"Doktorn"** | — | 이란 측 중개인, 갱단에 일감을 맡김 | 6부 4화 |
@@ -289,7 +289,7 @@ Vem ringde?
 | 7 | Skolan | 학교 | 사립학교 Framtidsakademin: 유령 학생, 학생 수당 유출, 교장은 Kungen의 사촌 |
 | 8 | Rusta och matcha | 준비와 매칭 | 고용청 위탁 사업자 사기. 노아가 구직자로 위장. 수업 주소는 빈 사무실 |
 | 9 | Arbetstillståndet | 노동허가 | 15만 크로나에 산 가짜 일자리. 몽골 출신 투울의 착취. 고용주는 Norrvik 시의 하청 |
-| 10 | Kommunalrådet | 시의회 의장 | 페테르 산델의 조달 비리와 요트 여행. 그의 아내는 Omsorgia 자회사 이사 |
+| 10 | Kommunalrådet | 시정위원 | 페테르 산델의 조달 비리와 요트 여행. 그의 아내는 Omsorgia 자회사 이사 |
 | 11 | Avslöjad | 정체 노출 | 엘린의 잠입 사실이 새어 나가 집행자가 찾아온다. 헨릭의 구출 (첩자 복선 ②) |
 | 12 | Försäkringskassan | 사회보험청 | 한나와의 대면, 신설 지급감독청(Utbetalningsmyndigheten). "날 관리한 사람은 Nordhavn에서 왔어요" |
 | 13 | Limassol | 리마솔 | 키프로스 유령회사와 명의 이사. 같은 이사가 발트해 선박관리 회사에도 이름을 올렸다 |

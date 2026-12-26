@@ -57,7 +57,7 @@ Agnes|A2|Så vem som helst kunde ringa.|그럼 누구든 전화할 수 있었다
 Hedvig|B2|Vem som helst som kände till rutinen och hade sett hans kort. Samtalet spelades inte in, eftersom inspelningen hos helpdesk stängdes av vid besparingarna 2024. Ingen röst finns kvar.|절차를 알고 그의 출입증을 본 적이 있는 사람이라면 누구든요. 통화는 녹음되지 않았습니다. 2024년 비용 절감 때 헬프데스크 녹음이 꺼졌거든요. 남은 목소리는 없어요.
 Henrik|B2|Förr spelade vi in allt och glömde att lyssna. Nu har vi slutat spela in, så nu finns det inte ens något att glömma.|예전엔 다 녹음해 놓고 듣는 걸 잊었지. 이젠 녹음도 안 하니, 잊어버릴 것조차 없네.
 Sofia|A2|Från vilket nummer ringde han?|어느 번호에서 전화했죠?
-Hedvig|B2|I ärendet står bara "internt samtal", inte vilken anknytning. Jag har begärt ut växelns logg från operatören, och den kommer tidigast i kväll.|티켓에는 "내부 통화"라고만 적혀 있고, 어느 내선인지는 없습니다. 통신사에 교환기 기록을 요청했는데, 빨라도 오늘 밤에 옵니다.
+Hedvig|B2|I ärendet står bara ”internt samtal”, inte vilken anknytning. Jag har begärt ut växelns logg från operatören, och den kommer tidigast i kväll.|티켓에는 "내부 통화"라고만 적혀 있고, 어느 내선인지는 없습니다. 통신사에 교환기 기록을 요청했는데, 빨라도 오늘 밤에 옵니다.
 Sofia|A2|Och sedan? Vad hände efter samtalet?|그다음엔요? 통화 뒤에 무슨 일이 있었죠?
 Hedvig|B1|Sjutton minuter senare, klockan 22.58, loggade någon in på Viktors molnkonto med det nya lösenordet.|17분 뒤, 22시 58분, 누군가 새 비밀번호로 빅토르의 클라우드 계정에 로그인했습니다.
 Viktor|A1|Vem loggade in?|누가 로그인했죠?
@@ -92,7 +92,7 @@ Sofia|B2|Och sidan om Dejan är den som hittades i pojkens telefon. Den berätta
 Viktor|A2|Jag visste det. Jag kände igen bilden direkt hos Maria. Men jag sa ingenting.|알고 있었어. 마리아 앞에서 보자마자 알아봤어. 그런데 아무 말도 안 했어.
 Sofia|B2|Du har alltså brutit mot exakt den regel som du själv skrev in i vår handbok.|그러니까 넌 우리 매뉴얼에 네가 직접 써 넣은 바로 그 규칙을 어긴 거네.
 Noah|A1|Vilken regel?|무슨 규칙이요?
-Henrik|B1|Sidan sju i källskyddshandboken: "Fotografera aldrig anteckningar om källor." Han skrev den själv 2020.|취재원 보호 매뉴얼 7쪽. "취재원에 관한 메모는 절대 사진 찍지 말 것." 2020년에 저 친구가 직접 썼지.
+Henrik|B1|Sidan sju i källskyddshandboken: ”Fotografera aldrig anteckningar om källor.” Han skrev den själv 2020.|취재원 보호 매뉴얼 7쪽. "취재원에 관한 메모는 절대 사진 찍지 말 것." 2020년에 저 친구가 직접 썼지.
 Viktor|B2|Jag har predikat källskydd i sju år, och så bränner jag själv en källa genom en automatisk säkerhetskopia.|7년 동안 취재원 보호를 설교해 놓고, 내가 자동 백업으로 취재원을 태워 버렸어.
 Agnes|A1|Herregud, Viktor.|맙소사, 빅토르.
 Fredrik|B2|Hör här. Vem som helst av oss hade kunnat göra samma sak med en förundersökning hängande över sig. Han ville skydda boken, inte sig själv. Det är inte han som har läckt.|들어 봐. 예비수사가 머리 위에 걸려 있으면 우리 중 누구라도 똑같이 했을 거야. 자기가 아니라 수첩을 지키려던 거라고. 흘린 건 빅토르가 아니야.
@@ -126,7 +126,7 @@ Viktor|B2|Hon hade rätt, och det värsta är att jag visste det redan när jag 
 Amira|B1|Får jag fråga en sak? Varför är du så besatt av den där handboken? Ingen annan på tidningen läser den.|하나 물어봐도 돼? 넌 왜 그 매뉴얼에 그렇게 집착해? 신문사에서 그거 읽는 사람 아무도 없어.
 Viktor|B1|För att jag skrev den efter Elias. Du har säkert hört namnet, men du har aldrig hört hela historien.|엘리아스 이후에 내가 썼으니까. 이름은 아마 들어 봤겠지만, 이야기 전체는 들은 적 없잖아.
 Amira|A1|Berätta.|말해 줘.
-Viktor|B2|Tensta, våren 2019. Han kom till redaktionen själv, i en för stor jacka, och ville prata med "han som skriver om Järva". Han var den ende som vågade säga vem som betalade tolvåringar för att förvara paket i trappuppgångarna.|텐스타, 2019년 봄. 그 애가 제 발로 편집국에 왔어, 너무 큰 외투를 입고. "야르바에 대해 쓰는 사람"이랑 얘기하고 싶다면서. 열두 살짜리들한테 돈 주고 계단통에 꾸러미를 맡기는 게 누군지 말할 용기가 있던 건 그 애뿐이었어.
+Viktor|B2|Tensta, våren 2019. Han kom till redaktionen själv, i en för stor jacka, och ville prata med ”han som skriver om Järva”. Han var den ende som vågade säga vem som betalade tolvåringar för att förvara paket i trappuppgångarna.|텐스타, 2019년 봄. 그 애가 제 발로 편집국에 왔어, 너무 큰 외투를 입고. "야르바에 대해 쓰는 사람"이랑 얘기하고 싶다면서. 열두 살짜리들한테 돈 주고 계단통에 꾸러미를 맡기는 게 누군지 말할 용기가 있던 건 그 애뿐이었어.
 Amira|A2|Och du skrev om det.|그리고 넌 그걸 기사로 썼고.
 Viktor|B2|Vi publicerade i oktober, utan hans namn, hans ålder eller trappuppgången, och jag kontrollerade varje mening tre gånger så att ingen skulle kunna känna igen honom.|10월에 보도했어. 이름도, 나이도, 계단통도 빼고. 아무도 그 애를 알아보지 못하게 문장마다 세 번씩 확인했어.
 Amira|A1|Och sen?|그다음엔?

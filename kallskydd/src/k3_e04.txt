@@ -11,7 +11,7 @@ Viktor|A1|Igen?|또요?
 Annelie|A2|I går kväll satt vi vid gaten i tre timmar. Sen ställde de in allt.|어젯밤에 게이트에서 세 시간을 앉아 있었어요. 그러더니 전부 결항시켜 버렸죠.
 Rolf|B1|Nu säger de att vårt plan går tidigast på måndag, eftersom alla andra också ska iväg samtidigt.|이제는 우리 비행기가 빨라야 월요일에 뜬대요. 다른 사람들도 전부 한꺼번에 떠나야 하니까.
 Viktor|A1|Vad sa de i går?|어제는 뭐라고 했어요?
-Rolf|A2|"Drönare över flygplatsen." Det var allt. Ingen visste mer.|"공항 상공에 드론." 그게 다였어요. 더 아는 사람이 없었고.
+Rolf|A2|”Drönare över flygplatsen.” Det var allt. Ingen visste mer.|"공항 상공에 드론." 그게 다였어요. 더 아는 사람이 없었고.
 Annelie|B2|Vi har sparat till den här resan i två år. Om någon har gjort det här för skojs skull, så hoppas jag att de förstår vad det kostar vanligt folk.|이 여행 가려고 2년을 모았어요. 누가 이걸 장난으로 했다면, 그게 보통 사람들한테 얼마나 큰 손해인지 알았으면 좋겠네요.
 Viktor|A1|Får jag skriva det?|그 말 써도 될까요?
 Annelie|A2|Ja. Skriv Annelie, sextiotre, från Märsta.|네. 아넬리, 예순셋, 메르스타 사람이라고 쓰세요.
@@ -37,7 +37,7 @@ Viktor|A2|Jag kommer. Ge mig fyrtio minuter.|갈게. 40분만 줘.
 # 장면 2 — 오전 11시, Källaren (노아의 위장용 공기계, 아미라의 모니터 두 대에 띄운 위성지도, 벽에 아직 붙어 있는 비스뷔 드론 사진, 식은 커피)
 Noah|A1|Kolla här.|여기 봐요.
 Viktor|A2|Hur hittade du den?|어떻게 찾았어?
-Noah|B1|Någon kommenterade under ett drönarklipp på Tiktok: "Vill du tjäna cash på din drönare?" Länken gick till en öppen kanal, och därifrån fick man en inbjudan hit.|틱톡 드론 영상 밑에 누가 댓글을 달았어요. "드론으로 돈 벌고 싶어?" 링크가 공개 채널로 이어졌고, 거기서 여기 초대장을 받았어요.
+Noah|B1|Någon kommenterade under ett drönarklipp på Tiktok: ”Vill du tjäna cash på din drönare?” Länken gick till en öppen kanal, och därifrån fick man en inbjudan hit.|틱톡 드론 영상 밑에 누가 댓글을 달았어요. "드론으로 돈 벌고 싶어?" 링크가 공개 채널로 이어졌고, 거기서 여기 초대장을 받았어요.
 Viktor|A1|Med vilket konto?|어떤 계정으로?
 Noah|B1|Mille. Sexton, från Skärholmen. Samma telefon och samma regler som i höstas – jag tittar, jag svarar ingen, och allt står i loggboken.|밀레요. 열여섯, 셰르홀멘. 작년 가을이랑 같은 폰, 같은 규칙이에요. 보기만 하고, 아무한테도 답 안 하고, 전부 일지에 적어요.
 Amira|B1|Och Sofia läste loggboken klockan nio i morse, innan du kom. Hon sa ja till att titta, inte till något annat.|그리고 소피아가 오늘 아침 9시에, 너 오기 전에 일지 읽었어. 보는 것까진 된다고 했어. 그 이상은 아니고.
@@ -46,10 +46,10 @@ Noah|A2|Kolla, de har en prislista. Tre lax för tjugo minuter, fem för nattjob
 Viktor|A2|Tre lax. Samma ord som Dejan använder.|'연어 세 마리'라. 데얀이 쓰는 말이랑 똑같네.
 Noah|B1|Samma ord som överallt där barn rekryteras. Det ska låta som ett sommarjobb, inte som ett brott.|애들 모으는 데는 어디나 같은 말이에요. 범죄가 아니라 여름 알바처럼 들려야 하니까요.
 Amira|A2|Läs reglerna högt.|규칙 소리 내서 읽어 봐.
-Noah|B1|"Flyg där vi säger, när vi säger. Filma i tjugo minuter. Skicka filmen, sen får du betalt." Och längst ner: "Inga frågor."|"우리가 말하는 곳에서, 우리가 말하는 때 날려라. 20분 찍어라. 영상 보내면 돈 준다." 그리고 맨 밑에. "질문 금지."
+Noah|B1|”Flyg där vi säger, när vi säger. Filma i tjugo minuter. Skicka filmen, sen får du betalt.” Och längst ner: ”Inga frågor.”|"우리가 말하는 곳에서, 우리가 말하는 때 날려라. 20분 찍어라. 영상 보내면 돈 준다." 그리고 맨 밑에. "질문 금지."
 Viktor|B1|Det är samma ton som i Uppdrag Sthlm. Korta meningar och en punkt efter varje.|'업드라그 스톡홀름'이랑 같은 말투네. 짧은 문장, 문장마다 마침표.
 Amira|B2|Det är en ton, inte ett bevis. Hälften av alla som skriver på Telegram låter som en sergeant, så jag tänker inte jämföra med Liams telefon förrän vi har något mer än en känsla.|그건 말투지 증거가 아니야. 텔레그램에 글 쓰는 사람 절반은 무슨 부사관처럼 말해. 느낌 말고 뭔가 더 생기기 전엔 리암 폰이랑 비교 안 할 거야.
-Noah|A2|Det finns också "kvitton". Filmer som folk har skickat när jobbet var klart.|'영수증'도 있어요. 일 끝나고 사람들이 보낸 영상들이요.
+Noah|A2|Det finns också ”kvitton”. Filmer som folk har skickat när jobbet var klart.|'영수증'도 있어요. 일 끝나고 사람들이 보낸 영상들이요.
 Viktor|B2|Står det något om Visby? Natten till onsdag flög en drönare i ett exakt mönster över banan där, och om det är samma kanal vill jag veta det innan någon annan drar slutsatsen åt oss.|비스뷔 얘기는 있어? 수요일 새벽에 거기 활주로 위로 드론이 딱 떨어지는 패턴으로 날았잖아. 같은 채널이라면, 남들이 우리 대신 결론 내리기 전에 알고 싶어.
 Noah|A2|Ingenting om Visby. Men en film från i går, klockan 22.03. Fyrtiotre sekunder.|비스뷔 얘긴 없어요. 근데 어제 영상이 하나 있어요. 22시 3분. 43초짜리.
 Amira|B1|Kanalen blockerar skärmdumpar, så jag filmar skärmen med min telefon, med klockan i bild. Som i höstas.|채널이 화면 캡처를 막아 놔서, 내 폰으로 화면을 찍을게. 시계 나오게. 작년 가을처럼.
@@ -60,9 +60,9 @@ Amira|B2|Inflygningsljusen ligger i en rak rad som pekar mot banan, och det finn
 Viktor|B2|Så den som filmade stod på en skogsväg norr om flygplatsen, mitt i inflygningen – i ett flygförbudsområde där varje plan i luften hade fått vika av om drönaren hade synts.|그러니까 찍은 사람은 공항 북쪽 숲길, 진입 경로 한가운데 서 있었던 거네. 드론이 눈에 띄었다면 하늘에 있던 비행기가 전부 방향을 틀어야 했을 비행 금지 구역에.
 Noah|B1|Och han skickade en bild på betalningen också, fast ingen bad om den. Han var stolt.|그리고 송금 화면 사진도 보냈어요. 아무도 달라고 안 했는데. 자랑스러웠나 봐요.
 Viktor|A1|Vem fick pengarna?|돈은 누가 받았어?
-Noah|A2|Bara initialer. "E. K." Tre tusen kronor, klockan 22.14.|이니셜만요. "E. K." 3천 크로나, 22시 14분.
+Noah|A2|Bara initialer. ”E. K.” Tre tusen kronor, klockan 22.14.|이니셜만요. "E. K." 3천 크로나, 22시 14분.
 Amira|B2|Avsändaren är ett företagsnummer som vi inte känner igen. Det ska jag gräva i efter lunch, men även om jag hittar bolaget säger det ingenting om vem E. K. är – den som betalar och den som tar emot är två olika frågor.|보낸 쪽은 우리가 모르는 법인 번호야. 점심 먹고 파 볼 건데, 회사를 찾는다 해도 E. K.가 누군지는 알 수 없어. 돈 낸 사람이랑 받은 사람은 별개의 질문이니까.
-Noah|B1|Men titta på slutet av filmen. När han vänder telefonen syns hans jacka i en bilruta – en grön uggla och texten "J18".|근데 영상 끝을 봐요. 폰을 돌릴 때 차 유리에 재킷이 비쳐요. 초록 부엉이에 "J18"이라는 글자.
+Noah|B1|Men titta på slutet av filmen. När han vänder telefonen syns hans jacka i en bilruta – en grön uggla och texten ”J18”.|근데 영상 끝을 봐요. 폰을 돌릴 때 차 유리에 재킷이 비쳐요. 초록 부엉이에 "J18"이라는 글자.
 Amira|B2|J18 är ett juniorlag i ishockey, och en grön uggla har bara en klubb i Uppsala. På deras hemsida finns lagbilden från i höstas med alla namn under, och av tjugotvå spelare är det en enda som har initialerna E. K.|J18은 아이스하키 주니어 팀이고, 초록 부엉이를 쓰는 클럽은 웁살라에 하나뿐이야. 홈페이지에 작년 가을 단체사진이 이름이랑 같이 올라와 있는데, 선수 스물두 명 중에 이니셜이 E. K.인 건 딱 한 명이야.
 Noah|A1|Emil. Sjutton år.|에밀. 열일곱 살.
 Viktor|B1|Alva har en kompis som också fick ett erbjudande i vintras. Kan det vara han?|알바 친구 중에도 지난겨울에 제안을 받은 애가 있어. 그 애일 수도 있나?
@@ -115,7 +115,7 @@ Emil|B1|Bara en karta med en prick, och klockslaget: 21.40. De sa att jag skulle
 Noah|B1|Var du ensam där ute, eller såg du någon annan som också hade fått ett jobb?|거기 너 혼자였어? 아니면 일을 받은 다른 사람도 봤어?
 Emil|B1|Nej, men jag såg två andra ljus på himlen, längre bort. Jag trodde att det var flygplan, eftersom de flög så rakt.|아니요. 근데 하늘에 다른 불빛 두 개가 더 멀리 있었어요. 너무 똑바로 날아서 비행기인 줄 알았어요.
 Viktor|B1|Han visste inte att flygplatsen skulle stängas, men han förstod att det inte var ett vanligt jobb.|아드님은 공항이 폐쇄될 줄은 몰랐어요. 하지만 보통 일이 아니라는 건 알았던 거죠.
-Emil|B1|Jag fattade det när de skrev "inga frågor". Men då hade jag redan sagt ja, och jag ville inte verka som en bebis.|"질문 금지"라고 썼을 때 알았어요. 근데 그땐 이미 한다고 했고, 애기처럼 보이기 싫었어요.
+Emil|B1|Jag fattade det när de skrev ”inga frågor”. Men då hade jag redan sagt ja, och jag ville inte verka som en bebis.|"질문 금지"라고 썼을 때 알았어요. 근데 그땐 이미 한다고 했고, 애기처럼 보이기 싫었어요.
 Tiina|B2|Då åker vi till polisen, du och jag, i kväll. Inte för att en tidning säger det, utan för att jag hellre sitter bredvid dig där än väntar på att de ska knacka på vår dörr.|그럼 경찰서 가자, 너랑 나랑, 오늘 밤에. 신문사가 그러라고 해서가 아니야. 그 사람들이 우리 집 문 두드리길 기다리느니 거기서 네 옆에 앉아 있는 게 나아서야.
 Viktor|B2|Om du vill kan jag ringa en polis som jag litar på, så att ni slipper sitta i en kö en lördagskväll. Men det är du som bestämmer, och om du hellre åker utan mig är det lika bra.|원하시면 제가 믿는 경찰 한 사람한테 연락드릴게요. 토요일 밤에 줄 서서 기다리지 않으시도록요. 하지만 결정은 어머님이 하세요. 저 없이 가시는 게 낫다면 그것도 괜찮습니다.
 Tiina|B2|Ring. Men säg att det är jag som kommer med min son av egen vilja, och att ingen tidning har skickat oss dit.|연락해 주세요. 하지만 제가 제 발로 아들을 데리고 가는 거고, 어느 신문사가 우릴 보낸 게 아니라고 전해 주세요.
@@ -154,7 +154,7 @@ Emil|B1|Jag vet, men det handlar inte om mig. Det handlar om den som skrev till 
 Viktor|A1|Vem?|누구?
 Emil|A2|Han heter bara N. Ingen bild, inget namn. Han sätter punkt efter allt.|그냥 N이에요. 사진도 없고, 이름도 없고. 모든 문장에 마침표를 찍어요.
 Viktor|A1|Vad skrev han?|뭐라고 썼는데?
-Emil|B1|När jag frågade om det var lagligt skrev han: "Fråga inte. Gör inte som Liam."|합법이냐고 물었더니 이렇게 썼어요. "묻지 마. 리암처럼 굴지 마."
+Emil|B1|När jag frågade om det var lagligt skrev han: ”Fråga inte. Gör inte som Liam.”|합법이냐고 물었더니 이렇게 썼어요. "묻지 마. 리암처럼 굴지 마."
 Viktor|A1|Känner du Liam?|리암 알아?
 Emil|B1|Typ. Vi lirar samma spel på nätet sedan i somras. I höstas slutade han logga in, och när han kom tillbaka sa han att en N hade fixat jobb åt honom.|대충요. 작년 여름부터 온라인에서 같은 게임 해요. 가을에 걔가 한동안 접속을 안 했는데, 다시 들어와서는 N이라는 사람이 일을 구해 줬었다고 했어요.
 Viktor|B2|Det namnet skriver jag inte ner. Säg det där inne, till dem som har rätt att fråga, och sedan säger du det inte till någon annan – inte till Oskar, inte i spelet och inte till mig.|그 이름은 안 적을 거야. 저 안에서, 물어볼 권한이 있는 사람들한테 말해. 그리고 그다음엔 아무한테도 말하지 마. 오스카한테도, 게임 안에서도, 나한테도.

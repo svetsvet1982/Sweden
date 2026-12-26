@@ -7,18 +7,18 @@
 @intro 화요일 밤 노아는 아무 말 없이 집으로 갔고, 이틀 동안 아미라에게 단 한 줄만 보냈다 — "Fredag. Jag förklarar allt." 금요일 아침 8시 15분, 아직 아무도 커피를 내리지 않은 지하실에서 아미라가 화면을 켠다. 오후 1시에는 인사팀 회의실이 예약되어 있다.
 # 장면 1 — 오전 8시 15분, Källaren (아미라의 노트북과 벽 모니터의 화면 공유, 빈 커피 잔들, 구석 의자의 헨릭, 문가에 선 빅토르)
 Amira|B1|Sätt dig, Noah. Du har inte svarat på ett enda meddelande sedan i tisdags.|앉아, 노아. 화요일 이후로 메시지 하나도 답 안 했잖아.
-Noah|A2|Jag skrev till dig i går. "Fredag. Jag förklarar allt."|어제 보냈잖아요. "금요일. 다 설명할게요."
+Noah|A2|Jag skrev till dig i går. ”Fredag. Jag förklarar allt.”|어제 보냈잖아요. "금요일. 다 설명할게요."
 Viktor|A1|Det är fredag nu.|이제 금요일이야.
 Noah|A1|Jag vet.|알아요.
 Amira|B1|Okej. Jag delar skärmen, så att alla ser exakt samma sak som jag. Det här är profilen på forumet.|좋아. 화면 공유할게. 다들 내가 보는 거랑 똑같은 걸 보게. 이게 포럼 프로필이야.
 Viktor|A1|Läs högt.|소리 내서 읽어.
 Amira|B1|Användarnamn KaptenKrok. Registrerad den tredje december förra året. Noll inlägg, noll svar – men inloggad nästan varje kväll sedan dess.|사용자 이름 KaptenKrok. 작년 12월 3일 가입. 게시물 0, 답글 0 — 근데 그 뒤로 거의 매일 밤 로그인했어.
 Noah|B1|Det är för att jag bara läser. Jag har aldrig skrivit något där, inte en enda rad, och jag har aldrig sålt eller köpt något.|읽기만 하니까 그래요. 거기 뭘 쓴 적 없어요. 단 한 줄도. 뭘 팔거나 산 적도 없고요.
-Amira|B2|På debattkvällen i augusti sa du att du hade följt några forum "sedan i våras". Profilen säger december. Det är ett halvår som du helt enkelt lät bli att nämna.|8월 토론 날 밤에 너, 포럼 몇 개를 "봄부터" 봤다고 했잖아. 프로필엔 12월이라고 돼 있어. 반년을 그냥 말 안 한 거야.
+Amira|B2|På debattkvällen i augusti sa du att du hade följt några forum ”sedan i våras”. Profilen säger december. Det är ett halvår som du helt enkelt lät bli att nämna.|8월 토론 날 밤에 너, 포럼 몇 개를 "봄부터" 봤다고 했잖아. 프로필엔 12월이라고 돼 있어. 반년을 그냥 말 안 한 거야.
 Noah|A2|Jag avrundade. Det kändes inte viktigt då.|대충 말한 거예요. 그땐 중요해 보이지 않았어요.
 Viktor|A1|Och namnet?|그리고 이름은?
 Noah|A2|Det är mitt gamertag sen jag var femton, asså. Det betyder ingenting.|열다섯 살 때부터 쓴 게이머 태그예요. 아무 의미 없다고요.
-Amira|B2|Ingenting? Liam sa "Kapten" för tio dagar sedan, och nu dyker samma ord upp i ett användarnamn som har tagit en mapp som ingen utanför huset borde ha brytt sig om.|아무 의미 없다고? 리암이 열흘 전에 "Kapten"이라고 했는데, 이제 그 단어가 바깥 사람은 아무도 신경 쓸 이유가 없는 폴더를 가져간 사용자 이름에 나온다고.
+Amira|B2|Ingenting? Liam sa ”Kapten” för tio dagar sedan, och nu dyker samma ord upp i ett användarnamn som har tagit en mapp som ingen utanför huset borde ha brytt sig om.|아무 의미 없다고? 리암이 열흘 전에 "Kapten"이라고 했는데, 이제 그 단어가 바깥 사람은 아무도 신경 쓸 이유가 없는 폴더를 가져간 사용자 이름에 나온다고.
 Noah|B1|Jag spelade alltid en gubbe med en krok i stället för hand, så kompisarna kallade mig Kapten Krok. Det var 2017. Jag hade finnar och en tandställning.|저 늘 손 대신 갈고리 달린 캐릭터로 했거든요. 그래서 친구들이 후크 선장이라고 불렀어요. 2017년이에요. 여드름에 교정기 끼던 때라고요.
 Henrik|A1|Hm.|흠.
 Noah|A2|Hesa? Säg något. Snälla.|헤사? 뭐라고 좀 해 주세요. 제발요.
@@ -29,11 +29,11 @@ Amira|B1|Research som ingen fick veta om. Och sedan måndagen den andra november
 Noah|A2|Jag ville bara kolla om filerna var äkta.|그냥 파일이 진짜인지 확인하고 싶었어요.
 Viktor|A2|Hemma. På din egen dator. Med internet på.|집에서. 네 개인 컴퓨터로. 인터넷 켜 놓고.
 Noah|A1|Ja.|네.
-Amira|B2|Du har suttit bredvid mig i det isolerade rummet och hört mig säga "listan först, inte filerna" – och sedan har du redan laddat ner vår mapp på en dator som är uppkopplad mot hela världen.|너 격리실에서 내 옆에 앉아서 "목록 먼저, 파일 말고"라고 하는 거 다 들었잖아 — 근데 그 전에 이미 전 세계랑 연결된 컴퓨터로 우리 폴더를 받아 놓은 거야.
+Amira|B2|Du har suttit bredvid mig i det isolerade rummet och hört mig säga ”listan först, inte filerna” – och sedan har du redan laddat ner vår mapp på en dator som är uppkopplad mot hela världen.|너 격리실에서 내 옆에 앉아서 "목록 먼저, 파일 말고"라고 하는 거 다 들었잖아 — 근데 그 전에 이미 전 세계랑 연결된 컴퓨터로 우리 폴더를 받아 놓은 거야.
 Noah|B2|Och i tisdags låtsades jag att jag såg den för första gången, för jag hade tänkt komma till Viktor med något färdigt – inte bara en mapp, utan en story. Sedan såg jag Liams namn i listan, och då slutade det vara en story.|그리고 화요일엔 처음 보는 척했죠. 빅토르한테 완성된 걸 들고 가려고 했거든요 — 그냥 폴더 말고, 기사로요. 그런데 목록에서 리암 이름을 봤고, 그때부터는 기사가 아니게 됐어요.
 Amira|A2|Du är så jävla dum, vet du det?|너 진짜 바보야, 알아?
 Noah|A1|Ja. Jag vet.|네. 알아요.
-Amira|B2|Och jag sa "vi pratar i morgon" i augusti, och sedan pratade vi aldrig, för det var val och allt brann. Så en liten del av det här är faktiskt mitt fel också.|그리고 나 8월에 "내일 얘기하자"고 해 놓고 결국 한 번도 안 했어. 선거였고 다 불타고 있었으니까. 그러니까 이거 조금은 내 잘못이기도 해.
+Amira|B2|Och jag sa ”vi pratar i morgon” i augusti, och sedan pratade vi aldrig, för det var val och allt brann. Så en liten del av det här är faktiskt mitt fel också.|그리고 나 8월에 "내일 얘기하자"고 해 놓고 결국 한 번도 안 했어. 선거였고 다 불타고 있었으니까. 그러니까 이거 조금은 내 잘못이기도 해.
 Viktor|B1|Klockan ett träffar du Hedvig, Lars och Sofia i personalavdelningens rum. Fredrik är också där, eftersom han är din chef.|1시에 인사팀 회의실에서 헤드비그, 라르스, 소피아를 만나. 프레드릭도 와. 네 상사니까.
 Noah|A2|Kommer du också?|당신도 와요?
 Viktor|A1|Ja.|응.
@@ -92,7 +92,7 @@ Elin|B1|Amira sa att du har gjort något eget i ett år, något du aldrig har vi
 Noah|B1|Det här. Alla rekryterarkonton jag har hittat sedan förra hösten, med datum, område och vad de betalar. Telegram, Snapchat, några på Discord.|이거요. 작년 가을부터 찾은 모집책 계정 전부요. 날짜, 지역, 얼마 주는지까지. 텔레그램, 스냅챗, 디스코드에도 몇 개.
 Elin|A1|Hur många?|몇 개야?
 Noah|A2|Tvåhundrafjorton. Elva av dem har jobbat i Husby.|214개요. 그중 열한 개가 후스뷔에서 활동했어요.
-Elin|B1|Och det där på väggen, "norr, torsdag, snabba para" – är det inlägget från slutet av september?|그리고 벽에 붙은 그거, "북쪽, 목요일, 빠른 돈" — 9월 말 그 게시물이야?
+Elin|B1|Och det där på väggen, ”norr, torsdag, snabba para” – är det inlägget från slutet av september?|그리고 벽에 붙은 그거, "북쪽, 목요일, 빠른 돈" — 9월 말 그 게시물이야?
 Noah|B1|Jag tog skärmdumpen två timmar innan den försvann. Jag förstod inte vad den betydde förrän Dejan låg på Karolinska.|사라지기 두 시간 전에 캡처했어요. 데얀이 카롤린스카에 누울 때까지 그게 무슨 뜻인지 몰랐어요.
 Elin|B2|Du vet att den här listan inte bevisar att du är oskyldig, va? En mullvad skulle kunna ha exakt samma lista, bara för att veta vem han ska prata med.|이 목록이 네 결백을 증명해 주는 건 아니라는 거 알지? 두더지도 똑같은 목록을 갖고 있을 수 있어. 누구랑 얘기해야 하는지 알려고.
 Noah|A2|Jag vet. Det är det värsta.|알아요. 그게 제일 최악이에요.
@@ -105,17 +105,17 @@ Noah|B1|Hon sa att det är en teori och att hon bara arbetar med loggar.|그건 
 Elin|B2|De letar en syndabock, och du är lättast. Du är yngst, du kör Linux, du har ett konto med fel namn och du ljög om en månad. Det är en hel berättelse, och folk älskar hela berättelser.|다들 희생양을 찾는 거고, 네가 제일 쉬운 거야. 제일 어리고, Linux 쓰고, 이름 잘못 지은 계정이 있고, 한 달 가지고 거짓말했지. 그거면 이야기 하나가 완성돼. 사람들은 완성된 이야기를 좋아해.
 Noah|B2|Jag ljög inte för att dölja något. Jag ljög för att jag ville komma med något stort, helt själv, innan någon annan hann ta åt sig äran.|뭘 숨기려고 거짓말한 게 아니에요. 다른 누가 공을 가져가기 전에, 혼자서 뭔가 큰 걸 들고 오고 싶어서 그랬어요.
 Elin|A1|Varför själv?|왜 혼자서?
-Noah|B2|För att jag har varit "praktikanten" i ett år, även efter att jag fick fast jobb. Den som översätter slang, den som kollar Tiktok, den som hämtar kaffe när Viktor tänker.|저 1년 동안 "인턴"이었거든요, 정규직이 된 뒤에도요. 슬랭 번역해 주는 애, 틱톡 확인하는 애, 빅토르가 생각할 때 커피 가져오는 애.
+Noah|B2|För att jag har varit ”praktikanten” i ett år, även efter att jag fick fast jobb. Den som översätter slang, den som kollar Tiktok, den som hämtar kaffe när Viktor tänker.|저 1년 동안 "인턴"이었거든요, 정규직이 된 뒤에도요. 슬랭 번역해 주는 애, 틱톡 확인하는 애, 빅토르가 생각할 때 커피 가져오는 애.
 Elin|A1|Och?|그래서?
-Noah|A2|Jag ville att någon skulle säga "bra jobbat" för en gångs skull.|한 번쯤은 누가 "잘했어"라고 말해 주길 바랐어요.
+Noah|A2|Jag ville att någon skulle säga ”bra jobbat” för en gångs skull.|한 번쯤은 누가 "잘했어"라고 말해 주길 바랐어요.
 Elin|B2|Jag vet hur det är att spela någon annan så länge att man till slut inte vet vem det är som får berömmet. Det hände mig i somras, med Moa.|다른 사람을 너무 오래 연기하다 보면, 결국 칭찬받는 게 누군지도 모르게 되는 거, 나도 알아. 지난여름에 나한테도 그랬어, 모아로 지낼 때.
 Noah|A2|Tror du på mig, Elin?|저 믿어요, 엘린?
 Elin|B1|Jag vet inte. Jag lovar dig ingenting i kväll, Noah. Men jag har hört allt du har sagt, och jag kommer ihåg det.|모르겠어. 오늘 밤 너한테 아무것도 약속 안 해, 노아. 하지만 네가 한 말 다 들었고, 다 기억할 거야.
-Noah|A2|Amira skickade tre hjärtan och ordet "idiot".|아미라는 하트 세 개랑 "바보"라는 단어를 보냈어요.
+Noah|A2|Amira skickade tre hjärtan och ordet ”idiot”.|아미라는 하트 세 개랑 "바보"라는 단어를 보냈어요.
 Elin|A2|Det låter som Amira. Och Henrik?|아미라답네. 헨릭은?
 Noah|B1|Ingenting. Han har aldrig varit tyst mot mig förut, inte ens när jag var ny och frågade dumma saker varje dag.|아무것도요. 저한테 말 안 한 적이 한 번도 없었어요. 제가 처음 와서 매일 바보 같은 걸 물어볼 때도요.
 Elin|A1|Och Viktor?|빅토르는?
-Noah|B1|Han tittade inte på mig en enda gång i det där rummet. Han sa två ord: "Gör det." Jag ska ge honom kortet i kväll, på Fridhemsplan.|그 방에서 저를 한 번도 안 봤어요. 딱 두 마디 했어요. "그렇게 해." 오늘 밤 프리드헴스플란에서 출입증 주기로 했어요.
+Noah|B1|Han tittade inte på mig en enda gång i det där rummet. Han sa två ord: ”Gör det.” Jag ska ge honom kortet i kväll, på Fridhemsplan.|그 방에서 저를 한 번도 안 봤어요. 딱 두 마디 했어요. "그렇게 해." 오늘 밤 프리드헴스플란에서 출입증 주기로 했어요.
 Elin|B1|Visa inte listan för någon just nu. Spara den, och skriv ner klockslag för allt du gjorde den andra november medan du fortfarande minns det.|지금은 그 목록 아무한테도 보여 주지 마. 잘 보관하고, 11월 2일에 한 일을 전부 시각이랑 같이 적어 둬, 아직 기억날 때.
 Noah|A2|Med penna? Som Viktor?|펜으로요? 빅토르처럼?
 Elin|A2|Med penna. Ät nudlarna först.|펜으로. 컵라면부터 먹어.
@@ -151,7 +151,7 @@ Viktor|A2|Fredrik skrev. Han undrar om jag har fått kortet.|프레드릭이 보
 Noah|B1|Klart han gör. Det var ju han som ville ha min telefon också.|당연히 그러겠죠. 제 폰까지 원한 게 그 사람이잖아요.
 Viktor|B2|Han är nyhetschef, och han tror att det brinner i huset. Det är hans jobb att vilja för mycket, och det är Lars jobb att säga nej.|그는 뉴스 데스크장이고, 건물에 불이 났다고 믿어. 너무 많이 원하는 게 그 사람 일이고, 안 된다고 하는 게 라르스 일이야.
 Noah|A2|Får jag fortfarande lön?|저 아직 월급은 받아요?
-Viktor|B1|Ja. Och du har kvar ditt jobb tills någon kan visa något annat. Det är det Sofia menade med "tills utredningen är klar".|응. 그리고 누가 다른 걸 증명하기 전까지 네 일자리도 그대로야. 소피아가 "조사가 끝날 때까지"라고 한 게 그 뜻이야.
+Viktor|B1|Ja. Och du har kvar ditt jobb tills någon kan visa något annat. Det är det Sofia menade med ”tills utredningen är klar”.|응. 그리고 누가 다른 걸 증명하기 전까지 네 일자리도 그대로야. 소피아가 "조사가 끝날 때까지"라고 한 게 그 뜻이야.
 Noah|B1|Jag har kvar en lön. Det är inte samma sak som att ha kvar ett jobb, och det vet du.|월급이 남은 거죠. 그건 일자리가 남은 거랑 같지 않아요, 당신도 알잖아요.
 Viktor|B1|Ditt tåg mot Hagsätra kommer om en minut. Mitt går åt andra hållet, som alltid.|네 하셰트라행 열차 1분 뒤에 와. 내 건 반대 방향이고. 늘 그렇듯.
 Noah|B2|Vet du vad folk på desken säger om 2019? Att alla trodde att det var ditt fel, att du hade varit slarvig med pojkens namn, och att du gick runt i ett år utan att någon ville äta lunch med dig.|데스크 사람들이 2019년에 대해 뭐라는지 알아요? 다들 당신 잘못이라고 믿었대요. 그 애 이름을 당신이 허술하게 다뤘다고. 그리고 1년 동안 아무도 당신이랑 점심 먹으려 하지 않았대요.

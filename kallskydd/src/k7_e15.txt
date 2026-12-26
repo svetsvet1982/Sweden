@@ -2,8 +2,8 @@
 @subtitle (취재원 보호)
 @meta 날짜|2027년 4월 30일 금요일, 발보리(Valborgsmässoafton) — 오전 10시 판결 선고 ~ 자정 5분 전
 @meta 장소|스톡홀름 지방법원(쿵스홀멘) 보안법정 → 법원 앞 계단 (오전 10시 ~ 10시 50분) → 텐스타, 나왈 만수르의 아파트 문 앞과 부엌 (오후 2시) → 베링뷔 공원의 발보리 모닥불, 합창단과 보온병 (밤 9시) → Källaren, 남은 케이크 한 판 (밤 11시) → 혼자 남은 Källaren, 제보함 Brevlådan의 화면 (밤 11시 55분)
-@meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Gudrun** (구드룬 하그스트룀, 58, 스톡홀름 지방법원 재판장) · **Claes** (클라에스 노를링, 63, Ekwall의 변호인) · **Ekwall** (마그누스 에크발, 58, 전 차관·Nordhavn Strategi 창업자 — 구속 피고인) · **Helena** (헬레나 비크스트룀, 55, 반부패국 수석검사) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Nawal** (나왈 만수르, 56, 2019년 피살된 취재원 엘리아스의 어머니 — 텐스타) · **Alva** (알바 홀름, 16, 빅토르의 딸) · **Karin** (카린 홀름, 46, 변호사·빅토르의 전처) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 은퇴한 사진기자 — 고틀란드에서 전화) · **Noah** (노아 베리룬드, 24, 기자) · **Dejan** (데얀 페트로비치, 38, 후스뷔 청소년 활동가 — 지팡이) · **Elin** (엘린 셰크비스트, 28, 잠입 전문 기자) · **Liam** (리암 안데르손, 16, 3월에 시설에서 나왔다 — Brevlådan 메시지)
-@intro **지난 이야기** — 3월 1일 오전 6시, 다섯 나라에서 동시에 기사가 나갔다. 아홉 시 사십 분 Ekwall은 두바이행 탑승구 앞에서 체포됐고, 정오에 Valvet Partners가 인수를 철회했으며, 오후에 법무장관 메르타 엔이 사임했다. 4월의 재판에서 프레드릭은 가림막 뒤에서 2019년의 문자 한 줄을 증언했고, 증인석에 선 빅토르는 하드디스크의 출처를 묻는 질문에 답하지 않았다 — 재판장은 그 질문을 허용하지 않았다.
+@meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Gudrun** (구드룬 하그스트룀, 58, 스톡홀름 지방법원 재판장) · **Claes** (클라에스 노를링, 63, Ekwall의 변호인) · **Ekwall** (마그누스 에크발, 59, 전 차관·Nordhavn Strategi 창업자 — 구속 피고인) · **Helena** (헬레나 비크스트룀, 55, 반부패국 수석검사) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Nawal** (나왈 만수르, 56, 2019년 피살된 취재원 엘리아스의 어머니 — 텐스타) · **Alva** (알바 홀름, 16, 빅토르의 딸) · **Karin** (카린 홀름, 46, 변호사·빅토르의 전처) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 은퇴한 사진기자 — 고틀란드에서 전화) · **Noah** (노아 베리룬드, 24, 기자) · **Dejan** (데얀 페트로비치, 38, 후스뷔 청소년 활동가 — 지팡이) · **Elin** (엘린 셰크비스트, 28, 잠입 전문 기자) · **Liam** (리암 안데르손, 15, 3월에 시설에서 나왔다 — Brevlådan 메시지)
+@intro **지난 이야기** — 3월 1일 오전 6시, 다섯 나라에서 동시에 기사가 나갔다. 아홉 시 사십 분 Ekwall은 두바이행 탑승구 앞에서 체포됐고, 정오에 Valvet Partners가 인수를 철회했으며, 오후에 법무장관 메르타 엔이 사임했다. 4월의 재판에서 프레드릭은 주소를 감춘 채 증인석에서 2019년의 4초짜리 전화를 증언했고, 증인석에 선 빅토르는 하드디스크의 출처를 묻는 질문에 답하지 않았다 — 재판장은 그 질문을 허용하지 않았다.
 @intro 4월 30일, 발보리. 스톡홀름은 오늘 밤 곳곳에서 모닥불을 피워 겨울을 보낸다. 오전 10시, 쿵스홀멘의 같은 보안법정에서 판결이 선고된다. 빅토르의 외투 안주머니에는 8년 가까이 그랬듯 작은 은색 닻 목걸이가 들어 있다.
 # 장면 1 — 오전 10시, 스톡홀름 지방법원 보안법정 → 10시 40분, 법원 앞 계단 (4월의 바람, 아미라의 휴대폰 속 판결문)
 Gudrun|A2|Var god sitt. Tingsrätten meddelar nu dom i målet.|앉아 주십시오. 지금부터 본 사건의 판결을 선고합니다.
@@ -21,8 +21,8 @@ Gudrun|B2|Magnus Ekwall ska stanna kvar i häkte tills domen har vunnit laga kra
 Claes|B1|Min klient överklagar redan i dag, ordföranden. Målet går vidare till hovrätten.|제 의뢰인은 오늘 바로 항소합니다, 재판장님. 사건은 항소법원으로 넘어갑니다.
 Gudrun|A1|Det är noterat.|기록해 두겠습니다.
 Ekwall|B1|Hovrätten, Viktor. Jag sa ju att det här bara var första akten.|항소법원이야, 빅토르. 이건 1막일 뿐이라고 했잖아.
-Viktor|B2|Då sitter jag på första raden igen, och den här gången behöver jag inte gissa vad du tänker säga.|그럼 난 또 맨 앞줄에 앉아 있을게. 이번엔 네가 무슨 말을 할지 짐작할 필요도 없겠지.
-Ekwall|B2|Det vet jag. Du har aldrig förstått när en föreställning är slut, och det är därför jag har tyckt om dig.|알지. 넌 공연이 언제 끝나는지 한 번도 몰랐어. 그래서 내가 널 좋아했던 거고.
+Viktor|B2|Då sitter jag på första raden igen, och den här gången behöver jag inte gissa vad du tänker säga.|그럼 전 또 맨 앞줄에 앉아 있겠습니다. 이번엔 당신이 무슨 말을 할지 짐작할 필요도 없겠죠.
+Ekwall|B2|Det vet jag. Du har aldrig förstått när en föreställning är slut, och det är därför jag har tyckt om dig.|알지. 자넨 공연이 언제 끝나는지 한 번도 몰랐어. 그래서 내가 자넬 좋아했던 거고.
 Amira|B1|Jag har läst sammanfattningen två gånger nu. Kom, vi går ut, här inne får man inte prata.|요약 부분 벌써 두 번 읽었어. 나가자, 여기 안에선 말 못 해.
 Viktor|A1|Och boken?|그럼 장부는?
 Amira|B2|Boken nämns, men bara som stöd. Det som bär domen är Ineses lista, lagfarterna och bankens egna kontoutdrag, som Helena fick från Lettland.|장부는 나와. 근데 보강 증거로만. 판결을 떠받치는 건 이네세의 목록, 부동산 등기, 그리고 헬레나가 라트비아에서 받아 낸 은행 자체의 계좌 내역이야.
@@ -32,7 +32,7 @@ Helena|A2|Viktor Holm? Har du en minut?|빅토르 홀름 씨? 잠깐 시간 있�
 Viktor|A1|Gärna.|그럼요.
 Helena|B2|I februari sa jag att jag skulle minnas det om åtalet föll på tre dagar i december. Det föll inte. Rätten skriver att den inte behöver ta ställning till den sista sparningen av filen.|2월에 제가 그랬죠. 기소가 12월의 사흘 때문에 무너지면 기억하겠다고. 안 무너졌어요. 법원은 파일의 마지막 저장에 대해선 판단할 필요가 없다고 썼어요.
 Viktor|A2|Så ingen vet fortfarande vem som sparade den?|그러니까 누가 저장했는지는 여전히 아무도 모르는 거네요?
-Helena|B1|Ingen vet. Och Kungen trodde rätten inte på till hälften, men den andra hälften stämde med bankens papper.|아무도 몰라요. 그리고 Kungen 말은 법원이 절반도 믿지 않았어요. 하지만 나머지 절반은 은행 서류와 맞아떨어졌죠.
+Helena|B1|Ingen vet. Och Kungen trodde rätten bara till hälften, men den hälften stämde med bankens papper.|아무도 몰라요. 그리고 법원은 Kungen의 말을 절반만 믿었어요. 하지만 그 절반은 은행 서류와 맞아떨어졌죠.
 Viktor|A2|Står Elias någonstans i domen?|엘리아스는 판결문 어딘가에 나와요?
 Helena|B2|Hans namn finns på sidan 188, där rätten redovisar Fredrik Wahls vittnesmål. Men ingen har åtalats för mordet, och jag tänker inte lova dig något om det.|188쪽에 이름이 있어요. 법원이 프레드릭 발의 증언을 정리한 부분이에요. 하지만 그 살인으로 기소된 사람은 아무도 없고, 그 일에 대해선 아무것도 약속하지 않을 거예요.
 Viktor|B2|Tack. Det är ovanligt att någon säger det rakt ut, i stället för att lova något som ingen kan hålla.|고마워요. 아무도 지킬 수 없는 걸 약속하는 대신 이렇게 솔직하게 말해 주는 사람은 드물거든요.
@@ -49,13 +49,13 @@ Nawal|A2|Ya Allah. Du har blivit grå.|야 알라. 머리가 하얘졌네요.
 Viktor|A2|Det har gått åtta år.|8년이 지났으니까요.
 Nawal|B1|Sju år och sex månader. Jag räknar också, Viktor. Varför kommer du just i dag?|7년 6개월이에요. 나도 세요, 빅토르. 왜 하필 오늘 왔어요?
 Viktor|B1|Domen kom i morse. Jag ville inte att du skulle läsa om den utan att jag hade varit här.|오늘 아침에 판결이 나왔어요. 제가 오지도 않은 채로 그 기사를 읽으시게 하고 싶지 않았어요.
-Nawal|B2|Jag läste den på telefonen. Sju år för den fina herrn — och om han hade varit en pojke från Tensta, hade hans bild suttit på varenda förstasida.|휴대폰으로 읽었어요. 그 점잖은 양반한테 7년 — 그 사람이 텐스타 사내애였으면, 신문마다 1면에 사진이 걸렸겠죠.
+Nawal|B2|Jag läste den på telefonen. Sju år för den fina herrn – och om han hade varit en pojke från Tensta, hade hans bild suttit på varenda förstasida.|휴대폰으로 읽었어요. 그 점잖은 양반한테 7년 — 그 사람이 텐스타 사내애였으면, 신문마다 1면에 사진이 걸렸겠죠.
 Viktor|A2|Ja. Och han har redan överklagat.|네. 그리고 벌써 항소했어요.
 Nawal|B1|Elias stod inte i en enda rubrik i dag. Han står aldrig i rubrikerna.|오늘 제목 어디에도 엘리아스는 없었어요. 그 애는 한 번도 제목에 없어요.
 Viktor|B1|Hans namn finns i domen, i vittnesmålet från mannen på min tidning.|이름은 판결문에 있어요. 우리 신문사에 있던 그 남자의 증언 안에요.
-Nawal|B2|Mannen som skickade hans namn i ett sms. Jag satt i rättssalen den dagen, längst bak, med sjal över håret. Du såg mig inte.|그 애 이름을 문자로 보낸 남자. 그날 나 법정에 있었어요. 맨 뒷줄에, 머리에 스카프 쓰고. 당신은 날 못 봤죠.
+Nawal|B2|Mannen som sa hans namn i telefon. Jag satt i rättssalen den dagen, längst bak, med sjal över håret. Du såg mig inte.|전화로 그 애 이름을 말한 남자. 그날 나 법정에 있었어요. 맨 뒷줄에, 머리에 스카프 쓰고. 당신은 날 못 봤죠.
 Viktor|A2|Nej. Jag såg dig inte. Förlåt.|네. 못 봤어요. 죄송해요.
-Nawal|B2|”En rad”, sa han. ”Det var allt som krävdes.” Mitt barn var värt en rad i ett sms.|"한 줄"이라고 했어요. "그거면 충분했다"고. 내 아이가 문자 한 줄짜리였던 거예요.
+Nawal|B2|”Fyra sekunder”, sa han. ”Det var allt som krävdes.” Mitt barn var värt fyra sekunder i en telefon.|"4초"라고 했어요. "그거면 충분했다"고. 내 아이가 전화 4초짜리였던 거예요.
 Viktor|B2|Elias litade på mig. Jag lovade att ingen skulle få veta hans namn, och den kvällen hade jag stängt av telefonen på ett tåg från Norrköping.|엘리아스는 저를 믿었어요. 아무도 그 애 이름을 모르게 하겠다고 약속했는데, 그날 밤 저는 노르셰핑에서 오는 기차에서 휴대폰을 꺼 두고 있었어요.
 Nawal|A2|Varför berättar du det för mig nu?|그걸 왜 이제 와서 나한테 말해요?
 Viktor|B1|För att du har rätt att veta allt jag vet, och inte bara det som står i en dom.|어머니는 제가 아는 걸 전부 아실 권리가 있으니까요. 판결문에 적힌 것만이 아니라.
@@ -69,7 +69,7 @@ Nawal|A2|Han bar den varje dag i åtta år.|그 애는 8년 동안 매일 그걸
 Viktor|B2|Han rörde vid den när han var nervös, som om den kunde hålla honom kvar när samtalet blev för svårt.|긴장하면 그걸 만지작거렸어요. 이야기가 너무 힘들어질 때 그게 자기를 붙잡아 줄 수 있다는 듯이.
 Nawal|B1|Min pappa gav den till honom när han fyllde nio. Pappa var sjöman, och han sa att ett ankare håller en kvar när det blåser.|우리 아버지가 그 애 아홉 살 생일에 준 거예요. 아버지는 뱃사람이었는데, 바람이 불 때 닻이 사람을 붙잡아 준다고 했어요.
 Viktor|B1|Jag har haft den i fickan varje dag sedan dess. Jag hade inte modet att komma hit.|그 뒤로 매일 주머니에 넣고 다녔어요. 여기 올 용기가 없었어요.
-Nawal|B2|Och nu, när en domstol har sagt att det var någon annan som skickade namnet, nu har du plötsligt modet?|그런데 이제, 이름을 보낸 게 다른 사람이었다고 법원이 말해 주니까, 이제 갑자기 용기가 났어요?
+Nawal|B2|Och nu, när en domstol har sagt att det var någon annan som lämnade ut namnet, nu har du plötsligt modet?|그런데 이제, 이름을 보낸 게 다른 사람이었다고 법원이 말해 주니까, 이제 갑자기 용기가 났어요?
 Viktor|B2|Nej. Domen ändrar ingenting i det jag lovade honom. Jag kom för att den aldrig har varit min att bära.|아니요. 판결은 제가 그 애한테 한 약속을 하나도 바꾸지 못해요. 제가 온 건, 그게 처음부터 제가 지니고 다닐 물건이 아니었기 때문이에요.
 Nawal|A2|Jag förlåter dig inte. Men kom in. Teet blir kallt.|용서 안 해요. 그래도 들어와요. 차가 식어요.
 Viktor|A1|Tack.|고맙습니다.
@@ -81,7 +81,7 @@ Nawal|B2|Jag sa det en gång, i sorgen. En mamma säger mycket det första året
 Viktor|B2|Jag kan inte göra det ogjort, men jag kan se till att ingen annan källa betalar samma pris.|일어난 일을 되돌릴 순 없어요. 하지만 다른 어떤 취재원도 같은 대가를 치르지 않게 할 수는 있어요.
 Nawal|B1|Hur då? Du är journalist, inte polis. Pojkar som Elias finns fortfarande i trapphusen här.|어떻게요? 당신은 기자지 경찰이 아니잖아요. 엘리아스 같은 애들은 아직도 여기 계단통에 있어요.
 Viktor|B1|Genom att aldrig lova mer än jag kan hålla, och genom att aldrig mer stänga av telefonen.|제가 지킬 수 있는 것보다 더 약속하지 않고, 다시는 휴대폰을 끄지 않는 걸로요.
-Nawal|B1|Inte på söndag. Söndagen efter. Kom på kaffe, inte te — Elias drack kaffe som en gammal man.|이번 일요일 말고. 그다음 일요일. 커피 마시러 와요, 차 말고 — 엘리아스는 노인네처럼 커피를 마셨거든요.
+Nawal|B1|Inte på söndag. Söndagen efter. Kom på kaffe, inte te – Elias drack kaffe som en gammal man.|이번 일요일 말고. 그다음 일요일. 커피 마시러 와요, 차 말고 — 엘리아스는 노인네처럼 커피를 마셨거든요.
 Viktor|A2|Jag kommer. Det är ett löfte jag kan hålla.|올게요. 그건 제가 지킬 수 있는 약속이에요.
 # 장면 3 — 밤 9시, 베링뷔 공원의 발보리 모닥불 (합창단, 카린의 보온병, 그리고 고틀란드에서 걸려 온 전화)
 Alva|A1|Pappa! Här borta!|아빠! 여기야!
@@ -99,7 +99,7 @@ Alva|A2|Jag har skrivit om det. I skoltidningen.|나 그거에 대해 썼어. �
 Viktor|A1|Du har skrivit?|네가 썼다고?
 Alva|B1|Jag gick med i mars. Min första text handlar om varför rektorn vill läsa allt innan vi publicerar.|3월에 들어갔어. 내 첫 기사는 교장 선생님이 왜 우리가 내기 전에 전부 읽고 싶어 하는지에 대한 거야.
 Viktor|A2|Och får han det?|그래서 읽게 해 줘?
-Alva|B2|Mamma säger att det är skolans tidning och därför skolans ansvar. Så jag skriver att han vill läsa allt först — och då får han läsa just den texten först.|엄마 말로는 학교 신문이니까 학교 책임이래. 그래서 교장 선생님이 전부 먼저 읽고 싶어 한다는 걸 쓸 거야 — 그럼 바로 그 기사를 교장 선생님이 제일 먼저 읽게 되겠지.
+Alva|B2|Mamma säger att det är skolans tidning och därför skolans ansvar. Så jag skriver att han vill läsa allt först – och då får han läsa just den texten först.|엄마 말로는 학교 신문이니까 학교 책임이래. 그래서 교장 선생님이 전부 먼저 읽고 싶어 한다는 걸 쓸 거야 — 그럼 바로 그 기사를 교장 선생님이 제일 먼저 읽게 되겠지.
 Karin|A2|Hon har ditt huvud. Tyvärr.|네 머리를 닮았어. 안타깝게도.
 Viktor|B1|Jag vet inte om jag ska vara glad eller säga åt dig att låta bli.|기뻐해야 할지, 하지 말라고 해야 할지 모르겠어.
 Alva|A2|Du behöver inte välja. Säg bara att du läser.|고를 필요 없어. 읽겠다고만 해.
@@ -123,19 +123,19 @@ Alva|A2|Kom, pappa. Nu tar elden.|와, 아빠. 이제 불붙는다.
 # 장면 4 — 밤 11시, Källaren (노아의 책상 위 남은 케이크 한 판, 아무도 회의라고 부르지 않는 회의)
 Noah|A2|Viktor! Du kom ändå. Det finns tårta kvar.|빅토르! 그래도 왔네요. 케이크 남았어요.
 Viktor|A2|Vad firar ni?|뭘 축하하는 거야?
-Noah|B1|Jag skrev på i dag. Tillsvidareanställning. Och Hesa skrev i gruppen att jackan är min nu, på riktigt.|오늘 서명했어요. 정규직이요. 그리고 헤사가 단체방에 재킷은 이제 진짜 내 거래요.
+Noah|B1|Jag skrev på i dag. Tillsvidareanställning. Och Hesa skrev i gruppen att jackan är min nu, på riktigt.|오늘 서명했어요. 정규직이요. 그리고 헤사가 단체방에 재킷은 이제 진짜 제 거라고 썼어요.
 Amira|B1|Han har skickat en bild på havet varje morgon sedan han flyttade. Fyrtiosju bilder, och alla ser likadana ut.|이사 간 뒤로 매일 아침 바다 사진을 보내. 마흔일곱 장인데 전부 똑같아.
 Dejan|B1|Grattis, grabben. Och Liam läser er tidning varje morgon på centret. Hela, även börssidorna. Han säger att han ska bli journalist.|축하해, 꼬마. 그리고 리암은 센터에서 매일 아침 너희 신문을 읽어. 처음부터 끝까지, 주식면까지. 기자가 될 거래.
 Viktor|A2|Säg åt honom att börja med disken.|설거지부터 시작하라고 해.
 Dejan|B1|Det gör han redan. Och du ringer mig inte längre bara när du behöver något, len. Vi jobbar ihop nu.|이미 하고 있어. 그리고 형은 이제 뭐가 필요할 때만 나한테 전화하지 않잖아. 우리 이제 같이 일하는 거야.
 Sofia|B2|Innan någon blir sentimental: Lennart ringde i eftermiddag. Två nya köpare har hört av sig, och styrelsen varslar tjugotvå tjänster i maj. ”Det är inget personligt”, sa han.|다들 감상에 젖기 전에: 레나트가 오후에 전화했어. 새 인수 후보 둘이 연락해 왔고, 이사회는 5월에 스물두 자리 감원을 통보한대. "개인적인 건 아니야"래.
-Elin|A2|Det är det aldrig.|늘 그렇지.
+Elin|A2|Det är det aldrig.|늘 그렇죠.
 Viktor|A1|Och du?|그럼 너는?
 Sofia|A2|Jag stannar. Till nästa ägare, i alla fall.|남을게. 적어도 다음 주인까지는.
-Amira|B1|Inese skrev från Riga. Banken har stängt alla filialens konton för bolag utan verksamhet, och hon har kvar sitt jobb — fast i ett rum utan fönster.|이네세가 리가에서 연락했어. 은행이 그 지점에서 실체 없는 회사들 계좌를 전부 닫았고, 이네세는 일자리를 지켰대 — 창문 없는 방이긴 하지만.
+Amira|B1|Inese skrev från Riga. Banken har stängt alla filialens konton för bolag utan verksamhet, och hon har kvar sitt jobb – fast i ett rum utan fönster.|이네세가 리가에서 연락했어. 은행이 그 지점에서 실체 없는 회사들 계좌를 전부 닫았고, 이네세는 일자리를 지켰대 — 창문 없는 방이긴 하지만.
 Sofia|B2|Och Staffan Ekström på Säpo ringde. De sänker inte hotbilden mot dig, Viktor. Nordhavn är avvecklat, men folket runt Kungen finns kvar, och Doktorn har fortfarande inget namn.|그리고 Säpo의 스타판 엑스트룀이 전화했어. 너에 대한 위협 수준은 안 낮춘대, 빅토르. Nordhavn은 해산됐지만, Kungen 주변 사람들은 그대로고, 독토른은 아직도 이름이 없대.
-Elin|A2|Och JK? TT skrev något om departementet i kväll.|그럼 법무감찰관은? 오늘 밤 TT에 부처 얘기가 나왔던데.
-Sofia|B2|Justitiekanslern har granskat departementets interna utredning. Den bröt mot efterforskningsförbudet och är nedlagd, och inget namn har kommit ut — varken från dem eller från oss.|법무감찰관이 부처의 내부 조사를 들여다봤어. 색출 금지 위반이라서 조사는 중단됐고, 이름은 하나도 나오지 않았어 — 그쪽에서도, 우리 쪽에서도.
+Elin|A2|Och JK? TT skrev något om departementet i kväll.|그럼 법무감찰관은요? 오늘 밤 TT에 부처 얘기가 나왔던데요.
+Sofia|B2|Justitiekanslern har granskat departementets interna utredning. Den bröt mot efterforskningsförbudet och är nedlagd, och inget namn har kommit ut – varken från dem eller från oss.|법무감찰관이 부처의 내부 조사를 들여다봤어. 색출 금지 위반이라서 조사는 중단됐고, 이름은 하나도 나오지 않았어 — 그쪽에서도, 우리 쪽에서도.
 Viktor|A2|Jag fick en bild nyss. På Signal.|방금 사진 한 장 받았어. 시그널로.
 Amira|A1|Från vem?|누구한테서?
 Viktor|B1|En gråsparv på ett räcke vid vattnet, och tre ord: ”Maj. Pension. Fåglarna stannar.” Sedan försvann bilden.|물가 난간 위의 참새 한 마리. 그리고 세 마디. "5월. 퇴직. 새들은 남아요." 그러고 사진이 사라졌어.
@@ -165,7 +165,7 @@ Viktor|A1|Berätta. Jag lyssnar.|말해 줘. 듣고 있어.
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A1` | **Den är din.** | 그건 당신 거예요. | *din*은 *en*-명사(*halsbandet*이 아니라 *den* = *kedjan/ankaret*을 받는 대명사)에 맞춘 소유대명사. *ett*-명사라면 *Det är ditt.*, 복수라면 *De är dina.* 빅토르는 8년 동안 남의 것을 지니고 다녔다는 사실을 이 세 단어로 인정한다 |
+| `A1` | **Den är din.** | 그건 당신 거예요. | *din*은 *en*-명사에 맞춘 소유대명사 — *den*은 *halsbandet*(ett)이 아니라 *halskedjan*(목걸이, en)을 받는다(*ankaret*은 *ett ankare*라 그것을 받으면 *Det är ditt.*). *ett*-명사라면 *Det är ditt.*, 복수라면 *De är dina.* 빅토르는 8년 동안 남의 것을 지니고 다녔다는 사실을 이 세 단어로 인정한다 |
 | `A1` | **Berätta. Jag lyssnar.** | 말해 줘. 듣고 있어. | 명령형 *berätta*(이야기하다)와 현재형 *lyssnar*. 스웨덴어 현재형은 '지금 ~하고 있다'는 진행의 뜻도 함께 가진다(영어의 *I'm listening*). 시리즈의 마지막 대사이자, 제보자에게 기자가 할 수 있는 가장 짧은 약속 |
 | `A2` | **Han bar den varje dag i åtta år.** | 그 애는 8년 동안 매일 그걸 하고 다녔어요. | *bära – bar – burit*: 몸에 '지니다, 착용하다'. 기간은 *i* + 시간(*i åtta år* 8년 동안). 같은 동사가 장면 2에서 '짐을 지다'(*den har aldrig varit min att bära*)로 다시 나온다 |
 | `A2` | **Jag stannar. Till nästa ägare, i alla fall.** | 남을게. 적어도 다음 주인까지는. | *i alla fall* = 어쨌든, 적어도. 문장 끝에 붙어 앞의 말을 제한한다. 소피아의 승리 선언이 아니라 조건부 약속이다 |
@@ -176,7 +176,7 @@ Viktor|A1|Berätta. Jag lyssnar.|말해 줘. 듣고 있어.
 | 법 | **hovrätten** | 항소법원 | 스웨덴 일반 법원은 *tingsrätt*(지방법원) → *hovrätt*(항소법원) → *Högsta domstolen*(대법원)의 3심. *Målet går vidare till hovrätten.*(사건은 항소법원으로 넘어간다). 지방법원 판결에 대한 항소 기간은 3주이고, 그 전까지 판결은 확정(*laga kraft*)되지 않는다 |
 
 ## 저널리즘·법 메모
-시리즈의 마지막 화는 *källskydd*(취재원 보호)의 정의로 돌아간다. 출판자유법(TF)과 표현자유기본법(YGL)이 기자에게 지우는 침묵 의무는 제보자의 나이를 묻지 않는다 — 16살의 제보도 장관 비서실의 제보와 똑같이 보호되고, 기자는 미성년 제보자라는 이유로 그의 이름을 부모나 학교, 경찰에 넘길 수 없다. 그래서 기자의 책임은 더 무거워진다. 빅토르가 혼잣말로 정리하듯 첫 번째 의무는 듣는 것, 두 번째는 말한 사람을 지키는 것이고, 미성년자의 경우 무엇을 쓸지·언제 쓸지·누가 위험해질지를 언론윤리 규칙(*publicitetsregler*)에 따라 훨씬 더 신중하게 따져야 한다. 판결 쪽에서는 스웨덴 형사재판의 *fri bevisprövning*(자유심증주의)이 핵심이다. 법원은 모든 증거를 자유롭게 평가하므로, 출처를 밝힐 수 없는 장부는 "보강 증거"로만 쓰이고 유죄의 뼈대는 내부고발자의 목록, 공개 등기, 사법공조로 받은 은행 기록처럼 출처가 검증된 자료로 세워진다 — 빅토르가 침묵해도 진실이 서 있을 수 있었던 이유다. 반대로 갱단 범죄 가담 혐의처럼 "합리적 의심의 여지 없이"(*ställt utom rimligt tvivel*) 입증되지 않은 부분은 기각된다. 무죄는 결백의 선언이 아니라 입증 실패의 기록이며, 지방법원 판결은 항소 기간 3주가 지나거나 상급심이 끝나기 전까지 확정되지 않는다. 마지막으로 법무감찰관(*JK*)의 결정은 *efterforskningsförbud*(색출 금지)가 실제로 작동하는 방식을 보여 준다: 공공기관이 "누가 기자에게 말했는가"를 캐는 내부 조사를 벌이면 그 조사 자체가 위법이 된다.
+시리즈의 마지막 화는 *källskydd*(취재원 보호)의 정의로 돌아간다. 출판자유법(TF)과 표현자유기본법(YGL)이 기자에게 지우는 침묵 의무는 제보자의 나이를 묻지 않는다 — 15살의 제보도 장관 비서실의 제보와 똑같이 보호되고, 기자는 미성년 제보자라는 이유로 그의 이름을 부모나 학교, 경찰에 넘길 수 없다. 그래서 기자의 책임은 더 무거워진다. 빅토르가 혼잣말로 정리하듯 첫 번째 의무는 듣는 것, 두 번째는 말한 사람을 지키는 것이고, 미성년자의 경우 무엇을 쓸지·언제 쓸지·누가 위험해질지를 언론윤리 규칙(*publicitetsregler*)에 따라 훨씬 더 신중하게 따져야 한다. 판결 쪽에서는 스웨덴 형사재판의 *fri bevisprövning*(자유심증주의)이 핵심이다. 법원은 모든 증거를 자유롭게 평가하므로, 출처를 밝힐 수 없는 장부는 "보강 증거"로만 쓰이고 유죄의 뼈대는 내부고발자의 목록, 공개 등기, 사법공조로 받은 은행 기록처럼 출처가 검증된 자료로 세워진다 — 빅토르가 침묵해도 진실이 서 있을 수 있었던 이유다. 반대로 갱단 범죄 가담 혐의처럼 "합리적 의심의 여지 없이"(*ställt utom rimligt tvivel*) 입증되지 않은 부분은 기각된다. 무죄는 결백의 선언이 아니라 입증 실패의 기록이며, 지방법원 판결은 항소 기간 3주가 지나거나 상급심이 끝나기 전까지 확정되지 않는다. 마지막으로 법무감찰관(*JK*)의 결정은 *efterforskningsförbud*(색출 금지)가 실제로 작동하는 방식을 보여 준다: 공공기관이 "누가 기자에게 말했는가"를 캐는 내부 조사를 벌이면 그 조사 자체가 위법이 된다.
 
 ## 문화·현안 메모
 - **발보리(*Valborgsmässoafton*, 4월 30일)** — 봄을 맞이하는 저녁. 동네 공원과 언덕마다 큰 모닥불(*valborgsmässoeld*)을 피우고, 합창단이 「Vintern rasat」(겨울은 물러갔네) 같은 19세기 봄 노래를 부른다. 다음 날 5월 1일은 노동절 공휴일이라, 발보리는 긴 겨울 끝의 '숨 고르기' 같은 밤이다. 극중에서 모닥불 장면은 긴장을 풀고 가족이 대화하는 시리즈의 절기 장면 전통을 마무리한다.

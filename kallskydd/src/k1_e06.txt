@@ -146,8 +146,8 @@ Alva|A2|Nästa helg är din, va?|다음 주말은 아빠 차례지?
 Viktor|A2|Ja. Jag skriver upp det nu. Vad vill du göra?|응. 지금 적고 있어. 뭐 하고 싶어?
 Alva|B1|Asså, kan vi gå på loppis i Hornstull och sen äta tacos hos dig? Och du får inte jobba.|그러니까, 혼스툴 벼룩시장 갔다가 아빠 집에서 타코 먹으면 안 돼? 그리고 아빠 일하면 안 돼.
 Viktor|A1|Inte en minut.|1분도 안 해.
-Alva|A2|Det säger du alltid. Godnatt, pappa.|맨날 그렇게 말하잖아. 잘 자, 아빠.
-Viktor|A1|Godnatt, gumman.|잘 자, 우리 딸.
+Alva|A2|Det säger du alltid. God natt, pappa.|맨날 그렇게 말하잖아. 잘 자, 아빠.
+Viktor|A1|God natt, gumman.|잘 자, 우리 딸.
 Henrik|A2|Du ringde inte. Är du hemma?|전화 안 했잖아. 집이야?
 Viktor|B1|Förlåt. Alva ringde, och vi har planerat helgen: loppis och tacos, och jag får inte jobba.|미안. 알바가 전화해서 주말 계획을 짰어. 벼룩시장이랑 타코, 그리고 난 일하면 안 된대.
 Henrik|B1|Det låter som den bästa plan du har gjort på hela hösten.|이번 가을에 네가 세운 계획 중에 제일 좋네.

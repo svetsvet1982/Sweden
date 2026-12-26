@@ -41,7 +41,7 @@ Albin|B1|Övervåningen är för de mörka kontona. Lowkey hemligt, bror, så fr
 Moa|A2|Mörka konton? Typ goth, eller?|다크 계정? 고스 같은 거야?
 Albin|B1|Haha, nej. Man får kort dit om Ida gillar en, och det tar månader. Jag har inget. Jag gör memes, det är det roliga ändå. Kom, Theo hatar när folk är sena.|하하, 아니. 이다 맘에 들면 거기 카드를 받는데, 몇 달 걸려. 난 없어. 난 밈 만들어, 어차피 그게 재밌는 거고. 가자, 테오는 사람들 늦는 거 질색해.
 # 장면 2 — 오전 9시, 같은 사무실 회의실 (열두 명, 벽 스크린의 참여율 그래프, 테오의 노트북, 이다의 출력물 한 장, 화이트보드의 "V. 30")
-Theo|B1|Godmorgon, familjen! Innan vi börjar: det här är Moa, vår nya kreatör. Hon kan få folk att känna igen sig, och det är sällsynt.|좋은 아침, 가족 여러분! 시작하기 전에, 이쪽은 모아, 우리 새 크리에이터야. 사람들이 자기 얘기처럼 느끼게 만들 줄 알아. 그건 흔치 않지.
+Theo|B1|God morgon, familjen! Innan vi börjar: det här är Moa, vår nya kreatör. Hon kan få folk att känna igen sig, och det är sällsynt.|좋은 아침, 가족 여러분! 시작하기 전에, 이쪽은 모아, 우리 새 크리에이터야. 사람들이 자기 얘기처럼 느끼게 만들 줄 알아. 그건 흔치 않지.
 Moa|A1|Hej allihop!|안녕하세요, 여러분!
 Theo|B1|Vecka trettio. Veckans narrativ är en mening, och ni har den på väggen: ”Ingen lyssnar på dig.” Allt vi gör den här veckan ska bära den.|30주 차. 이번 주 서사는 한 문장이고, 벽에 붙어 있어. "아무도 네 말을 듣지 않는다." 이번 주에 우리가 만드는 건 전부 그 문장을 실어 날라야 해.
 Moa|A2|Vem lyssnar inte? Typ politikerna?|누가 안 듣는데요? 정치인들이요?

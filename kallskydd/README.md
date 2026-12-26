@@ -69,7 +69,7 @@
 | 7 | [Skolan](episodes/k2_e07.md) | 학교 |
 | 8 | [Rusta och matcha](episodes/k2_e08.md) | 준비와 매칭 |
 | 9 | [Arbetstillståndet](episodes/k2_e09.md) | 노동허가 |
-| 10 | [Kommunalrådet](episodes/k2_e10.md) | 시의회 의장 |
+| 10 | [Kommunalrådet](episodes/k2_e10.md) | 시정위원 |
 | 11 | [Avslöjad](episodes/k2_e11.md) | 정체 노출 |
 | 12 | [Försäkringskassan](episodes/k2_e12.md) | 사회보험청 |
 | 13 | [Limassol](episodes/k2_e13.md) | 리마솔 |

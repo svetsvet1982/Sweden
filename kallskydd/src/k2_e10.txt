@@ -1,8 +1,8 @@
 @title 2부 10화 — Kommunalrådet
-@subtitle (시의회 의장)
+@subtitle (시정위원)
 @meta 날짜|2026년 2월 24일 화요일 (스톡홀름 스포츠 방학 주간 — 알바는 카린과 셀렌에)
-@meta 장소|노르비크 시청 1층 기록 창구 (오전 10시) → 시청 앞 광장 주차장, 헨릭의 볼보 안 (오전 11시) → 시청 3층 시의회 의장실 (오후 3시) → Källaren (저녁 6시 반) → 다시 의장실 (밤 9시)
-@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Agneta** (아그네타, 61, 노르비크 시청 기록 담당 공무원 *registrator*) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자 — 전화) · **Sandell** (페테르 산델, 55, 노르비크 시의회 의장, Arbetarpartiet) · **Linus** (리누스 에크, 29, 산델의 정무비서) · **Alva** (알바, 16, 빅토르의 딸 — 영상통화) · **Karin** (카린, 46, 빅토르의 전처 — 영상통화)
+@meta 장소|노르비크 시청 1층 기록 창구 (오전 10시) → 시청 앞 광장 주차장, 헨릭의 볼보 안 (오전 11시) → 시청 3층 시정위원실 (오후 3시) → Källaren (저녁 6시 반) → 다시 의장실 (밤 9시)
+@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Agneta** (아그네타, 61, 노르비크 시청 기록 담당 공무원 *registrator*) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자 — 전화) · **Sandell** (페테르 산델, 55, 노르비크 시정위원, Arbetarpartiet) · **Linus** (리누스 에크, 29, 산델의 정무비서) · **Alva** (알바, 16, 빅토르의 딸 — 영상통화) · **Karin** (카린, 46, 빅토르의 전처 — 영상통화)
 @intro **지난 이야기** — 청소 하청 Glans Städservice AB에서 일하는 몽골 출신 투울은 15만 크로나를 주고 산 일자리의 월급을 매달 현금으로 사장 케네스 외른에게 돌려주고 있었다. 2월 18일 새벽, 헨릭의 망원렌즈는 Glans 사무실 문 앞에서 29분 동안 오간 봉투 열네 개와 손들만 담았다. 그리고 투울이 전화로 말했다. 자기 같은 사람이 마흔 명 더 있고, 모두 같은 지하실에 산다고.
 @intro 일주일 뒤, 2월 24일 화요일 오전 10시. 빅토르는 Glans에 1,100만 크로나를 지급하는 노르비크 시청의 기록 창구 앞에 번호표를 들고 서 있다. 지난 수요일 이메일로 보낸 공문서 청구에는 같은 한 줄짜리 답장만 세 번 돌아왔다. 스톡홀름은 스포츠 방학이고, 알바는 카린과 함께 셀렌의 스키장에 있다.
 # 장면 1 — 오전 10시, 노르비크 시청 1층 기록 창구 (번호표 기계, 유리창 너머의 기록관, 접수 날짜 도장, 빅토르가 들고 온 청구서 사본)
@@ -13,7 +13,7 @@ Viktor|B1|Jag mejlade en begäran om allmänna handlingar i onsdags. Jag har få
 Agneta|B1|Har du ett diarienummer? Då kan jag leta fram ärendet medan du väntar.|등록번호 있으세요? 그럼 기다리시는 동안 건을 찾아볼게요.
 Viktor|B1|KS 2026/112. Jag begär ut alla handlingar som rör upphandlingen av städtjänster. Och av hemtjänsten, från 2023 till 2025.|KS 2026/112요. 청소 용역 조달에 관한 모든 문서를 청구합니다. 그리고 재가 돌봄 조달도요. 2023년부터 2025년까지.
 Agneta|A2|Ja, här är det. Det är mycket papper.|네, 여기 있네요. 서류가 많네요.
-Viktor|B1|Och kvitton för kommunalrådets representation under 2025, som jag skrev på andra sidan.|그리고 2025년 시의회 의장 접대비 영수증도요. 뒷장에 적어 뒀어요.
+Viktor|B1|Och kvitton för kommunalrådets representation under 2025, som jag skrev på andra sidan.|그리고 2025년 시정위원 접대비 영수증도요. 뒷장에 적어 뒀어요.
 Agneta|A1|Det tar tid.|시간이 걸려요.
 Viktor|A1|Hur lång tid?|얼마나요?
 Agneta|A2|Det kan jag inte säga. Ärendet är under handläggning.|그건 말씀드릴 수 없어요. 검토 중이에요.
@@ -50,7 +50,7 @@ Viktor|A1|Visa.|보여 줘.
 Henrik|A2|Där. Den stora vita båten bakom hans segelbåt. Läs namnet på aktern.|저기. 그 친구 범선 뒤에 있는 큰 흰 배. 선미에 적힌 이름 읽어 봐.
 Viktor|A1|Morska Vila.|모르스카 빌라.
 Henrik|B1|Titta på däcket nu. Han i vit skjorta med glaset är Kenneth. Och han bredvid, med solglasögonen, känner du igen honom?|이제 갑판을 봐. 잔 든 흰 셔츠가 케네스야. 그리고 옆에 선글라스 낀 사람, 알아보겠어?
-Viktor|A2|Peter Sandell. Kommunalrådet. Han hänger på en affisch i entrén.|페테르 산델. 시의회 의장. 로비 포스터에 걸려 있는 사람이야.
+Viktor|A2|Peter Sandell. Kommunalrådet. Han hänger på en affisch i entrén.|페테르 산델. 시정위원. 로비 포스터에 걸려 있는 사람이야.
 Henrik|B1|Just det. Och han ser int ut som en man som har betalat för nånting.|바로 그거야. 그리고 뭐 하나 제 돈 낸 사람 얼굴은 아니지.
 Viktor|A1|Vems båt är det?|누구 배야?
 Henrik|B1|Ingens, egentligen. Den hyrs ut veckovis av ett charterbolag i Split. Fråga Amira, hon har suttit med den sedan i morse.|사실 누구 것도 아니지. 스플리트의 전세 회사가 주 단위로 빌려주는 배야. 아미라한테 물어봐. 아침부터 그거 붙잡고 있었어.
@@ -72,7 +72,7 @@ Viktor|A1|Hans fru?|그 사람 부인?
 Amira|A2|Samma adress i folkbokföringen, femtiotre år. Det är hans fru.|주민등록상 같은 주소, 53세. 부인 맞아.
 Henrik|B2|Han har smort kråset på Kenneths båt, och hans fru sitter i styrelsen hos kommunens leverantör. Det är mycket på en gång för ett enda kommunalråd. Bosse säger ja till bilden, förresten, men int till sitt namn.|케네스 배에서 남의 돈으로 실컷 배를 불렸고, 부인은 시 납품업체 이사회에 앉아 있고. 의장 한 사람한테 한꺼번에 많기도 하네. 그리고 보세는 사진은 써도 되는데, 자기 이름은 안 된대.
 Viktor|B2|Intervjun är klockan tre. Vi låter honom säga sitt innan vi visar bilden, för den som redan har gett sin version har svårare att byta den. Bosses namn nämner vi aldrig.|인터뷰는 3시야. 사진은 그 사람이 할 말을 다 한 다음에 보여 준다. 자기 말을 이미 해 버린 사람은 그걸 바꾸기가 더 어렵거든. 보세 이름은 절대 입에 올리지 않고.
-# 장면 3 — 오후 3시, 시청 3층 시의회 의장실 (단단한 악수, 새로 찍은 시정 홍보 책자, 메모하는 정무비서, 테이블 위에 놓이는 요트 사진 한 장)
+# 장면 3 — 오후 3시, 시청 3층 시정위원실 (단단한 악수, 새로 찍은 시정 홍보 책자, 메모하는 정무비서, 테이블 위에 놓이는 요트 사진 한 장)
 Sandell|A2|Välkomna! Peter Sandell. Sätt er, sätt er.|어서 오세요! 페테르 산델입니다. 앉으세요, 앉으세요.
 Viktor|A2|Viktor Holm. Och det här är Henrik, som tar bilderna.|빅토르 홀름입니다. 이쪽은 사진 담당 헨릭이고요.
 Sandell|B1|Och det här är Linus, min politiska sekreterare. Han antecknar, om det är okej. Ta gärna en broschyr, vi har precis tryckt nya.|이쪽은 제 정무비서 리누스예요. 괜찮으면 메모를 할 겁니다. 홍보 책자도 하나 가져가세요. 막 새로 찍었거든요.
@@ -154,7 +154,7 @@ Alva|B1|Du skrattar! Mamma, han skrattar. Det har jag inte hört sedan jul.|웃�
 Viktor|A2|Jag har inte skrattat en enda gång i dag. Tack, gumman.|오늘 한 번도 안 웃었어. 고마워, 우리 딸.
 Alva|B1|Du borde åka med nästa år. Du skulle ramla minst tjugo gånger.|아빠도 내년엔 같이 가. 아빠는 적어도 스무 번은 넘어질걸.
 Viktor|B2|Skicka filmen, alla elva. Och om jag lovar att lämna telefonen hemma kanske jag faktiskt följer med nästa år.|영상 보내 줘, 열한 번 다. 그리고 휴대폰을 집에 두고 오겠다고 약속하면, 내년엔 정말 따라갈지도 몰라.
-# 장면 5 — 밤 9시, 시청 3층 시의회 의장실 (복도 불이 하나둘 꺼진다, 책상 위에 엎어 둔 홍보 책자, 산델의 휴대폰)
+# 장면 5 — 밤 9시, 시청 3층 시정위원실 (복도 불이 하나둘 꺼진다, 책상 위에 엎어 둔 홍보 책자, 산델의 휴대폰)
 Sandell|A1|Linus, är du kvar?|리누스, 아직 있어?
 Linus|B1|Ja. Journalisten har mejlat sina frågor, tolv stycken. Han vill ha svar senast på torsdag klockan tolv.|네. 그 기자가 질문을 메일로 보냈어요. 열두 개요. 목요일 12시까지 답을 달래요.
 Sandell|A2|Svara inte. Gå hem nu, och stäng dörren efter dig.|답하지 마. 이제 집에 가. 나가면서 문 닫고.
@@ -179,7 +179,7 @@ Sandell|A2|Han vet om båten. … Vilken tjej? Vad menar du, hos Benny?|그 사�
 
 ## 문화·현안 메모
 - **스포츠 방학(*sportlov*)** — 2월 말~3월 초 일주일, 지역마다 주가 다르다(스톡홀름은 보통 9주 차). 많은 가족이 달라르나의 셀렌(*Sälen*)이나 예믈란드의 오레(*Åre*) 같은 스키장으로 떠나고, 남은 사람들의 직장은 눈에 띄게 조용해진다.
-- **시의회 의장(*kommunalråd*)과 정무비서** — *kommunalråd*는 지자체 정치의 상근 지도자로, 그중 가장 높은 사람이 대개 집행위원회(*kommunstyrelsen*) 의장을 겸한다. 정무비서(*politisk sekreterare*)는 정당이 임명하는 정치적 보좌진이라, 공무원이 맡아야 할 입찰 평가에 들어가 있다면 그 자체로 의문이다. 이해충돌(*jäv*)이 있는 사람은 그 안건 심의에서 빠져야 하고(*anmäla jäv*), 그 기록은 공개 회의록에 남는다.
+- **시정위원(*kommunalråd*)과 정무비서** — *kommunalråd*는 지자체 정치의 상근 지도자로, 그중 가장 높은 사람이 대개 집행위원회(*kommunstyrelsen*) 의장을 겸한다. 정무비서(*politisk sekreterare*)는 정당이 임명하는 정치적 보좌진이라, 공무원이 맡아야 할 입찰 평가에 들어가 있다면 그 자체로 의문이다. 이해충돌(*jäv*)이 있는 사람은 그 안건 심의에서 빠져야 하고(*anmäla jäv*), 그 기록은 공개 회의록에 남는다.
 - ***Du*와 *ni*** — 1960~70년대 "du 개혁" 이후 스웨덴에서는 처음 만난 사람, 상사, 장관에게도 *du*를 쓴다. 그래서 한 사람에게 *ni*를 쓰면 공손함보다 거리를 두는 차가움으로 들릴 수 있다. 산델이 "Ni? Nu blev du plötsligt artig."라고 받아치는 것도 그 온도 변화를 알아챘기 때문이다.
 - ⚠️ 노르비크 시, 산델 부부, 리누스 에크, Glans Städservice AB, KÖ Förvaltning AB, Omsorgia Hemtjänst Norr AB, 요트 *Morska Vila*와 그 전세 회사, 점수는 모두 허구다.
 
