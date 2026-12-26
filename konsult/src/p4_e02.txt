@@ -13,7 +13,7 @@ Jonas|A2|Datarummet? Det är vårt förråd, Amir.|데이터 룸? 거긴 우리 
 Amir|B1|Ett förråd med en lånad tv och fyrtiotusen rader data. Det är skillnad, asså.|빌려 온 TV랑 데이터 4만 줄이 있는 창고죠. 그건 다르다고요, 진짜.
 Annika|B2|Jag tog med kaffe från kansliet. Det är knappast godare än ert, men det har åtminstone hållit värmen på vägen hit.|당사에서 커피 가져왔어요. 여기 커피보다 맛있진 않겠지만, 오는 길에 식지는 않았어요. (보온병을 내려놓는다. 남색 재킷, 가방 속엔 고무줄로 묶은 카드 뭉치)
 Elin|B1|Tack. Vår maskin läcker igen. Amir, hur lång tid behöver du? Två minuter?|고마워요. 저희 머신 또 새요. 아미르, 얼마나 걸려? 2분?
-Amir|B2|Dina två minuter brukar motsvara tjugo för alla andra, så jag säger tjugo från början och håller mig till det.|선배의 2분은 보통 다른 사람들한텐 20분이잖아요. 그러니까 전 처음부터 20분이라고 하고 그걸 지킬게요.
+Amir|B2|Dina två minuter brukar motsvara tjugo för alla andra, så jag säger tjugo från början och håller mig till det.|엘린의 2분은 보통 다른 사람들한텐 20분이잖아요. 그러니까 전 처음부터 20분이라고 하고 그걸 지킬게요.
 Annika|B1|Börja med det enkla. Var kommer siffrorna ifrån?|쉬운 것부터 시작해 주세요. 숫자는 어디서 나온 거예요?
 Amir|C1|Jag har kombinerat Valmyndighetens resultat per valdistrikt från 2022 med SCB:s befolkningsstatistik för motsvarande områden, och därefter vägt in de opinionsmätningar som har publicerats sedan i höstas.|선거관리청의 2022년 선거구별 개표 결과를 해당 지역의 통계청 인구 통계와 합치고, 그다음 지난가을 이후 발표된 여론조사들을 가중해 반영했습니다. (안니카 앞에서는 완벽한 비즈니스 말투로)
 Annika|B1|Valdistrikt – hur många finns det?|선거구요. 몇 개나 있어요?

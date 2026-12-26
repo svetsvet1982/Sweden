@@ -11,12 +11,12 @@
 Elin|B1|Tio siffror, inte fler. Och i kväll lär vi oss inte siffrorna, utan vad de betyder.|숫자 열 개, 그 이상은 없어요. 그리고 오늘 밤엔 숫자를 외우는 게 아니라, 그 숫자가 무슨 뜻인지를 익히는 거예요. (9월 10일 목요일 저녁 7시 반. 외스테르말름의 한 호텔 방. 침대 위에 메모 카드 열 장이 한 줄로 놓여 있다. 창가 탁자에 엘린의 노란 노트. 첫 장 맨 위 한 줄: 'Undantag 10–11/9 → byte mot 14–15/9. OK /D.' 요나스는 창가에 기대 서 있다)
 Annika|A2|Tio. Det klarar jag.|열 개. 그 정도는 할 수 있어요.
 Jonas|B1|I maj hade du inga siffror alls på korten. I kväll har du tio. Det kallar jag framsteg.|5월엔 카드에 숫자가 하나도 없었죠. 오늘 밤엔 열 개예요. 그게 발전이죠.
-Annika|B1|Elin, det är torsdag. Borde inte du vara hemma med Maja?|엘린 씨, 오늘 목요일이잖아요. 마야랑 집에 있어야 하는 거 아니에요?
+Annika|B1|Elin, det är torsdag. Borde du inte vara hemma med Maja?|엘린 씨, 오늘 목요일이잖아요. 마야랑 집에 있어야 하는 거 아니에요?
 Elin|B2|Det är ett undantag, och det står i boken. Daniel och jag räknade om efter midsommar, med uträkningen synlig: torsdag och fredag den här veckan byter jag mot måndag och tisdag efter valet.|예외예요. 노트에 적혀 있어요. 하지 끝나고 다니엘이랑 풀이 과정이 보이게 다시 계산했어요. 이번 주 목요일·금요일을 선거 다음 주 월요일·화요일이랑 맞바꾸기로요.
 Jonas|B1|Och Daniel gick med på det?|다니엘이 그러자고 했어?
 Elin|B1|På ett villkor: att jag lämnar Maja på förskolan i morgon bitti och hämtar henne klockan tre.|조건 하나 붙여서. 내일 아침에 내가 마야를 유치원에 데려다주고, 3시에 데리러 가는 거.
 Annika|A2|Då börjar vi. Nummer ett?|그럼 시작해요. 1번은요?
-Elin|C1|Tre komma en miljarder kronor om året. Det är vad det kostar att ha en till på varje avdelning och varje boende klockan tre på natten – ungefär fyratusen åttahundra tjänster. Men det du ska bära med dig är inte miljarderna, utan att ingen ska behöva vara ensam på ett nattpass.|1년에 31억 크로나. 새벽 3시에 모든 병동, 모든 요양 시설에 한 명씩 더 두는 비용이에요. 대략 4,800자리. 하지만 안니카 씨가 품고 가야 할 건 그 억 단위가 아니라, 야간 근무에서 누구도 혼자일 필요가 없다는 거예요.
+Elin|C1|Tre komma en miljarder kronor om året. Det är vad det kostar att ha en till på varje avdelning och varje boende klockan tre på natten – ungefär fyratusen åttahundra tjänster. Men det du ska bära med dig är inte miljarderna, utan att ingen ska behöva vara ensam på ett nattpass.|1년에 31억 크로나. 새벽 3시에 모든 병동, 모든 요양 시설에 한 명씩 더 두는 비용이에요. 대략 4,800자리. 하지만 안니카 씨가 품고 가야 할 건 그 수십억이라는 돈이 아니라, 야간 근무에서 누구도 혼자일 필요가 없다는 거예요.
 Annika|A2|Tre miljarder. Ingen ska vara ensam på natten.|30억. 밤에 아무도 혼자가 아니어야 한다.
 Jonas|B2|Bra. Och när Karolina frågar igen, för det gör hon, säger du tre komma en först och förklaringen sedan. Aldrig tvärtom.|좋아요. 그리고 카롤리나가 또 물으면 — 분명히 물을 거예요 — 3.1을 먼저 말하고 설명은 그다음에. 절대 거꾸로 하지 말고요.
 Annika|B2|Jag vet. Jag har sett det där klippet fler gånger än någon annan i det här landet, och jag ryser fortfarande vid tredje sekunden.|알아요. 그 클립은 이 나라에서 제가 제일 많이 봤을 거예요. 그런데도 3초째에선 아직도 소름이 돋아요.
@@ -43,13 +43,13 @@ Sofia|B1|Förlåt att jag är sen. Jag har bara med mig en enda sak i kväll: de
 Annika|A2|Bara trettio sekunder? Inget annat?|30초만요? 다른 건 없어요?
 Sofia|B2|Resten av debatten kan du redan. Men det är slutordet som klipps ut, och det är det folk har i huvudet när de går till vallokalen på söndag.|토론 나머지는 이미 할 줄 알아요. 하지만 잘려서 돌아다니는 건 마지막 발언이고, 사람들이 일요일에 투표소로 갈 때 머릿속에 들고 가는 것도 그거예요.
 Jonas|B2|Tre människor, tre platser, en mening. Vi har pratat om det i två veckor. Nu måste du bestämma vilka de tre är.|세 사람, 세 장소, 한 문장. 2주 동안 얘기했잖아요. 이제 그 세 사람이 누군지 정해야 해요.
-Annika|B2|Ylva, förstås. Men hon har ställt ett villkor, och jag tänker hålla det ord för ord.|일바는 당연하죠. 그런데 일바가 조건을 하나 걸었고, 전 그걸 한 마디도 안 빼고 지킬 거예요.
+Annika|B2|Ylva, förstås. Men hon har ställt ett villkor, och jag tänker följa det ord för ord.|일바는 당연하죠. 그런데 일바가 조건을 하나 걸었고, 전 그걸 한 마디도 안 빼고 지킬 거예요.
 Sofia|B1|Att du säger att hon är kvar, och att de fortfarande är för få.|자기가 아직 거기 있다는 것, 그리고 자기들이 여전히 너무 적다는 걸 말해 달라는 거요.
 Annika|B2|Ja. Hon vill inte bli en hjältinna på en affisch igen. Hon vill att någon räknar.|네. 다시 포스터 속 영웅이 되고 싶진 않대요. 누군가 세어 주길 원하는 거예요.
 Jonas|B2|Den andra är min mamma. Jag ringde henne i går. Hon sa ja, om du inte säger hennes namn och inte gör pappa till en martyr.|두 번째는 우리 어머니예요. 어제 전화했어요. 이름을 말하지 않고, 아버지를 순교자로 만들지 않는다면 괜찮대요.
 Annika|B1|Tack, Jonas. Hälsa henne att jag lovar. Och den tredje?|고마워요, 요나스 씨. 약속한다고 전해 줘요. 그럼 세 번째는요?
-Nora|B2|Den har jag med mig. Jag kommer direkt från Husby. Fadumo säger ja, men inte till Abdi – hans namn vill hon inte höra i tv. Säg att hon väntar, för det är det hon gör.|세 번째는 제가 가져왔어요. 후스뷔에서 바로 오는 길이에요. 파두모 씨가 좋대요. 하지만 압디 얘기는 안 된대요. 아들 이름이 TV에서 나오는 건 듣고 싶지 않다고요. 기다리고 있다고만 말해 달래요. 지금 하는 게 그거니까요. (문간에서 숨을 고른다. 털모자를 손에 쥐고 있다)
-Annika|B1|Elva veckor på en tid hos socialtjänsten. Det kan jag säga.|사회복지과 예약 하나에 11주. 그건 말할 수 있어요.
+Nora|B2|Den har jag med mig. Jag kommer direkt från Husby. Fadumo säger ja, men Abdi får inte nämnas – hans namn vill hon inte höra i tv. Säg att hon väntar, för det är det hon gör.|세 번째는 제가 가져왔어요. 후스뷔에서 바로 오는 길이에요. 파두모 씨가 좋대요. 하지만 압디 얘기는 안 된대요. 아들 이름이 TV에서 나오는 건 듣고 싶지 않다고요. 기다리고 있다고만 말해 달래요. 지금 하는 게 그거니까요. (문간에서 숨을 고른다. 털모자를 손에 쥐고 있다)
+Annika|B1|Elva veckors väntan på en tid hos socialtjänsten. Det kan jag säga.|사회복지과 예약 하나에 11주를 기다린 것. 그건 말할 수 있어요.
 Sofia|B2|Bra. Då kör vi. Jag tar tiden, och du tittar på mig som om jag vore kameran. Trettio sekunder – nu.|좋아요. 그럼 해 봐요. 제가 시간을 잴게요. 저를 카메라라고 생각하고 보세요. 30초, 시작.
 Annika|C1|I natt står Ylva kvar i en korridor i Örebro, och hon har stått där i trettioett år, och i Järva väntar Fadumo, hon har väntat i elva veckor, vilket egentligen säger väldigt mycket om hur socialtjänsten är organiserad, för det handlar ju inte bara om resurser utan …|오늘 밤 일바는 외레브로의 한 복도에 여전히 서 있고, 31년째 거기 서 있어요. 그리고 야르바에선 파두모 씨가 기다리고 있는데, 11주째 기다리고 있고, 그건 사실 사회복지과가 어떻게 조직돼 있는지를 아주 많이 말해 주는 건데, 왜냐하면 그건 단지 자원의 문제가 아니라…
 Sofia|A2|Stopp. Där tappade du dem.|스톱. 거기서 사람들을 놓쳤어요.
@@ -70,7 +70,7 @@ Oppositionen|B2|Och det är exakt den sortens slagord som gör att ingenting hä
 Karolina|B1|Annika Strand, du har räckt upp handen. Varsågod, men kort.|안니카 스트란드 대표, 손을 드셨네요. 말씀하세요, 짧게요.
 Annika|B2|Båda har rätt, och båda missar telefonen. I Järva knackade vi på sextiofyra dörrar i våras. Av dem som stannade och pratade sa hälften samma sak: ingen ringer tillbaka. Inte polisen, inte socialtjänsten, inte hyresvärden.|두 분 다 맞습니다. 그리고 두 분 다 전화를 놓치고 있습니다. 지난봄 야르바에서 저희는 문 예순네 개를 두드렸습니다. 멈춰서 이야기를 나눈 분들 중 절반이 똑같은 말을 했습니다. 아무도 다시 전화하지 않는다. 경찰도, 사회복지과도, 집주인도요.
 Regeringssidan|B1|Med all respekt, en dörrknackning är ingen statistik.|외람되지만, 문 두드리기는 통계가 아닙니다.
-Annika|B2|Nej, men bakom varje dörr finns en människa. Vårt andra löfte är enkelt: när du ringer polisen ska någon komma, och när du har gjort en anmälan ska någon höra av sig. Det ska fungera.|네, 아닙니다. 하지만 문마다 그 뒤엔 사람이 있습니다. 저희의 두 번째 약속은 간단합니다. 경찰에 전화하면 누군가 와야 하고, 신고를 했으면 누군가 연락을 줘야 합니다. 제대로 돌아가야 합니다.
+Annika|B2|Nej, men bakom varje dörr finns en människa. Vårt andra löfte är enkelt: när du ringer polisen ska någon komma, och när du har gjort en anmälan ska någon höra av sig. Det ska fungera.|통계는 아니죠. 하지만 문마다 그 뒤엔 사람이 있습니다. 저희의 두 번째 약속은 간단합니다. 경찰에 전화하면 누군가 와야 하고, 신고를 했으면 누군가 연락을 줘야 합니다. 제대로 돌아가야 합니다.
 Amir|B2|Sökningarna på "Det ska fungera" har fyrdubblats på tre minuter, och nästan alla kommer från mobiler.|'Det ska fungera' 검색이 3분 만에 네 배가 됐어요. 거의 다 휴대폰에서 들어와요. (모니터실. 아미르가 노트북 화면을 보며 소곤거린다)
 Jonas|B2|Titta inte på kurvan, Amir. Titta på henne: hon andas mellan meningarna, och det är det som syns i rutan.|그래프 보지 마, 아미르. 안니카 씨를 봐. 문장 사이사이에 숨을 쉬고 있잖아. 화면에 보이는 건 그거야.
 Karolina|B2|Vi går över till vården. Annika Strand, i maj fick du frågan vad ert första löfte kostar. Jag ställer den igen: vad kostar en till klockan tre på natten?|의료로 넘어가겠습니다. 안니카 스트란드 대표, 5월에 첫 번째 공약에 얼마가 드느냐는 질문을 받으셨죠. 다시 묻겠습니다. 새벽 3시에 한 명 더, 얼마가 듭니까?
@@ -79,7 +79,7 @@ Karolina|A2|Tack. Det var kort.|감사합니다. 짧았네요. (방청석에서 
 Oppositionen|B2|Tre miljarder låter fint, men var ska sjuksköterskorna komma ifrån? Man kan inte trolla fram personal.|30억이라니 듣기엔 좋습니다만, 간호사들은 어디서 옵니까? 인력을 마술처럼 만들어 낼 수는 없습니다.
 Annika|C1|Vi behöver inte trolla. På en enda intensivvårdsavdelning i Örebro har sju av sexton i nattlaget slutat sedan 2020, och ingen av dem slutade för att de inte ville vara sjuksköterskor. De slutade för att de inte orkade vara ensamma. Varje kollega som stannar är en som vi redan har utbildat.|마술은 필요 없습니다. 외레브로의 중환자실 한 곳에서만 2020년 이후 야간 팀 열여섯 명 중 일곱 명이 그만뒀습니다. 간호사이기 싫어서 그만둔 사람은 한 명도 없습니다. 혼자인 걸 견딜 수 없어서 그만둔 겁니다. 남아 주는 동료 한 사람 한 사람이, 우리가 이미 교육해 놓은 사람입니다.
 Regeringssidan|B2|Vi har redan skjutit till rekordmycket pengar till regionerna. Problemet är inte pengarna, utan hur de används.|저희는 이미 광역 지자체에 기록적인 액수를 지원했습니다. 문제는 돈이 아니라 그 돈을 어떻게 쓰느냐입니다.
-Annika|C1|Då är vi överens om en sak, och det händer inte ofta i den här studion. Därför öronmärker vi pengarna för natten. I Övertorneå tog det sjuttio minuter för en ambulans att nå en man som hade fallit i sin trappa. Han behövde ingen ny reform – han behövde att någon kom.|그럼 한 가지는 의견이 같네요. 이 스튜디오에선 흔한 일이 아니죠. 그래서 저희는 그 돈을 밤을 위해 꼬리표를 붙여 둡니다. 위베르토르네오에선 자기 집 계단에서 넘어진 남자에게 구급차가 닿는 데 70분이 걸렸습니다. 그분에게 필요한 건 새 개혁이 아니었습니다. 누군가 와 주는 것이었습니다.
+Annika|C1|Då är vi överens om en sak, och det händer inte ofta i den här studion. Därför öronmärker vi pengarna för natten. I Övertorneå tog det sjuttio minuter för en ambulans att nå en man som hade fallit i sin trappa. Han behövde ingen ny reform – han behövde att någon kom.|그럼 한 가지는 의견이 같네요. 이 스튜디오에선 흔한 일이 아니죠. 그래서 저희는 그 돈을 밤을 위한 용도로 묶어 둡니다. 위베르토르네오에선 자기 집 계단에서 넘어진 남자에게 구급차가 닿는 데 70분이 걸렸습니다. 그분에게 필요한 건 새 개혁이 아니었습니다. 누군가 와 주는 것이었습니다.
 Elin|A2|Tre komma en. Först. Sedan förklaringen.|3.1. 먼저. 설명은 그다음. (모니터실. 엘린이 노란 노트에 작게 체크 표시를 한다)
 Sofia|B2|Och hon tittade in i kameran när hon sa sjuttio minuter. Det har vi aldrig övat på, och det var kvällens bästa ögonblick hittills.|그리고 70분이라고 할 때 카메라를 똑바로 봤어요. 그건 한 번도 연습 안 했는데, 지금까지 오늘 밤 최고의 순간이었어요.
 Karolina|B2|Elpriserna. Hushållen i södra Sverige betalar fortfarande mer än i norr, och i norr undrar många varför priserna ska stiga där elen produceras.|전기요금입니다. 남부 가구들은 여전히 북부보다 많이 내고 있고, 북부에선 전기를 생산하는 곳에서 왜 요금이 올라야 하느냐고 묻는 사람이 많습니다.
@@ -107,7 +107,7 @@ Amir|A2|Trettioen sekunder. Han drog över.|31초. 넘겼어요. (모니터실)
 Karolina|B1|Annika Strand, det sista ordet i kväll är ditt. Trettio sekunder.|안니카 스트란드 대표, 오늘 밤 마지막 말씀입니다. 30초.
 Annika|C1|I natt står Ylva kvar i en korridor i Örebro. Hon har varit intensivvårdssjuksköterska i trettioett år, och hon bad mig säga två saker: att hon är kvar – och att de fortfarande är för få.|오늘 밤 일바는 외레브로의 한 복도에 여전히 서 있습니다. 31년째 중환자실 간호사입니다. 그리고 두 가지를 말해 달라고 했습니다. 자기는 아직 여기 있다는 것, 그리고 자기들은 여전히 너무 적다는 것. (카드 없이. 한 문장마다 숨을 쉰다)
 Elin|B1|Båda sakerna. Precis som Ylva ville.|두 가지 다. 일바가 원한 그대로예요. (모니터실. 엘린이 숨을 죽이고 속삭인다)
-Annika|C1|I Järva väntar en mamma sedan elva veckor på en tid hos socialtjänsten. I Kiruna bor en mamma som har sett sitt hus rivas, och som fortfarande vill att någon räknar med dem som bor där.|야르바에선 한 어머니가 사회복지과 예약 하나를 11주째 기다리고 있습니다. 키루나엔 자기 집이 헐리는 걸 지켜본 한 어머니가 살고 있습니다. 그리고 그분은 아직도 누군가 거기 사는 사람들을 셈에 넣어 주길 바랍니다.
+Annika|C1|I Järva fick en mamma vänta i elva veckor på en tid hos socialtjänsten. I Kiruna bor en mamma som har sett sitt hus rivas, och som fortfarande vill att någon räknar med dem som bor där.|야르바에선 한 어머니가 사회복지과 예약 하나를 11주 동안 기다려야 했습니다. 키루나엔 자기 집이 헐리는 걸 지켜본 한 어머니가 살고 있습니다. 그리고 그분은 아직도 누군가 거기 사는 사람들을 셈에 넣어 주길 바랍니다.
 Jonas|B2|Inget namn och ingen gruva. Hon håller sina löften, till och med när halva landet tittar.|이름도 없고, 광산도 없고. 나라 절반이 보고 있는데도 약속을 지키네. (요나스가 손으로 입을 가린다)
 Annika|C1|Ingen av dem frågar vilket block ni tillhör. De frågar om det fungerar. Jag ber inte om er röst för att vi är störst, utan för att någon måste bygga broarna när valet är över.|그분들 중 누구도 여러분이 어느 블록에 속하느냐고 묻지 않습니다. 제대로 돌아가느냐고 묻습니다. 우리가 가장 커서가 아니라, 선거가 끝났을 때 누군가는 다리를 놓아야 하기에 여러분의 표를 부탁드립니다.
 Sofia|A2|Tjugonio sekunder. Hon andades.|29초. 숨 쉬었어요. (모니터실. 소피아가 스톱워치를 멈추고 눈을 감는다)
@@ -117,7 +117,7 @@ Annika|C1|Eller av dem som inte har glömt att det bor folk på båda strändern
 Oppositionen|B2|Om ni kommer in hör jag av mig. Då blir det nog en kopp kaffe.|당신들이 들어오면 연락할게요. 그땐 아마 커피 한 잔 하게 되겠죠.
 Annika|B1|Gärna. Men i så fall dricker vi den där alla kan se oss.|좋죠. 하지만 그렇다면 모두가 볼 수 있는 데서 마셔요.
 Karolina|C1|I maj trodde jag inte att du skulle komma tillbaka hit. Jag har gärna fel ibland, men sällan så gärna som i kväll.|5월엔 당신이 여기 다시 올 거라고 생각 못 했어요. 가끔 틀리는 건 괜찮지만, 오늘 밤만큼 기꺼이 틀린 적은 드물어요. (이어피스를 빼며)
-Annika|B2|Jag hade tio siffror i huvudet i kväll, och jag behövde bara tre av dem. Resten var människor.|오늘 밤 머릿속에 숫자 열 개가 있었는데, 그중 세 개만 필요했어요. 나머지는 사람들이었어요.
+Annika|B2|Jag hade tio siffror i huvudet i kväll, och jag behövde bara hälften av dem. Resten var människor.|오늘 밤 머릿속에 숫자 열 개가 있었는데, 그중 절반만 필요했어요. 나머지는 사람들이었어요.
 Karolina|B2|Vi sänder ett kort eftersnack utanför, direkt efter nyheterna. Jag har en fråga kvar som jag inte hann ställa.|밖에서 뉴스 끝나자마자 짧은 방송 후 인터뷰를 내보내요. 아직 못 한 질문이 하나 남았거든요.
 # 장면 5 — 방송국 정문 밖, 밤 9시 50분
 Nora|A2|Där är hon! Kom hit, allihop!|저기 나오신다! 다들 이리 와! (밤 9시 50분. 방송국 정문 밖. 노란 조끼를 입은 자원봉사자 서른 명 남짓이 휴대폰 불빛을 들고 있다. 맨 앞에 카샤)
@@ -159,4 +159,4 @@ Annika|B1|Det får väljarna avgöra på söndag.|그건 일요일에 유권자�
 - **숫자 브리핑 — 숫자가 아니라 숫자의 의미를** — 엘린의 열 개는 각각 '얼마'와 '그래서 누구에게 무슨 뜻인가'가 한 쌍이다(31억 = 밤에 혼자인 사람이 없게). 생방송에서는 숫자를 먼저, 설명을 뒤에 말한다. 그리고 말하지 않을 숫자(자기 지지율)와 짧게 끝낼 숫자(스캔들 금액)를 미리 정해 두는 것도 브리핑의 일부다.
 
 ## 다음 화 예고 — Valvakan
-**4부 14화.** 9월 13일 일요일 저녁 8시, 쿵스홀멘의 빌린 홀. 투표소가 문을 닫는 순간 출구조사가 화면에 뜬다. 3.8%. 풍선과 커피 보온병 사이로 홀이 얼어붙는다. 아미르는 데이터 룸에서 지역별 개표를 실시간으로 쪼개다가, 야르바와 노르보텐의 투표구들이 늦게 들어온다는 걸 알아챈다. "Det är fortfarande för tidigt att säga." 밤 11시 4.0%, 자정 3.98%, 그리고 기다림의 대화들. 엘린과 다니엘, 노라와 다니얄, 2022년의 케이크를 기억하는 마티아스. 새벽 2시 40분, 누군가 소리친다. "Vi är inne!" 그리고 새벽 3시, 모르는 번호에서 온 문자 한 통.
+**4부 14화.** 9월 13일 일요일 저녁 8시, 쿵스홀멘의 빌린 홀. 투표소가 문을 닫는 순간 출구조사가 화면에 뜬다. 3.8%. 커피 보온병과 시나몬롤 쟁반 사이로 홀이 얼어붙는다. 아미르는 데이터 룸에서 지역별 개표를 실시간으로 쪼개다가, 야르바와 노르보텐의 투표구들이 늦게 들어온다는 걸 알아챈다. "Det är fortfarande för tidigt att säga." 밤 11시 4.0%, 자정 직전 3.98%, 그리고 기다림의 대화들. 엘린과 다니엘, 노라와 다니얄, 2022년의 케이크를 기억하는 마티아스. 새벽 2시 40분, 누군가 소리친다. "Vi är inne!" 그리고 새벽 3시, 모르는 번호에서 온 문자 한 통.
