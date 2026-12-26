@@ -94,7 +94,7 @@ Amira|B1|Den finns bara på den här gamla datorn. Den har aldrig varit uppkoppl
 Viktor|A2|En dator som är som papper. Den gillar jag.|종이 같은 컴퓨터네. 마음에 들어.
 Amira|A1|Klart. Nu tittar vi.|됐다. 이제 보자.
 Henrik|A2|Vad ser du?|뭐가 보여?
-Amira|B1|Först en chattapp med en enda kontakt: ”N”. Inget namn, ingen bild. Han gav Liam telefonen den fjortonde oktober, och det första meddelandet är ”Ha den på. Alltid.”|먼저 채팅 앱. 연락처는 딱 하나, "N". 이름도 사진도 없어. 10월 14일에 리암한테 폰을 줬고, 첫 메시지가 "켜 둬. 항상."이야.
+Amira|B1|Först en chattapp med en enda kontakt: ”N”. Inget namn, ingen bild. Han gav Liam telefonen den fjortonde oktober, och det första meddelandet är ”Ha den på. Alltid.”|먼저 채팅 앱. 연락처는 딱 하나, "N". 이름도 사진도 없어요. 10월 14일에 리암한테 폰을 줬고, 첫 메시지가 "켜 둬. 항상."이에요.
 Viktor|A1|Läs fler.|더 읽어 봐.
 Amira|B1|Tjugoförsta oktober: en dörr och en smäll, samma tecken som på prislistan, och sedan ”Vänta på adressen”. Och den tjugofemte, klockan 23.10: ”I natt. Tunnelbanan. Ta inget med dig.”|10월 21일. 문 이모지랑 '쾅' 이모지, 가격표에 있던 거랑 같은 표시야. 그다음엔 "주소 기다려." 그리고 25일 23시 10분. "오늘 밤. 지하철. 아무것도 갖고 오지 마."
 Viktor|B2|Trettioåtta minuter innan han försvann från Ebbas karta. Det var N som skickade honom till Uppsala, och hade vi vetat det i oktober, hade vi kunnat ge polisen något mer än en prick på en karta.|에바 지도에서 사라지기 38분 전이야. 리암을 웁살라로 보낸 게 N이었어. 10월에 그걸 알았으면, 경찰한테 지도 위의 점 하나보다 나은 걸 줄 수 있었을 텐데.

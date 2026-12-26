@@ -40,7 +40,7 @@ Sofia|A2|Jag är ansvarig utgivare. Det här publicerar jag. Kör.|내가 발행
 Noah|B1|Pushen gick ut klockan 05.02, och artikeln har redan lästs över trehundratusen gånger.|푸시는 5시 2분에 나갔고, 기사는 벌써 30만 번 넘게 읽혔어요.
 Henrik|A1|Och vad säger folk?|그래서 사람들은 뭐래?
 Noah|A2|Folk är arga. Mest på polisen.|다들 화났어요. 주로 경찰한테요.
-Amira|B1|Justitiedepartementets pressekreterare skrev för tio minuter sedan att regeringen ”ser mycket allvarligt på uppgifterna”.|법무부 대변인이 10분 전에 썼어. 정부는 "이 내용을 매우 심각하게 보고 있다"고.
+Amira|B1|Justitiedepartementets pressekreterare skrev för tio minuter sedan att regeringen ”ser mycket allvarligt på uppgifterna”.|법무부 대변인이 10분 전에 썼어요. 정부는 "이 내용을 매우 심각하게 보고 있다"고요.
 Viktor|B1|Det gör de alltid. Frågan är vad de gör när kamerorna har gått hem.|늘 그렇게 보지. 문제는 카메라가 다 철수한 다음에 뭘 하느냐야.
 Elin|B1|Hemlandspartiet vill att alla som jobbar med folkbokföringen ska kontrolleras i belastningsregistret, och Arbetarpartiet vill att Skatteverket slutar anlita bemanningsföretag.|헴란드당은 주민등록 업무 하는 사람을 전부 범죄경력 조회하자고 하고, 아르베타르당은 국세청이 파견 회사를 그만 쓰래요.
 Henrik|B2|Alla har ett förslag före lunch, men ingen av dem har frågat hur det kändes att sitta vid den där skärmen med en bild av sin brors ansikte i telefonen.|다들 점심 전에 대책 하나씩은 내놓는데, 휴대폰에 오빠 얼굴 사진을 받아 놓고 그 화면 앞에 앉아 있는 게 어떤 기분이었는지는 아무도 안 물어보네.
@@ -70,7 +70,7 @@ Paola|A2|Ni skrev inte hans namn. Tack. Bara… tack.|그 애 이름을 안 쓰�
 Viktor|A2|Det var ditt villkor, Paola. Och det var rätt.|그건 파올라 씨 조건이었어요. 그리고 옳은 조건이었고요.
 Paola|B1|Jag ska berätta för Jonte när jag får prata med honom. Dios mío, nu ropar de på mig igen.|욘테랑 통화할 수 있게 되면 말해 줄 거예요. 세상에, 또 저를 부르네요.
 # 장면 3 — 낮 12시 40분, Källaren → 계단 → 롤람스호브 공원 (젖은 잔디, 기온 3도, 놀이터 옆에 모인 직원들)
-Amira|A1|Vad är det där för ljud?|저거 무슨 소리야?
+Amira|A1|Vad är det där för ljud?|저거 무슨 소리예요?
 Henrik|A2|Ett larm. Men det är inte brandlarmet.|경보야. 근데 화재경보는 아니야.
 Bengt|A1|Ut! Alla ut nu!|나가요! 전부 지금 나가요!
 Sofia|A1|Bengt, vad har hänt?|벵트, 무슨 일이야?

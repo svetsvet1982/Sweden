@@ -29,7 +29,7 @@ Henrik|B1|Här sprang jag när jag var pojke. Då fanns det inte en enda soldat 
 Sasha|A2|Inte en enda? Det tror jag inte på.|하나도요? 못 믿겠는데요.
 Henrik|B2|Sanning med modifikation, sjöofficer. Regementet låg utanför muren, så här inne såg vi pojkar aldrig en uniform. Men 2005 lade de ner nästan allt, och då blev ön tom på riktigt.|과장이 좀 섞였지, 해군 양반. 연대는 성벽 밖에 있어서 여기 안에서 우리 꼬마들은 군복 한 벌 본 적이 없었어. 그런데 2005년에 거의 다 없앴고, 그때 섬이 정말로 텅 비었지.
 Viktor|B1|Och du själv? Jag trodde att du gjorde lumpen här ute innan du flyttade till fastlandet.|너는? 육지로 이사 가기 전에 여기서 군 복무한 줄 알았는데.
-Henrik|B1|Vid kustartilleriet uppe i Fårösund. Vi satt i bergrum och väntade på ryssar som aldrig kom.|포로순드 위쪽 해안포병대에서. 바위 속 벙커에 앉아서 끝내 오지 않은 러시아 놈들을 기다렸지.
+Henrik|B1|Vid kustartilleriet uppe i Fårösund. Vi satt i bergrum och väntade på ryssar som aldrig kom.|포뢰순드 위쪽 해안포병대에서. 바위 속 벙커에 앉아서 끝내 오지 않은 러시아 놈들을 기다렸지.
 Sasha|A1|Hos oss kom de.|우리한텐 왔어요.
 Henrik|A1|Förlåt. Jag vet.|미안. 알아.
 Viktor|A2|Hur har Olena och Daryna det? Har hon ringt?|올레나랑 다리나는 어때? 전화 왔어?
@@ -58,7 +58,7 @@ Viktor|B1|Då frågar jag rakt ut: såg regementet tankern Eventide Star natten 
 Lena|A1|Det kan jag inte kommentera.|그건 코멘트할 수 없습니다.
 Viktor|B1|Höjdes beredskapen på ön efter klockan två och fyrtio den artonde mars?|3월 18일 2시 40분 이후에 섬의 대비 태세가 올라갔습니까?
 Lena|A1|Det kan jag inte kommentera.|그건 코멘트할 수 없습니다.
-Henrik|B1|Major, jag gjorde lumpen i Fårösund 1986. Vi vet båda att den här ön inte sover på natten.|소령님, 저 86년에 포로순드에서 복무했습니다. 이 섬이 밤에 잠들지 않는다는 건 우리 둘 다 압니다.
+Henrik|B1|Major, jag gjorde lumpen i Fårösund 1986. Vi vet båda att den här ön inte sover på natten.|소령님, 저 86년에 포뢰순드에서 복무했습니다. 이 섬이 밤에 잠들지 않는다는 건 우리 둘 다 압니다.
 Viktor|B1|Följde Försvarsmakten fartyget redan innan det började släpa ankaret?|군이 그 배가 닻을 끌기 시작하기 전부터 이미 추적하고 있었습니까?
 Lena|A2|Det kan jag inte kommentera. Men fråga gärna om hemvärnet.|그건 코멘트할 수 없습니다. 하지만 향토방위대에 대해선 얼마든지 물어보세요.
 Viktor|A2|Okej. Hur många är de på ön i dag?|좋습니다. 지금 섬에 몇 명이나 됩니까?
@@ -178,7 +178,7 @@ Henrik|B1|Den där flög inte hit från Ryssland. Den startade härifrån, från
 스웨덴의 보호시설법(*skyddslag*)에 따라 군 시설이나 공항 같은 중요 시설은 보호대상 시설(*skyddsobjekt*)로 지정될 수 있고, 그 결정에는 출입 금지(*tillträdesförbud*)와 함께 시설을 찍거나 그리는 것을 금지하는 조항이 붙을 수 있다 — 기자증은 예외가 되지 않는다. 그래서 헨릭은 울타리 밖 공공도로에 서서, 건물과 안테나가 화면에 들어오지 않도록 카메라를 하늘로만 향한다. 경비원이 이름과 차량 번호를 적는 것은 그의 일이지만, 공공장소에서 찍은 사진은 신문의 취재 자료이고, 출판자유법(TF)이 지키는 취재원 보호의 원칙상 기자가 그것을 자발적으로 넘겨줄 이유는 없다. 빅토르가 사샤의 이름을 끝내 말하지 않는 것도 같은 선 위에 있다. 토프타에서 빅토르가 "코멘트할 수 없다"는 답을 질문별로 적어 두는 것은, 국방상 기밀(*sekretess*)로 보호되는 정보(대비 태세·레이더)와 그저 불편한 정보(막사 공사 지연)를 가르기 위해서다 — 후자는 공문서 공개 원칙(*offentlighetsprincipen*)에 따라 건설 계약서 같은 공문서로 청구할 수 있다(기밀 부분은 가려진 채 나올 수 있다). 어부 요나스의 증언은 플로터에 저장된 항로 기록으로 시각과 위치를 따로 확인하고, 이름 대신 "en fiskare"로 쓰되 배나 그물 위치처럼 동네 사람이면 누구나 알아볼 세부도 빼기로 한다.
 
 ## 문화·현안 메모
-- **고틀란드 연대(P 18)의 귀환** — 냉전기 고틀란드는 섬 전체가 요새였고, 북쪽 포로순드에는 해안포병대가 있었다. 냉전이 끝난 뒤 군은 크게 줄었고 연대는 2005년 해체되었다. 2014년 크림반도 사태 이후 상주 부대가 다시 배치되었고, 2018년 연대가 정식으로 재창설되었다. 2024년 NATO 가입 뒤 섬은 발트해 방위의 요충지로 다시 주목받으며, 향토방위대(*hemvärnet*) 지원자와 학교의 대피 훈련도 늘었다 — 주민들 사이에는 "안전해졌다"와 "표적이 됐다"는 두 마음이 함께 있다.
+- **고틀란드 연대(P 18)의 귀환** — 냉전기 고틀란드는 섬 전체가 요새였고, 북쪽 포뢰순드에는 해안포병대가 있었다. 냉전이 끝난 뒤 군은 크게 줄었고 연대는 2005년 해체되었다. 2014년 크림반도 사태 이후 상주 부대가 다시 배치되었고, 2018년 연대가 정식으로 재창설되었다. 2024년 NATO 가입 뒤 섬은 발트해 방위의 요충지로 다시 주목받으며, 향토방위대(*hemvärnet*) 지원자와 학교의 대피 훈련도 늘었다 — 주민들 사이에는 "안전해졌다"와 "표적이 됐다"는 두 마음이 함께 있다.
 - **비스뷔와 고틀란드 말** — 비스뷔의 성벽(*Ringmuren*)은 13세기 말에 쌓은 약 3.4km 길이의 중세 성벽으로, 도시 전체가 유네스코 세계유산이다. 섬의 말(*gotländska*)은 억양이 노래하듯 오르내리고, 옛 고틀란드어(*gutamål*)의 흔적이 남아 있다. 헨릭이 말하는 *sanning med modifikation*(조건이 붙은 진실, 과장이 섞인 말)은 표준 스웨덴어 관용구다.
 - **섬의 식탁** — 고틀란드는 양의 섬이다(토종 양 *gutefår*). 양고기 스튜와 함께 마시는 *gotlandsdricke*는 노간주나무 가지(*en*)와 꿀·맥아로 집에서 담그는 전통 음료이고, 쌀과 사프란을 오븐에 구운 *saffranspannkaka*에는 듀베리(*salmbär*) 잼과 휘핑크림을 곁들인다.
 - ⚠️ 레나 해그 소령, 군나르·아르네·요나스, 경비원 페테르손, 공항 당직자 토베, *Eventide Star*와 Pelagos, Stockholmsposten은 모두 허구다. 고틀란드 연대·토프타 사격장·비스뷔 공항·보호시설법은 실재하며, 이 화의 드론 목격과 그에 대한 반응은 극적 구성이다.

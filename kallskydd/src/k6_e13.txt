@@ -106,14 +106,14 @@ Lars|B2|Om du lämnar uppgifterna till oss för publicering är du vår källa, 
 Fredrik|A2|Jag vet. Det är därför jag sitter här.|알아요. 그래서 내가 여기 앉아 있는 거고.
 Lars|B2|Lyssna då noga på resten. Skyddet gäller det du berättar för oss, inte det du har gjort. Du behöver en egen advokat, i kväll, och den advokaten kan inte vara jag.|그럼 나머지도 잘 들으세요. 보호는 당신이 우리에게 말하는 것에 적용되지, 당신이 한 일에 적용되는 게 아니에요. 당신은 오늘 밤 당장 자기 변호사가 필요하고, 그 변호사가 내가 될 순 없어요.
 Sofia|A2|Vänta i din bil, Fredrik. Viktor kommer ner.|차에서 기다려, 프레드릭. 빅토르가 내려갈 거야.
-Viktor|B2|Han har gjort källskyddet till sitt gömställe. Det enda jag har hållit fast vid sedan Elias dog, och nu sitter han mitt i det.|저 사람은 취재원 보호를 자기 은신처로 만들었어. 엘리아스가 죽은 뒤로 내가 붙들고 온 유일한 거였는데, 이제 그 한가운데에 저 사람이 앉아 있어.
+Viktor|B2|Han har gjort källskyddet till sitt gömställe. Det enda jag har hållit fast vid sedan Elias dog, och nu sitter han mitt i det.|저 사람은 취재원 보호를 자기 은신처로 만들었어요. 엘리아스가 죽은 뒤로 내가 붙들고 온 유일한 거였는데, 이제 그 한가운데에 저 사람이 앉아 있어요.
 Lars|B2|Ja, och han är smart nog att veta exakt hur stort det är. Men ett gömställe har väggar, Viktor. Vi får inte ljuga för polisen, inte gömma bevis och inte hjälpa honom att försvinna.|맞아요. 그리고 그게 얼마나 큰 은신처인지 정확히 알 만큼 영리하죠. 하지만 은신처에도 벽이 있어요, 빅토르. 우리는 경찰에게 거짓말할 수 없고, 증거를 숨길 수 없고, 그가 사라지도록 도울 수도 없어요.
 Sofia|B2|Vi har ingen anmälningsplikt. Men vi får aldrig bli en del av att dölja ett brott.|우리에겐 신고 의무가 없어요. 하지만 범죄를 숨기는 일의 일부가 돼선 절대 안 돼요.
-Viktor|A2|Och kvinnan på cykeln? Hon vet fortfarande ingenting.|그럼 자전거 탄 그 여자는? 아직도 아무것도 몰라.
+Viktor|A2|Och kvinnan på cykeln? Hon vet fortfarande ingenting.|그럼 자전거 탄 그 여자는요? 아직도 아무것도 몰라요.
 Lars|B2|Själva smitningen kan vara preskriberad, men det hon utsattes för är det kanske inte — och det avgör en åklagare, inte jag i kväll. Vi kan uppmana honom att anmäla sig själv. Vi kan inte göra det åt honom.|뺑소니 자체는 공소시효가 지났을 수 있어요. 하지만 그녀가 당한 일은 아닐 수도 있고요 — 그건 검사가 판단할 일이지, 오늘 밤 내가 할 일이 아니에요. 우리는 그에게 자수하라고 권할 수는 있어요. 대신 해 줄 수는 없고요.
 Sofia|B1|Maria vet redan vilken adress som var hans. Det fick hon veta i bilen i torsdags.|마리아는 어느 주소가 그의 것이었는지 이미 알아요. 목요일에 차 안에서 들었으니까.
 Lars|B2|Och det hon vet, vet hon från Bagarmossen och inte från honom. Allt han berättar för oss från och med i dag kan vi aldrig lämna till henne. Det är hela skillnaden.|그리고 그녀가 아는 건 바가르모센에서 안 거지, 그에게서 안 게 아니에요. 오늘부터 그가 우리에게 말하는 건 무엇이든 그녀에게 절대 넘길 수 없어요. 그게 차이의 전부예요.
-Viktor|B1|Och om en domstol en dag kräver att jag säger vem han är?|그럼 언젠가 법원이 그가 누군지 말하라고 요구하면?
+Viktor|B1|Och om en domstol en dag kräver att jag säger vem han är?|그럼 언젠가 법원이 그가 누군지 말하라고 요구하면요?
 Lars|B2|I vissa mycket allvarliga mål kan en domstol pröva den frågan. Det händer nästan aldrig, och du kan fortfarande välja att tiga — men räkna inte med att det blir billigt.|아주 중대한 몇몇 사건에서는 법원이 그 문제를 심리할 수 있어요. 거의 일어나지 않는 일이고, 그래도 당신은 침묵을 선택할 수 있죠 — 다만 그 대가가 싸리라고 기대하진 마세요.
 Sofia|B2|Och vi kan skriva att det fanns en mullvad i det här huset. Men vem det var kan vi inte skriva så länge han är vår källa och inte själv ger sitt samtycke.|그리고 우리는 이 건물에 두더지가 있었다고는 쓸 수 있어. 하지만 그가 우리 취재원이고 본인이 동의하지 않는 한, 그게 누구였는지는 쓸 수 없지.
 Viktor|A2|Det vet han också.|그것도 저 사람은 알고 있어.
@@ -180,8 +180,8 @@ Fredrik|B2|Jag trodde att de bara ville prata med honom. Jag har trott det i sju
 - **약점에서 시작되는 내부자** — 범죄 조직과 외국 정보기관이 기관 내부자를 끌어들일 때 처음 쥐는 것은 대개 돈이 아니라 약점이다: 빚, 숨긴 범죄, 가족. 돈은 그다음에, "빚을 지워 주는" 모양으로 온다. 5화의 신입 교도관 올리버와 오늘의 프레드릭은 같은 사다리의 다른 칸에 서 있다.
 - **공문서로 동료를 본다는 것** — 빅토르가 내려놓은 서류는 모두 *allmänna handlingar*다. 집행청의 채무 기록, 부동산 등기(*lagfart*), 그리고 국세청에 등록되는 상속재산 목록(*bouppteckning*)도 누구나 청구할 수 있다. "유산을 받았다"는 말은 서류 한 장으로 확인된다.
 - **배 이름과 미신** — 스웨덴 뱃사람들 사이엔 배 이름을 바꾸면 불운이 온다는 오래된 미신이 있다. 굳이 바꾸려면 바다의 신에게 '알리는' 의식을 치러야 한다고들 한다. 프레드릭이 *Frihet*(자유)라는 이름을 끝내 지우지 못한 이유다.
-- **12월의 요트 보관소** — 스톡홀름 군도의 요트는 10월 말이면 크레인으로 뭍에 올려 겨울을 나고(*vinteruppläggning*), 5월에 다시 내린다. 12월에 배를 크레인에 거는 일은 드물다 — 빅토르가 "12월 한복판에?"라고 묻는 이유. 이 무렵 스톡홀름의 해는 오후 3시 전에 진다.
+- **12월의 요트 보관소** — 스톡홀름 군도의 요트는 10월 말이면 크레인으로 뭍에 올려 겨울을 나고(*vinteruppläggning*), 4~5월에 다시 내린다. 12월에 배를 크레인에 거는 일은 드물다 — 빅토르가 "12월 한복판에?"라고 묻는 이유. 이 무렵 스톡홀름의 해는 오후 3시 전에 진다.
 - ⚠️ 이번 화의 인물·사건(나카의 뺑소니, Nordhavn의 협박, 신문사 내부 절차)은 모두 허구이며 실제 언론사·기관 내부 인물을 묘사하지 않는다.
 
 ## 다음 화 예고
-> 프레드릭은 "병가"로 처리되고, 빅토르는 회그달렌의 노아 방 앞에서 오래 서 있는다 — 그리고 카롤린스카에서 전화가 온다. 데얀이 눈을 떴다.
+> 프레드릭은 "병가"로 처리되고, 빅토르는 회그달렌의 노아 방 앞에 오래 서 있다 — 그리고 카롤린스카에서 전화가 온다. 데얀이 눈을 떴다.

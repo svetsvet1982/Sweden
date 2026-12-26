@@ -51,9 +51,9 @@ Viktor|B2|Vi sprider den inte, vi lämnar den hos en enda person. Om den når en
 Henrik|A2|Det låter bättre än det känns.|말은 그럴듯한데 기분은 별로다.
 Amira|B1|Och den kan inte skada någon. Marinen följer fartyg varje dag, det vet alla som läser en tidning.|그리고 아무도 해칠 수 없어. 해군은 매일 배를 쫓아. 신문 읽는 사람이면 다 알아.
 Noah|A1|Vilka hamnar?|항구는요?
-Amira|A2|Tre hamnar på Gotland. Slite, Fårösund och Visby.|고틀란드 항구 세 개. 슬리테, 포로순드, 비스뷔.
-Henrik|B1|Fårösund? Där låg mitt batteri 1986, så om någon frågar kan jag åtminstone låtsas att jag vet vad jag pratar om.|포로순드? 1986년에 내 포대가 거기 있었어. 그러니 누가 물어보면 적어도 아는 척은 할 수 있겠네.
-Amira|A2|Katja får Slite och två fartyg. IT-konsulten får Fårösund. Sasha får Visby.|카탸는 슬리테에 두 척. IT 컨설턴트는 포로순드. 사샤는 비스뷔.
+Amira|A2|Tre hamnar på Gotland. Slite, Fårösund och Visby.|고틀란드 항구 세 개. 슬리테, 포뢰순드, 비스뷔.
+Henrik|B1|Fårösund? Där låg mitt batteri 1986, så om någon frågar kan jag åtminstone låtsas att jag vet vad jag pratar om.|포뢰순드? 1986년에 내 포대가 거기 있었어. 그러니 누가 물어보면 적어도 아는 척은 할 수 있겠네.
+Amira|A2|Katja får Slite och två fartyg. IT-konsulten får Fårösund. Sasha får Visby.|카탸는 슬리테에 두 척. IT 컨설턴트는 포뢰순드. 사샤는 비스뷔.
 Noah|B1|Varför tre skillnader? Räcker det inte med hamnen?|왜 세 군데나 달라요? 항구만으로 충분하지 않아요?
 Amira|B2|Den som läcker ändrar ofta en detalj för att skydda sig, och om de byter hamn har vi fortfarande antalet och dagen kvar – förutsatt att de inte ändrar allt på en gång.|흘리는 사람은 자기를 지키려고 세부 하나를 바꾸곤 해. 항구를 바꿔도 우리한텐 숫자랑 요일이 남지. 한꺼번에 다 바꾸지만 않는다면.
 Viktor|A2|Katja: två fartyg, sedan i söndags.|카탸: 두 척, 일요일부터.
@@ -98,9 +98,9 @@ Amira|A1|Håll dörren!|문 좀 잡아 주세요!
 Konsulten|A1|Varsågod. Vilken våning?|타세요. 몇 층이요?
 Henrik|A1|Källaren.|지하.
 Konsulten|A2|Samma här. Jag ska till serverrummet igen.|저도요. 또 서버실 가요.
-Amira|B1|Henrik, har du hört? Marinen följer ett systerfartyg utanför Fårösund, sedan i fredags. Ett enda fartyg, men stort.|헨릭, 들었어요? 해군이 금요일부터 포로순드 앞바다에서 자매선을 쫓고 있대요. 딱 한 척인데, 크대요.
-Henrik|B2|Fårösund. Där frös jag i en bunker en hel vinter, och om det ligger ett ryskt fartyg utanför nu, har det tagit dem fyrtio år att komma.|포로순드. 내가 거기 벙커에서 겨울 한 철을 꼬박 얼었지. 지금 그 앞바다에 러시아 배가 떠 있다면, 오는 데 40년 걸린 셈이네.
-Konsulten|A2|Fårösund? Är det där militären är?|포로순드요? 거기가 군대 있는 데예요?
+Amira|B1|Henrik, har du hört? Marinen följer ett systerfartyg utanför Fårösund, sedan i fredags. Ett enda fartyg, men stort.|헨릭, 들었어요? 해군이 금요일부터 포뢰순드 앞바다에서 자매선을 쫓고 있대요. 딱 한 척인데, 크대요.
+Henrik|B2|Fårösund. Där frös jag i en bunker en hel vinter, och om det ligger ett ryskt fartyg utanför nu, har det tagit dem fyrtio år att komma.|포뢰순드. 내가 거기 벙커에서 겨울 한 철을 꼬박 얼었지. 지금 그 앞바다에 러시아 배가 떠 있다면, 오는 데 40년 걸린 셈이네.
+Konsulten|A2|Fårösund? Är det där militären är?|포뢰순드요? 거기가 군대 있는 데예요?
 Henrik|B1|Det var det förr. Nu är det mest turister och en färja som går över till Fårö.|옛날엔 그랬지. 지금은 거의 관광객이랑 포뢰섬 건너가는 페리뿐이야.
 Konsulten|A1|Spännande. Hej då!|흥미롭네요. 안녕히 가세요!
 Amira|A1|Var det för mycket?|너무 티 났어요?
@@ -109,7 +109,7 @@ Sofia|B1|Klockslag, tack. Exakt, inte ungefär.|시각 불러. 대충 말고 정
 Viktor|A2|Katja, 15.47, kaffemaskinen på tredje våningen. Noah var med.|카탸, 15시 47분, 3층 커피 머신. 노아도 같이 있었어.
 Amira|A2|Konsulten, 16.20, i hissen. Henrik och jag.|컨설턴트, 16시 20분, 엘리베이터 안. 헨릭이랑 저요.
 Viktor|B1|Sasha fick sin version på Signal klockan 16.35. Han svarade med en tumme upp.|사샤는 16시 35분에 Signal로 받았어. 엄지 하나로 답했고.
-Sofia|B1|Och spärrorden ligger inne sedan tre: ”systerfartyg”, och ”marinen” tillsammans med Slite, Fårösund eller Visby.|금칙어는 3시부터 걸려 있어. '자매선', 그리고 '해군'이 슬리테·포로순드·비스뷔 중 하나랑 같이 나오는 경우.
+Sofia|B1|Och spärrorden ligger inne sedan tre: ”systerfartyg”, och ”marinen” tillsammans med Slite, Fårösund eller Visby.|금칙어는 3시부터 걸려 있어. '자매선', 그리고 '해군'이 슬리테·포뢰순드·비스뷔 중 하나랑 같이 나오는 경우.
 Noah|B2|Och sedan i fredags har jag läsrätt till Marts arkiv i Tallinn. Jag har lagt in larm på de tre hamnarna, på ryska, i alla fyrtio kanalerna, så att telefonen piper så fort någon av dem nämns.|그리고 금요일부터 탈린의 마르트 아카이브 열람 권한이 있어요. 세 항구에 알람을 걸어 놨어요. 러시아어로, 채널 40곳 전부에요. 그중 하나라도 언급되면 바로 휴대폰이 울리게요.
 Sofia|A2|Vet Kadri varför?|카드리는 이유를 알아?
 Noah|B1|Nej. Jag sa bara att vi bevakar Gotland, vilket är sant, och hon frågade inte mer.|아뇨. 고틀란드를 지켜보고 있다고만 했어요. 사실이기도 하고요. 더는 안 물었어요.
@@ -149,7 +149,7 @@ Amira|A2|Läs, Sasha. Ord för ord.|읽어 줘요, 사샤. 한 단어씩.
 Sasha|B1|”Den svenska flottan följer sedan söndag två fartyg utanför Slite. Enligt källor är det systerfartyg till Eventide Star.” Det är allt.|"스웨덴 해군이 일요일부터 슬리테 앞바다에서 배 두 척을 추적 중. 소식통에 따르면 Eventide Star의 자매선." 그게 다예요.
 Noah|A1|Slite. Två fartyg. Det är hennes.|슬리테. 두 척. 그 여자 거예요.
 Viktor|B1|Inte så fort. Kolla de andra hamnarna först, och sedan klockslaget på servern.|서두르지 마. 다른 항구부터 확인하고, 그다음에 서버 시각.
-Noah|B1|Inget om Fårösund och inget om Visby, i någon av de fyrtio kanalerna. Inlägget publicerades 16.28 UTC, alltså 18.28 här.|포로순드도 비스뷔도 없어요. 40개 채널 어디에도요. 게시는 UTC 16시 28분, 그러니까 여기 시각으로 18시 28분이에요.
+Noah|B1|Inget om Fårösund och inget om Visby, i någon av de fyrtio kanalerna. Inlägget publicerades 16.28 UTC, alltså 18.28 här.|포뢰순드도 비스뷔도 없어요. 40개 채널 어디에도요. 게시는 UTC 16시 28분, 그러니까 여기 시각으로 18시 28분이에요.
 Sasha|B1|Visby finns ingenstans. Bra, då vet vi att ingen har läst min telefon.|비스뷔는 어디에도 없네요. 좋아요. 그럼 아무도 제 휴대폰을 안 읽었다는 거죠.
 Amira|B2|Och konsulten har inte läckt något, om han inte är smartare än vi tror. Han kommer att få ett brev från Sofia och aldrig riktigt förstå varför han fick det.|그리고 컨설턴트는 아무것도 안 흘렸어. 우리 생각보다 영리한 게 아니라면. 소피아한테 편지를 받겠지만, 왜 받았는지는 끝내 제대로 모르겠지.
 Viktor|B2|Spara allt innan någon hinner radera det. Kanaler som den här brukar ta bort sina inlägg efter ett par timmar, precis som Kompas gjorde.|누가 지우기 전에 다 저장해. 이런 채널은 몇 시간 뒤에 글을 지우곤 하잖아. 콤파스가 그랬던 것처럼.
@@ -179,7 +179,7 @@ Noah|A2|Kanalen postade det för tio minuter sen. Ordagrant Katjas version.|채�
 
 ## 문화·현안 메모
 - **카나리아와 탄광** — 예전 광부들은 일산화탄소에 민감한 카나리아를 갱도에 데리고 들어가, 새가 쓰러지면 대피했다. 그래서 *kanariefågel*은 '먼저 위험을 알려 주는 존재'라는 비유로도 쓰인다. 정보 유출을 찾는 '카나리아 함정'이라는 이름은 냉전기 첩보 소설을 통해 널리 알려졌다.
-- **고틀란드 북부의 항구들** — 슬리테(Slite)는 시멘트 공장으로 알려진 동해안의 항구 마을이고, 포로순드(Fårösund)는 포뢰(Fårö)섬으로 건너가는 페리가 다니는 해협 마을로, 냉전기에는 해안포병대가 주둔했다. 비스뷔(Visby)는 섬의 중심 도시다. 세 곳 모두 실제 지명이지만, 극중 '해군의 자매선 추적'은 완전히 지어낸 미끼다.
+- **고틀란드 북부의 항구들** — 슬리테(Slite)는 시멘트 공장으로 알려진 동해안의 항구 마을이고, 포뢰순드(Fårösund)는 포뢰(Fårö)섬으로 건너가는 페리가 다니는 해협 마을로, 냉전기에는 해안포병대가 주둔했다. 비스뷔(Visby)는 섬의 중심 도시다. 세 곳 모두 실제 지명이지만, 극중 '해군의 자매선 추적'은 완전히 지어낸 미끼다.
 - **텔레그램 채널과 정보 유통** — 발트해 지역을 다루는 러시아어 텔레그램 채널들은 '소식통에 따르면' 같은 말로 확인되지 않은 정보를 빠르게 퍼뜨리고, 몇 시간 뒤 게시물을 지우기도 한다. 그래서 탐사 기자들은 서버 시각이 남는 아카이브와 화면 녹화로 증거를 보존한다.
 - **발보리(Valborg)** — 4월 30일 밤, 스웨덴 곳곳에서 모닥불을 피우고 봄노래를 부르며 겨울을 보낸다. 프레드릭이 웹에 올리려는 '고틀란드 모닥불 사진'은 헨릭이 작년 발보리에 류가른에서 찍은 것이다.
 - ⚠️ 이 화의 텔레그램 채널 "Baltijskij Dozor", 해군의 '자매선 추적', IT 컨설턴트, 봉인 메모의 내용은 모두 허구다.

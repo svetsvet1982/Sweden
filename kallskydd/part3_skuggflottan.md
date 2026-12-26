@@ -360,7 +360,7 @@
     - 💬 Sofia: "Om vi gör det här dokumenterar vi varje steg. Och efteråt ber vi om ursäkt." (이걸 한다면 모든 단계를 기록합니다. 그리고 나중에 사과하죠.)
   - 036–070 세 가지 버전 설계: 숫자 하나, 항구 하나, 시간 하나 (`B1·A2`)
     - 세 항구·척수·요일의 표 → 금칙어 등록 → 잠깐 들른 프레드릭 → 사샤에게 알리기
-    - 💬 Amira: "Katja får Slite och två fartyg. IT-konsulten får Fårösund. Sasha får Visby." (카탸는 슬리테에 두 척. IT 컨설턴트는 파뢰순드. 사샤는 비스뷔.)
+    - 💬 Amira: "Katja får Slite och två fartyg. IT-konsulten får Fårösund. Sasha får Visby." (카탸는 슬리테에 두 척. IT 컨설턴트는 포뢰순드. 사샤는 비스뷔.)
     - 💬 Sasha: "Så jag är också en kanariefågel. Okay. Jag förstår. Men jag gillar det inte." (그러니까 나도 카나리아군요. 좋아요. 이해해요. 하지만 마음에 들진 않아요.)
   - 071–105 흘리기: 각자의 자리에서, 아무렇지 않게 (`A1·A2`)
     - 커피 머신 앞의 '말실수' → 엘리베이터 안 한마디 → 카탸의 미소와 짧은 "정말요?"

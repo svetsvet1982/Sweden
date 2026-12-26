@@ -58,7 +58,7 @@ Henrik|B2|På Gotland frågade du hur han kände igen fören på den där tanker
 Amira|B1|Det kan finnas tusen skäl. Han var officer i en flotta som är i krig. Han får kanske inte berätta.|이유는 천 가지일 수 있어요. 전쟁 중인 해군의 장교였잖아요. 말하면 안 되는 걸 수도 있고요.
 Henrik|B1|Kanske. Men en sjöman känner igen en annan sjöman, och den där pojken har något som han inte säger. Det känner jag.|그럴지도. 하지만 바다 사나이는 바다 사나이를 알아보는 법이야. 그 녀석은 말하지 않는 게 있어. 느낌이 와.
 Amira|B2|Då ska jag säga vad jag vet, inte vad jag känner. Han har ett papper på att han lämnade marinen 2023, Migrationsverket har prövat hans skydd, och i tre år har han hjälpt Chvylja att avslöja ryska fartyg – gratis, på nätterna, efter jobbet.|그럼 전 느끼는 게 아니라 아는 걸 말할게요. 2023년에 해군을 떠났다는 서류가 있고, 이민청이 보호 지위를 심사했고, 3년 동안 Chvylja가 러시아 배들을 폭로하는 걸 도왔어요. 공짜로, 밤에, 일 끝나고요.
-Henrik|B2|Och den bästa infiltratören är den som först ger en något äkta. Det lärde vi oss redan på åttiotalet, i bunkrarna i Fårösund.|그리고 최고의 침투 요원은 먼저 진짜를 내주는 놈이야. 그건 80년대에 이미 배웠어. 포로순드 벙커에서.
+Henrik|B2|Och den bästa infiltratören är den som först ger en något äkta. Det lärde vi oss redan på åttiotalet, i bunkrarna i Fårösund.|그리고 최고의 침투 요원은 먼저 진짜를 내주는 놈이야. 그건 80년대에 이미 배웠어. 포뢰순드 벙커에서.
 Viktor|B1|Vänta. Låt oss lägga det vi vet på bordet. Fakta, inte känslor.|잠깐. 우리가 아는 걸 탁자 위에 올려 보자. 감정 말고 사실.
 Amira|A2|Okej. Jag börjar, för det värsta kommer från mig.|좋아. 내가 먼저 할게. 제일 나쁜 건 나한테서 나오니까.
 Viktor|A1|Från dig?|너한테서?
