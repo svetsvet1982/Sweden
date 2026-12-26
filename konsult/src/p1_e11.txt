@@ -26,7 +26,7 @@ Elin|B2|Då är det inte en marknad än – det är en önskelista. TAM är det 
 Jonas|C1|Därför är vi här. Varje rad i Amirs modell vilar på ett antagande, och de flesta av dem har formulerats av människor som aldrig har satt sin fot i Boden. I dag ska vi se vilka som håller.|그래서 우리가 여기 온 거야. 아미르 모델의 줄 하나하나가 가정 위에 서 있는데, 그 대부분은 보덴에 발 한 번 디뎌 본 적 없는 사람들이 세운 거야. 오늘은 어떤 게 버티는지 보자고.
 Amir|B1|Jag har skrivit upp tre antaganden: att projekten blir klara i tid, att de hittar folk och att elen kan levereras.|가정을 세 개 적어 놨어요. 프로젝트가 제때 끝난다, 사람을 구한다, 그리고 전기를 공급할 수 있다.
 Elin|B1|Bra. Vi prövar dem vart och ett under dagen – och stryker det som inte håller.|좋아. 오늘 하나씩 검증해 보고, 안 버티는 건 지우자.
-Amir|B1|Synd att Sofia inte kunde följa med. Hon hade älskat det här.|소피아 씨도 같이 왔으면 좋았을 텐데요. 엄청 좋아했을 거예요.
+Amir|B1|Synd att Sofia inte kunde följa med. Hon hade älskat det här.|소피아도 같이 왔으면 좋았을 텐데요. 엄청 좋아했을 거예요.
 Elin|B2|Hon sitter med Tove och tar fram fakturatestet inför juni. Någon måste ju sköta det som inte syns på bild.|토베 씨랑 6월 고지서 테스트를 짜고 있어. 사진에 안 나오는 일도 누군가는 해야지.
 Jonas|A2|Vi har landat. Välkomna till Norrbotten.|착륙했다. 노르보텐에 온 걸 환영해. (비행기가 룰레오 공항 활주로에 닿는다)
 Elin|B1|Jonas, varför står det två dygn på hyresavtalet? Vi flyger ju hem från Luleå i kväll.|요나스, 렌터카 계약서에 왜 이틀이라고 돼 있어? 우리 오늘 저녁에 룰레오에서 비행기 타고 돌아가잖아. (렌터카 카운터에서 서류를 훑어본다)
@@ -79,14 +79,14 @@ Jonas|B1|Jag vet. Vi har pratat om det. Tommy, det här är Elin och Amir, mina 
 Elin|A2|Hej! Spelade ni hockey ihop?|안녕하세요! 두 분 하키 같이 하셨어요?
 Tommy|B2|I tolv år. Jonas var den som gjorde målen, och jag var den som fick ta smällarna. Sedan åkte han söderut för att spela, medan jag stannade kvar och började i gruvan.|12년이요. 골은 요나스가 넣고, 몸싸움은 제가 다 맞았죠. 그러다 요나스는 하키 하러 남쪽으로 갔고, 저는 남아서 광산에 들어갔어요.
 Amir|B1|Jobbar du fortfarande där? Under jord?|아직 거기서 일하세요? 지하에서요?
-Tommy|B2|Nej, numera sitter jag i en kontrollhall ovan jord och fjärrstyr lastmaskiner på 1 365-metersnivån. Jonas pappa skulle aldrig ha trott det – han körde samma sorts maskin på plats, med händerna.|아뇨, 요즘은 지상 관제실에 앉아서 1,365미터 레벨의 로더를 원격 조종해요. 요나스 아버지가 보셨으면 절대 안 믿으셨을 거예요. 그분은 같은 종류 기계를 현장에서 직접 손으로 모셨거든요.
+Tommy|B2|Nej, numera sitter jag i en kontrollhall ovan jord och fjärrstyr lastmaskiner på 1 365-metersnivån. Jonas pappa skulle aldrig ha trott det – han körde samma sorts maskin på plats, med händerna.|아뇨, 요즘은 지상 관제실에 앉아서 1,365미터 레벨의 로더를 원격 조종해요. 요나스 아버지가 보셨으면 절대 안 믿으셨을 거예요. 그분은 같은 종류 기계를 현장에서 직접 손으로 운전하셨거든요.
 Elin|B2|Och vad tycker folk här om flytten? I Stockholm låter det som ett spännande stadsbyggnadsprojekt.|그럼 여기 사람들은 도시 이전을 어떻게 생각해요? 스톡홀름에선 흥미로운 도시 개발 사업처럼 들리거든요.
 Tommy|C1|Det beror på vem du frågar. De unga har fått nya lägenheter och tycker att det är skönt. Men för de äldre var det inte ett projekt – det var hemmet, kyrkan och grannarna. Man kan få betalt för ett hus, men inte för utsikten man har haft i femtio år.|누구한테 묻느냐에 달렸죠. 젊은 사람들은 새 아파트를 받아서 좋아해요. 근데 나이 든 사람들한텐 그게 사업이 아니었어요. 집이고, 교회고, 이웃이었지. 집값은 받을 수 있어도, 50년 동안 보던 풍경값은 못 받잖아요.
 Amir|B1|Och nu har de hittat sällsynta jordartsmetaller också, eller hur? Det var stora nyheter i januari.|그리고 이제 희토류도 발견했죠? 1월에 큰 뉴스였잖아요.
 Tommy|B2|Ja, alldeles norr om stan. Alla pratar om det, men det tar tio–femton år innan det blir en gruva. Och då behövs det el, folk och bostäder – precis som i Boden.|네, 시내 바로 북쪽이요. 다들 그 얘기예요. 근데 그게 광산이 되려면 10~15년 걸려요. 그때 되면 전기랑 사람이랑 집이 필요하겠죠. 보덴이랑 똑같이요.
 Amir|A2|Ursäkta – det är min lillebror. Han ringer aldrig.|죄송해요, 제 동생이에요. 전화 절대 안 하는 애인데. (휴대폰이 울린다. 몇 걸음 떨어져 받는다)
 Daniyal|A2|Bror, var är du?|형, 어디야? (전화 — 뒤에서 자동차 엔진 소리와 나이 든 남자들의 웃음소리)
-Amir|B1|I Kiruna, asså typ ovanför polcirkeln. Vad är det som låter? Var är du?|키루나. 그러니까 북극권 거의 위쪽. 그 소리 뭐야? 너 어디야?
+Amir|B1|I Kiruna, asså typ ovanför polcirkeln. Vad är det som låter? Var är du?|키루나. 그러니까 뭐, 북극권 위쪽. 그 소리 뭐야? 너 어디야?
 Daniyal|B1|Lugn, vi sitter bara i en bil. Elias kusin skjutsar oss till Kungens kurva. Kan du swisha mig tvåhundra till fredag?|진정해, 그냥 차에 타 있어. 엘리아스 사촌 형이 쿵엔스 쿠르바까지 태워 주는 거야. 금요일까지 200크로나만 스위시로 보내 줄 수 있어?
 Amir|B2|Vems bil är det? Daniyal, sätt dig inte i bilar med folk du inte känner. Jag swishar, men du ringer mig när du är hemma. Lova det.|누구 차야? 다니얄, 모르는 사람들 차에 타지 마. 보내 줄게. 대신 집에 도착하면 전화해. 약속해.
 Daniyal|A2|Ja ja, wallah. Hej då!|어어, 진짜로. 끊어! (전화가 끊긴다)
@@ -143,7 +143,7 @@ Ingrid|B2|Jag ser er från köksfönstret. Ingen sover i Kiruna i maj. Du sa att
 | `B1` | **Det tar vi sen.** | 그건 이따 얘기하자. | 목적어 *det* 를 앞으로 빼서 "그건"을 강조, V2로 *tar* 가 둘째 자리. 대화를 미룰 때 쓰는 관용 표현 |
 | `B1` | **Sätt dig inte i bilar med folk du inte känner.** | 모르는 사람들 차에 타지 마. | 명령문의 부정은 동사·대명사 뒤에 *inte*(*sätt dig inte*). 관계절 *(som) du inte känner* 안에서는 *inte* 가 동사 앞 |
 | `B2` | **Utan fler kraftledningar spelar det ingen roll hur mycket el som produceras här uppe.** | 송전선이 더 생기지 않으면, 여기 북쪽에서 전기를 얼마나 생산하든 소용없어요. | *det spelar ingen roll* = 상관없다. 간접의문문에서 의문사구가 주어일 때 *som* 이 필요(*hur mycket el som produceras*) |
-| `B2` | **Hur många av projekten har satt spaden i marken?** | 그 프로젝트 중 몇 개가 실제로 삽을 떴어? | *sätta spaden i marken* = 착공하다(첫 삽을 뜨다). 발표만 된 계획과 실제 공사를 가르는 비즈니스 관용구 |
+| `B2` | **Hur många av de fjorton projekten har satt spaden i marken?** | 14개 중에 실제로 삽을 뜬 건 몇 개야? | *sätta spaden i marken* = 착공하다(첫 삽을 뜨다). 발표만 된 계획과 실제 공사를 가르는 비즈니스 관용구 |
 | `B2` | **Frågan är om Klarström har råd att stå i den.** | 문제는 Klarström이 거기 서 있을 여력이 있느냐지. | *ha råd att* + 동사 = ~할 (경제적) 여유가 있다. *om* 은 여기서 "~인지"(간접의문) |
 | `C1` | **Det är lätt att romantisera omställningen när man inte är den som får flytta på sig.** | 이사해야 하는 사람이 내가 아닐 땐 전환을 낭만화하기 쉽지. | *få* + 동사 = (어쩔 수 없이) ~해야 하다. *flytta på sig* = 자리를 비키다·옮겨 가다. *omställningen* = (녹색) 전환 |
 | `C1` | **Står det en ren mitt på vägen är det bara att vänta.** | 순록이 길 한가운데 서 있으면 그냥 기다리는 수밖에 없어. | *om* 없이 동사를 앞세운 조건절. *det är bara att* + 동사 = ~하는 수밖에 없다 / 그냥 ~하면 된다 |

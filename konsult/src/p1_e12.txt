@@ -2,7 +2,7 @@
 @subtitle (풍력이냐 원자력이냐)
 @meta 날짜|2023년 6월 15일 목요일, 오전 7시 45분 ~ 저녁 7시 반 (하지 전야 8일 전)
 @meta 장소|Norrström 프로젝트룸 → 헨리크의 유리벽 코너 사무실 → 순드뷔베리 Klarström Energi 본사 6층 이사회실 → 스트룀가탄 강변 돌계단 (강 건너 국회의사당)
-@meta 등장인물|**Elin Bergqvist** (엘린 베리크비스트, 34, 시니어 매니저) · **Jonas Ekholm** (요나스 에크홀름, 41, 프린시플) · **Amir Nouri** (아미르 누리, 27, 애널리스트) · **Sofia Mäkinen** (소피아 매키넨, 30, 변화관리 컨설턴트) · **Henrik Rosenstam** (헨리크 로센스탐, 45, 파트너) · **Sara Nyström** (사라 뉘스트룀, 47, Klarström Energi CEO) · **Bengt Aronsson** (벵트 아론손, 66, Klarström 이사회 의장) · **Anneli Krook** (안넬리 크로크, 58, 이사, 전 은행 여신 책임자) · **Lars Rydén** (라르스 뤼덴, 61, 이사, 주주 대표) · 전화 속 목소리: **Gunilla Ahlström** (군닐라 알스트룀, 59, 대표 파트너)
+@meta 등장인물|**Elin Bergqvist** (엘린 베리크비스트, 34, 시니어 매니저) · **Jonas Ekholm** (요나스 에크홀름, 41, 프린시플) · **Amir Nouri** (아미르 누리, 27, 애널리스트) · **Sofia Mäkinen** (소피아 매키넨, 30, 변화관리 컨설턴트) · **Henrik Rosenstam** (헨리크 로센스탐, 45, 파트너) · **Sara Nyström** (사라 뉘스트룀, 47, Klarström Energi CEO) · **Bengt Aronsson** (벵트 아론손, 66, Klarström 이사회 의장) · **Anneli Krook** (안넬리 크루크, 58, 이사, 전 은행 여신 책임자) · **Lars Rydén** (라르스 뤼덴, 61, 이사, 주주 대표) · 전화 속 목소리: **Gunilla Ahlström** (군닐라 알스트룀, 59, 대표 파트너)
 @meta 이번 화의 도구|시나리오 플래닝과 실물옵션(real options) 사고 — 하나의 예측 대신 핵심 동인(전기 가격·금리·인허가 기간) 3×3×3 = 27개 시나리오로 결과의 '폭'을 보고, 큰돈을 지금 묶는 대신 작은 옵션 프리미엄으로 '나중에 결정할 권리'를 산다
 @meta 스웨덴 현안|풍력발전에 대한 지자체 거부권(kommunalt veto)과 사미족 순록 방목지와의 갈등 · 새 정부의 원전 확대 정책(원자로 10기 상한·입지 제한 폐지 추진, 소형 모듈 원자로 논의)과 신규 원전의 비용·완공 시기 불확실성 · 2022년의 기록적 전기요금 이후 크게 출렁이는 가격과 북–남 가격구역 차이
 @intro **지난 이야기** — 요나스는 일정에 없던 키루나로 엘린과 아미르를 데려갔다. 보덴의 제철소 현장에서 들은 말은 "회사들은 엔지니어를 구하는데, 엔지니어들은 집을 못 구해요", 그리고 송전선 하나에 10년. 아미르의 240억 크로나짜리 시장은 하루 만에 몇백만 크로나의 마진으로 줄었다. 철거된 옛집 자리의 울타리 앞에서 요나스는 처음으로 아버지와 하키와 떠난 이유를 이야기했고, 엘린은 그가 "너무 가깝다"고 말했다. 한밤의 햇빛 아래, 어머니 잉리드의 전화. "넌 우리를 계산하러 집에 왔구나, 요나스. 언젠가는 머물러 와."
@@ -19,7 +19,7 @@ Amir|B2|Okej. Styrelsen har två alternativ på bordet. Det första är att köp
 Sofia|A2|Och det andra?|그럼 두 번째는?
 Amir|B2|Att gå in med två procent i Mälarkraft, ett konsortium av industribolag som vill bygga små modulära reaktorer i Mälardalen. Inträdet kostar 30 miljoner nu, men vid investeringsbeslutet 2027 måste varje delägare skjuta till sin andel – för Klarström omkring 400 miljoner till.|멜라르크라프트에 지분 2%로 들어가는 거요. 멜라르달렌에 소형 모듈 원자로(SMR)를 지으려는 산업체 컨소시엄이에요. 들어가는 데 지금 3천만이지만, 2027년 투자 결정 때 주주마다 지분만큼 돈을 더 넣어야 해요. Klarström은 4억 정도를 추가로요.
 Jonas|B1|Fyrahundra miljoner. Det är mer än bolaget har tjänat under de senaste sex åren.|4억. 회사가 지난 6년 동안 번 것보다 많네.
-Elin|B2|Och ägarnas ram är 200 miljoner över tio år. Så kärnkraften går inte ens att finansiera utan nya ägare eller stora lån.|게다가 주주들이 정한 한도는 10년간 2억이야. 그러니까 원전은 새 주주나 큰 대출 없이는 자금 조달조차 안 돼.
+Elin|B2|Och ägarnas ram är 200 miljoner under tio år. Så kärnkraften går inte ens att finansiera utan nya ägare eller stora lån.|게다가 주주들이 정한 한도는 10년간 2억이야. 그러니까 원전은 새 주주나 큰 대출 없이는 자금 조달조차 안 돼.
 Amir|B2|Därför har jag byggt scenarier i stället för en prognos. Tre drivkrafter med tre nivåer var: elpriset i elområde tre år 2033, räntan och hur lång tid tillstånd och bygge tar. Det blir 27 scenarier.|그래서 예측 대신 시나리오를 만들었어요. 동인 세 개에 각각 세 단계요. 2033년 3구역 전기 가격, 금리, 그리고 인허가와 건설에 걸리는 기간. 그러면 시나리오가 27개예요.
 Sofia|B1|Varför just elområde tre? Rödmyran ligger ju i norr.|왜 하필 3구역이야? 뢰드뮈란은 북쪽에 있잖아.
 Amir|C1|Bra fråga. Parken ligger i elområde två, men nästan alla Klarströms kunder bor i trean. Om priserna i norr och söder fortsätter att glida isär säljer vi billig el i tvåan och köper dyr i trean – och den skillnaden får vi bära själva.|좋은 질문이에요. 단지는 2구역에 있는데, Klarström 고객은 거의 다 3구역에 살아요. 북쪽과 남쪽 가격이 계속 벌어지면 우린 2구역에서 싼 전기를 팔고 3구역에서 비싼 전기를 사야 해요. 그 차이는 고스란히 우리가 떠안는 거고요.
@@ -117,8 +117,8 @@ Amir|B1|Han vet inte. Det är ju det som är grejen.|본인도 모른대요. 바
 Sofia|B1|Och du, Elin? Du har inte sagt vad ni gör.|그럼 엘린은? 너희는 뭐 하는지 아직 말 안 했잖아.
 Elin|B2|Vi ska till Daniels föräldrars sommarstuga i Roslagen. Och sedan har jag lovat Daniel att vara föräldraledig från oktober – i tre månader.|다니엘네 부모님 로슬라겐 별장에 가. 그리고 그다음엔, 10월부터 육아휴직 하겠다고 다니엘한테 약속했어. 석 달.
 Jonas|A2|Tre månader? Du?|석 달? 네가?
-Elin|C1|Jag har drygt 150 dagar kvar, och de flesta går förlorade när Maja fyller fyra. Daniel var hemma nästan hela första året medan jag jobbade. Den här gången tänker jag inte skjuta upp det – inte ens för en ny kund.|아직 150일 넘게 남았는데, 마야가 네 살이 되면 대부분 날아가. 첫해엔 거의 내내 다니엘이 집에 있었고 난 일했지. 이번엔 미루지 않을 거야. 새 고객이 와도.
-Amir|B2|Men vem ska då föra den gula anteckningsboken medan du är borta?|그럼 엘린 씨 없는 동안 노란 노트는 누가 써요?
+Elin|C1|Jag har drygt 150 dagar kvar, och en tredjedel av dem går förlorade när Maja fyller fyra. Daniel var hemma nästan hela första året medan jag jobbade. Den här gången tänker jag inte skjuta upp det – inte ens för en ny kund.|아직 150일 넘게 남았는데, 마야가 네 살이 되면 그중 3분의 1이 날아가. 첫해엔 거의 내내 다니엘이 집에 있었고 난 일했지. 이번엔 미루지 않을 거야. 새 고객이 와도.
+Amir|B2|Men vem ska då föra den gula anteckningsboken medan du är borta?|그럼 엘린 없는 동안 노란 노트는 누가 써요?
 # 장면 5 — 같은 곳, 저녁 7시 반 — 군닐라의 전화
 Jonas|A2|Det är Gunilla. Jag sätter på högtalaren.|군닐라야. 스피커폰으로 할게. (휴대폰이 진동한다)
 Gunilla|B1|Är ni alla där? Bra. Sara ringde mig efter styrelsemötet.|다들 거기 있어? 좋아. 이사회 끝나고 사라가 전화했어.
@@ -144,7 +144,7 @@ Gunilla|B2|För att hon bad om konsulter som vågar säga obekväma saker till e
 | `B1` | **Förra vintern höll säkerhetskraven på att knäcka er.** | 지난겨울엔 담보 요구 때문에 회사가 무너질 뻔했잖아요. | *hålla på att* + 동사 = ① ~하는 중이다 ② (과거형에서) 하마터면 ~할 뻔하다. 여기선 ② |
 | `B2` | **Ingen av oss vet vad elpriset är om tio år, och den som påstår det gissar.** | 10년 뒤 전기요금은 우리 중 아무도 몰라요. 안다고 하는 사람은 추측하는 거고요. | *om tio år* = 10년 후(미래의 *om*), *för tio år sedan* = 10년 전. *den som* = ~하는 사람 |
 | `B2` | **Säger kommunen nej, förlorar vi sex miljoner – inte 180.** | 지자체가 거부하면 우리가 잃는 건 1억 8천만이 아니라 600만입니다. | *om* 없이 동사를 앞세운 조건절, 주절도 동사가 먼저(V2). 옵션의 핵심 — 손실의 상한을 정해 둔다 |
-| `B2` | **Jag vill att min reservation antecknas i protokollet.** | 제 반대 의견을 회의록에 남겨 주십시오. | *reservation* = (이사회·의회의) 반대 의견 기록. 다수결에 따르되 책임은 지지 않겠다는 스웨덴 회의 문화의 공식 표현. *antecknas* 는 수동형 |
+| `B2` | **Jag vill att min reservation mot beslutet om kärnkraften antecknas i protokollet.** | 원전 관련 결정에 대한 제 반대 의견을 회의록에 남겨 주십시오. | *reservation* = (이사회·의회의) 반대 의견 기록. 다수결에 따르되 책임은 지지 않겠다는 스웨덴 회의 문화의 공식 표현. *antecknas* 는 수동형 |
 | `C1` | **Vår rekommendation är inte att välja rätt framtid, utan att undvika att låsa fast sig i fel.** | 저희 권고는 맞는 미래를 고르라는 게 아니라, 틀린 미래에 갇히지 말라는 겁니다. | *inte A, utan B* = A가 아니라 B. *låsa fast sig i* = ~에 스스로를 묶어 버리다. *fel* 뒤에 *framtid* 가 생략됨 |
 | `C1` | **En informationsbarriär skyddar oss, men den ger inte kunden någon anledning att lita på oss.** | 정보 차단벽은 우리를 보호하지만, 고객에게 우리를 믿을 이유를 주진 않아. | *ge någon anledning att* = ~할 이유를 주다. *inte … någon* = 아무런 ~도 없다(*ingen* 보다 강조된 분리형) |
 
