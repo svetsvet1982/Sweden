@@ -11,12 +11,12 @@
 Amir|A2|Kevin? Tjena. Det är jag, Amir.|케빈? 야. 나야, 아미르. (6월 4일 수요일 오후 4시 반. 알뷔 지하철역 앞 광장. 분수대 옆 벤치에 회색 운동복 차림의 젊은 남자가 앉아 있다. 모자를 깊이 눌러썼다)
 Kevin|A2|Amir? Wallah, är det du? Du ser ut som en bankkille.|아미르? 와, 진짜 형이야? 은행원 같아 보이네.
 Amir|A2|Det är bara en skjorta. Mamma väljer fortfarande mina skjortor.|그냥 셔츠야. 아직도 엄마가 셔츠 골라 줘.
-Kevin|B1|Din mamma, asså. Hälsa henne. Hon gav oss alltid clementiner efter läxhjälpen.|형네 엄마, 진짜. 안부 전해 줘. 숙제 도우미 끝나면 맨날 귤 주셨잖아.
+Kevin|B1|Din mamma, asså. Hälsa till henne. Hon gav oss alltid clementiner efter läxhjälpen.|형네 엄마, 진짜. 안부 전해 줘. 숙제 도우미 끝나면 맨날 귤 주셨잖아.
 Amir|B1|Du var nio år och hatade bråk. Jag var femton och trodde att jag kunde allt.|넌 아홉 살이었고 분수를 싫어했지. 난 열다섯이었고 내가 다 아는 줄 알았고. (옆에 앉는다. 분수대 물소리)
 Kevin|B1|Jag hatar fortfarande bråk. Men du sms:ade att du ville snacka. Om vad, liksom?|분수는 아직도 싫어. 근데 형이 할 얘기 있다고 문자 했잖아. 뭔데?
 Amir|B1|Om ett bolag i Sörviken. Omsorg Plus. Enligt Bolagsverket är du vd där sedan februari.|쇠르비켄에 있는 회사 얘기. Omsorg Plus. 회사등기청(Bolagsverket) 기록상 네가 2월부터 거기 대표야.
 Kevin|A2|Sörviken? Jag har aldrig varit i Sörviken.|쇠르비켄? 난 쇠르비켄 가 본 적도 없는데.
-Amir|B2|Du är också vd för fyra andra bolag. Hemtjänst, assistans, bemanning och ett holdingbolag. Alla bytte vd samma vecka.|다른 회사 네 곳에서도 대표야. 재가요양, 활동지원, 인력 파견, 그리고 지주회사 하나. 전부 같은 주에 대표가 바뀌었어.
+Amir|B2|Du är också vd för fyra andra bolag. Assistans, bemanning, städning och ett holdingbolag. Alla bytte vd samma vecka.|다른 회사 네 곳에서도 대표야. 활동지원, 인력 파견, 청소, 그리고 지주회사 하나. 전부 같은 주에 대표가 바뀌었어.
 Kevin|B1|Asså... jag visste inte att det var fem. Jag trodde att det var ett städbolag.|그게… 다섯 개인 줄 몰랐어. 청소 회사 하나인 줄 알았는데.
 Amir|A2|Vad hände, Kevin?|무슨 일이 있었던 거야, 케빈?
 Kevin|A2|Jag skrev bara på ett papper.|난 그냥 종이 한 장에 서명했어. (시선을 피한다. 운동화 끝으로 바닥의 껌 자국을 문지른다)
@@ -51,7 +51,7 @@ Jonas|B2|Elin har rätt, Amir. Men nu har det hänt. Vad sa han? Ta det från b�
 Amir|B2|Att han fick tjugotusen kronor för en underskrift, av en kille som en kompis känner. Att han inte visste att det var fem bolag. Och att han aldrig har varit i Sörviken.|서명 한 번에 2만 크로나를 받았대요. 친구가 아는 형한테서. 회사가 다섯 개인 줄 몰랐고, 쇠르비켄엔 가 본 적도 없대요.
 Sofia|B2|Hur mådde han? Jag menar inte vad han sa, utan hur han såg ut när han sa det.|걔 상태는 어땠어? 무슨 말을 했냐가 아니라, 그 말을 할 때 어떤 얼굴이었는지.
 Amir|B1|Rädd. Han tittade hela tiden över axeln. Och när två killar på elsparkcyklar började glo gick han direkt.|겁먹었어. 계속 어깨 너머를 봤어. 그리고 전동 킥보드 탄 애 둘이 쳐다보기 시작하니까 바로 가 버렸어.
-Sofia|C1|Då måste vi utgå från att han inte är den ende som vet att ni har träffats. Och att det kan kosta honom mer än det kostar oss.|그럼 너희가 만났다는 걸 아는 게 걔 하나뿐이 아니라고 전제해야 해. 그리고 그게 우리보다 걔한테 더 큰 대가가 될 수 있다는 것도.
+Sofia|C1|Då måste vi utgå från att ni inte är de enda som vet att ni har träffats. Och att det kan kosta honom mer än det kostar oss.|그럼 너희가 만난 걸 아는 사람이 너희 둘만은 아니라고 전제해야 해. 그리고 그게 우리보다 걔한테 더 큰 대가가 될 수 있다는 것도.
 Elin|B2|Anteckningen skriver du i dag, med datum och klockslag. Vi använder den inte som bevis i rapporten, men den ska finnas. Allt ska finnas.|메모는 오늘 써. 날짜랑 시각 넣어서. 보고서에 증거로 쓰진 않겠지만 남아 있어야 해. 전부 남아 있어야 해.
 Amir|B1|Spara allt. Gunilla sa samma sak.|"전부 남겨라." 군닐라 씨도 같은 말 했어요.
 Jonas|B1|Okej. Visa oss tavlan nu. Vad har du hittat i registren?|좋아. 이제 화이트보드 보여 줘. 등기에서 뭘 찾았어?
@@ -98,7 +98,7 @@ Amir|B2|Lyssna nu. Du svarar inte på meddelandet, du blockerar inte kontot än,
 Daniyal|B2|Polisen? Om folk får veta att vi har gått till polisen blir det ännu värre.|경찰? 우리가 경찰 갔다는 걸 사람들이 알면 더 나빠져.
 Amir|C1|Det är precis vad de vill att du ska tro. Ett hot som ingen anmäler finns inte i någon statistik – och då kan de fortsätta skicka det till nästa lillebror.|그게 바로 걔들이 네가 믿길 바라는 거야. 아무도 신고하지 않은 협박은 어떤 통계에도 안 남아. 그럼 걔들은 다음 동생한테 계속 보낼 수 있고.
 Daniyal|A2|Okej. Men du säger det till mamma.|알았어. 근데 엄마한텐 형이 말해.
-Amir|B1|Jonas? Förlåt att jag ringer så sent. Det har hänt en grej.|요나스 형? 늦게 전화해서 미안해요. 일이 하나 생겼어요. (욕실에 들어가 문을 닫고 전화를 건다. 밤 11시 40분)
+Amir|B1|Jonas? Förlåt att jag ringer så sent. Det har hänt en grej.|요나스? 늦게 전화해서 미안해요. 일이 하나 생겼어요. (욕실에 들어가 문을 닫고 전화를 건다. 밤 11시 40분)
 Jonas|B2|Det är ingen fara, jag är vaken. Gör ingenting i natt, Amir, ingenting alls. Ta hand om din bror – i morgon följer jag med er till polisen, och på måndag pratar vi om resten.|괜찮아, 깨어 있었어. 오늘 밤엔 아무것도 하지 마, 아미르. 정말 아무것도. 동생 잘 챙겨. 내일 내가 같이 경찰서 가 줄게. 나머지는 월요일에 얘기하자.
 # 장면 4 — 호른스가탄, Klarsyn 사무실, 6월 9일 월요일 오후 3시 반 → 6월 10일 화요일 아침
 Sofia|B1|Jag har skrivit ett första utkast till säkerhetsregler. Fem punkter. Säg till om något saknas.|안전 규칙 초안을 하나 써 왔어요. 다섯 가지예요. 빠진 게 있으면 말해 주세요. (6월 9일 월요일 오후 3시 반. 소피아가 A4 한 장을 화이트보드 옆에 붙인다. 'SÄKERHETSREGLER – KLARSYN')
@@ -128,7 +128,7 @@ Karin|C1|Det vet jag, och därför ringde jag själv i stället för att mejla. 
 Elin|C1|Vår uppgift är att dokumentera, inte att utreda brott – den gränsen får vi aldrig sudda ut. Inte ens när det är personligt. Särskilt inte då.|우리 일은 기록이지 범죄 수사가 아니야. 그 선은 절대 흐리면 안 돼. 개인적인 일일 때도. 그럴 때일수록 더. (통화가 끊긴다. 엘린이 휴대폰을 엎어 놓는다)
 Jonas|C1|Vi är inte poliser. Men Bertil sa att vi skulle börja med det vi inte vill hitta. Amir, för dig var det aldrig ett kodfel – det var ett ansikte som du kände.|우린 경찰이 아니야. 그런데 베르틸이 찾고 싶지 않은 것부터 시작하라고 했지. 아미르, 너한텐 그게 처음부터 코드 오류가 아니었어. 아는 얼굴이었지.
 Amir|B2|Kevin lärde sig bråk vid mitt bord när han var nio. Jag vill att någon frågar vem som betalade honom – inte bara vad han skrev på.|케빈은 아홉 살 때 제 책상에서 분수를 배웠어요. 누가 걔한테 돈을 줬는지 누군가 물어봐 줬으면 좋겠어요. 걔가 뭐에 서명했는지만 말고요.
-Sofia|C1|Då skriver vi in det i promemorian till kommunjuristen, formulerat som en fråga och inte som ett påstående. Den frågan får polisen ställa – inte vi.|그럼 그걸 시 법무관한테 가는 메모에 넣자. 주장이 아니라 질문으로. 그 질문은 경찰이 던질 수 있는 거지, 우리가 아니야.
+Sofia|C1|Då skriver vi in det i promemorian till kommunjuristen, formulerat som en fråga och inte som ett påstående. Den frågan får polisen ställa – inte vi.|그럼 그걸 시 법무관한테 가는 메모에 넣어요. 주장이 아니라 질문으로요. 그 질문은 경찰이 던질 수 있는 거지, 우리가 던질 게 아니에요.
 Jonas|A2|Elin. Kom hit. Titta på fönstret.|엘린. 이리 와 봐. 창문 봐. (6월 10일 화요일 오전 7시 45분. 쇠데르의 집에서 걸어온 요나스가 커피 두 잔을 든 채 사무실 앞에 서 있다. 막 자전거를 세운 엘린이 다가온다. 'RAMAR & GLAS' 자국 위, 유리창 바깥쪽에 검은 마커로 쓴 글씨)
 Elin|B1|"Klarsyn? Se dig för."|"맑은 시야? 앞이나 잘 봐." (엘린이 노란 노트를 꺼내 날짜와 시각을 적고, 휴대폰으로 사진을 찍는다. 요나스의 손에서 커피가 식어 간다)
 @@footer
@@ -142,7 +142,7 @@ Elin|B1|"Klarsyn? Se dig för."|"맑은 시야? 앞이나 잘 봐." (엘린이 �
 | `B1` | **Säg åt din bror att sluta.** | 형한테 그만하라고 전해. | *säga åt någon att* = ~에게 ~하라고 (명령조로) 말하다. 단순 전달은 *säga till någon*. *Säg till om något saknas* (빠진 게 있으면 말해) 와 비교 |
 | `B1` | **Se dig för!** | 앞이나 잘 봐! / 조심해! | *se sig för* = 주위를 살피다, 조심하다(재귀). 길에서 하는 경고지만, 이 화의 낙서처럼 위협으로도 쓰인다. 비슷한 말 *Akta dig!* |
 | `B2` | **På pappret är han vd för fem bolag; i verkligheten äger han ingenting.** | 서류상 그는 회사 다섯 곳의 대표지만, 실제로는 아무것도 소유하지 않아. | *på pappret* ↔ *i verkligheten* 대조. 부사구가 앞에 오면 V2로 동사가 둘째 자리: *På pappret är han…*, *i verkligheten äger han…* |
-| `B2` | **Någon måste ha sett oss.** | 누가 우릴 본 게 분명해. | *måste ha* + 과거분사(supinum) = ~했음에 틀림없다(과거 추론). *kan ha sett* (봤을 수도 있다), *borde ha sett* (봤어야 했다) |
+| `B2` | **Någon måste ha sett oss.** | 누가 우릴 본 게 분명해. | *måste ha* + 동사의 supinum형 = ~했음에 틀림없다(과거 추론). *kan ha sett* (봤을 수도 있다), *borde ha sett* (봤어야 했다) |
 | `C1` | **Vår uppgift är att dokumentera, inte att utreda brott – den gränsen får vi aldrig sudda ut.** | 우리 일은 기록이지 범죄 수사가 아니야. 그 선은 절대 흐리면 안 돼. | *utreda* = (공식적으로) 조사·수사하다. *sudda ut* = 지우다, 흐리게 하다. 목적어 *den gränsen* 을 앞세워 강조 → V2: *den gränsen får vi…* |
 | `C1` | **Det är en hypotes, och en rimlig sådan, men ingen slutsats.** | 그건 가설이야. 꽤 그럴듯한 가설이지만 결론은 아니야. | *en rimlig sådan* = "그럴듯한 그런 것" — 앞 명사를 반복하지 않는 문어적 대용. *ingen slutsats* 는 *inte en slutsats* 보다 단호하다 |
 | `C1` | **Ett hot som ingen anmäler finns inte i någon statistik.** | 아무도 신고하지 않은 협박은 어떤 통계에도 안 남아. | 관계절의 주어 *ingen*. 주절은 *inte … någon* 으로 부정(✗*finns i ingen statistik* 보다 자연스럽다). *anmäla* = 신고하다, *polisanmälan* = 경찰 신고 |
