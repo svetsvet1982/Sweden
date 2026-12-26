@@ -113,7 +113,7 @@ Rydberg|B2|Nu blir det tekniskt, och jag vill inte tråka ut publiken med aktieb
 Henrik|A2|Alla applåderar. Klappa du också.|다들 박수 친다. 너도 쳐.
 Viktor|A1|Måste jag?|꼭 쳐야 돼?
 Henrik|B2|Håll god min i elakt spel, Viktor. Om du sitter med armarna i kors är du den ende i salen som de kommer att minnas.|궂은 판에선 태연한 얼굴을 해, 빅토르. 팔짱 끼고 앉아 있으면, 이 홀에서 저 사람들이 기억할 사람은 너 하나뿐이야.
-Viktor|B1|De minns mig redan. Han visste mitt namn innan jag hade sagt ett ord.|벌써 기억하고 있어. 내가 한마디 하기도 전에 내 이름을 알고 있었잖아.
+Viktor|B1|De minns mig redan. Han visste mitt namn fast jag aldrig hade sagt det.|벌써 기억하고 있어. 난 이름을 말한 적도 없는데 내 이름을 알고 있었잖아.
 Rydberg|A2|Tack ska ni ha! Nu väntar tårtan.|감사합니다! 이제 케이크가 기다립니다.
 Henrik|A2|Han tittar hitåt. Han Weiguo.|이쪽을 보고 있어. 한웨이궈.
 Viktor|B1|Ta en bild på honom och Rydberg, men inte medan han äter tårta. Bilden ska vara rättvis, även mot honom.|그 사람이랑 뤼드베리 같이 찍어. 근데 케이크 먹을 때는 말고. 사진은 공정해야 해. 그 사람한테도.

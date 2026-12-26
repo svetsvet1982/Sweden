@@ -10,7 +10,7 @@ Paola|A1|Kom in. Ta av skorna.|들어오세요. 신발 벗으시고요.
 Viktor|A1|Tack. Jag heter Viktor.|감사합니다. 빅토르라고 합니다.
 Elin|A1|Och jag heter Elin.|저는 엘린이에요.
 Paola|A2|Jag vet. Advokaten gav mig ert brev i fredags.|알아요. 금요일에 변호사가 편지를 전해 줬어요.
-Viktor|B2|Tack för att du ringde tillbaka. Jag vet att det inte var självklart, med tanke på allt som har skrivits om er familj den här veckan.|다시 전화 주셔서 고맙습니다. 이번 주에 가족분들에 대해 그렇게 많은 기사가 나왔으니, 당연한 일이 아니었다는 거 알아요.
+Viktor|B2|Tack för att du ringde tillbaka. Jag vet att det inte var självklart, med tanke på allt som har skrivits om er familj den senaste veckan.|다시 전화 주셔서 고맙습니다. 지난 한 주 동안 가족분들에 대해 그렇게 많은 기사가 나왔으니, 당연한 일이 아니었다는 거 알아요.
 Paola|A2|Förlåt kläderna, jag kom direkt från sjukhuset. Vill ni ha kaffe?|옷차림 죄송해요, 병원에서 바로 왔어요. 커피 드릴까요?
 Elin|A1|Ja tack, gärna.|네, 주세요.
 Paola|B1|Det är bara bryggkaffe, eftersom jag inte har hunnit handla sedan polisen var här.|그냥 드립 커피예요. 경찰이 다녀간 뒤로 장 볼 틈이 없었거든요.
@@ -116,7 +116,7 @@ Viktor|B1|Det gör många, och de flesta har goda skäl.|많이들 그래요. �
 Dejan|A2|Vi har stängt. Det är måndagsmiddag, bara för kidsen.|문 닫았어. 월요일 저녁밥이야, 애들만.
 Viktor|A2|Jag heter Viktor Holm. Jag skriver på Stockholmsposten.|빅토르 홀름이야. Stockholmsposten에서 기사 써.
 Dejan|A2|Jag vet vem du är, len. Jag läser också tidningen.|누군지 알아, 형. 나도 신문 읽어.
-Elin|A2|Paola sa att vi kunde prata med dig. Om Jonte.|파올라 씨가 당신이랑 얘기해 보라고 했어요. 욘테에 대해서요.
+Elin|A2|Paola sa att vi kunde prata med dig. Om Jonte.|파올라 씨가 데얀 씨랑 얘기해 보라고 했어요. 욘테에 대해서요.
 Dejan|A2|Paola? Okej. Ey, alla ut på planen en stund! Pingis sen.|파올라? 알았어. 야, 다들 잠깐 운동장 나가! 탁구는 이따가.
 Elin|A2|De behöver inte gå för vår skull.|저희 때문에 애들이 나갈 필요는 없어요.
 Dejan|B1|Jo. De ska inte se mig prata med er, annars säger de i morgon att jag snackar med tidningen.|아니, 나가야 돼. 내가 당신들이랑 얘기하는 거 보면 안 돼. 안 그러면 내일 내가 신문이랑 떠든다고 할 거야.
@@ -181,7 +181,7 @@ Elin|B1|”Ingen från förvaltningen har gjort något hembesök hos familjen. �
 - **구청(stadsdelsförvaltning)** — 스톡홀름시는 여러 구(*stadsdel*)로 나뉘고, 사회복지과(*socialtjänsten*)는 각 구청이 운영한다. 후스뷔는 링케뷔-시스타 구에 속한다. 시청 대표번호가 08-508로 시작한다는 것은 스톡홀름 사람들에게 익숙한 사실이다.
 - **18세 미만의 구속** — 스웨덴의 형사책임 연령은 15세지만, 18세 미만을 구속하려면 *synnerliga skäl*(특별한 사유)가 있어야 한다. 그래서 극중 욘테의 구속은 "이례적"이다. 소년 범죄 처벌 강화는 2020년대 스웨덴 정치의 큰 쟁점이다.
 - **교외 슬랭** — *len*(형, 친구), *walla*(진짜, 맹세코 — 아랍어 *wallah*에서), *guss*(여자아이), *lax*(천 크로나, 원래 뜻은 "연어"), *snodd*(털린, 도둑맞은). 엘린이 *walla*를 따라 하자 데얀이 바로 알아챈다.
-- **칠레계 스웨덴인** — 1973년 칠레 쿠데타 이후 많은 칠레인이 망명자로 스웨덴에 왔다. 파올라 같은 2세대에게 스페인어는 감정이 북받칠 때 먼저 나오는 말이다.
+- **칠레계 스웨덴인** — 1973년 칠레 쿠데타 이후 많은 칠레인이 망명자로 스웨덴에 왔다. 파올라 같은 칠레계 스웨덴인에게 스페인어는 감정이 북받칠 때 먼저 나오는 말이다.
 
 ## 다음 화 예고
 > 보호주소는 국세청에만 있다. 라르스의 강의, 같은 권한을 가진 파견직 열두 명, 그리고 인스타그램 속 사진 한 장 — "Hon har en storebror."

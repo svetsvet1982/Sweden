@@ -54,7 +54,7 @@ Frida|B1|Min mamma betalar hyran åt mig. Jag är trettioett och har två barn, 
 Viktor|A2|Får ni lönerna nu, när bolaget är i konkurs?|이제 회사가 파산했으니 밀린 월급은 받으세요?
 Mats|B1|Staten betalar en del, med lönegarantin. Men allt? Hä gå int.|국가가 일부는 내줘요, 임금보증으로. 근데 전부요? 그건 안 돼요.
 Henrik|B2|Hä gå int? Det kunde ha varit min farfar som sa det – på Gotland låter vi nästan likadant.|"헤 고 인트"? 우리 할아버지가 한 말인 줄 알았네요. 고틀란드에서도 거의 똑같이 말하거든요.
-Mats|A2|Nä, då! Är du gotlänning? Då är du långt hemifrån.|아니 이런! 고틀란드 사람이에요? 집에서 한참 멀리 왔네요.
+Mats|A2|Nämen! Är du gotlänning? Då är du långt hemifrån.|아니 이런! 고틀란드 사람이에요? 집에서 한참 멀리 왔네요.
 Frida|B1|Där kommer förvaltaren. Nä, hon har inte sagt ett ord till oss sedan i morse.|저기 관재인 와요. 아니, 아침부터 우리한테 한마디도 안 했어요.
 Öhman|B2|God eftermiddag. Jag heter Kristina Öhman, och tingsrätten utsåg mig till konkursförvaltare i morse. Jag tar tre frågor, sedan måste jag tillbaka in.|안녕하십니까. 크리스티나 왼만입니다. 오늘 아침 법원이 저를 파산관재인으로 선임했습니다. 질문 세 개만 받고 다시 들어가 봐야 합니다.
 Frida|A2|När får vi veta något om lönerna?|월급에 대해선 언제 알 수 있어요?
@@ -170,7 +170,7 @@ Ji-ho|B1|아이고… De sa att vi byggde framtiden. Men framtiden var redan så
 | `B2` | **Om tillgångarna fördes över i förväg kan konkursförvaltaren kräva tillbaka dem genom återvinning.** | 자산이 미리 넘어간 거라면 파산관재인이 부인권으로 되찾을 수 있다. | *föra över*(넘기다)의 수동 과거 *fördes över* — 분리동사는 -s 수동형에서 불변화사(*över*)가 동사 뒤에 남는다. 조건절 *om …* 뒤 주절은 동사가 먼저 온다(*kan konkursförvaltaren*). *kräva tillbaka* = 반환을 청구하다 |
 | `A2` | **Det är ingen slump.** | 우연이 아니야. | *slump* = 우연. *ingen* + 명사는 *inte en*보다 단호한 부정. 반대로 '우연히'는 *av en slump* |
 | `A2` | **Jag kan orden på engelska, men int alltid på svenska.** | 그 단어들을 영어로는 아는데, 스웨덴어로는 항상은 몰라요. | *kan* + 명사 = (언어·단어를) 알다. 지호는 동료들에게서 노를란드식 *int*(=*inte*)를 배웠다. 셸레프테오 토박이 마츠의 *Hä gå int.*(=*Det går inte.* 안 돼)도 같은 말투 |
-| 산업·법 | **statlig lönegaranti** | 국가 임금보증 | 고용주가 파산하면 밀린 임금을 국가가 일정 한도까지 대신 지급하는 제도. 신청과 심사는 파산관재인이 맡고, 지급은 지방정부 기관(*länsstyrelsen*)이 한다. 그래서 "내일 안내"를 기다리는 노동자들은 관재인 한 사람의 시간표에 묶인다 |
+| 산업·법 | **statlig lönegaranti** | 국가 임금보증 | 고용주가 파산하면 밀린 임금을 국가가 일정 한도까지 대신 지급하는 제도. 신청과 심사는 파산관재인이 맡고, 지급은 도청(*länsstyrelsen*, 국가의 지역 행정기관)이 한다. 그래서 "내일 안내"를 기다리는 노동자들은 관재인 한 사람의 시간표에 묶인다 |
 | 지호의 한국어 | **진짜 = på riktigt · 빨리빨리 = snabbt, snabbt · 괜찮아요 = det gör inget / ingen fara · 감사합니다 = tack (artigt) · 아이고 = åh nej, herregud · 수율 = utbyte · 취급주의 = hantera med försiktighet · 여보 = älskling (mellan makar)** | 지호의 말 속 한국어와 그 스웨덴어 | 지호는 막히는 단어를 한국어로 먼저 떠올리고 스웨덴어를 찾는다(*수율 – hur säger man – …*). 학습자에게 가장 쓸모 있는 문장은 그 사이에 있다: ***Hur säger man … på svenska?*** (…를 스웨덴어로 어떻게 말해요?) |
 
 ## 저널리즘·법 메모

@@ -2,7 +2,7 @@
 @subtitle (일감)
 @meta 날짜|2025년 10월 7일 화요일 새벽 3시 12분 ~ 밤 11시 40분
 @meta 장소|베링뷔 아파트 단지(폭발 현장) → 쿵스홀멘 Stockholmsposten 지하 탐사보도팀 **Källaren** → 빅토르의 베링뷔 아파트 부엌
-@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Henrik** (헨릭 "헤사", 59, 사진기자) · **Gösta** (괴스타 룬드, 78, 은퇴한 전차 기관사) · **Birgit** (비르기트 룬드, 75, 괴스타의 아내) · **Yusuf** (유수프, 50대, 맨발의 이웃) · **Polis** (순찰 경관) · **Noah** (노아, 24, 인턴 — 첫 출근) · **Amira** (아미라, 33, 데이터·OSINT 기자) · **Elin** (엘린, 28, 기자 — SNS 추적) · **Fredrik** (프레드릭, 44, 뉴스 데스크장 "Kapten") · **Sofia** (소피아, 54, 편집국장·발행책임자)
+@meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Henrik** (헨릭 "헤사", 59, 사진기자) · **Gösta** (괴스타 룬드, 84, 은퇴한 전차 기관사) · **Birgit** (비르기트 룬드, 81, 괴스타의 아내) · **Yusuf** (유수프, 50대, 맨발의 이웃) · **Polis** (순찰 경관) · **Noah** (노아, 24, 인턴 — 첫 출근) · **Amira** (아미라, 33, 데이터·OSINT 기자) · **Elin** (엘린, 28, 기자 — SNS 추적) · **Fredrik** (프레드릭, 44, 뉴스 데스크장 "Kapten") · **Sofia** (소피아, 54, 편집국장·발행책임자)
 @intro **지난 이야기 없음 — 시리즈 첫 화.**
 @intro 새벽 3시 12분, 베링뷔. 두 블록 떨어진 곳에서 울린 폭발음에 빅토르 홀름이 잠에서 깬다. 그는 종이 수첩과, 주머니 속 작은 은색 닻 목걸이를 챙겨 밖으로 나간다. 깨진 유리, 잠옷 차림의 이웃들, 그리고 막 쳐지는 경찰 저지선.
 # 장면 1 — 새벽 3시 20분, 베링뷔 아파트 단지 앞 경찰 저지선
@@ -44,7 +44,7 @@ Viktor|A2|Nej, från Stockholmsposten. Jag heter Viktor, och det här är Henrik
 Gösta|A2|Tidningen? Klockan fyra på morgonen?|신문사요? 새벽 네 시에?
 Birgit|A2|Mina händer slutar inte skaka. Kaffet hamnar överallt.|손이 계속 떨려요. 커피가 다 쏟아지네.
 Henrik|A2|Ge mig koppen, Birgit. Så. Håll i min hand i stället.|컵 이리 주세요, 비르기트. 그렇지. 대신 제 손 잡으세요.
-Gösta|B1|Tack. Jag har lite glas i armen, och Birgit fick ett jack i pannan. Ambulansen har redan tittat på oss.|저는 팔에 유리가 좀 박혔고, 비르기트는 이마가 찢어졌어요. 구급대원이 벌써 봐 줬어요.
+Gösta|B1|Tack. Jag har lite glas i armen, och Birgit fick ett jack i pannan. Ambulansen har redan tittat på oss.|고마워요. 저는 팔에 유리가 좀 박혔고, 비르기트는 이마가 찢어졌어요. 구급대원이 벌써 봐 줬어요.
 Viktor|A2|Vad hände? Berätta från början.|무슨 일이 있었어요? 처음부터 말씀해 주세요.
 Gösta|B2|Jag vaknade av en smäll som var så hög att jag trodde att taket rasade, och när jag kom ut i hallen var den full av rök och dörren låg på golvet.|천장이 무너지는 줄 알 정도로 큰 소리에 깼어요. 현관에 나가 보니 연기가 꽉 차 있고, 문이 바닥에 쓰러져 있더라고요.
 Birgit|B1|Vårt bröllopsfoto hängde i hallen. Nu ligger det kvar därinne, bland allt glas.|우리 결혼사진이 현관에 걸려 있었어요. 지금 저 안에 유리 조각 속에 그대로 있어요.
@@ -58,7 +58,7 @@ Viktor|A2|Har ni fått hot? Brev, samtal?|협박 받으신 적 있어요? 편지
 Gösta|B2|Aldrig. Jag körde spårvagn i fyrtio år, och den värsta fiende jag någonsin har haft är grannen som tog min parkeringsplats.|한 번도요. 전 40년 동안 전차를 몰았는데, 평생 제일 큰 원수가 제 주차 자리 가져간 이웃이었어요.
 Viktor|B1|Kom det post till den som bodde här före er?|전에 살던 사람 앞으로 우편물이 왔었나요?
 Birgit|B1|Ja, i början kom det brev till en kvinna. Vi skrev ”okänd adress” och lade dem i brevlådan igen.|네, 처음엔 어떤 여자 앞으로 편지가 왔어요. '주소 불명'이라고 써서 다시 우체통에 넣었죠.
-Gösta|B2|Och sedan slutade det, från en dag till en annan, som om någon hade stängt av en kran.|그러다 하루아침에 뚝 끊겼어요. 누가 수도꼭지를 잠근 것처럼.
+Gösta|B2|Och sedan slutade det, från den ena dagen till den andra, som om någon hade stängt av en kran.|그러다 하루아침에 뚝 끊겼어요. 누가 수도꼭지를 잠근 것처럼.
 Henrik|B1|Här. Glaset är trasigt, men ni två är hela. Det är det som räknas.|여기요. 유리는 깨졌지만 두 분은 멀쩡하시잖아요. 그게 중요하죠.
 Gösta|B1|Tyst, allihop! Radion säger att de har gripit en femtonåring vid Råcksta tunnelbanestation.|다들 조용! 라디오에서 라크스타 지하철역에서 열다섯 살짜리를 붙잡았대요.
 Viktor|A1|Var är pojken nu?|그 아이는 지금 어디 있어?
@@ -69,7 +69,7 @@ Henrik|B1|Viktor, en sak till. När jag hämtade fotot såg jag limrester på d�
 Viktor|A1|Tog du en bild?|사진 찍었어?
 Henrik|B2|En. Bara en, av karmen, inte av dem. Ingen rök utan eld, sa min farfar, och här finns det väldigt mycket rök.|한 장. 딱 한 장, 문틀만. 저분들은 안 찍었어. 아니 땐 굴뚝에 연기 나랴, 우리 할아버지가 그러셨지. 여긴 연기가 아주 자욱하고.
 # 장면 3 — 아침 6시 35분, 쿵스홀멘 Stockholmsposten 지하 "Källaren"
-Noah|A2|Hej! Är det här Källaren? Jag letade efter er i en kvart.|안녕하세요! 여기가 '지하실'이에요? 15분 동안 찾아다녔어요.
+Noah|A2|Hej! Är det här Källaren? Jag har letat efter er i en kvart.|안녕하세요! 여기가 '지하실'이에요? 15분 동안 찾아다녔어요.
 Amira|A2|Du hittade hit. Det är en bra början. Vem är du?|찾아왔네. 시작 좋아. 누구야?
 Noah|B1|Noah Berglund, praktikanten. Jag skulle börja klockan nio, men jag såg filmerna från smällen på Tiktok och kunde inte sova.|노아 베리룬드, 인턴이에요. 아홉 시 출근인데, 틱톡에서 폭발 영상을 보고 잠이 안 와서요.
 Amira|A2|Amira. Data, kartor, register. Och han där borta är Viktor.|아미라. 데이터, 지도, 등기. 그리고 저쪽이 빅토르야.
@@ -82,12 +82,12 @@ Amira|A2|Sex och fyrtio. ”Pojken fick 50 000 för jobbet. Fel dörr. Fråga ve
 Noah|A1|Vem har skickat det?|누가 보낸 거예요?
 Viktor|B1|Det vet vi inte. Och vi tänker inte försöka ta reda på det.|몰라. 그리고 알아내려고 하지도 않을 거야.
 Noah|A1|Va? Varför inte?|네? 왜요?
-Viktor|B2|Den som lämnar uppgifter till oss har ett skydd i grundlagen. Om jag vet vem det är har jag tystnadsplikt, och ingen myndighet får ens försöka leta efter källan.|우리한테 정보를 주는 사람은 헌법으로 보호받아. 내가 누군지 알아도 비밀유지 의무가 있고, 어떤 기관도 제보자를 찾으려 해서조차 안 돼.
+Viktor|B2|Den som lämnar uppgifter till oss har ett skydd i grundlagen. Om jag vet vem det är har jag tystnadsplikt, och ingen myndighet får ens försöka leta efter källan.|우리한테 정보를 주는 사람은 헌법으로 보호받아. 내가 누군지 알아도 비밀유지 의무가 있고, 어떤 기관도 제보자를 찾으려는 시도조차 해선 안 돼.
 Amira|B2|Därför är Brevlådan byggd så att den inte sparar någonting, inga loggar och ingen metadata. Även om jag ville veta vem som skrev, skulle det vara omöjligt.|그래서 브레블로단은 아무것도 저장하지 않게 만들어져 있어. 로그도, 메타데이터도 없어. 누가 썼는지 내가 알고 싶어도 불가능해.
 Noah|A2|Okej. Men 50 000? För en dörr?|알겠어요. 근데 5만이요? 문 하나에?
 Elin|B1|Inte för en dörr. För människan bakom dörren, fast de valde fel.|문 하나 값이 아니야. 문 뒤에 있는 사람 값이지, 엉뚱한 집을 골랐을 뿐.
 Amira|A2|Elin! Äntligen. Har du kaffe?|엘린! 드디어. 커피 있어?
-Elin|B1|Tre koppar. Jag har läst allt som har skrivits om natten på forumen sedan fem i morse.|세 잔. 새벽 다섯 시부터 포럼에 오늘 밤 일로 올라온 글 다 읽었어.
+Elin|B1|Tre koppar. Jag har läst allt som har skrivits om natten på forumen sedan fem i morse.|세 잔. 새벽 다섯 시부터 포럼에 간밤 일로 올라온 글 다 읽었어.
 Viktor|A1|Och?|그래서?
 Elin|B1|Pojkens förnamn cirkulerar redan. Folk delar en bild från tunnelbanan där han sitter med luvan uppe.|그 애 이름이 벌써 돌고 있어요. 지하철에서 후드 쓰고 앉아 있는 사진을 사람들이 퍼 나르고 있고요.
 Viktor|A2|Vi publicerar inte namn på barn. Aldrig.|우린 아이 이름 안 내. 절대.
@@ -180,7 +180,7 @@ Henrik|A2|Någon har läckt adressen, Viktor. Igen.|누군가 주소를 흘렸�
 ## 문화·현안 메모
 - **"Gig"형 청부 폭력** — 2022~2023년 스웨덴에서는 텔레그램·스냅챗 채널에서 미성년자에게 폭탄 투척·총격을 돈을 주고 맡기는 일이 사회 문제가 됐다. 15세는 스웨덴의 형사책임 연령이라, 극중 소년은 *gripen*(체포)될 수 있지만 *häktad*(구속)는 예외적인 경우에만 가능하다.
 - **Skyddad folkbokföring** — 생명의 위협을 받는 사람의 주소를 국세청(Skatteverket) 주민등록에서 숨기는 제도. 이렇게 되면 상업 주소 조회 사이트(*upplysningssajt*)에서도 정보가 사라진다. 극중 Lund 부부와 증인은 모두 가상 인물이다.
-- **Källaren과 Kungsholmen** — 쿵스홀멘은 시청·경찰청·법원이 모인 스톡홀름의 섬이다. 가상 신문사 Stockholmsposten의 탐사팀은 그 건물 지하에 있어 "지하실"이라 불린다.
+- **Källaren과 Kungsholmen** — 쿵스홀멘은 시청·경찰청·법원이 모인 스톡홀름의 섬이다. 가상 신문사 Stockholmsposten의 탐사팀은 신문사 건물 지하에 있어 "지하실"이라 불린다.
 - **"Ingen rök utan eld"** — "아니 땐 굴뚝에 연기 나랴"와 똑같은 스웨덴 속담. 헨릭 같은 옛 세대가 즐겨 쓴다.
 
 ## 다음 화 예고

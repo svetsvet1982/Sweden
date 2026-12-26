@@ -25,13 +25,13 @@ Ann-Sofie|B1|Jag har skrivit upp allt i ordning. Natten mot tisdag, klockan 02.3
 Viktor|A1|Helt av?|완전히 끊겼어요?
 Ann-Sofie|B1|Int helt. Halva kapaciteten försvann, så det blev int mörkt någonstans – men elpriset steg på morgonen.|완전히는 아니에요. 용량이 절반 날아가서, 어디가 정전된 건 아닌데 아침에 전기 요금이 올랐어요.
 Sasha|A2|Och fartyget? När stoppade de det?|배는요? 언제 세웠어요?
-Ann-Sofie|A2|Strax före sex i går morse. Med helikopter.|어제 아침 6시 조금 전에요. 헬기로요.
+Ann-Sofie|A2|Strax före sex i går morse. Sedan gick de ombord med helikopter.|어제 아침 6시 조금 전에요. 그다음에 헬기로 올라탔고요.
 Viktor|B2|Drygt tre timmar efter felet. Det går hundratals fartyg i viken en vanlig natt, så om de valde rätt så snabbt, måste någon ha haft just det här fartyget på skärmen redan innan.|장애가 나고 세 시간 남짓 뒤네요. 평소에도 밤마다 만 안에 배가 수백 척 다니는데, 그렇게 빨리 정확한 배를 골랐다면 누군가 바로 이 배를 그 전부터 화면에 띄워 놓고 있었다는 얘기죠.
 Ann-Sofie|B2|Det har jag också tänkt. Efter förra vinterns kabelskador följer sjöbevakningen här varje tanker som går långsamt över en kabel, och jag tror att de visste mer än de kommer att säga i dag.|저도 그 생각 했어요. 지난겨울 케이블 손상 이후로 여기 해상경비대는 케이블 위를 느리게 지나가는 유조선은 전부 따라가요. 오늘 말할 것보다 더 많이 알고 있었을 거예요.
 Viktor|A2|Det skriver vi inte. Inte än.|그건 안 써요. 아직은.
 Ann-Sofie|B1|Nej. Det är en gissning, och gissningar skriver jag int förrän jag kan belägga dem.|그럼요. 그건 추측이고, 추측은 뒷받침할 수 있을 때까진 안 써요.
 Sasha|A1|Var ligger den nu?|배는 지금 어디 있어요?
-Ann-Sofie|A2|Fartyget ligger utanför Borgå. På en ankringsplats söder om skärgården.|배는 보르고 앞바다에 있어요. 군도 남쪽 정박지에요.
+Ann-Sofie|A2|Fartyget ligger utanför Borgå. På en ankringsplats söder om skärgården.|배는 보르고 앞바다에 있어요. 군도 남쪽 정박지예요.
 Viktor|A2|Kan man se det från land?|육지에서 보여요?
 Ann-Sofie|B1|Int bra. Men min kusin har en fiskebåt i Pellinge, och han har lovat att köra ut oss i eftermiddag – om vi håller oss på avstånd.|잘은 안 보여요. 근데 제 사촌이 펠링에에 어선이 있어서, 오후에 태워 주기로 했어요. 거리만 지킨다면요.
 Sasha|B2|Då behöver jag inte ens gå ombord. Ett fartyg berättar det mesta om sig självt från utsidan, om man vet var man ska titta och har tålamod att vänta på rätt ljus.|그럼 배에 올라갈 필요도 없어요. 배는 밖에서도 자기 얘기를 거의 다 해 줘요. 어디를 봐야 하는지 알고, 빛이 맞을 때까지 기다릴 인내심만 있으면요.
@@ -85,7 +85,7 @@ Ann-Sofie|A2|Kaj är min kusin. Han har fiskat här i fyrtio år.|카이는 제 
 Kaj|B1|Och aldrig har jag sett så många tankers som de senaste åren. De ligger här och väntar som kor vid en grind.|그런데 요 몇 년만큼 유조선을 많이 본 적이 없어요. 여기 떠서 기다리는 게 꼭 울타리 문 앞에 선 소 떼 같아요.
 Sasha|A1|Där. Är det den?|저기. 저거예요?
 Kaj|A1|Det är hon.|저 배예요.
-Sasha|B1|Henrik lånade mig sitt sexhundra-objektiv. Han sa att om det hamnar i havet behöver jag inte komma hem.|헨릭이 600밀리 렌즈를 빌려줬어요. 바다에 빠뜨리면 집에 돌아올 필요 없다고 하더라고요.
+Sasha|B1|Henrik lånade ut sitt sexhundra-objektiv till mig. Han sa att om det hamnar i havet behöver jag inte komma hem.|헨릭이 600밀리 렌즈를 빌려줬어요. 바다에 빠뜨리면 집에 돌아올 필요 없다고 하더라고요.
 Viktor|A2|Det låter som Henrik. Vad ser du?|헨릭다운 말이네. 뭐가 보여?
 Sasha|B1|Först namnet på aktern. Eventide Star, i vit färg. Men under färgen syns gamla bokstäver: N, O, O, R.|먼저 선미의 이름이요. Eventide Star, 흰 페인트로. 근데 페인트 밑으로 옛 글자가 비쳐요. N, O, O, R.
 Viktor|A2|Noor Seven. Namnet före.|누르 세븐. 바로 전 이름.
@@ -104,7 +104,7 @@ Viktor|B1|Hur kan du se skillnaden på femhundra meters håll?|500미터 거리�
 Sasha|B2|En kätting som har kapats med skärbrännare slutar i en rak, svart kant. Den här slutar i en länk som är utdragen och öppen, som ett gem som någon har böjt upp – och så ser det bara ut när något har hållit emot hårdare än stålet orkade.|용접 토치로 자른 사슬은 끝이 반듯하고 검게 남아요. 이건 마지막 고리가 늘어나서 벌어져 있어요. 누가 펴 놓은 클립처럼요. 그런 모양은 뭔가가 강철이 버틸 수 있는 것보다 더 세게 붙잡고 있었을 때만 생겨요.
 Kaj|B1|Det där har jag aldrig sett, och jag har dragit upp mycket konstigt ur den här viken.|저런 건 처음 봐요. 이 만에서 별 희한한 걸 다 건져 올려 봤는데도요.
 Sasha|B1|Ett ankare på ett sådant fartyg väger sju, åtta ton. Det tappar man inte. Det rycks loss.|그런 배의 닻은 7, 8톤 나가요. 그냥 잃어버리는 게 아니에요. 뜯겨 나가는 거죠.
-Viktor|B1|Då var det babords ankare som släpades här i tisdags natt. Men när och var förlorade de styrbords?|그럼 화요일 밤에 여기서 끌린 건 좌현 닻이네. 그럼 우현 닻은 언제, 어디서 잃어버린 거지?
+Viktor|B1|Då var det babords ankare som släpades här natten till tisdag. Men när och var förlorade de styrbords?|그럼 화요일 새벽에 여기서 끌린 건 좌현 닻이네. 그럼 우현 닻은 언제, 어디서 잃어버린 거지?
 Sasha|B2|Titta på brottet. Ett färskt brott i stål är blankt, men det här är brunt av rost – det har hängt i saltluft i veckor, inte i två dagar. Och sedan Gotland har fartyget bara varit i Primorsk, där man lastar olja och inte byter ankare.|끊어진 면을 봐요. 강철이 갓 끊어지면 반짝여요. 근데 저건 녹이 슬어서 갈색이에요. 이틀이 아니라 몇 주는 바닷바람을 맞은 거예요. 그리고 고틀란드 이후로 이 배는 프리모르스크에만 있었어요. 거긴 기름을 싣는 곳이지, 닻을 가는 곳이 아니에요.
 Viktor|A2|Gotland, alltså. Fyrtio kilometer.|고틀란드라는 거네. 40킬로미터.
 Sasha|B2|Om kättingen gick av där, ligger ett ankare på åtta ton kvar på botten öster om Gotland, i slutet av spåret. Och ett ankare har ett nummer ingjutet i stålet – samma nummer som står i fartygets certifikat.|사슬이 거기서 끊어졌다면, 8톤짜리 닻 하나가 고틀란드 동쪽 바닥에, 흔적이 끝나는 자리에 그대로 있을 거예요. 그리고 닻에는 강철에 번호가 새겨져 있어요. 배의 증명서에 적힌 것과 같은 번호가요.

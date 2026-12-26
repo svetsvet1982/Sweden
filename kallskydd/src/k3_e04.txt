@@ -25,7 +25,7 @@ Viktor|A1|Såg du dem?|봤어?
 Saga|A2|Från fönstret på planet. Tre små ljus. De dansade.|비행기 창문으로요. 작은 불빛 세 개. 춤추고 있었어요.
 Leila|B1|Vi satt redan i planet när piloten sa att vi måste gå av. Hon tyckte att det var spännande, men jag tänkte på helt andra saker.|이미 비행기에 타고 있었는데 기장이 내려야 한다고 했어요. 애는 신난다고 생각했지만, 저는 전혀 다른 생각을 했죠.
 Viktor|A1|Vilka saker?|어떤 생각이요?
-Leila|B2|Att det inte är lekar längre. Man läser om kablar som går sönder och om drönare över militärbaser, och plötsligt sitter man där med sina barn och undrar vem som egentligen står bakom.|이제 장난이 아니구나 하는 거요. 케이블이 끊겼다느니 군사기지 위에 드론이 떴다느니 하는 기사를 읽다가, 갑자기 애들을 데리고 거기 앉아서 대체 누가 배후에 있는 건지 생각하게 되는 거죠.
+Leila|B2|Att det inte är någon lek längre. Man läser om kablar som går sönder och om drönare över militärbaser, och plötsligt sitter man där med sina barn och undrar vem som egentligen står bakom.|이제 장난이 아니구나 하는 거요. 케이블이 끊겼다느니 군사기지 위에 드론이 떴다느니 하는 기사를 읽다가, 갑자기 애들을 데리고 거기 앉아서 대체 누가 배후에 있는 건지 생각하게 되는 거죠.
 Kristoffer|A2|Det är tredje gången sedan i höstas för mig. Jag har ett möte i Oslo.|전 작년 가을부터 이번이 세 번째예요. 오슬로에 회의가 있거든요.
 Viktor|A1|Tre gånger?|세 번이요?
 Kristoffer|B1|En gång i Köpenhamn, en gång i Oslo och nu här. Varje gång säger de att det är drönare, men ingen åker fast.|한 번은 코펜하겐, 한 번은 오슬로, 이번엔 여기. 매번 드론이라고 하는데, 잡히는 사람은 없어요.
@@ -50,7 +50,7 @@ Noah|B1|"Flyg där vi säger, när vi säger. Filma i tjugo minuter. Skicka film
 Viktor|B1|Det är samma ton som i Uppdrag Sthlm. Korta meningar och en punkt efter varje.|'업드라그 스톡홀름'이랑 같은 말투네. 짧은 문장, 문장마다 마침표.
 Amira|B2|Det är en ton, inte ett bevis. Hälften av alla som skriver på Telegram låter som en sergeant, så jag tänker inte jämföra med Liams telefon förrän vi har något mer än en känsla.|그건 말투지 증거가 아니야. 텔레그램에 글 쓰는 사람 절반은 무슨 부사관처럼 말해. 느낌 말고 뭔가 더 생기기 전엔 리암 폰이랑 비교 안 할 거야.
 Noah|A2|Det finns också "kvitton". Filmer som folk har skickat när jobbet var klart.|'영수증'도 있어요. 일 끝나고 사람들이 보낸 영상들이요.
-Viktor|B2|Står det något om Visby? I tisdags flög en drönare i ett exakt mönster över banan där, och om det är samma kanal vill jag veta det innan någon annan drar slutsatsen åt oss.|비스뷔 얘기는 있어? 화요일에 거기 활주로 위로 드론이 딱 떨어지는 패턴으로 날았잖아. 같은 채널이라면, 남들이 우리 대신 결론 내리기 전에 알고 싶어.
+Viktor|B2|Står det något om Visby? Natten till onsdag flög en drönare i ett exakt mönster över banan där, och om det är samma kanal vill jag veta det innan någon annan drar slutsatsen åt oss.|비스뷔 얘기는 있어? 수요일 새벽에 거기 활주로 위로 드론이 딱 떨어지는 패턴으로 날았잖아. 같은 채널이라면, 남들이 우리 대신 결론 내리기 전에 알고 싶어.
 Noah|A2|Ingenting om Visby. Men en film från i går, klockan 22.03. Fyrtiotre sekunder.|비스뷔 얘긴 없어요. 근데 어제 영상이 하나 있어요. 22시 3분. 43초짜리.
 Amira|B1|Kanalen blockerar skärmdumpar, så jag filmar skärmen med min telefon, med klockan i bild. Som i höstas.|채널이 화면 캡처를 막아 놔서, 내 폰으로 화면을 찍을게. 시계 나오게. 작년 가을처럼.
 Viktor|A1|Vad ser du?|뭐가 보여?

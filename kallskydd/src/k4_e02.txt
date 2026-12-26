@@ -54,7 +54,7 @@ Granström|B2|Det handlar om investeringar i framtiden. Hus som ska stå i hundr
 Viktor|A1|Hur mycket?|얼마입니까?
 Granström|B2|Och staten måste ta sitt ansvar. Det var staten som kallade det här en nationell angelägenhet, och det var ministrar som klippte band här uppe. Nu när det går dåligt står vi ensamma kvar med husen.|그리고 국가가 책임을 져야 해요. 이걸 국가적 과제라고 부른 것도 국가였고, 여기 올라와서 테이프를 자른 것도 장관들이었어요. 이제 일이 틀어지니 집과 함께 남은 건 우리뿐이에요.
 Henrik|A2|Jag tar en bild till, om det går bra.|괜찮으시면 한 장 더 찍을게요.
-Granström|A2|Och du säger ingenting, Viktor. Är det en metod?|그리고 아무 말씀도 안 하시네요. 그게 수법인가요?
+Granström|A2|Och du säger ingenting, Viktor. Är det en metod?|그리고 빅토르 씨는 아무 말씀도 안 하시네요. 그게 수법인가요?
 Viktor|A1|Jag väntar.|기다리는 겁니다.
 Granström|A1|Tre komma åtta miljarder. Ungefär.|38억이에요. 대략.
 Viktor|A1|Av fyra och en halv.|45억 중에요.
@@ -180,7 +180,7 @@ Ji-ho|B1|Siffrorna vi skickade till investerarna var påhittade. 진짜예요.|�
 - **붐타운의 빈집** — 북부 스웨덴의 녹색 산업 도시들은 수만 명의 인구 증가를 전제로 주택과 학교를 지었다. 공장이 축소되거나 무너지면, 건물을 지은 시 소유 주택회사는 공실과 이자 부담을 떠안고, 그 대출을 보증한 지자체와 납세자에게 위험이 넘어온다. 빈 아파트를 채우려는 "몇 달 임대료 무료" 같은 할인은 남아 있는 세입자에게 불공평하게 느껴지기도 한다.
 - **목조 고층 건물** — 셸레프테오는 목재 산업의 전통을 살려 20층 높이의 목조 문화센터를 지어 세계적으로 주목받았다. "나무로 지은 미래"는 이 도시가 스스로에게 건 약속의 상징이기도 하다.
 - **노를란드 말투와 대답** — 그란스트룀과 룬드마르크 부부처럼 베스테르보텐 사람들은 *jo*(그래)와 *nä*(아니)로 대답을 시작하고, *inte* 대신 *int*를 쓴다. 그란스트룀의 "*Jo, vi tog en risk. Men nä, vi ångrar int …*"는 *jo*와 *nä*가 한 문장 안에서 '인정'과 '거부'를 동시에 담는 전형적인 예다.
-- **"i julas", "i påsk"** — 스웨덴어는 명절로 시간을 말하는 일이 많다. *i julas*(지난 크리스마스에), *i påskas*(지난 부활절에), *till påsk*(부활절까지)처럼, 지난 명절에는 *-s*가 붙는다.
+- **"i julas", "till påsk"** — 스웨덴어는 명절로 시간을 말하는 일이 많다. *i julas*(지난 크리스마스에), *i påskas*(지난 부활절에), *till påsk*(부활절까지)처럼, 지난 명절에는 *-s*가 붙는다.
 - ⚠️ Nordcell, Arktis Processing AB, 셸레프테오 주택공사의 공실·보증 수치, 단지 "Norra Ängen", 그란스트룀 집행위원장, 룬드마르크 부부, 카페 직원 마틸다는 모두 허구다. 셸레프테오의 실제 인구·건물·지자체 재정과는 관계가 없으며, 제보자 보호와 영업비밀 관련 법규는 극적 구성을 위해 단순화했다.
 
 ## 다음 화 예고

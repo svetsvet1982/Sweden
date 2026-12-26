@@ -14,7 +14,7 @@ Gunnar|A1|Tjugo i tre.|3시 20분 전.
 Henrik|A2|Ljuset där ute är borta också. Det försvann för en kvart sen.|저 밖에 불빛도 없어졌어. 15분 전에 사라졌어.
 Gunnar|A2|Nätet är borta. Hä jär int strömmen, hä jär kabeln.|인터넷이 끊겼어. 전기가 아니야, 케이블이야.
 Henrik|A1|Hur vet du det?|그걸 어떻게 알아?
-Gunnar|B1|Byanätet går via stationen nere vid kusten, där kabeln till Lettland kommer upp ur havet. Hä har hänt förr, när en grävmaskin tog fel.|마을 망이 해안가 저 아래 기지국을 거쳐 가. 라트비아 가는 케이블이 바다에서 올라오는 데야. 전에도 있었어, 굴착기가 잘못 팠을 때.
+Gunnar|B1|Byanätet går via stationen nere vid kusten, där kabeln till Lettland kommer upp ur havet. Hä har hänt förr, när en grävmaskin grävde på fel ställe.|마을 망이 해안가 저 아래 기지국을 거쳐 가. 라트비아 가는 케이블이 바다에서 올라오는 데야. 전에도 있었어, 굴착기가 잘못 팠을 때.
 Henrik|A2|Ingen gräver i havet klockan tre på natten.|새벽 3시에 바다를 파는 사람은 없어.
 Gunnar|A1|Nä. Int i havet.|그렇지. 바다에선 안 파지.
 Henrik|B1|Jag skickar ett sms till Viktor. Han vill veta det innan radion säger det, även om han sover.|빅토르한테 문자 보낼게. 자고 있어도, 라디오가 말하기 전에 알고 싶어 할 거야.
@@ -39,10 +39,10 @@ Henrik|B1|Trettiosex bilder. En dag kommer någon att fråga vad som hände här
 # 장면 2 — 아침 7시 20분, Källaren → 8시 15분, 소피아·프레드릭과의 아침 회의 (Brevlådan 알림, 화이트보드의 세 칸, 위층 데스크에서 들려오는 TV 속보)
 Noah|A2|Det har kommit något i Brevlådan. Klockan fjorton över sju.|브레블로단에 뭐가 왔어요. 7시 14분이요.
 Viktor|A1|Läs.|읽어.
-Noah|A2|”Kolla AIS för Eventide Star i natt.” Inget mer. Ingen hälsning.|"오늘 밤 Eventide Star의 AIS를 확인해 봐." 그게 다예요. 인사도 없어요.
+Noah|A2|”Kolla AIS för Eventide Star i natt.” Inget mer. Ingen hälsning.|"어젯밤 Eventide Star의 AIS를 확인해 봐." 그게 다예요. 인사도 없어요.
 Amira|A1|Fan. Samma namn.|젠장. 같은 이름이야.
 Noah|A2|Eventide? Som bolaget på Cypern?|Eventide요? 키프로스 그 회사처럼요?
-Viktor|B1|Som fartyget som Henrik ringde om tio i tolv i går kväll. Då var kabeln fortfarande hel.|어젯밤 12시 10분 전에 헨릭이 전화로 말한 그 배처럼. 그땐 케이블이 아직 멀쩡했어.
+Viktor|B1|Som fartyget som Henrik ringde om åtta i tolv i går kväll. Då var kabeln fortfarande hel.|어젯밤 12시 8분 전에 헨릭이 전화로 말한 그 배처럼. 그땐 케이블이 아직 멀쩡했어.
 Noah|B1|Så den som skrev visste vad som skulle hända, eller så såg han samma sak som Henriks vän.|그럼 쓴 사람은 무슨 일이 일어날지 알았거나, 헨릭 지인이랑 같은 걸 봤다는 거네요.
 Viktor|B2|Eller så har han läst samma AIS-data som vem som helst kan köpa. Vi letar inte efter den som skriver, Noah. Vi kollar det han pekar på.|아니면 누구나 살 수 있는 AIS 데이터를 그 사람도 읽었거나. 우린 쓴 사람을 찾지 않아, 노아. 그 사람이 가리키는 걸 확인하지.
 Amira|B1|Jag började ladda ner loggarna hemma klockan sex, när radion sa att kabeln var av. Ge mig en timme med dem.|여섯 시에 라디오에서 케이블 끊겼다고 할 때 집에서 로그 내려받기 시작했어. 한 시간만 줘.
@@ -94,7 +94,7 @@ Amira|B1|Precis. Och den lettiska mottagaren, som borde ha hört fartyget om det
 Viktor|B1|Så spåret i arkivet är en kuliss. Ett spökspår som någon har ritat åt oss.|그러니까 아카이브 항적은 무대 배경이네. 누가 우리 보라고 그려 놓은 유령 항적.
 Sofia|A2|Det är din tolkning. Vad har vi mer?|그건 네 해석이고. 또 뭐가 있어?
 Viktor|A2|Henrik har skickat en bild. Jag ringer upp honom.|헨릭이 사진을 보냈어. 다시 전화 걸게.
-Henrik|A2|Hör ni mig? Täckningen är dålig här nere vid bryggan.|들려? 부두 아래라 신호가 안 좋아.
+Henrik|A2|Hör ni mig? Täckningen är dålig här nere vid bryggan.|들려? 여기 부두 쪽은 신호가 안 좋아.
 Amira|B1|Fan, kolla här. AIS säger elva knop rakt fram, radarn säger två knop i sicksack.|젠장, 여기 봐. AIS는 11노트로 직진, 레이더는 2노트로 지그재그야.
 Henrik|B1|Min vän fotograferade sin skärm med mobilen i natt, tjugo i tolv. Han skickade den till mig i morse, och jag har lovat att ingen utanför Källaren får se den.|내 친구가 어젯밤 12시 20분 전에 자기 화면을 휴대폰으로 찍었어. 오늘 아침 나한테 보냈고, 난 Källaren 밖에선 아무도 못 보게 하겠다고 약속했어.
 Amira|A2|Det ser ut som två fartyg. Ett på AIS och ett på radarn.|배가 두 척인 것처럼 보여요. AIS에 한 척, 레이더에 한 척.

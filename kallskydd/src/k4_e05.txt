@@ -70,7 +70,7 @@ Amira|A2|Och de skickar en position varannan timme?|그리고 두 시간마다 �
 Ylva|A1|Ja. Dygnet runt.|응. 24시간 내내.
 Amira|B2|Den sjuttonde maj 2023, från sex på morgonen till midnatt, ligger alla tolv inom ett par kilometer från varandra. Till Jokkmokk är det ungefär sextio kilometer, och ingen punkt kommer ens i närheten av en väg.|2023년 5월 17일, 아침 6시부터 자정까지 열두 개가 전부 서로 몇 킬로미터 안에 있어요. 요크모크까진 60킬로미터쯤이고, 어느 점도 도로 근처에조차 가지 않아요.
 Viktor|B1|Men halsbanden visar var renarna var. De visar inte var människorna var.|하지만 목걸이는 순록이 어디 있었는지를 보여 주죠. 사람이 어디 있었는지가 아니라.
-Ylva|B2|Rätt, och därför för vi loggböcker. Varje dag skriver någon vem som är på plats, hur vädret är och vad som har hänt med hjorden – det har vi gjort långt innan någon talade om gruvor här.|맞아. 그래서 일지를 쓰는 거야. 매일 누군가가 누가 현장에 있는지, 날씨가 어떤지, 무리에 무슨 일이 있었는지 적어. 여기서 광산 얘기가 나오기 훨씬 전부터 그래 왔어.
+Ylva|B2|Rätt, och därför för vi loggböcker. Varje dag skriver någon vem som är på plats, hur vädret är och vad som har hänt med hjorden – det har vi gjort sedan långt innan någon talade om gruvor här.|맞아. 그래서 일지를 쓰는 거야. 매일 누군가가 누가 현장에 있는지, 날씨가 어떤지, 무리에 무슨 일이 있었는지 적어. 여기서 광산 얘기가 나오기 훨씬 전부터 그래 왔어.
 Henrik|A2|Vem skrev den dagen?|그날은 누가 썼어요?
 Ylva|B1|Pappa. Hör här: ”Sjuttonde maj. Kallt, nordlig vind. Första kalven vid bäcken. Nilla, Ánte, ordföranden och Ylva i kåtan.”|아빠. 들어 봐. "5월 17일. 추움, 북풍. 개울가에서 첫 새끼. 닐라, 안테, 대표, 윌바 코타에서."
 Viktor|A1|Du var där?|거기 계셨어요?

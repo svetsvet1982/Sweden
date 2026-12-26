@@ -10,7 +10,7 @@ Henrik|A1|Välkomna till Gotland, pojkar.|고틀란드에 온 걸 환영한다, 
 Sasha|A2|Tack. Jag sov bara två timmar på båten.|고마워요. 배에서 두 시간밖에 못 잤어요.
 Viktor|A2|Jag sov inte alls. Henrik snarkade hela vägen från Nynäshamn.|난 아예 못 잤어. 헨릭이 니네스함에서부터 내내 코를 골아서.
 Henrik|B2|Det gör jag alltid när jag åker hem. Kroppen vet att den är på väg till rätt ställe, även om huvudet har bott i Stockholm i snart fyrtio år.|집에 갈 땐 늘 그래. 머리는 스톡홀름에서 40년 가까이 살았어도, 몸은 제자리로 가고 있다는 걸 알거든.
-Viktor|B2|Du åkte hem i söndags, och i natt satt du på båten igen. Om jag inte visste bättre skulle jag tro att du saknar ön mer än du erkänner.|일요일에 집에 가더니, 어젯밤엔 또 배에 앉아 있네. 내가 몰랐으면, 네가 인정하는 것보다 섬을 훨씬 더 그리워한다고 생각했을 거야.
+Viktor|B2|Du kom till Stockholm i söndags, och i natt satt du på båten igen. Om jag inte visste bättre skulle jag tro att du saknar ön mer än du erkänner.|일요일에 스톡홀름에 오더니, 어젯밤엔 또 배에 앉아 있네. 내가 몰랐으면, 네가 인정하는 것보다 섬을 훨씬 더 그리워한다고 생각했을 거야.
 Henrik|B1|Gunnar säger att jag har bott på färjan i trettio år. Han har nog rätt.|형 말로는 내가 30년째 배에서 산대. 아마 맞는 말일 거야.
 Sasha|A1|Är det där muren?|저게 그 성벽이에요?
 Henrik|A2|Ringmuren. Den är över tre kilometer lång och mer än sjuhundra år gammal.|링무렌이야. 길이가 3킬로미터가 넘고, 700년도 더 됐어.
@@ -74,10 +74,10 @@ Lena|B2|En sak till, och det är ingen kommentar utan en påminnelse: allt bakom
 Sasha|A1|Nå? Vad sa hon?|그래서요? 뭐래요?
 Viktor|B2|Mest det hon inte sa. Jag skrev upp varje fråga hon vägrade svara på, för det är skillnad på det som är hemligt och det som bara är obekvämt.|대부분은 말 안 한 것들이지. 대답 안 한 질문을 하나하나 적어 뒀어. 비밀인 것과 그냥 불편한 것은 다르니까.
 Sasha|A1|Vilken skillnad?|뭐가 다른데요?
-Viktor|B2|Beredskapen och radarn omfattas med all säkerhet av sekretess, och där trycker vi inte på. Men när kasernerna blir klara är bara obekvämt – byggavtalen är allmänna handlingar som vi kan begära ut från Fortifikationsverket redan i morgon.|대비 태세와 레이더는 틀림없이 기밀이니까 거기선 밀어붙이지 않아. 하지만 막사가 언제 완공되느냐는 그냥 불편한 질문일 뿐이야. 건설 계약서는 공문서라서 내일 당장 요새청에 청구할 수 있어.
+Viktor|B2|Beredskapen och radarn omfattas med all säkerhet av sekretess, och där trycker vi inte på. Men frågan om när kasernerna blir klara är bara obekväm – byggavtalen är allmänna handlingar som vi kan begära ut från Fortifikationsverket redan i morgon.|대비 태세와 레이더는 틀림없이 기밀이니까 거기선 밀어붙이지 않아. 하지만 막사가 언제 완공되느냐는 그냥 불편한 질문일 뿐이야. 건설 계약서는 공문서라서 내일 당장 요새청에 청구할 수 있어.
 Henrik|B2|Kranen stod still hela tiden vi var där, en vanlig tisdagsförmiddag. Antingen saknas det pengar eller folk, och vilket av dem det är borde stå i de där avtalen.|우리가 있는 내내 크레인이 멈춰 있었어, 평범한 화요일 오전인데. 돈이 없든지 사람이 없든지, 둘 중 어느 쪽인지는 그 계약서에 나와 있겠지.
 # 장면 3 — 저녁 7시, 류가른, 군나르의 부엌 (장작 난로, 오후 3시부터 끓인 양고기 스튜, 노간주 향 나는 집에서 담근 드리케, 창밖의 검은 바다, 합석한 이웃 어부 둘)
-Gunnar|B1|Sätt er. Stuvningen har stått på spisen sen klockan tre, så den borde vara mör nu.|앉아. 스튜는 3시부터 불에 올려 놨으니, 이제 고기가 부드러워졌을 거다.
+Gunnar|B1|Sätt er. Grytan har stått på spisen sen klockan tre, så den borde vara mör nu.|앉아. 스튜는 3시부터 불에 올려 놨으니, 이제 고기가 부드러워졌을 거다.
 Viktor|A2|Det luktar fantastiskt. Vad är det?|냄새 끝내주네요. 뭐예요?
 Gunnar|B1|Lamm från grannens gård och dricke som jag har bryggt själv. Hä jär int öl, hä jär gotlandsdricke, med en och honung.|이웃 농장 양고기에, 내가 직접 담근 드리케야. 맥주가 아니야, 고틀란드 드리케지. 노간주랑 꿀 넣은 거.
 Sasha|A1|Skål, då!|그럼 건배!
@@ -98,7 +98,7 @@ Viktor|B1|Sparar plottern din egen rutt? Då kan vi visa exakt var du var och n�
 Jonas|B1|Den sparar allt, även farten. Jag kan skicka filen i morgon, om ni lovar att den inte hamnar i tidningen.|속도까지 다 저장돼요. 신문에 안 싣겠다고 약속하시면 내일 파일 보내 드릴게요.
 Henrik|B1|Strax före elva tände det en enda lampa. Det var den jag satt och tittade på från Gunnars fönster.|11시 조금 전에 등을 딱 하나 켰어. 내가 형네 창가에 앉아서 보던 게 그거야.
 Arne|B2|Jag ska säga en sak, även om Gunnar blir sur: när regementet kom tillbaka sov jag bättre. Medan det var nedlagt hade vi ingenting här, och ingen i Stockholm brydde sig om vad som hände med oss.|군나르가 언짢아해도 한마디 할게. 연대가 돌아왔을 때 난 잠을 더 잘 잤어. 해체돼 있던 동안엔 여기 아무것도 없었고, 스톡홀름에선 우리한테 무슨 일이 생기든 아무도 신경 안 썼지.
-Gunnar|A2|Förr var vi bortglömda. Nu är vi en måltavla. Vilket är värst?|예전엔 잊혀진 섬이었지. 이젠 표적이야. 어느 쪽이 더 나빠?
+Gunnar|A2|Förr var vi bortglömda. Nu är vi en måltavla. Vilket är värst?|예전엔 잊힌 섬이었지. 이젠 표적이야. 어느 쪽이 더 나빠?
 Jonas|B1|Min kusin är med i hemvärnet. Han säger att folk pratar om ljus över flygplatsen, två nätter i rad, efter midnatt.|제 사촌이 향토방위대에 있어요. 공항 위에 불빛이 떴다고들 한대요. 이틀 밤 연속, 자정 넘어서요.
 Viktor|A1|Vilka nätter?|어느 밤이요?
 Jonas|A2|Lördag och söndag. I söndags såg han det själv, från vägen.|토요일이랑 일요일이요. 일요일엔 자기가 직접 봤대요, 도로에서.
@@ -166,7 +166,7 @@ Henrik|B1|Den där flög inte hit från Ryssland. Den startade härifrån, från
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
 | `A1` | **Titta upp! Där!** | 위를 봐요! 저기! | *titta upp* = 올려다보다(↔ *titta ner*). 명령형은 동사 원형에서 *-a*를 뗀 꼴이지만 *titta*처럼 어간이 *-a*로 끝나면 그대로다. *Där!* 한 단어로 방향을 가리킨다 — 장소 *där*(거기에)와 방향 *dit*(거기로)를 구분할 것 |
-| `A2` | **Regementet kom tillbaka 2018.** | 연대는 2018년에 돌아왔습니다. | *komma – kom – kommit*(오다)의 과거형. *komma tillbaka* = 돌아오다. 연도 앞에는 전치사가 필요 없다(*2018*, *i år*, *förra året*). 반대 사건은 수동태로: *Regementet lades ner 2005.*(연대는 2005년에 해체되었다) |
+| `A2` | **Regementet kom tillbaka 2018.** | 연대는 2018년에 돌아왔습니다. | *komma – kom – kommit*(오다)의 과거형. *komma tillbaka* = 돌아오다. 연도 앞에는 전치사가 필요 없다(*2018*, *förra året*; 단 '올해'는 *i år*). 반대 사건은 수동태로: *Regementet lades ner 2005.*(연대는 2005년에 해체되었다) |
 | `B1` | **Många här tycker att det känns tryggare, men vissa är oroliga för att ön blir en måltavla.** | 여기 많은 사람들은 더 안전해졌다고 느끼지만, 섬이 표적이 될까 걱정하는 사람들도 있어요. | *det känns* + 형용사 = ~하게 느껴지다. *trygg*(안심되는, 안전한)의 비교급 *tryggare*. *vara orolig för att* + 절 = ~할까 봐 걱정하다. *många … men vissa …*로 여론의 두 갈래를 균형 있게 전한다 — 기사에서 '주민 정서'를 쓸 때의 기본 틀 |
 | `B2` | **Drönaren flög i ett mönster som tyder på att den kartlade landningsbanan snarare än att filma för skojs skull.** | 드론은 장난삼아 찍은 게 아니라 활주로를 측량했다는 걸 시사하는 패턴으로 날았어요. | *tyda på att* = ~을 시사하다(2화에 이어 다시 — 단정 대신 근거를 말하는 동사). *snarare än att* + 부정사 = ~하기보다는. *kartlägga – kartlade* = 지도를 만들다, 측량하다. *för skojs skull* = 재미로(*för …s skull* = ~을 위해: *för din skull*) |
 | `A1` | **Det kan jag inte kommentera.** | 그건 코멘트할 수 없습니다. | 목적어 *det*을 문장 맨 앞에 두고 동사(*kan*)가 둘째 자리에 온다 — V2 어순. *Jag kan inte kommentera det*보다 "바로 그것은"이라는 뜻이 강해, 홍보 담당자의 정형 답변이 된다. 빅토르는 이 말이 나온 질문을 따로 적어 둔다 |

@@ -72,7 +72,7 @@ Viktor|B2|Då har vi två lager av offer som inte syns i någon statistik. Skriv
 Noah|A1|Förstått.|알겠어요.
 Viktor|B1|Men varför fyrahundra? I förrgår sa du fyrahundratrettioett.|그런데 왜 사백이야? 그저께는 사백삼십일이라고 했잖아.
 Amira|B2|För att mitt första filter var för grovt. Det fångade alla som reagerade på samma nyhet samtidigt, och efter en tv-debatt skriver ju tusentals riktiga människor samma sak inom samma minut.|첫 번째 필터가 너무 엉성했으니까. 같은 뉴스에 동시에 반응하는 사람을 다 잡아 버렸거든. TV 토론이 끝나면 진짜 사람 수천 명이 같은 분에 같은 말을 쓰잖아.
-Viktor|B2|Så du fick ändra reglerna medan du gick, och det är precis vad motparten kommer att anklaga oss för.|그러니까 하는 도중에 기준을 바꿔야 했다는 거네. 상대편이 우리를 공격할 때 딱 그걸 물고 늘어질 거야.
+Viktor|B2|Så du fick ändra reglerna under arbetets gång, och det är precis vad motparten kommer att anklaga oss för.|그러니까 하는 도중에 기준을 바꿔야 했다는 거네. 상대편이 우리를 공격할 때 딱 그걸 물고 늘어질 거야.
 Amira|B2|Därför är varje version sparad. Nu måste ett konto visa minst två av de fyra tecknen, i minst tre månader, och inte bara vid stora nyheter. Trettioett konton föll bort – bland annat en pensionär i Kalmar som postar klockan sju varje morgon för att det är då han dricker kaffe.|그래서 버전마다 다 저장해 뒀어. 지금은 계정 하나가 네 가지 신호 중 최소 두 개를, 최소 석 달 동안, 큰 뉴스 때만이 아니라 평소에도 보여야 해. 서른한 개가 빠졌어. 그중엔 매일 아침 7시에 글을 올리는 칼마르의 연금 생활자도 있어. 그때 커피를 마시거든.
 Noah|A2|Med en hund som profilbild. Jag kollade. Han är äkta.|프로필 사진이 개예요. 확인했어요. 진짜 사람이에요.
 Viktor|B2|Det räcker inte att visa ett mönster; vi måste kunna bevisa vem som styr det. Fyrahundra konton som beter sig likadant är en stark misstanke, men ingen avsändare.|패턴을 보여 주는 것만으론 부족해. 누가 그걸 조종하는지 증명할 수 있어야 해. 똑같이 움직이는 계정 사백 개는 강한 의심이지, 보낸 사람이 아니야.
@@ -80,7 +80,7 @@ Amira|B1|Därför ska du till Haga i eftermiddag. Hon har suttit i rummet där d
 # 장면 3 — 오후 2시, 하가 공원 에코템플레트 옆 벤치 (브룬스비켄 만이 내려다보이는 언덕, 조깅하는 사람들, 빅토르가 출력해 온 계정 목록 한 장과 연필)
 Jonna|A2|Du kom. Och ingen telefon?|오셨네요. 휴대폰은 없죠?
 Viktor|A2|Den ligger i bilen, en kilometer bort.|차에 있어요. 1킬로미터 떨어진 데요.
-Jonna|B1|Bra. Jag tog två bussar och gick sista biten, för jag ville se om någon gick efter mig.|좋아요. 버스 두 번 타고 마지막엔 걸어왔어요. 누가 따라오는지 보고 싶어서요.
+Jonna|B1|Bra. Jag tog två bussar och gick sista biten, för jag ville se om någon följde efter mig.|좋아요. 버스 두 번 타고 마지막엔 걸어왔어요. 누가 따라오는지 보고 싶어서요.
 Viktor|A1|Gjorde någon det?|누가 따라왔어요?
 Jonna|A2|Nej. Bara joggare. Alla här joggar.|아니요. 조깅하는 사람들뿐이에요. 여기선 다들 뛰어요.
 Viktor|B1|Vi har gått igenom dina tjugo konton. De ledde oss till fyrahundra, precis som du sa.|당신이 준 계정 스무 개를 살펴봤어요. 그게 사백 개로 이어졌어요. 당신 말대로요.
@@ -90,7 +90,7 @@ Jonna|B1|Det finns en manual. Tolv sidor, en pdf som heter ”Röster – riktli
 Viktor|A2|Har du den kvar?|아직 갖고 있어요?
 Jonna|B2|Nej. Och även om jag hade haft den skulle jag inte ha gett den till dig. Mitt användarnamn står i hörnet på varje sida.|아니요. 갖고 있었다 해도 드리지 않았을 거예요. 페이지마다 구석에 제 사용자 이름이 찍혀 있거든요.
 Viktor|A2|Berätta vad som står i den.|거기 뭐라고 쓰여 있는지 말해 줘요.
-Jonna|B1|Tre ord på första sidan: tonläge, tajming, tre gilla-markeringar inom två minuter. Resten är bara exempel.|첫 장에 세 가지요. 어조, 타이밍, 2분 안에 좋아요 세 개. 나머지는 다 예시예요.
+Jonna|B1|Tre saker på första sidan: tonläge, tajming, tre gilla-markeringar inom två minuter. Resten är bara exempel.|첫 장에 세 가지요. 어조, 타이밍, 2분 안에 좋아요 세 개. 나머지는 다 예시예요.
 Viktor|A1|Tonläge?|어조요?
 Jonna|B2|Man ska låta som en vanlig arg människa, inte som ett parti. Inga partiord, aldrig en svordom i första meningen, och gärna ett litet stavfel, för perfekt svenska låter som en pressavdelning.|정당이 아니라 평범하게 화난 사람처럼 들려야 해요. 정당 용어 금지, 첫 문장엔 절대 욕 금지, 그리고 작은 오타는 있으면 좋아요. 완벽한 스웨덴어는 홍보실처럼 들리니까요.
 Viktor|A2|Ett stavfel. Som ”definitift”?|오타라. 'definitift' 같은 거요?

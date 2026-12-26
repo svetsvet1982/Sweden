@@ -51,7 +51,7 @@ Henrik|B2|Och du fortfarande i kostym, i tjugofem grader. Det skulle aldrig fall
 Ekwall|B1|Någon måste se ut som om allt är under kontroll. Anders lämnar departementet formellt i dag, förresten. Han ringde mig i morse.|누군가는 다 통제되고 있는 것처럼 보여야지. 그건 그렇고, 안데르스는 오늘 공식적으로 부처를 떠나. 오늘 아침에 나한테 전화했더군.
 Viktor|A1|Varför just dig?|왜 하필 당신한테요?
 Ekwall|B2|För att vänner ringer varandra när det blåser, Viktor. Det är inget märkligt med det, hur gärna du än vill att det ska vara det.|친구는 바람이 불 때 서로 전화하니까, 빅토르. 이상할 거 하나 없어. 자네가 아무리 이상하길 바라도.
-Viktor|B2|Ni har fått ett nytt uppdrag, ett val, och det dröjde inte ens ett dygn efter att ministern hade avgått.|새 일을 맡으셨더군요. 선거. 장관이 사임한 지 하루도 안 돼서요.
+Viktor|B2|Ni har fått ett nytt uppdrag, ett val, inte ens ett dygn efter att ministern avgick.|새 일을 맡으셨더군요. 선거. 장관이 사임한 지 하루도 안 돼서요.
 Ekwall|B1|Jag hör att du har gått över till ”ni” igen. Ja, och jag har nya visitkort också. Varsågod.|또 존댓말로 돌아갔군. 그래, 새 명함도 생겼지. 자, 받게.
 Viktor|A2|”Senior rådgivare, valstrategi. Nordhavn Valanalys AB.”|"선임 자문, 선거 전략. Nordhavn Valanalys AB."
 Henrik|B1|Samma tjocka papper som kortet i brevlådan i går. Man snålar inte på kartongen.|어제 우편함에 있던 카드랑 같은 두꺼운 종이네. 판지는 아끼지 않는구먼.
@@ -62,7 +62,7 @@ Viktor|A2|Vilket parti? Bara ett namn.|어느 정당입니까? 이름 하나만�
 Ekwall|B2|Jag har ätit lunch med tre partisekreterare den här veckan, och i kväll äter jag middag med den fjärde. Gissa gärna, men gissningar är inte journalistik.|이번 주에 정당 사무총장 셋이랑 점심을 먹었고, 오늘 저녁엔 네 번째랑 저녁을 먹어. 마음껏 짐작하게. 하지만 짐작은 저널리즘이 아니지.
 Viktor|B1|Ni var statssekreterare i fyra år. Nu sitter ni i ett tält och säljer analyser till partierna.|4년 동안 차관이셨죠. 이제는 천막에 앉아서 정당들한테 분석을 파시고요.
 Ekwall|B2|Jag har aldrig sålt något till någon som inte ville köpa det. Det är skillnaden mellan mig och en tidning, Viktor. Ursäkta mig en minut, där borta står en gammal vän.|난 사고 싶어 하지 않는 사람한테 뭘 판 적이 없어. 그게 나와 신문의 차이지, 빅토르. 잠깐 실례하지. 저기 오랜 친구가 있어서.
-Viktor|A2|Hesa, skymma mig. Bara tio sekunder.|헤사, 나 좀 가려 줘. 10초만.
+Viktor|A2|Hesa, skym mig. Bara tio sekunder.|헤사, 나 좀 가려 줘. 10초만.
 Henrik|A2|Ta bilden och skicka den till Amira. Han tittar åt andra hållet.|찍어서 아미라한테 보내. 저쪽 보고 있어.
 Viktor|A1|Skickat.|보냈어.
 Ekwall|B1|Du har redan skickat den, va? Bra. Då slipper ni ringa Bolagsverket och fråga hur man stavar det.|벌써 보냈지? 잘했어. 그럼 Bolagsverket에 전화해서 철자 물어볼 필요는 없겠군.
@@ -93,7 +93,7 @@ Sofia|B2|Partierna måste redovisa sina intäkter till Kammarkollegiet, men inte
 Henrik|B1|Så pengarna går ut genom en dörr som ingen räknar.|그러니까 돈은 아무도 세지 않는 문으로 나간다는 거네.
 Viktor|A1|Följ pengarna.|돈을 따라가.
 Amira|B1|Vilka pengar? Jag ser ett bolag med tjugofemtusen kronor och en hemsida som inte ens är klar.|무슨 돈? 내 눈엔 2만 5천 크로나짜리 회사랑 아직 완성도 안 된 홈페이지밖에 안 보여.
-Viktor|B2|Den som anställer dataanalytiker en vecka efter registreringen har redan en kund som betalar. Annars hade han väntat till hösten.|등록 일주일 만에 데이터 분석가를 뽑는 사람은 이미 돈 내는 고객이 있는 거야. 아니면 가을까지 기다렸겠지.
+Viktor|B2|Den som söker dataanalytiker tre dagar efter registreringen har redan en kund som betalar. Annars hade han väntat till hösten.|등록 사흘 만에 데이터 분석가를 구하는 사람은 이미 돈 내는 고객이 있는 거야. 아니면 가을까지 기다렸겠지.
 Sofia|B2|Det är en rimlig slutsats, men det är fortfarande din slutsats. Och Brevlådan? Den som skriver ”fel parti” vill styra oss.|그럴듯한 결론이지만, 여전히 네 결론이야. 그리고 제보함은? "엉뚱한 정당"이라고 쓰는 사람은 우리를 조종하고 싶은 거야.
 Viktor|B1|Kanske. Men en källa med en agenda kan ändå ha rätt. Vi kollar två gånger.|그럴지도. 하지만 의도가 있는 취재원도 맞을 수는 있어. 두 번 확인하면 돼.
 Sofia|B2|Vi granskar inte ett parti för att någon pekar på det. Vi granskar metoder, och vi letar efter samma metoder hos alla fyra.|누가 가리킨다고 어떤 정당을 들여다보진 않아. 우린 방법을 들여다보는 거고, 같은 방법이 네 정당 모두에 있는지 찾아봐.
@@ -102,14 +102,14 @@ Viktor|A1|Läs.|읽어 봐.
 Amira|A2|Klockan 18.12, samma dörr: ”Norderport. I kväll klockan elva. Ingen telefon. Kom ensam.”|6시 12분, 같은 문이야. "북문. 오늘 밤 11시. 휴대폰 없이. 혼자 와."
 Sofia|B1|Inte ensam. Henrik står inom synhåll, och du säger till om något känns fel.|혼자는 안 돼. 헨릭이 보이는 거리에 있고, 뭔가 이상하면 바로 말해.
 Viktor|A2|Vi ses vid Norderport klockan elva, Hesa. Du tar telefonerna.|11시에 북문에서 보자, 헤사. 휴대폰은 네가 맡아.
-Sofia|B2|Och Viktor: säg vad lagen inte kan göra för personen innan hen säger ett enda ord. En partianställd är ingen tjänsteman.|그리고 빅토르, 그 사람이 한마디라도 하기 전에 법이 그 사람한테 해 줄 수 없는 걸 먼저 말해. 정당 직원은 공무원이 아니야.
+Sofia|B2|Och Viktor: säg vad lagen inte kan göra för personen innan hen säger ett enda ord. En partianställd är inte offentligt anställd.|그리고 빅토르, 그 사람이 한마디라도 하기 전에 법이 그 사람한테 해 줄 수 없는 걸 먼저 말해. 정당 직원은 공무원이 아니야.
 # 장면 4 — 밤 11시, 성벽 북문 Norderport (바다 쪽으로 열린 아치, 여전히 밝은 북쪽 하늘, 백 미터 떨어진 벤치의 헨릭, 모자를 깊이 눌러쓴 여자)
 Henrik|A2|Jag sitter på bänken där borta och tittar på havet.|난 저기 벤치에 앉아서 바다나 볼게.
 Jonna|A1|Holm?|홀름 씨?
 Viktor|A1|Ja. Hej.|네. 안녕하세요.
 Jonna|A2|Har du en telefon? Visa fickorna.|휴대폰 있어요? 주머니 보여 줘요.
 Viktor|A2|Ingen telefon. Bara en penna och ett block.|휴대폰 없어요. 펜하고 수첩뿐이에요.
-Jonna|B1|Inte blocket heller, inte nu. Och vem är gubben på bänken? Han har tittat hitåt två gånger, och jag… jag skrev ju ensam.|수첩도 안 돼요, 지금은. 그리고 벤치에 있는 아저씨 누구예요? 이쪽을 두 번 봤는데, 저는… 혼자 오라고 썼잖아요.
+Jonna|B1|Inte blocket heller, inte nu. Och vem är gubben på bänken? Han har tittat hitåt två gånger, och jag… jag skrev ju ”ensam”.|수첩도 안 돼요, 지금은. 그리고 벤치에 있는 아저씨 누구예요? 이쪽을 두 번 봤는데, 저는… 혼자 오라고 썼잖아요.
 Viktor|B1|Min fotograf. Han har mina telefoner, och han tar inga bilder i kväll. Det lovar jag.|제 사진기자예요. 제 휴대폰을 갖고 있고, 오늘 밤엔 사진 안 찍어요. 약속해요.
 Jonna|A2|Okej. Okej. Vi går längs muren. Inte mot stan.|알았어요. 알았어요. 성벽 따라 걸어요. 시내 쪽 말고.
 Viktor|A2|Vad heter du?|이름이 뭐예요?
@@ -124,7 +124,7 @@ Viktor|B2|Om du hade jobbat på en myndighet hade lagen skyddat dig. Då hade di
 Jonna|B1|Men ett parti är ingen myndighet, så det där gäller väl inte mig?|근데 정당은 공공기관이 아니잖아요. 그러니까 그건 저한테 해당이 안 되는 거죠?
 Viktor|B2|Nej. Partiet får leta efter den som läcker, helt lagligt, och om du har skrivit på ett sekretessavtal kan de försöka använda det mot dig.|네. 정당은 유출자를 찾아도 돼요. 완전히 합법적으로요. 그리고 비밀유지 계약서에 서명했다면 그걸 당신한테 불리하게 쓰려고 할 수도 있어요.
 Jonna|B1|Jag skrev på ett. Första dagen. Alla gör det, det var tre sidor, jag läste inte ens…|서명했어요. 첫날에. 다들 해요. 세 장이었는데, 읽지도 않고…
-Viktor|B2|Lagen skyddar dig inte mot dem. Det enda du har är att jag håller tyst. Det är min skyldighet enligt grundlagen, och bara du kan befria mig från den.|법은 그들로부터 당신을 지켜 주지 못해요. 당신이 가진 건 내가 입을 다무는 것뿐이에요. 그건 헌법에 따른 제 의무고, 그 의무에서 저를 풀어 줄 수 있는 건 당신뿐이에요.
+Viktor|B2|Lagen skyddar dig inte mot dem. Det enda du har är att jag håller tyst. Det är min skyldighet enligt grundlagen, och bara du kan befria mig från den.|법은 그들로부터 당신을 지켜 주지 못해요. 당신이 가진 건 제가 입을 다무는 것뿐이에요. 그건 헌법에 따른 제 의무고, 그 의무에서 저를 풀어 줄 수 있는 건 당신뿐이에요.
 Jonna|B2|Varför säger du det här? Om du verkligen ville ha min historia borde du väl ha lovat mig allt, och då hade jag kanske stannat.|왜 이런 말을 해요? 정말 제 얘기를 원했다면 전부 다 약속했어야죠. 그랬으면 제가 남았을지도 모르는데.
 Viktor|B1|För att du ska veta vad du ger dig in på. Hellre att du går i kväll än att du ångrar dig i september.|무슨 일에 뛰어드는지 아셔야 하니까요. 9월에 후회하느니 오늘 밤 가시는 게 나아요.
 Jonna|B1|Ingen har sagt något sånt till mig förut. På kontoret säger de alltid att allt är lugnt.|아무도 저한테 그런 말 해 준 적 없어요. 사무실에선 늘 다 괜찮다고만 해요.
@@ -155,11 +155,11 @@ Viktor|B2|Ekwall startar ett bolag tre veckor före Almedalen, och samma dag som
 Henrik|A2|Och du tror inte på slumpen.|그리고 넌 우연을 안 믿고.
 Viktor|A1|Vem tjänar på det?|누가 이득을 보지?
 Henrik|A1|Tyst. Grinden.|쉿. 대문.
-Jonna|B1|Det är bara jag. Jag gick efter er från porten, för jag ville se om någon väntade på er.|저예요. 북문에서부터 따라왔어요. 누가 당신들을 기다리는지 보고 싶어서요.
+Jonna|B1|Det är bara jag. Jag följde efter er från porten, för jag ville se om någon väntade på er.|저예요. 북문에서부터 따라왔어요. 누가 당신들을 기다리는지 보고 싶어서요.
 Henrik|B1|Och jag hörde dig inte en enda gång. Jag börjar bli gammal.|그런데 난 한 번도 못 들었네. 나도 늙나 보다.
 Jonna|A2|Ingen väntade. Ingen ringde. Nu har jag tänkt.|아무도 안 기다렸어요. 아무도 전화 안 했고요. 이제 생각해 봤어요.
 Viktor|A1|Och?|그래서요?
-Jonna|A2|Fyrahundra konton. Och tjugo av dem skötte jag själv.|계정 사백 개. 그중 스무 개는 내가 직접 관리했어요.
+Jonna|A2|Fyrahundra konton. Och tjugo av dem skötte jag själv.|계정 사백 개. 그중 스무 개는 제가 직접 관리했어요.
 @@footer
 ## 이번 화의 표현
 
@@ -169,7 +169,7 @@ Jonna|A2|Fyrahundra konton. Och tjugo av dem skötte jag själv.|계정 사백 �
 | `A2` | **Vi ses vid Norderport klockan elva.** | 11시에 북문에서 보자. | *ses*는 *se*의 -s형으로 '서로 보다' — *vi ses* = 만나자(작별 인사로도 쓴다). 같은 상호 -s형: *vi hörs*(연락하자), *vi träffas*(만나자). *vid* = ~옆에서/~에서, 시각은 *klockan* + 숫자 |
 | `A2` | **Ett visitkort är ingen artikel.** | 명함 한 장으로는 기사가 안 돼. | *ingen* = *inte någon*. 명사 앞에서 성·수에 맞춰 *ingen*(en-명사) / *inget*(ett-명사) / *inga*(복수)로 바뀐다 — *artikel*은 en-명사라 *ingen artikel*. 소피아식 압축: "명함은 기사가 아니다" |
 | `B1` | **Hon vill inte säga sitt namn förrän hon litar på oss.** | 그 사람은 우리를 믿을 때까지 이름을 말하지 않으려 해. | *inte … förrän* = ~하고 나서야 비로소(~하기 전에는 안 한다). *sitt*는 주어 *hon* 자신의 것을 가리키는 재귀 소유사(*hennes namn*이라 하면 다른 여자의 이름). *lita på* = ~를 믿다 |
-| `B2` | **Lagen skyddar dig inte mot dem. Det enda du har är att jag håller tyst.** | 법은 그들로부터 당신을 지켜 주지 못해요. 당신이 가진 건 내가 입을 다무는 것뿐이에요. | *skydda någon mot något* = ~로부터 ~를 지키다. *det enda (som) du har* = 당신이 가진 유일한 것 — 관계사 *som*은 목적어 자리라 생략됐다. *hålla tyst* = 입을 다물다, 비밀을 지키다 |
+| `B2` | **Lagen skyddar dig inte mot dem. Det enda du har är att jag håller tyst.** | 법은 그들로부터 당신을 지켜 주지 못해요. 당신이 가진 건 제가 입을 다무는 것뿐이에요. | *skydda någon mot något* = ~로부터 ~를 지키다. *det enda (som) du har* = 당신이 가진 유일한 것 — 관계사 *som*은 목적어 자리라 생략됐다. *hålla tyst* = 입을 다물다, 비밀을 지키다 |
 | `B2` | **Att en före detta statssekreterare plötsligt leder en valkampanj väcker frågan om vem som egentligen betalar.** | 전직 차관이 갑자기 선거 캠페인을 이끈다는 건, 실제로 누가 돈을 내느냐는 질문을 불러일으킨다. | *att*-절 전체가 주어다(~한다는 것은). *före detta*(약자 *f.d.*) = 전(前) ~. *väcka frågan om* = ~라는 질문을 불러일으키다. 간접의문문에서 주어를 묻는 *vem* 뒤에는 *som*이 붙는다(*vem som betalar*) |
 | 관용구 | **ha is i magen** | 침착함을 잃지 않다 | 직역은 "배 속에 얼음이 있다". 긴장되는 순간에 서두르지 않고 기다리는 태도를 칭찬하거나 요구할 때 쓴다: *Ha is i magen nu.* (이제 침착해.) 반대로 성급한 사람에게는 *Ta det lugnt!* 헨릭은 Ekwall이 다가오기 직전, 먼저 화내는 쪽이 진다는 뜻으로 이 말을 한다 |
 | 미디어·정치 | **politikerveckan** | 정치인 주간 | 알메달렌 주간(*Almedalsveckan*)을 부르는 다른 이름. *politiker* + *veckan*(주, 한정형)의 합성어. 언론 기사에서도 흔히 쓰이고, 고틀란드 주민들은 반쯤 농담으로 "주차할 데 없는 주"라는 뜻을 담아 부르기도 한다. 섬사람은 자신을 *gute*(복수 *gutar*), 본토 사람을 *fastlänning*이라 부른다 |

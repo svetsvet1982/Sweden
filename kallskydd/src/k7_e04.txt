@@ -3,8 +3,8 @@
 @meta 날짜|2027년 1월 26일 화요일 오전 10시 10분(현지 시각) ~ 밤 10시 (리가는 스톡홀름보다 1시간 빠르다, 영하 12도)
 @meta 장소|리가 공항 도착장과 택시 (오전 10시 10분) → 조용한 중심가(Klusais centrs) 빵집 위 3층, 크리스탑스의 편집실 *Atklāti* (오전 11시 반) → 중앙시장 옛 체펠린 격납고, 생선 가판대 뒤 카페 (오후 1시) → 운하 옆 Östersjöbanken 리가 지점 앞 밤거리와 오페라 극장 옆 트램 정류장 (밤 9시 40분)
 @meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Kristaps** (크리스탑스 오졸스, 39, 리가의 탐사 매체 *Atklāti* 기자 — 영어와 서툰 스웨덴어, 라트비아어 인사) · **Inese** (이네세 칼니냐, 42, Östersjöbanken 리가 지점 컴플라이언스 담당자 — B1 스웨덴어에 영어를 섞는다) · **Chauffören** (공항 택시 기사 — 영어와 라트비아어 몇 마디)
-@intro **지난 이야기** — 후스뷔의 곰팡이 핀 아파트에서 시작된 취재는 Nordfast가 Omsorgia 관련사로부터 시세의 세 배에 산 건물 아홉 채로 이어졌다. 매각 대금은 며칠 만에 외국 회사들로 빠져나갔고, 스웨덴 서류는 거기서 끊겼다. 오프더레코드로 입을 연 Nordfast CEO 올라 프리델의 마지막 말. "돈이 어디로 갔는지 나한테 묻지 마. 리가의 은행에 물어."
-@intro 닷새 뒤 화요일 아침, 빅토르와 아미라가 리가 공항 출구에 선다. 아미라의 가방에는 Nordfast 매도 법인들의 연차보고서에서 뽑은 외국 회사 이름 열네 개가 있고, 빅토르의 주머니에는 종이 수첩이 있다. 3년째 같은 은행을 쫓아 온 라트비아 기자가 시내에서 기다린다.
+@intro **지난 이야기** — 후스뷔의 곰팡이 핀 아파트에서 시작된 취재는 Nordfast가 Omsorgia 관련사로부터 시세의 세 배에 산 건물 아홉 채로 이어졌다. 매각 대금은 매번 일주일 안에 키프로스의 모회사로 빠져나갔고, 공개 서류는 거기서 끊겼다. 오프더레코드로 입을 연 Nordfast CEO 올라 프리델의 마지막 말. "돈이 어디로 갔는지 나한테 묻지 마세요. 리가의 은행에 물어보세요."
+@intro 닷새 뒤 화요일 아침, 빅토르와 아미라가 리가 공항 출구에 선다. 아미라의 가방에는 키프로스 모회사의 연차보고서에서 뽑은 외국 회사 이름 열네 개가 있고, 빅토르의 주머니에는 종이 수첩이 있다. 3년째 같은 은행을 쫓아 온 라트비아 기자가 시내에서 기다린다.
 # 장면 1 — 오전 10시 10분, 리가 공항 출구와 택시 (영하 12도, 바다에서 불어오는 바람, 출구 앞에 늘어선 택시들)
 Amira|A1|Fan, vad kallt det är!|젠장, 진짜 춥다!
 Viktor|A1|Hur kallt är det?|몇 도야?
@@ -28,7 +28,7 @@ Chauffören|B1|In January? Nobody comes for tourism in January. Only bankers, an
 Amira|A2|Vi är nog lite av båda.|우린 둘 다 조금씩인가 봐.
 Viktor|A2|Säg inget mer i bilen.|차 안에선 더 말하지 마.
 Amira|B1|Han förstår inte svenska, Viktor. Han har lyssnat på rysk radio sedan vi satte oss.|저 사람 스웨덴어 몰라, 빅토르. 우리가 타고부터 계속 러시아어 라디오 듣고 있잖아.
-Viktor|B2|Det vet du inte. Många här har jobbat i Sverige eller på färjorna till Stockholm, och den som verkar inte lyssna är ofta den som hör allt.|그건 모르지. 여기 사람들 중엔 스웨덴에서 일했거나 스톡홀름 가는 페리에서 일한 사람이 많아. 안 듣는 것 같은 사람이 대개 다 듣는 사람이야.
+Viktor|B2|Det vet du inte. Många här har jobbat i Sverige eller på färjorna till Stockholm, och den som inte verkar lyssna är ofta den som hör allt.|그건 모르지. 여기 사람들 중엔 스웨덴에서 일했거나 스톡홀름 가는 페리에서 일한 사람이 많아. 안 듣는 것 같은 사람이 대개 다 듣는 사람이야.
 Amira|A1|Okej. Tyst.|알았어. 조용히.
 Chauffören|B1|Here is Old Town. The streets are too small, so I stop here. Twenty-two euro. Good luck with your … tourism.|(영어로) 여기가 구시가지예요. 길이 너무 좁아서 여기 세울게요. 22유로. 관광… 잘하세요.
 Amira|A2|Paldies! … Okej, det var mitt enda lettiska ord.|(라트비아어로) 고맙습니다! … 좋아, 그게 내 유일한 라트비아어야.
@@ -48,7 +48,7 @@ Amira|A2|Hur hittade du dem?|어떻게 찾았어요?
 Kristaps|B1|Three years of court files, the company register and too much coffee. Ingen personal. Inget kontor. Samma tre personer i styrelsen — same address in Jūrmala.|(영어로) 3년 치 법원 기록, 기업 등기, 그리고 너무 많은 커피. (스웨덴어로) 직원 없음. 사무실 없음. 이사회엔 똑같은 세 사람 — (영어로) 주소도 유르말라의 같은 곳이에요.
 Viktor|A2|Tre personer för sextiotre bolag?|회사 63개에 세 사람이요?
 Kristaps|B2|They are what you call … målvakter? People who sign anything for two hundred euro a month, and who have never seen the money they move.|(영어로) 당신들 말로… (스웨덴어로) 바지사장? (영어로) 한 달 200유로에 뭐든 서명해 주고, 자기가 옮기는 돈은 구경도 못 해 본 사람들이요.
-Amira|B1|Får jag jämföra med min lista? Jag har fjorton bolag som moderbolaget på Cypern lånade vidare pengarna till, ur dess årsredovisningar.|제 목록이랑 대조해 봐도 돼요? 키프로스 모회사가 그 돈을 다시 빌려준 회사 열네 곳이에요. 그 회사 연차보고서에서 뽑았어요.
+Amira|B1|Får jag jämföra med min lista? Jag har fjorton bolag som moderbolaget på Cypern lånade pengarna vidare till, enligt dess årsredovisningar.|제 목록이랑 대조해 봐도 돼요? 키프로스 모회사가 그 돈을 다시 빌려준 회사 열네 곳이에요. 그 회사 연차보고서에서 뽑았어요.
 Kristaps|A1|Please. Go ahead.|(영어로) 그럼요. 해 봐요.
 Viktor|B1|Pengarna för de nio husen lämnade Sverige inom några dagar, som lån till utländska bolag. Längre än så kommer man inte med svenska papper.|건물 아홉 채 대금은 며칠 만에 외국 회사들에 대여금으로 스웨덴을 떠났어요. 스웨덴 서류로는 거기까지밖에 못 가요.
 Kristaps|A2|And then? Pengarna … försvinner?|(영어로) 그다음엔요? (스웨덴어로) 돈이… 사라져요?
@@ -73,7 +73,7 @@ Kristaps|B1|Två: vi delar data — register, konton, datum. But not sources. Mi
 Viktor|A2|Och våra är våra.|우리 건 우리 거고요.
 Amira|B2|Tre: varje redaktion skriver sin egen text och bestämmer själv vad den publicerar. Hos oss är det vår ansvariga utgivare som har sista ordet, inte vi och inte du.|셋, 각 편집국이 자기 기사를 쓰고 무엇을 실을지 스스로 정한다. 우리 쪽은 발행책임자가 최종 결정을 해요. 우리도 아니고 당신도 아니고.
 Kristaps|B2|Fine. Fyra: if one of us publishes early, the cooperation is over. And five: we are not alone — Kadri in Tallinn, a colleague in Cyprus, and a woman in Zürich who reads Swiss foundations like other people read the newspaper.|(영어로) 좋아요. (스웨덴어로) 넷, (영어로) 누구든 먼저 내보내면 협업은 끝. 그리고 다섯, 우린 혼자가 아니에요 — 탈린의 카드리, 키프로스의 동료 한 명, 그리고 남들이 신문 읽듯 스위스 재단을 읽는 취리히의 여자 한 명.
-Amira|B2|Zürich? Det var just där vår stiftelse tog slut förra veckan. Om hon kan läsa det som vi inte kunde läsa, vore det värt hela resan.|취리히요? 지난주에 우리 재단 추적이 딱 거기서 끊겼어요. 우리가 못 읽은 걸 그 사람이 읽을 수 있다면, 이번 출장 전체만큼 값어치가 있겠네요.
+Amira|B2|Zürich? Det var just där spåret efter vår stiftelse tog slut förra veckan. Om hon kan läsa det som vi inte kunde läsa, vore det värt hela resan.|취리히요? 지난주에 우리 재단 추적이 딱 거기서 끊겼어요. 우리가 못 읽은 걸 그 사람이 읽을 수 있다면, 이번 출장 전체만큼 값어치가 있겠네요.
 Viktor|B2|Vi publicerar samtidigt i fem länder, så att ingen enskild domstol eller ägare kan stoppa historien.|다섯 나라에서 동시에 보도하는 거예요. 어느 한 법원이나 한 사주가 이야기를 막을 수 없도록.
 Kristaps|A2|Ägare? You have a problem with your owner?|사주요? (영어로) 사주랑 문제 있어요?
 Viktor|B2|Vi har en tidsgräns. Om tidningen säljs den första mars är det inte säkert att vi får publicera någonting alls efter det.|기한이 있어요. 3월 1일에 신문이 팔리면, 그 뒤로는 우리가 뭘 내보낼 수 있을지 장담 못 해요.
@@ -81,7 +81,7 @@ Kristaps|B2|Then we sign today. Jag skriver mitt namn här, under ditt. And one 
 # 장면 3 — 오후 1시, 중앙시장 옛 체펠린 격납고, 생선 가판대 뒤 카페 (훈제 청어와 커피 냄새, 김 서린 창, 문 옆에 빈 의자 하나)
 Amira|B1|Det luktar fisk överallt. Är du säker på att det är här hon vill träffas?|사방에 생선 냄새야. 그 사람이 여기서 만나자고 한 거 확실해?
 Viktor|B1|Kristaps sa caféet bakom fiskdisken, i den gamla zeppelinhangaren. Vi är tio minuter för tidigt.|크리스탑스가 옛 체펠린 격납고 안, 생선 가판대 뒤 카페라고 했어. 우리 10분 일찍 왔어.
-Amira|A2|Håll tummarna att hon kommer.|그 사람이 오길 빌어 줘.
+Amira|A2|Håll tummarna för att hon kommer.|그 사람이 오길 빌어 줘.
 Viktor|A1|Hon kommer.|올 거야.
 Amira|B1|Hur vet du det? Hon har sagt nej till Kristaps i över ett år.|어떻게 알아? 크리스탑스한테는 1년 넘게 거절했다잖아.
 Viktor|B2|För att hon valde platsen själv. Den som tänker stanna hemma bryr sig inte om var bakdörren sitter.|장소를 직접 골랐으니까. 집에 있을 생각인 사람은 뒷문이 어디 있는지 신경 안 써.
@@ -92,7 +92,7 @@ Amira|A1|Här.|여기요.
 Inese|B1|Tack. Lägg telefonerna i väskan och ställ väskan på stolen vid dörren. Then we talk.|고마워요. 휴대폰은 가방에 넣고, 가방은 문 옆 의자에 두세요. (영어로) 그다음에 얘기해요.
 Viktor|A2|De är redan avstängda.|이미 꺼 뒀어요.
 Inese|B2|Avstängd betyder ingenting för mig. Jag har läst för många utredningar om telefoner som var ”avstängda” när de i själva verket skickade allt vidare.|꺼져 있다는 건 저한텐 아무 의미 없어요. "꺼져 있던" 휴대폰이 사실은 전부 넘기고 있었다는 조사 보고서를 너무 많이 읽었거든요.
-Viktor|A2|Var lärde du dig?|어디서 배우셨어요?
+Viktor|A2|Var lärde du dig det?|어디서 배우셨어요?
 Inese|A2|Jag jobbade på huvudkontoret i Stockholm i tre år. Och innan dess var jag utbytesstudent i Uppsala.|스톡홀름 본사에서 3년 일했어요. 그 전엔 웁살라에서 교환학생이었고요.
 Viktor|A2|Och sedan tillbaka till Riga?|그리고 리가로 돌아오셨고요?
 Inese|B1|Jag flyttade hem 2019, när banken behövde någon i Riga som kunde båda systemen. Compliance — det heter regelefterlevnad hos er, va?|2019년에 고향으로 돌아왔어요. 은행이 두 시스템을 다 아는 사람을 리가에 필요로 했거든요. 컴플라이언스 — 스웨덴에선 "regelefterlevnad"라고 하죠?
@@ -170,7 +170,7 @@ Inese|B1|Jag har sparat allt. Men om jag ger det till er är mitt liv i Riga slu
 | `B2` | **Vi publicerar samtidigt i fem länder, så att ingen enskild domstol eller ägare kan stoppa historien.** | 다섯 나라에서 동시에 보도한다. 어느 한 법원이나 사주도 이야기를 막지 못하도록. | *så att*(~하도록)은 목적·결과를 이끄는 종속접속사. *ingen enskild* = 어느 한 ~도 … 않다. *historien*은 여기서 '역사'가 아니라 '이야기·기사'(*story*) |
 | `B1` | **Det var mitt jobb att rapportera. Och jag rapporterade — three times.** | 보고하는 게 제 일이었어요. 그리고 보고했죠 — 세 번이나. | *Det är/var mitt jobb att* + 동사원형 = ~하는 게 내 일이다. 스웨덴어로는 *tre gånger*. 감정이 실릴 때 영어로 넘어가는 것이 이네세의 말버릇 |
 | `A2` | **Gå inte fortare. Då vet de att vi har sett dem.** | 더 빨리 걷지 마. 그러면 우리가 봤다는 걸 알아. | 부정 명령문은 동사 + *inte*(*Gå inte!*). *fortare*는 *fort*(빨리)의 비교급. *då*(그러면) 뒤에서 동사가 주어 앞으로 온다(*Då vet de*) |
-| 구어 | **hålla tummarna** | 행운을 빌다 | 직역하면 '엄지를 쥐다'. 한국어의 '손가락 꼬기'에 해당하는 스웨덴식 행운 빌기. *Håll tummarna att hon kommer!*(그녀가 오길 빌어 줘!) / *Jag håller tummarna för dig.*(널 위해 빌게) |
+| 구어 | **hålla tummarna** | 행운을 빌다 | 직역하면 '엄지를 쥐다'. 한국어의 '손가락 꼬기'에 해당하는 스웨덴식 행운 빌기. *Håll tummarna för att hon kommer!*(그녀가 오길 빌어 줘!) / *Jag håller tummarna för dig.*(널 위해 빌게) |
 | 금융 | **rapport om misstänkt transaktion** | 의심 거래 보고서 (STR) | 은행이 자금세탁이 의심되는 거래를 금융정보기관(스웨덴은 경찰청 금융정보과 *Finanspolisen*, 라트비아는 FID)에 신고하는 문서. 은행은 보고 사실을 고객에게 알려서는 안 된다(*meddelandeförbud*) |
 
 ## 저널리즘·법 메모
@@ -178,7 +178,7 @@ Inese|B1|Jag har sparat allt. Men om jag ger det till er är mitt liv i Riga slu
 
 ## 문화·현안 메모
 - **리가 중앙시장(Rīgas Centrāltirgus)** — 제1차 세계대전 때 쓰던 독일군 체펠린 비행선 격납고 다섯 동을 옮겨 지은 유럽 최대급 시장. 생선관·고기관·채소관이 따로 있고, 훈제 청어와 호밀빵 냄새가 섞인다. 구시가지와 함께 유네스코 세계유산 지역에 속한다.
-- **라트비아어 몇 마디** — *Labdien*(안녕하세요, 낮 인사), *Paldies*(고맙습니다), *Lūdzu*(부탁합니다/천만에요), *Labi*(좋아요). 리가 인구의 상당수는 러시아어를 모어로 쓰며, 택시 라디오가 러시아어인 것도 흔하다. 성(姓)은 남녀가 다르다: 남성 *Kalniņš* → 여성 *Kalniņa*, 남성 *Ozols*처럼 *-s/-š*로 끝나는 남성형에 여성형은 *-a/-e*가 붙는다.
+- **라트비아어 몇 마디** — *Labdien*(안녕하세요, 낮 인사), *Paldies*(고맙습니다), *Lūdzu*(부탁합니다/천만에요), *Labi*(좋아요). 리가 인구의 상당수는 러시아어를 모어로 쓰며, 택시 라디오가 러시아어인 것도 흔하다. 성(姓)은 남녀가 다르다: 남성 *Kalniņš* → 여성 *Kalniņa*, *-s/-š*로 끝나는 남성형은 여성형에서 *-a/-e*로 바뀐다(*Ozols* → *Ozola*).
 - **북유럽 은행과 발트 지점** — 2018년 이후 여러 북유럽 은행의 발트 지점에서 비거주자(*non-resident*) 고객 계좌를 통해 막대한 의심 자금이 흘렀다는 보도가 이어졌고, 벌금과 경영진 교체, EU 자금세탁방지 규제 강화(2024년 신설 감독기구 AMLA)로 이어졌다. 극중 Östersjöbanken은 이 흐름을 배경으로 한 가상의 은행이다.
 - **유르말라(Jūrmala)** — 리가 서쪽의 해변 휴양 도시. 극중에서는 바지 이사들이 사는 아파트 주소로만 등장한다.
 - ⚠️ 이번 화의 은행·회사·매체·인물은 모두 허구이며, 실존 인물이나 실제 금융기관의 행위를 묘사하지 않는다. 극중 라트비아 회사 이름(SIA …)도 가상이다.

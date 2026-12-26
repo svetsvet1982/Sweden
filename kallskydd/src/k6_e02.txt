@@ -3,7 +3,7 @@
 @meta 날짜|2026년 10월 7일 수요일 오전 9시 ~ 밤 10시 반경 (데얀 피격 엿새 뒤)
 @meta 장소|Källaren 회의실 — 외부 감사관의 1인 10분 면담 (오전 9시~) → 4층 옛 문서고, 사주 보안팀 임시 사무실 — 창문 없음, 휴대폰은 상자에 (오전 11시) → 같은 방, 빅토르의 고백 (오전 11시 40분경) → 쿵스홀름스 스트란드 산책로, 물 건너편 칼베리 궁의 불빛 (밤 10시경)
 @meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Hedvig** (헤드비그 팔크, 36, 사주 Mediehuset Norr가 보낸 외부 보안감사 컨설턴트 — 첫 등장) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 기자) · **Agnes** (아그네스 에크만, 39, 야간 편집자 — 첫 등장) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자)
-@intro **지난 이야기** — 10월 1일 목요일 저녁 7시 4분, 후스뷔 청소년센터 뒷문에서 데얀이 세 발을 맞았다. 그는 수술 끝에 살아났지만 카롤린스카 중환자실에서 진정 혼수 상태로 누워 있고, 여동생 미리야나는 복도에서 빅토르를 막아섰다. "이건 너희 탓이야." 그날 밤 경찰청에서 마리아는 체포된 15세 총격범의 휴대폰에서 나온 사진 한 장을 내밀었다 — 빅토르 수첩의 한 페이지, *"D. — tors. 19.00, fritidsg., bakdörren"*. "이 글씨체, 알아보겠어요, 빅토르?" 그는 대답하지 않았다.
+@intro **지난 이야기** — 10월 1일 목요일 저녁 7시 4분, 후스뷔 청소년센터 뒷문에서 데얀이 세 발을 맞았다. 그는 수술 끝에 살아났지만 카롤린스카 중환자실에서 진정 혼수 상태로 누워 있고, 여동생 미리야나는 복도에서 빅토르를 막아섰다. "이건 너희 탓이야." 그날 밤 경찰청에서 마리아는 체포된 15세 총격범의 휴대폰에서 나온 사진 한 장을 내밀었다 — 빅토르 수첩의 한 페이지, *"D. — tors. 19.00, fritidsg., bakdörren"*. "이 글씨체, 알아보겠어, 빅토르?" 그는 대답하지 않았다.
 @intro 엿새 뒤인 10월 7일 수요일. 금요일 밤 빅토르는 소피아에게 사진 속 글씨가 자기 것이라는 사실만 털어놓았고, 월요일 사주 Mediehuset Norr는 외부 보안감사관 헤드비그 팔크를 보냈다. 그녀는 이틀 동안 편집국의 접속 기록을 뒤졌고, 오늘 아침부터 한 사람씩 불러 같은 질문을 던진다. 왜 하필 그날 밤인지는 아직 아무에게도 말하지 않았다.
 # 장면 1 — 오전 9시, Källaren 회의실 (헤드비그의 노트북과 출력한 체크리스트, 탁상 타이머, 문 밖에서 차례를 기다리는 사람들)
 Hedvig|A2|Sätt dig. Det här tar tio minuter.|앉으세요. 10분이면 됩니다.
@@ -27,7 +27,7 @@ Noah|A2|Typ. Jag gick ut och köpte en kebab runt elva. Räknas det?|거의요. 
 Hedvig|A1|Allt räknas.|전부 칩니다.
 Henrik|A2|Henrik Lindgren. Fotograf. Jag låg hemma och sov redan klockan nio.|헨릭 린드그렌. 사진기자. 9시에 벌써 집에서 자고 있었지요.
 Hedvig|A1|Kan någon bekräfta det?|확인해 줄 사람 있나요?
-Henrik|B2|Ingen annan än kudden, fröken. Valnatten tog på krafterna, och i min ålder får man betala för varje vaken timme.|베개 말고는 없지요, 아가씨. 개표의 밤에 진이 다 빠졌거든. 내 나이엔 깨어 있던 시간마다 값을 치러야 해요.
+Henrik|B2|Ingen annan än kudden, fröken. Valnatten tog på krafterna, och i min ålder får man betala för varje vaken timme.|베개 말고는 없지요, 아가씨. 개표의 밤에 진이 다 빠졌거든요. 내 나이엔 깨어 있던 시간마다 값을 치러야 해요.
 Hedvig|A2|Jag heter Hedvig. Inte fröken. Nästa.|헤드비그입니다. 아가씨 말고요. 다음 분.
 Amira|B1|Jag var hemma och jobbade på distans, via VPN. Det borde synas i era loggar.|집에서 원격으로 일했어요, VPN으로. 그쪽 로그에 보일 거예요.
 Hedvig|A2|Det syns. Från nio till midnatt.|보입니다. 9시부터 자정까지.
@@ -166,11 +166,11 @@ Hedvig|B1|Lösenordet återställdes från en telefon på nyhetsdesken. Någon r
 |---|---|---|---|
 | `A1` | **Vem loggade in?** | 누가 로그인했죠? | *logga in*(로그인하다)의 과거형 *loggade in*. 영어에서 온 동사도 스웨덴어에서는 규칙 1군 변화(-ade)를 따른다. 분리동사라서 *in*이 동사 뒤에 붙어 다닌다 — *Han loggade in klockan 22.58.* |
 | `A2` | **Jag fotade tre sidor i september.** | 9월에 세 페이지를 찍었어요. | *fota*(사진 찍다, *fotografera*의 구어 단축형)의 과거형. 월 이름 앞의 전치사는 *i* — *i september*(9월에), 요일은 *på*: *på torsdagar*(목요일마다) |
-| `B1` | **Inloggningen kom från tidningens eget nätverk, sent på kvällen.** | 로그인은 신문사 자체 네트워크에서 왔습니다, 밤늦게. | *inloggningen* = 로그인(명사, 정관사형). 소유격 *tidningens* 뒤의 형용사는 한정형 *eget*(중성 *nätverk*에 맞춤): *tidningens eget nätverk*. *sent på kvällen* = 저녁 늦게 |
+| `B1` | **Inloggningen kom från tidningens eget nätverk, sent på kvällen.** | 로그인은 신문사 자체 네트워크에서 왔습니다, 밤늦게. | *inloggningen* = 로그인(명사, 정관사형). 소유격 뒤의 형용사는 보통 한정형(-a)이 되지만 *egen*은 예외로 명사의 성·수에만 맞춘다(*egen/eget/egna*): 중성 *nätverk* → *tidningens eget nätverk*. *sent på kvällen* = 저녁 늦게 |
 | `B1` | **Var befann du dig den fjortonde september mellan tio och elva på kvällen?** | 9월 14일 밤 10시에서 11시 사이에 어디 있었죠? | *befinna sig*(~에 있다)는 *vara*보다 격식 있는 말로, 경찰 조사·감사·공문서에서 쓴다. 날짜는 서수 + 월: *den fjortonde september* |
 | `B2` | **Jag har predikat källskydd i sju år, och så bränner jag själv en källa genom en automatisk säkerhetskopia.** | 7년 동안 취재원 보호를 설교해 놓고, 내가 자동 백업으로 취재원을 태워 버렸어. | *och så* + 현재형 = "그래 놓고 결국 ~한다"(자조적 반전). *bränna en källa* = 취재원을 태우다(신원을 노출시키다), 수동태 분사 *bränd* — *Källan är bränd.* 이번 화 제목 *Källan brann*은 자동사 *brinna*(타다)의 과거형 |
 | `B2` | **Du har alltså brutit mot exakt den regel som du själv skrev in i vår handbok.** | 그러니까 넌 우리 매뉴얼에 네가 직접 써 넣은 바로 그 규칙을 어긴 거네. | *bryta mot* = (규칙·법을) 어기다, 완료형 *har brutit*. *alltså*는 "그러니까 결국"이라는 결론의 부사로, 차갑게 말할수록 효과가 크다. *exakt den … som* = 바로 그 ~ |
-| 구어 | **nu är det kört** | 이제 끝장이야 | *köra*(몰다)의 완료분사를 쓴 관용구로, 돌이킬 수 없는 상황을 뜻한다. 조건문과 함께 자주 쓴다: *Om bilderna ligger ute är det kört.*(사진이 밖에 돌면 끝장이야) *ligga ute* = (인터넷에) 올라가 있다 |
+| 구어 | **det är kört** | 끝장이다 | *köra*(몰다)의 완료분사를 쓴 관용구로, 돌이킬 수 없는 상황을 뜻한다. 조건문과 함께 자주 쓴다: *Om bilderna ligger ute är det kört.*(사진이 밖에 돌면 끝장이야) *ligga ute* = (인터넷에) 올라가 있다 |
 | 보안·법 | **åtkomstlogg** | 접속 로그 | *åtkomst*(접근) + *logg*(기록). 누가, 언제, 어디서(IP·기기·브라우저) 계정에 들어왔는지 남는 기록이다. 비슷한 말로 *inloggningshistorik*(로그인 이력), *ärendelogg*(헬프데스크 티켓 기록), *växellogg*(교환기 통화 기록) |
 
 ## 저널리즘·법 메모

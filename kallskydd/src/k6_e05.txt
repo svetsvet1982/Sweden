@@ -15,7 +15,7 @@ Viktor|B2|Det visste vi inte, förrän Amira lade tiderna från Marias jämföre
 Elin|A2|Folk skriver väl på kvällen. Det gör jag också.|사람들은 원래 저녁에 쓰잖아요. 저도 그래요.
 Viktor|B2|Inte en enda gång på dagen, inte ens på söndagar. Och kontot raderades fem över sju, en minut efter skotten. Det är inte någon som är ledig på kvällarna — det är någon som blir inlåst.|낮엔 단 한 번도 없었어, 일요일에도. 그리고 계정은 7시 5분, 총격 1분 뒤에 삭제됐어. 저녁에 한가한 사람이 아니야 — 갇히는 사람이지.
 Elin|B1|Och totalvisitationen? Amira sa att det fanns tre tysta dagar.|그럼 전면 수색은요? 아미라가 조용한 날이 사흘 있었다고 했잖아요.
-Viktor|B2|Sjätte till åttonde oktober. Inte ett ord från något av kontona med samma stavfel. Samma dagar vände de upp och ner på Granhed efter ett bråk — det stod i lokaltidningen.|10월 6일부터 8일까지. 같은 철자 실수를 하는 계정 어디에서도 한마디 없었어. 같은 날 그란헤드는 싸움이 난 뒤 교도소를 발칵 뒤집었고 — 지역 신문에 났지.
+Viktor|B2|Sjätte till åttonde oktober. Inte ett ord från något av kontona med samma stavfel. Samma dagar vände de upp och ner på Granhed efter ett bråk — det stod i lokaltidningen.|10월 6일부터 8일까지. 같은 철자 실수를 하는 계정 어디에서도 한마디 없었어. 바로 그 사흘 동안 그란헤드에선 싸움이 난 뒤 교도소를 발칵 뒤집는 수색이 있었고 — 지역 신문에 났지.
 Elin|B1|Och Doktorn då? Maria sa att det var samma beställare i båda fallen.|그럼 박사는요? 마리아는 두 사건 다 같은 주문자라고 했잖아요.
 Viktor|B2|Doktorn kanske skriver orden och betalar. Men någon annan trycker på skicka, och den personen sitter i en cell med en telefon som inte borde finnas.|박사가 문장을 쓰고 돈을 대는지도 모르지. 하지만 전송 버튼을 누르는 건 다른 누군가야. 그리고 그 사람은 있어선 안 되는 전화기를 들고 감방에 앉아 있어.
 Elin|A2|Hur hittade du henne?|그 사람은 어떻게 찾으셨어요?
@@ -71,7 +71,7 @@ Kicki|A2|Tjugo lax för en lur. Det är mer än han tjänar på en vecka.|폰 �
 Viktor|A1|Tjugo tusen?|2만 크로나요?
 Kicki|B1|Lax, ja. Tusen kronor. Och telefonen kostar kanske trehundra i affären, så resten är betalt för risken.|락스요, 네. 천 크로나. 전화기는 가게에서 300크로나쯤 할 테니까, 나머진 위험값이죠.
 Elin|B1|Vem köper? Det är väl inte vem som helst som har tjugo tusen på kåken.|누가 사요? 교도소 안에서 2만 크로나 가진 사람이 아무나는 아닐 텐데요.
-Kicki|B2|Ingen betalar därinne. Pengarna går utanför, mellan folk som aldrig har träffat varandra, och lurarna hamnar i samma rum varje gång: B-avdelningen, rum tolv. Vi kallar det kontoret.|안에서 돈 내는 사람은 없어요. 돈은 밖에서, 서로 본 적도 없는 사람들 사이에서 오가고, 폰은 매번 같은 방으로 가요. B사동 12호. 우린 거길 "사무실"이라고 불러요.
+Kicki|B2|Ingen betalar där inne. Pengarna går utanför, mellan folk som aldrig har träffat varandra, och lurarna hamnar i samma rum varje gång: B-avdelningen, rum tolv. Vi kallar det kontoret.|안에서 돈 내는 사람은 없어요. 돈은 밖에서, 서로 본 적도 없는 사람들 사이에서 오가고, 폰은 매번 같은 방으로 가요. B사동 12호. 우린 거길 "사무실"이라고 불러요.
 Viktor|A1|Vem sitter i kontoret?|사무실엔 누가 있죠?
 Kicki|B1|En av Zenits gamla, dömd till fjorton år. Han läser inte, han tränar inte, han pratar knappt med någon. Men klockan sju, när dörrarna låses, då börjar hans arbetsdag.|Zenit의 옛 고참 하나요. 14년 받았어요. 책도 안 읽고, 운동도 안 하고, 누구랑 말도 거의 안 해요. 근데 7시, 문이 잠기면 그때 그 사람 근무가 시작되는 거죠.
 Elin|B1|Har du rapporterat det här? Till din chef?|이거 보고하셨어요? 상사한테?
@@ -116,7 +116,7 @@ Oliver|A2|Här. "Fin dörr. Hälsa mamma." Hon bor i Bålsta. Ensam.|여기요. 
 Elin|B2|Lyssna på mig nu. Det jag har sett stannar i mitt huvud, och ditt namn kommer inte att stå i någon text. Men du måste prata med en advokat, för ingen journalist i världen kan skydda din mamma.|이제 제 말 들어요. 제가 본 건 제 머릿속에만 남고, 당신 이름은 어떤 기사에도 안 나와요. 하지만 변호사랑 얘기해야 해요. 세상 어떤 기자도 당신 어머니를 지켜 줄 순 없으니까요.
 Oliver|A2|Om jag pratar, då… då vet de det.|내가 말하면… 그럼 걔들이 알 텐데.
 Elin|B2|De vet redan att du är rädd, och det är därför de äger dig. Det enda de inte vet är att du har börjat tänka på en väg ut.|걔들은 당신이 겁먹은 걸 이미 알아요. 그래서 당신을 쥐고 있는 거고요. 걔들이 모르는 건 딱 하나, 당신이 빠져나갈 길을 생각하기 시작했다는 거예요.
-Oliver|A1|Jag måste gå. Skriv inte.|가야 해요. 연락하지 마요.
+Oliver|A1|Jag måste gå. Skriv inte.|가야 해요. 쓰지 마요.
 # 장면 4 — 다음 날 수요일 오전 8시 반, Källaren 소회의실 (라르스의 화이트보드에 적힌 세 단어, 식은 커피, 빅토르의 수첩, 아미라의 노트북 — 밤새 켜져 있었다)
 Lars|B2|Innan någon säger något: inga namn i det här rummet. Vi talar om källan på anstalten och om den nyanställde, och det räcker för allt jag behöver veta.|누가 말하기 전에 — 이 방에선 이름 금지예요. 교도소의 취재원, 그리고 신입 직원이라고만 합시다. 내가 알아야 할 건 그걸로 충분해요.
 Viktor|A2|Hon heter K i min bok. Inget mer.|제 수첩에선 K예요. 그 이상은 없어요.
@@ -153,7 +153,7 @@ Viktor|A1|Förstått.|알겠습니다.
 Amira|B1|En sak till, och den gillar jag inte. Poolbilen till Enköping låg i deskens gemensamma kalender i går: "Holm, Sjöqvist, heldag". Alla vid desken kan se den.|하나 더요, 이건 맘에 안 들어요. 엔셰핑 가는 공용차가 어제 데스크 공용 캘린더에 올라 있었어요. "홀름, 셰크비스트, 종일." 데스크에 있는 사람은 누구나 볼 수 있어요.
 Elin|B1|Det står inte Granhed där, bara Enköping. Hur mycket kan man gissa utifrån det?|거기 그란헤드라고 적힌 건 아니잖아요, 엔셰핑뿐이지. 그걸로 얼마나 짐작할 수 있겠어요?
 Viktor|B2|Tillräckligt, om man redan vet vad vi letar efter. Och Fredrik har skrivit till mig två gånger sedan i går och frågat vem vakten är — för planeringen, säger han. Han får samma svar som alla andra: desken får veta när det finns en text.|우리가 뭘 찾는지 이미 안다면 충분하지. 그리고 프레드릭이 어제부터 두 번이나 문자로 그 교도관이 누구냐고 물었어 — 지면 기획 때문이래. 다른 모두랑 똑같은 답을 받을 거야. 데스크는 기사가 나오면 알게 된다고.
-Amira|B1|Han är nyhetschef, Viktor. Han frågar alla om allt, det har han alltid gjort.|그 사람 뉴스 데스크장이잖아, 빅토르. 다들한테 다 물어봐. 늘 그래 왔어.
+Amira|B1|Han är nyhetschef, Viktor. Han frågar alla om allt, det har han alltid gjort.|그 사람 뉴스 데스크장이잖아, 빅토르. 누구한테나 다 물어봐. 늘 그래 왔어.
 Viktor|B2|Jag vet. Men i går satt jag mittemot en kvinna som har lagen på sin sida och ändå inte vågade prata framför grinden på sitt eget jobb, och i dag inser jag att vi har exakt samma hål som Granhed. Vi vet bara inte vem som bär in lurarna hos oss.|알아. 그런데 어제 난 법이 자기 편인데도 자기 직장 정문 앞에서는 말 한마디 못 꺼내는 여자 맞은편에 앉아 있었어. 그리고 오늘 깨달았지. 우리도 그란헤드랑 똑같은 구멍을 갖고 있다는 걸. 우리 쪽에선 누가 폰을 들고 들어오는지 모를 뿐이야.
 Elin|A1|Din telefon, Viktor.|빅토르, 전화요.
 Amira|A1|Vem är det?|누구야?
@@ -183,4 +183,4 @@ Kicki|B1|I morse fick jag veta att jag flyttas till en annan anstalt, tjugo mil 
 - ⚠️ *Anstalten Granhed*과 그 안의 인물·사건, B사동 12호, 근무표와 압수물 대장은 모두 허구이며 실제 교도소나 교정청 직원의 행위를 묘사하지 않는다.
 
 ## 다음 화 예고
-> 일주일 뒤, 알바의 휴대폰에 소년원에서 온 스냅챗 한 통 — "Säg till din pappa att jag måste prata med honom."
+> 나흘 뒤, 알바의 휴대폰에 소년원에서 온 스냅챗 한 통 — "Säg till din pappa att jag måste prata med honom."

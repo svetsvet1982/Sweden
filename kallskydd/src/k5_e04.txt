@@ -88,8 +88,8 @@ Moa|B1|Asså, det är en sjö på morgonen, med dimma. Jag tänkte typ att hon b
 Ida|A2|För snällt. Mammor är arga. Gör om.|너무 착해. 엄마들은 화가 나 있어. 다시 해.
 Moa|B1|Okej. Men varför måste hon typ vara arg, liksom?|네. 근데 그 사람은 왜 꼭 화가 나 있어야 해요?
 Ida|B2|För att en arg mamma delas av alla som också är arga, och en lugn mamma delas av ingen. Vi skapar inte vädret. Vi visar det bara.|화난 엄마는 똑같이 화난 모든 사람이 공유하고, 차분한 엄마는 아무도 공유 안 하니까. 우리가 날씨를 만드는 게 아니야. 보여 줄 뿐이지.
-Albin|B1|Hon är sån mot alla, bror. Min första mem fick hon göra om fyra gånger. Lowkey var den skit.|이다는 누구한테나 저래, 브로. 내 첫 밈은 네 번 다시 하라고 했어. 은근 쓰레기긴 했지만.
-Moa|A2|Fyra? Då har jag typ två kvar.|네 번? 그럼 나 두 번 남았네.
+Albin|B1|Hon är sån mot alla, bror. Min första mem fick jag göra om fyra gånger. Lowkey var den skit.|이다는 누구한테나 저래, 브로. 내 첫 밈은 네 번이나 다시 만들어야 했어. 은근 쓰레기긴 했지만.
+Moa|A2|Fyra? Då har jag typ tre kvar.|네 번? 그럼 나 세 번 남았네.
 Albin|A2|Vill du att jag gör en åt dig? Det tar två sekunder.|내가 하나 만들어 줄까? 2초면 돼.
 Moa|B1|Nej! Asså, tack, men jag vill typ lära mig själv. Annars fattar jag ju aldrig hur Ida tänker.|아니! 아니, 고마운데, 그냥 혼자 배우고 싶어서. 안 그러면 이다가 어떻게 생각하는지 절대 모를 거 아냐.
 Albin|A1|Respekt.|리스펙.
@@ -113,8 +113,8 @@ Albin|A2|Till vänster om kaffet. Och stämpla ut med kortet sen, annars tror Id
 # 장면 4 — 저녁 8시 반 ~ 9시 40분경, 탄토 공원, 주말농장 울타리 옆 벤치 (아직 밝은 7월 저녁, 헨릭의 휴대폰 스피커, 엘린의 왼쪽 손목 안쪽에 볼펜 글씨, 모아 폰이 든 가방, 엘린의 수첩)
 Henrik|A1|Säg ditt namn.|이름 말해.
 Elin|A2|Elin Sjöqvist. Jag bor i Hägersten.|엘린 셰크비스트. 헤게르스텐에 살아요.
-Henrik|B2|Det gick fort i kväll, fortare än i torsdags. Antingen blir du bättre på att ta av dig henne, eller så har hon int satt sig ordentligt än.|오늘은 빨리 됐네, 목요일보다 빨라. 네가 그 애를 벗는 데 익숙해지고 있거나, 아니면 그 애가 아직 제대로 자리를 안 잡았거나.
-Elin|B1|Inte så fort som du tror. Jag sa ”typ” till min mamma i telefon. Tre gånger, innan jag hörde det själv.|생각하시는 것만큼 빠르지 않아요. 엄마랑 통화하면서 '뭐랄까'라고 했어요. 세 번이나요, 제가 그걸 듣기 전까지.
+Henrik|B2|Det gick fort i kväll, fortare än förra gången. Antingen blir du bättre på att ta av dig henne, eller så har hon int satt sig ordentligt än.|오늘은 빨리 됐네, 지난번보다 빨라. 네가 그 애를 벗는 데 익숙해지고 있거나, 아니면 그 애가 아직 제대로 자리를 안 잡았거나.
+Elin|B1|Inte så fort som du tror. Jag sa ”typ” till min mamma i telefon. Tre gånger, innan jag hörde det själv.|생각하시는 것만큼 빠르지 않아요. 엄마랑 통화하면서 'typ'이라고 했어요. 세 번이나요, 제가 그걸 듣기 전까지.
 Henrik|B2|Ha! Mödrar hör sånt som ingen spaningsbil i världen kan uppfatta. Men skämt åsido: du kom hem, och du ringde mig. Gör du det varje kväll?|하! 엄마들은 세상 어떤 감시 차량도 못 잡는 걸 듣는다니까. 농담은 그렇다 치고, 너 집에 왔고 나한테 전화했지. 매일 밤 그렇게 할 거지?
 Elin|A2|Varje kväll. Som Elin. Moa-telefonen ligger avstängd i väskan.|매일 밤요. 엘린으로. 모아 폰은 꺼서 가방에 있어요.
 Henrik|A1|Visa armen.|팔 보여 줘.
@@ -133,7 +133,7 @@ Elin|B2|Lars säger att ett avtal kan kosta pengar, men det kan inte stoppa en a
 Amira|B2|Okej, jag är tillbaka. Stina finns inte. Ansiktet är AI-genererat, och kontot ligger i vårt kluster. Örhängena matchar inte och bakgrunden bakom örat är suddig – samma fel som Noah hittade på femton andra – och hon är en av de femtiotvå som delade samma bild i maj.|오케이, 돌아왔어. 스티나는 존재하지 않아. 얼굴은 AI가 만든 거고, 계정은 우리 군집 안에 있어. 귀걸이가 짝이 안 맞고 귀 뒤 배경이 뭉개져 있어. 노아가 다른 열다섯 개에서 찾은 거랑 같은 오류야. 그리고 5월에 같은 이미지를 공유한 쉰두 개 중 하나야.
 Elin|A1|Och Roger? Och Tess?|로게르는? 테스는?
 Amira|B2|Roger också, han skriver mest om bensinpriset. Men Tess finns inte i min lista alls, och det är nästan intressantare. Ett konto med den profilen skapades den fjortonde juli, alltså efter att jag stängde datan. Om det är hon, då växer fabriken medan vi räknar.|로게르도 있어. 주로 휘발유 값 얘기를 써. 근데 테스는 내 목록에 아예 없어. 그게 오히려 더 흥미로워. 그 프로필의 계정이 7월 14일에 만들어졌거든. 내가 데이터를 닫은 다음이야. 그게 그 사람이 맞다면, 우리가 세는 동안에도 공장이 커지고 있는 거지.
-Elin|B2|Theo kallade dem ”röster” igen. Vi ljuger inte – vi redigerar bara känslorna, sa han, som om det vore en skillnad. Hans ord var ”optimerar”, men det var så jag skrev det i loggboken. Och Stina har en katt som heter Doris, som Albin hittade på.|테오가 또 '목소리'라고 불렀어. "우린 거짓말 안 해, 감정을 편집할 뿐이야", 그가 말했다. 마치 그게 무슨 차이라도 있는 것처럼. 그 사람이 쓴 말은 '최적화'였지만, 일지엔 그렇게 적었어. 그리고 스티나한텐 도리스라는 고양이가 있어. 알빈이 지어낸 거래.
+Elin|B2|Theo kallade dem ”röster” igen. Vi ljuger inte – vi optimerar bara känslan, sa han, som om det vore en skillnad. Det skrev jag ordagrant i loggboken. Och Stina har en katt som heter Doris, som Albin hittade på.|테오가 또 '목소리'라고 불렀어. "우린 거짓말 안 해, 감정을 최적화할 뿐이야"래. 마치 그게 무슨 차이라도 있는 것처럼. 그건 일지에 토씨 하나 안 틀리고 적었어. 그리고 스티나한텐 도리스라는 고양이가 있어. 알빈이 지어낸 거래.
 Amira|B1|Jävlar. Och Albin? Vem är det? Vet han vad han håller på med?|제길. 그리고 알빈? 그게 누구야? 자기가 뭘 하는지는 알아?
 Elin|B1|Han sitter bredvid mig. Han är tjugosex och snäll, och han tror att det här är ett skämt med bättre lön.|내 옆자리야. 스물여섯이고 착해. 이게 월급 좀 더 주는 농담인 줄 알아.
 Henrik|B2|Snälla pojkar i fel hus har jag sett förr. De brukar vara antingen de första som förstår vad som pågår, eller de allra sista.|엉뚱한 집에 들어간 착한 녀석들은 전에도 봤다. 그런 녀석들은 보통 무슨 일이 벌어지는지 제일 먼저 알아채거나, 아니면 맨 마지막에 알지.
@@ -154,7 +154,7 @@ Elin|B2|Inte trivas. Men när Theo sa ”familjen” i morse hörde jag Mattias 
 Henrik|B2|Den som int känner skam när hon lurar en snäll pojk, henne skulle jag oroa mig för. Du känner den. Behåll den, men ta int med den in där i morgon. Och armen – ingen bild. Skriv av det i kväll, och tvätta bort det från armen innan du somnar.|착한 녀석을 속이면서 부끄러운 줄 모르는 사람이라면, 그런 사람이 걱정되겠지. 넌 부끄럽잖아. 그거 간직해. 하지만 내일 그 안으로 들고 들어가진 마. 그리고 팔 — 사진은 안 돼. 오늘 밤에 옮겨 적고, 자기 전에 팔에서 지워.
 Elin|A1|Okej.|네.
 Henrik|A2|Var det allt? Du ser ut som om du har en sak kvar.|그게 다냐? 하나 더 남은 얼굴인데.
-Elin|B1|En sak till. Jag vill säga den in i loggboken först, med min egen röst, innan jag säger den till någon.|하나 더요. 누구한테 말하기 전에, 제 목소리로 업무 일지에 먼저 녹음하고 싶어요.
+Elin|B1|En sak till. Jag vill tala in den i loggboken först, med min egen röst, innan jag säger den till någon.|하나 더요. 누구한테 말하기 전에, 제 목소리로 업무 일지에 먼저 녹음하고 싶어요.
 Henrik|A2|Gör det. Jag tittar på kolonilotterna.|그렇게 해. 난 주말농장이나 보고 있으마.
 Elin|B1|Måndag den tjugonde juli, tjugoett och fyrtio. Fyra minuter före fem, i den delade mappen, en grå mapp utan behörighet.|7월 20일 월요일, 21시 40분. 5시 4분 전, 공유 폴더 안, 접근 권한 없는 회색 폴더 하나.
 Henrik|A1|Viska, om du vill.|원하면 속삭여.
@@ -168,7 +168,7 @@ Elin|B1|Mappen heter Projekt Socialtjänsten. Den uppdaterades i morse.|폴더 �
 | `A2` | **Albin visade mig hela kontoret.** | 알빈이 사무실 전체를 보여 줬어요. | *visa någon något* = 누구에게 무엇을 보여 주다. 간접목적어(*mig*)가 직접목적어(*hela kontoret*) 앞에 온다. 과거형 *visade*. 알빈의 투어에서 나온 표현 *visa någon runt*(누구를 안내하다)도 함께 — *Albin visar dig runt.* |
 | `B1` | **Varje konto har en egen personlighet med ålder, jobb och stad.** | 계정마다 나이, 직업, 도시가 있는 자기만의 성격이 있어. | *varje*(각각의) 뒤에는 단수 미지정형 명사(*konto*). *en egen*은 "자기만의" — *eget/egna*로 명사의 성·수에 맞춰 바뀐다(*ett eget konto*, *egna konton*). 이 한 문장이 "페르소나 시트"의 정체다 |
 | `B1` | **Vi väljer bara vilka sanningar som får en röst.** | 우린 어떤 진실이 목소리를 얻을지 고를 뿐이야. | 간접의문문 안에서 의문사가 주어일 때는 *som*을 붙인다: *vilka sanningar **som** får…*. (주어가 아니면 *som* 없이: *vilka sanningar vi väljer*.) 테오가 "거짓말은 안 한다"는 주장을 포장하는 방식 |
-| `B2` | **Vi ljuger inte – vi redigerar bara känslorna, sa han, som om det vore en skillnad.** | "우린 거짓말 안 해, 감정을 편집할 뿐이야", 그가 말했다. 마치 그게 무슨 차이라도 있는 것처럼. | *som om* + *vore*(*vara*의 접속법 과거) = "마치 ~인 것처럼"(사실이 아닌 가정). 구어에선 *som om det var*도 쓰지만, *vore*가 더 문어적이고 비판적인 거리를 만든다. 인용 뒤에 붙는 *sa han*은 도치(동사-주어) |
+| `B2` | **Vi ljuger inte – vi optimerar bara känslan, sa han, som om det vore en skillnad.** | "우린 거짓말 안 해, 감정을 최적화할 뿐이야"라고 그가 말했다. 마치 그게 무슨 차이라도 있는 것처럼. | *som om* + *vore*(*vara*의 접속법 과거) = "마치 ~인 것처럼"(사실이 아닌 가정). 구어에선 *som om det var*도 쓰지만, *vore*가 더 문어적이고 비판적인 거리를 만든다. 인용 뒤에 붙는 *sa han*은 도치(동사-주어) |
 | `B2` | **Ett avtal kan kosta pengar, men det kan inte stoppa en artikel.** | 계약은 돈이 들게 할 순 있어도 기사를 막을 순 없다. | 같은 조동사 *kan*을 두 번 써서 대비시키는 구조. 비밀유지 계약 위반은 민사 문제(손해배상)일 수 있지만, 출판자유법의 사전검열 금지(*censurförbud*) 때문에 기사 자체를 미리 막을 수는 없다는 라르스의 판단을 엘린이 옮긴 말 |
 | 구어 | **lowkey** | 은근히, 살짝 | 영어에서 그대로 들어온 청년·게이머 슬랭. 문장 앞이나 형용사 앞에 붙는다: *Lowkey hemligt*(은근 비밀), *Lowkey tror jag att…*(은근 ~인 것 같아). 반대말 *highkey*(대놓고)도 쓰인다. 알빈의 *bror*(형제 → 친구, 성별 무관)와 *cringe*(오글거리는)도 같은 계열 |
 | 미디어·정치 | **AI-genererad bild** | AI 생성 이미지 | *generera*(생성하다)의 과거분사 *genererad*가 형용사처럼 명사를 꾸민다(*en AI-genererad bild*, 복수 *AI-genererade bilder*). 아미라가 쓰는 판별 단서 — 짝이 안 맞는 귀걸이, 귀 뒤의 뭉개진 배경 — 는 2화에서 노아가 찾은 것과 같다 |
