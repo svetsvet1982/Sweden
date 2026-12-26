@@ -111,7 +111,7 @@ Amira|B1|Ge mig kvällen. Det andra kundkontot har också en statistiksida. Om d
 # 장면 4 — 오후 3시 30분 ~ 3시 52분, 바사가탄의 간판 없는 사무실 (모아의 자리, 회의실 벽의 "V. 31", 이다의 출력물, 모아의 바지 주머니 속 아미라의 소형 녹음기, 화장실 앞 복도)
 Ida|A2|Alla till rummet. Fem minuter.|다들 회의실로. 5분.
 Albin|A2|Moa, bror. Har du sett de nya klippen?|모아, 브로. 새 클립 봤어?
-Moa|B1|Vilka klipp? Sedan Ida flyttade mig har jag typ bara läst kommentarer, asså.|무슨 클립? 이다가 나 자리 옮긴 뒤로 댓글만 읽었는데.
+Moa|B1|Vilka klipp? Sedan Ida flyttade mig har jag typ bara läst kommentarer, asså.|무슨 클립? 이다가 나 업무 바꾼 뒤로 댓글만 읽었는데.
 Albin|B1|De som kom från leverantören i morse. De har en sjuk glitch i början. Den mallen har inte ens vi.|오늘 아침에 납품업체에서 온 거. 앞부분 글리치 쩔어. 그 템플릿은 우리도 없어.
 Moa|A1|Leverantören? Vem är det?|납품업체? 그게 누군데?
 Albin|B1|Ingen aning, lowkey. Filerna dyker bara upp i en mapp på övervåningen, och Ida skickar ner dem till oss.|몰라, 은근. 파일이 위층 폴더에 그냥 뜨고, 이다가 우리한테 내려보내.
@@ -132,7 +132,7 @@ Moa|B1|Och den där socialsekreteraren som är typ överallt i kommentarerna? He
 Theo|B2|Vi publicerar aldrig adresser. Aldrig. Det står i riktlinjerna, och det kommer att stå i varenda artikel som Stockholmsposten skriver om oss. Det där gör andra.|우린 주소 절대 안 올려. 절대. 지침에 쓰여 있고, 스톡홀름스포스텐이 우리에 대해 쓰는 기사마다 그렇게 나올 거야. 그런 건 다른 사람들이 하지.
 Ida|A1|Moa. Fickan.|모아. 주머니.
 Moa|A2|Fickan? Vad är det med den?|주머니요? 왜요?
-Ida|A2|Den är tung. Vad har du där?|불룩하네. 뭐 들었어?
+Ida|A2|Den är tung. Vad har du där?|묵직해 보이네. 뭐 들었어?
 Moa|B1|Asså, mensskydd, typ. Vill du verkligen se, liksom? Mitt i mötet?|아니, 생리대요, 뭐랄까. 진짜 보고 싶어요? 회의 중에?
 Ida|A1|Nej. Fortsätt.|아니. 계속해.
 Theo|B2|Bra. Och om någon av er känner någon som jobbar inom socialtjänsten, prata inte om det här hemma – inte för att det är fel, utan för att folk sällan förstår helheten. Kev, kaffe?|좋아. 그리고 너희 중에 사회복지청에서 일하는 사람을 아는 사람이 있으면, 이 얘긴 집에서 하지 마. 잘못된 일이라서가 아니라, 사람들은 전체 그림을 잘 이해 못 하거든. 케브, 커피?
@@ -170,7 +170,7 @@ Amira|A2|Samma server. Samma kort. Två fiender som delar på räkningen.|같은
 | `B1` | **Socialtjänsten får inte berätta om enskilda fall, och det utnyttjar de som sprider rykten.** | 사회복지청은 개별 사건에 대해 말할 수 없고, 소문을 퍼뜨리는 사람들은 그걸 이용한다. | *får inte* = ~해서는 안 된다(금지). 뒷절은 목적어 *det*이 문장 맨 앞으로 나와 동사 *utnyttjar*가 두 번째 자리에 오고 주어 *de som sprider rykten*(소문을 퍼뜨리는 사람들)이 뒤로 갔다 — 강조를 위한 V2 도치 |
 | `B1` | **Jag förstod inte pappret. Ingen översatte det.** | 그 서류를 이해 못 했어요. 아무도 번역해 주지 않았어요. | *papper*(종이, 서류)의 한정형은 구어에서 *pappret*(문어 *papperet*). *ingen*이 주어일 때는 *inte*가 따로 필요 없다. *så … i stället* = 그래서 대신 ~ — *Så jag trodde på videon i stället.* |
 | `B2` | **Två kampanjer som säger sig hata varandra visar sig dela både server och betalningsuppgifter.** | 서로 증오한다는 두 캠페인이 알고 보니 서버도 결제 정보도 함께 쓰고 있었다. | 재귀 구문 두 개: *säga sig* + 부정사 = 스스로 ~라고 주장하다, *visa sig* + 부정사 = ~인 것으로 드러나다. *både … och* = ~도 ~도. 기사 리드 문장의 전형 — 주장(*säger sig*)과 확인된 사실(*visar sig*)을 한 문장 안에서 구분한다 |
-| `B2` | **Om någon hade förklarat det för mig på mitt språk, hade jag aldrig spelat in någonting.** | 누가 제 말로 설명해 줬더라면 아무것도 녹음하지 않았을 거예요. | 과거 사실에 반대되는 가정: *om* + *hade* + 과거분사, 주절도 *hade* + 과거분사(주절이 동사부터 시작 — V2). *förklara något för någon* = 누구에게 무엇을 설명하다(전치사 *för*). 라샤의 후회가 곧 행정의 빈틈이다 |
+| `B2` | **Om någon hade förklarat det för mig på mitt språk den dagen, hade jag aldrig spelat in någonting.** | 그날 누가 제 말로 설명해 줬더라면 아무것도 녹음하지 않았을 거예요. | 과거 사실에 반대되는 가정: *om* + *hade* + 과거분사, 주절도 *hade* + 과거분사(주절이 동사부터 시작 — V2). *förklara något för någon* = 누구에게 무엇을 설명하다(전치사 *för*). 라샤의 후회가 곧 행정의 빈틈이다 |
 | 구어 | **sprida sig som en löpeld** | 들불처럼 번지다 | *löpeld* = 땅을 타고 빠르게 번지는 불. 소문·영상·뉴스에 쓴다: *Ryktet spred sig som en löpeld.* *sprida sig*(퍼지다, 재귀)와 *sprida rykten*(소문을 퍼뜨리다, 타동)을 구분할 것 — 이번 화에는 둘 다 나온다 |
 | 미디어·정치 | **omhändertagande enligt LVU** | LVU에 따른 강제 보호조치 | *LVU* = *lagen med särskilda bestämmelser om vård av unga*(청소년 보호 특별법). *omhändertagande*는 *ta hand om*(돌보다)에서 온 명사로, 보호자의 동의 없이 아이를 사회의 보호 아래 두는 조치를 말한다. 보도에서는 "납치(*kidnappning*)"라는 허위 프레임과 정확히 구분해서 이 용어를 쓴다 |
 

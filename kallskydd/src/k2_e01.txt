@@ -24,7 +24,7 @@ Amira|B1|För att kopian aldrig får komma ut på nätet. Den här datorn har al
 Viktor|A1|Visa.|보여 줘.
 Amira|B1|Kommer du ihåg skärmbilderna från bankappen som den förra ägaren hade raderat? Jag har gått igenom dem en efter en och lagt in allt i ett kalkylark.|이전 주인이 지운 은행 앱 캡처 기억나? 하나하나 다 보고 전부 스프레드시트에 넣었어.
 Henrik|A1|Hur många?|몇 건이야?
-Amira|A2|Tvåhundratolv betalningar. Alla heter ”faktura”. Fan, inte en enda heter ”lön”.|212건 송금이요. 전부 '청구서'라고 돼 있어요. 젠장, '월급'은 하나도 없어요.
+Amira|A2|Tvåhundratolv betalningar. Alla är märkta ”faktura”. Fan, inte en enda är märkt ”lön”.|송금 212건이요. 전부 '청구서'라고 적혀 있어요. 젠장, '월급'은 하나도 없어요.
 Elin|A1|Från vem till vem?|누가 누구한테?
 Amira|B1|Allt går ut från SV Logistik & Bemanning, samma bolag som betalade barnen via Swish. Mottagarna är trettioen olika bolag, och betalningarna gjordes mellan januari och oktober i fjol.|전부 SV 로지스티크 앤 베만닝에서 나가. 애들한테 스위시로 돈 보낸 그 회사. 받는 쪽은 서른한 개 회사고, 송금은 작년 1월에서 10월 사이에 있었어.
 Viktor|A1|Hur mycket?|얼마?
@@ -45,7 +45,7 @@ Amira|B1|SV Logistik får pengar från Trygga Händer varje månad, för något 
 Sofia|B2|Hur vet ni det? En enda telefon är ett tunt underlag, och jag vill inte att vi drar slutsatser som går längre än materialet.|그걸 어떻게 알아? 폰 한 대는 근거로 얇아. 자료보다 앞서 나가는 결론은 내고 싶지 않아.
 Amira|B2|Skärmbilderna kommer från fyra olika konton, inte bara ett. Den som hade telefonen före Liam skötte alltså betalningar åt flera bolag, och därför ser vi både första och andra ledet.|캡처가 계좌 하나가 아니라 네 개에서 나왔어요. 리암 전에 그 폰을 쓰던 사람이 여러 회사 송금을 맡고 있었던 거죠. 그래서 첫 단계랑 두 번째 단계가 다 보여요.
 Henrik|B2|Så den som hade telefonen före pojken var en sorts kassör, en som fick bära andras pengar utan att någonsin äga dem.|그럼 그 애 전에 폰을 갖고 있던 놈은 일종의 출납원이었구먼. 자기 것도 아닌 남의 돈을 나르기만 하는.
-Amira|B1|Eller en springpojke med inloggningar. Och titta på beloppen: aldrig jämna tal, nästan alltid mellan femton och tjugo tusen.|아니면 로그인 정보 가진 심부름꾼이거나요. 그리고 금액 보세요. 딱 떨어지는 숫자는 하나도 없고, 거의 다 1만 5천에서 2만 사이예요.
+Amira|B1|Eller en springpojke med inloggningar. Och titta på beloppen: aldrig jämna tal, nästan alltid mellan femton och tjugotusen.|아니면 로그인 정보 가진 심부름꾼이거나요. 그리고 금액 보세요. 딱 떨어지는 숫자는 하나도 없고, 거의 다 1만 5천에서 2만 사이예요.
 Fredrik|B1|Varför just de beloppen? Det verkar nästan för noggrant.|왜 하필 그 금액들이야? 거의 너무 꼼꼼해 보이는데.
 Viktor|B2|Små belopp som ser ut som vanliga fakturor väcker inga frågor på banken. Den som delar upp pengarna på det här sättet vet precis var gränserna går.|평범한 청구서처럼 보이는 소액은 은행에서 아무 질문도 안 받아. 돈을 이런 식으로 쪼갠 사람은 기준선이 어디 있는지 정확히 알아.
 Amira|A2|Och en sak till. Alla fakturor skickas till samma adress.|그리고 하나 더. 청구서는 전부 같은 주소로 보내져요.
@@ -58,7 +58,7 @@ Henrik|A1|Fyrtiosju?|마흔일곱?
 Amira|B1|Och nitton av de trettioen mottagarna i kalkylarket finns bland dem. Pengarna går alltså runt mellan brevlådor i samma hus.|그리고 스프레드시트의 수신 회사 서른한 곳 중 열아홉 곳이 거기 있어요. 돈이 같은 건물 우편함들 사이를 빙빙 도는 거죠.
 Elin|B1|Om fyrtiosju bolag har samma adress är det knappast en slump.|회사 마흔일곱 개가 같은 주소를 쓰면, 그건 우연일 리가 없죠.
 Sofia|B2|Knappast en slump, nej, men inte heller olagligt i sig. Redovisningsbyråer och kontorshotell kan ha hundratals bolag på samma adress, och inget av dem är skyldigt att ha ett kontor där.|우연은 아니겠지. 하지만 그 자체로 불법도 아니야. 회계 사무소나 공유 오피스엔 한 주소에 회사가 수백 개씩 있기도 하고, 그 회사들 중 어디도 거기 사무실을 둘 의무는 없어.
-Henrik|B2|Här ligger en hund begraven, som min farfar sa på hamnen i Slite varje gång lasten inte stämde med papperen.|"여기 개가 묻혀 있다." 우리 할아버지가 슬리테 항구에서 짐이 서류랑 안 맞을 때마다 하던 말이야.
+Henrik|B2|Här ligger en hund begraven, som min farfar sa nere i hamnen i Slite varje gång lasten inte stämde med papperen.|"여기 개가 묻혀 있다." 우리 할아버지가 슬리테 항구에서 짐이 서류랑 안 맞을 때마다 하던 말이야.
 Fredrik|B2|Det här är en bra nyhet redan nu, Sofia. ”Fyrtiosju bolag på en adress i Norrvik – pengar till gängens barn.” Jag kan ha en notis ute före lunch, och allt bygger på offentliga uppgifter.|이건 지금도 좋은 기사예요, 소피아. '노르비크 한 주소에 회사 47개 — 갱단 아이들에게 간 돈.' 점심 전에 단신 내보낼 수 있고, 전부 공개 정보에 기반한 거예요.
 Viktor|A1|Nej.|안 돼.
 Fredrik|A2|Nej? Det är ju offentliga uppgifter.|안 된다고? 공개 정보잖아.
@@ -115,7 +115,7 @@ Henrik|A1|Vilken bil?|무슨 차요?
 Kjell|B1|En vit Volkswagen Caddy med en buckla i bakluckan. Jag har erbjudit mig att laga den två gånger, men han ville inte.|뒷문이 찌그러진 흰색 폭스바겐 캐디요. 고쳐 주겠다고 두 번이나 했는데, 싫다더라고요.
 Henrik|A2|Kommer du ihåg registreringsnumret?|번호판은 기억해요?
 Kjell|B1|Jag är mekaniker, inte polis. Men om ni vill kan jag titta lite noggrannare på fredag.|난 정비사지 경찰이 아니에요. 근데 원하면 금요일에 좀 더 자세히 봐 줄 수는 있어요.
-Viktor|B2|Tack, men det vill jag inte att du gör. Om han märker att någon håller koll på honom, är det du som står här nästa fredag, inte vi.|고맙지만, 그건 안 하셨으면 해요. 누가 자기를 지켜본다는 걸 그 사람이 눈치채면, 다음 금요일에 여기 서 있는 건 우리가 아니라 당신이니까요.
+Viktor|B2|Tack, men det vill jag inte att du gör. Om han märker att någon håller koll på honom, är det du som står här nästa fredag, inte vi.|고맙지만, 그건 안 하셨으면 해요. 누가 자기를 지켜본다는 걸 그 사람이 눈치채면, 다음 금요일에 여기 서 있는 건 우리가 아니라 사장님이니까요.
 Kjell|A2|Okej. Men ni är ju journalister. Hamnar jag i tidningen nu?|알았어요. 근데 기자들이잖아요. 나 이제 신문에 나와요?
 Viktor|B1|Inte med namn, om du inte vill. Jag skriver ”en granne” och ingenting om verkstaden.|원하지 않으시면 이름은 안 나가요. '이웃 한 명'이라고만 쓰고, 정비소 얘기는 안 써요.
 Kjell|B1|Bra. Och om ni hittar honom, så säg åt honom att han får laga bucklan själv.|좋아요. 그리고 그 사람 찾으면, 찌그러진 건 알아서 고치라고 전해 줘요.
@@ -151,11 +151,11 @@ Amira|B1|Nordic Omsorgspartner AB, ett av bolagen i huset. Vd:ns personnummer b�
 Noah|A2|Vänta, 1933? Det är ju typ min gammelfarfars årgång.|잠깐, 1933년? 그거 거의 우리 증조할아버지 연배잖아요.
 Henrik|A2|Folk som är födda 1933 brukar inte starta bolag.|1933년생은 보통 회사를 차리지 않지.
 Viktor|B1|Kan det vara ett skrivfel? Det händer att någon slår fel på en siffra.|오타일 수도 있어? 숫자 하나 잘못 치는 일도 있잖아.
-Amira|B1|Jag kollar två gånger. Kontrollsiffran stämmer, och samma nummer har stått i registret sedan bolaget bildades 2023.|두 번 확인할게. 검증 숫자 맞고, 2023년에 회사가 설립된 뒤로 등기에 계속 같은 번호가 있었어.
+Amira|B1|Jag har kollat två gånger. Kontrollsiffran stämmer, och samma nummer har stått i registret sedan bolaget bildades 2023.|두 번 확인했어. 검증 숫자 맞고, 2023년에 회사가 설립된 뒤로 등기에 계속 같은 번호가 있었어.
 Elin|A2|Men lever han? Finns han på riktigt?|근데 살아 계셔? 진짜 있는 사람이야?
 Amira|B2|Han finns i folkbokföringen, så jag gör en vanlig adressökning, en sådan som vem som helst kan göra. Om han hade varit död hade det stått där.|주민등록에 있어. 그러니까 일반 주소 조회를 해 볼게. 누구나 할 수 있는 거. 돌아가셨으면 거기 나왔을 거야.
 Viktor|A1|Läs högt.|소리 내서 읽어.
-Amira|B1|Han är skriven på Solbacka vård och omsorg i Norrvik, och adressen finns i kommunens lista över särskilda boenden.|솔바카 요양원에 주소가 돼 있어. 노르비크. 그리고 그 주소가 시의 특별 주거시설 목록에 올라 있어.
+Amira|B1|Han är skriven på Solbacka vård och omsorg i Norrvik, och adressen finns i kommunens lista över särskilda boenden.|주소지가 노르비크의 솔바카 요양원으로 돼 있어. 그리고 그 주소가 시의 특별 주거시설 목록에 올라 있어.
 Elin|A2|Särskilt boende? Vilken sorts?|특별 주거시설? 어떤 종류?
 Viktor|A2|Säg det, Amira. Hela meningen.|말해, 아미라. 끝까지.
 Amira|A2|Vd:n för Nordic Omsorgspartner AB är född 1933. Och han bor på ett demensboende.|노르딕 옴소리스파르트네르 AB의 대표는 1933년생이야. 그리고 치매 요양원에 살아.

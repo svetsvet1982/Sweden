@@ -64,7 +64,7 @@ Amira|B1|Och mannen i grå rock på första raden skrev något i mobilen precis 
 Viktor|A1|Vilken man?|어떤 남자?
 Amira|A2|Han är borta nu. Han gick ut genom sidodörren.|이제 없어. 옆문으로 나갔어.
 Henrik|B1|Montern har en bakdörr mot lastkajen, jag såg skylten i morse. Där går hon ut, inte genom huvudentrén.|부스 뒤로 하역장 쪽 뒷문이 있어. 아침에 표지판 봤어. 그 여자는 정문이 아니라 그쪽으로 나갈 거야.
-Viktor|A2|Då går jag dit. Ta du parkeringen.|그럼 내가 거기로 갈게. 자넨 주차장 맡아.
+Viktor|A2|Då går jag dit. Ta du parkeringen.|그럼 내가 거기로 갈게. 헤사는 주차장 맡아.
 Henrik|A2|Jag står vid utfarten. Jag har mössa.|출구 쪽에 서 있을게. 모자 썼어.
 Amira|B1|Jag stannar vid montern och plockar broschyrer. Ingen bryr sig om en tjej med en tygkasse.|난 부스에 남아서 브로슈어 챙길게. 에코백 든 여자한테는 아무도 신경 안 써.
 # 장면 3 — 오전 10시 50분, Omsorgia 부스 뒤 하역장 쪽 통로 (철제 문, 쌓인 배너 상자, 문틈으로 들어오는 영하의 바람)
@@ -104,13 +104,13 @@ Ekwall|B2|Inte än. Säg förresten till Sofia att jag hoppas att bryggan på V�
 Viktor|A2|Hur känner du Sofia?|소피아는 어떻게 압니까?
 Ekwall|B1|Vi går långt tillbaka, hon och jag. Fråga henne, hon berättar det bättre än jag. Vi ses, Viktor. Det gör vi alltid.|우린 오래된 사이야, 그 사람이랑 나랑. 그 사람한테 물어봐. 나보다 이야기를 더 잘하니까. 또 보지, 빅토르. 늘 그렇게 되더라고.
 Henrik|B1|Viktor? Jag står vid utfarten. En svart Audi har kört fram till lastkajen med motorn igång. Är det din man i grå rock?|빅토르? 나 출구 쪽이야. 검은 아우디 한 대가 시동 건 채 하역장 앞에 섰어. 그 회색 코트가 자네 상대야?
-Viktor|A2|Ja. Han går ut nu. Ta plåten.|응. 지금 나가. 번호판 찍어.
+Viktor|A2|Ja. Han går ut nu. Ta nummerplåten.|응. 지금 나가. 번호판 찍어.
 Henrik|A2|Tre bilder. Han satte sig i baksätet och vinkade åt mig.|세 장 찍었어. 뒷좌석에 앉더니 나한테 손을 흔들더군.
 Amira|A2|Viktor! Vem var det? Du är alldeles vit i ansiktet.|빅토르! 누구였어? 얼굴이 완전히 하얘.
 Viktor|B1|Han vet var Alva går i skolan. Han sa det som om han frågade om vädret.|그 사람, 알바가 어느 학교 다니는지 알아. 날씨 묻듯이 말하더라.
 Amira|A1|Fan.|젠장.
 # 장면 4 — 오후 1시 반, Källaren (어제 떼어 낸 크리스마스 전구 상자, 헨릭의 카메라 속 번호판 사진 세 장, 아미라의 노트북 속 차량 조회 화면)
-Henrik|A2|Här är plåten. Svart Audi, mörka rutor. Och värmen i Volvon är fortfarande trasig.|여기 번호판. 검은 아우디, 짙은 선팅. 그리고 볼보 히터는 아직도 고장이야.
+Henrik|A2|Här är nummerplåten. Svart Audi, mörka rutor. Och värmen i Volvon är fortfarande trasig.|여기 번호판. 검은 아우디, 짙은 선팅. 그리고 볼보 히터는 아직도 고장이야.
 Amira|B1|Jag kör den i Transportstyrelsens fordonsupplysning. Ägaren är ett leasingbolag, men som brukare står Nordhavn Strategi AB.|교통청 차량 조회에 넣어 볼게. 소유자는 리스 회사인데, 사용자로 Nordhavn Strategi AB가 올라 있어.
 Viktor|A1|Nordhavn?|노르드하븐?
 Amira|B2|En strategi- och PR-byrå. Grundare och ordförande: Magnus Ekwall, född 1967. Han var statssekreterare på Socialdepartementet i fyra år och slutade i maj 2018, bara några veckor innan de nya karensreglerna för höga tjänstemän trädde i kraft. I augusti samma år registrerades Nordhavn.|전략·PR 회사야. 창업자 겸 의장: 마그누스 에크발, 1967년생. 사회부 차관을 4년 하다가 2018년 5월에 그만뒀어. 고위 공직자 이직 심사 규정이 시행되기 딱 몇 주 전이야. 그리고 같은 해 8월에 Nordhavn이 등록됐고.
@@ -134,7 +134,7 @@ Viktor|A2|Och säga vad? Att en man i grå rock gav mig en komplimang?|그래서
 Henrik|B1|Säg att du tänker på henne. Hon behöver inte veta varför.|네 생각 하고 있다고 해. 왜인지는 몰라도 돼.
 Sofia|A2|Jag hörde att ni träffade Ulrika Fält i dag.|오늘 울리카 펠트 만났다며.
 Viktor|B1|Vi träffade hennes mening. Den stod först i mejlet och kom sedan ordagrant ur hennes mun.|그 여자 문장을 만났지. 처음엔 메일에 있었고, 그다음엔 토씨 하나 안 틀리고 그 여자 입에서 나왔어.
-Sofia|B2|Så ser det ut när någon annan har skrivit svaret. Och mannen som tog dig åt sidan bakom montern?|다른 누군가가 답을 써 줬을 때 그렇게 보이지. 그리고 부스 뒤에서 자넬 따로 불러낸 남자는?
+Sofia|B2|Så ser det ut när någon annan har skrivit svaret. Och mannen som tog dig åt sidan bakom montern?|다른 누군가가 답을 써 줬을 때 그렇게 보이지. 그리고 부스 뒤에서 너를 따로 불러낸 남자는?
 Viktor|A1|Magnus Ekwall.|마그누스 에크발.
 Sofia|A1|Jaha.|그래.
 Amira|A2|Känner du honom, Sofia?|그 사람 아세요, 소피아?
@@ -145,7 +145,7 @@ Viktor|A2|Hur känner du honom?|그 사람 어떻게 알아?
 Sofia|B1|Han känner alla. Det är hans affärsidé.|그 사람은 모두를 알아. 그게 그 사람 사업 아이디어야.
 Amira|B1|Om de redan städar i bolagen kommer de att lägga locket på innan vi har hunnit skriva en enda rad.|저쪽이 벌써 회사들을 치우고 있으면, 우리가 한 줄 쓰기도 전에 뚜껑을 덮어 버릴 거예요.
 Sofia|B2|Låt dem försöka. Varje ändringsanmälan de skickar in hamnar hos Bolagsverket med datum och klockslag, så de städar bara i sådant som vi redan har sparat.|해 보라고 해. 저쪽이 내는 변경 신고는 전부 날짜와 시각이 찍혀서 볼라그스베르케트에 남아. 그러니까 저쪽은 우리가 이미 저장해 둔 것만 치우는 셈이야.
-Viktor|B1|Vi skickar nya frågor till Omsorgia i dag, med svarsfrist på fredag. Och en fråga till Nordhavn: vilket uppdrag har de för Omsorgia?|오늘 Omsorgia에 새 질문 보낼게. 답변 시한은 금요일. 그리고 Nordhavn에도 하나: Omsorgia를 위해 무슨 일을 맡고 있는지.
+Viktor|B1|Vi skickar nya frågor till Omsorgia i dag, med svarsfrist till fredag. Och en fråga till Nordhavn: vilket uppdrag har de för Omsorgia?|오늘 Omsorgia에 새 질문 보낼게. 답변 시한은 금요일. 그리고 Nordhavn에도 하나: Omsorgia를 위해 무슨 일을 맡고 있는지.
 Sofia|B2|Gör det. Omsorgia har rätt att bemöta varje påstående vi tänker publicera, och det är vår skyldighet att ge dem den chansen skriftligt. Men att deras konsult bjuder på kaffe och räknar upp våra familjer, det är något helt annat.|그렇게 해. Omsorgia는 우리가 낼 모든 주장에 반론할 권리가 있고, 서면으로 그 기회를 주는 건 우리 의무야. 하지만 그쪽 컨설턴트가 커피를 권하면서 우리 가족을 하나하나 읊는 건 완전히 다른 문제야.
 Viktor|B1|Han hotade ingen. Han sa bara saker som stämmer.|그 사람 아무도 협박 안 했어. 사실인 말만 했지.
 Sofia|B2|Det är just därför det är skickligt. Ett hot kan man polisanmäla, men en komplimang om din dotters skola kan man inte göra någonting åt, och den gör sitt jobb ändå. Jag skriver in det i hotloggen i alla fall, och jag ringer Ali Haddad i eftermiddag.|바로 그래서 능란한 거야. 협박은 경찰에 신고할 수 있지만, 딸 학교에 대한 칭찬은 어떻게 할 방법이 없어. 그런데도 제 할 일은 다 하지. 그래도 위협 기록엔 적어 둘게. 오후에 알리 하다드 경위한테도 전화하고.
@@ -168,7 +168,7 @@ Ekwall|A2|Jag känner din chef, Viktor. Hälsa Sofia från mig.|자네 상사를
 | `A2` | **Hon har inte tid i dag.** | 오늘은 시간이 없으세요. | 부정어 *inte*는 주절에서 동사 뒤에: *Hon har inte tid*. 시간 표현 *i dag*(오늘), *i går*(어제), *i morgon*(내일)은 모두 두 단어로 띄어 쓴다 |
 | `B1` | **Vi vill gärna ge Omsorgia möjlighet att svara på våra frågor.** | 저희는 Omsorgia에 저희 질문에 답할 기회를 드리고 싶습니다. | *gärna* = 기꺼이 → *vill gärna*는 "꼭 ~하고 싶다"는 정중한 표현. *ge någon möjlighet att* + 동사원형 = 누구에게 ~할 기회를 주다. 반론권을 제안할 때 기자들이 실제로 쓰는 문장 |
 | `B2` | **Omsorgia välkomnar all granskning, men vi förbehåller oss rätten att bemöta felaktigheter.** | Omsorgia는 모든 검증을 환영하지만, 잘못된 내용에 대해서는 반박할 권리를 유보합니다. | 기업 공보문의 전형. *förbehålla sig rätten att* = ~할 권리를 유보하다(재귀동사). *bemöta* = 반박·대응하다 → 명사 *bemötande*(반론). *granskning* = 검증, 탐사보도 |
-| `B2` | **Sverige är ett litet land. Alla känner alla. Det är inget hot — det är geografi.** | 스웨덴은 작은 나라야. 다들 서로 알아. 그건 협박이 아니야. 지리지. | 에크발의 화법: 짧은 문장 셋으로 위협을 "상식"처럼 포장한다. *inget* = *inte något*(어떤 ~도 아닌), 중성 명사 *hot*(위협) 앞이라 *inget* |
+| `B2` | **Sverige är ett litet land, Viktor. Alla känner alla. Det är inget hot — det är geografi.** | 스웨덴은 작은 나라야. 다들 서로 알아. 그건 협박이 아니야. 지리지. | 에크발의 화법: 짧은 문장 셋으로 위협을 "상식"처럼 포장한다. *inget* = *inte något*(어떤 ~도 아닌), 중성 명사 *hot*(위협) 앞이라 *inget* |
 | 구어 | **Ni ska inte prata om min dotter.** | 제 딸 얘기는 하지 마십시오. | 1960~70년대 *du-reformen* 이후 스웨덴에서는 거의 모두에게 *du*를 쓴다. 그래서 낯선 어른에게 갑자기 *ni*를 쓰면 공손함이 아니라 거리와 분노로 들린다 — 에크발이 "웨이터 지배인이랑 화난 사람들만 ni라고 한다"며 비웃는 이유 |
 | 관용구 | **lägga locket på** | 뚜껑을 덮다 → 쉬쉬하다, 덮어 버리다 | 끓는 냄비에 뚜껑을 덮듯 문제가 밖으로 새지 않게 막는 것. *De försöker lägga locket på.*(그들은 덮어 버리려 한다.) 신문 기사와 제목에서 은폐를 비판할 때 자주 쓴다 |
 | 언론·법 | **svängdörr** | 회전문 | 장관·차관 같은 고위 공직자가 퇴임 뒤 곧바로 PR·로비 업계로 옮겨, 옛 인맥과 내부 지식을 파는 관행. 원래 뜻은 호텔 입구의 회전문 — 한쪽으로 나가자마자 다른 쪽으로 다시 들어온다 |

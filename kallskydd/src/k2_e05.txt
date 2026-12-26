@@ -23,7 +23,7 @@ Benny|A2|Nej. Andra hållet. Den gröna kanten mot huvudet.|아니. 반대로. �
 Elin|A2|Förlåt. Ja e lite nervös.|죄송해요. 저 좀 긴장했어요.
 Benny|B1|Det är bra. De som inte är nervösa första dagen tappar en på golvet andra dagen.|좋아. 첫날 긴장 안 하는 사람들이 둘째 날 사람을 바닥에 떨어뜨리거든.
 Elin|A2|Och sen ner i rullstolen?|그다음 휠체어에 내려요?
-Benny|A2|Ja. Sen tröjan. Höger arm först.|응. 그다음 셔츠. 오른팔 먼저.
+Benny|A2|Ja. Sen tröjan. Höger arm först.|응. 그다음 윗옷. 오른팔 먼저.
 Elin|A1|Höger. Okej.|오른팔. 네.
 Benny|A2|Inte så. Vänster arm först, annars blir jag origami.|그렇게 말고. 왼팔 먼저, 안 그러면 나 종이접기 돼.
 Elin|A2|Men du sa ju höger.|근데 오른팔이라고 하셨잖아요.
@@ -103,7 +103,7 @@ Elin|B1|Ja. Tjugotre minuter, hela samtalet. Den låg i rockfickan hela tiden.|�
 Henrik|A1|Skrev du på?|서명했어?
 Elin|A2|Nej. Jag sa att jag gör det i morgon.|아뇨. 내일 하겠다고 했어요.
 Henrik|B1|Bra. Då gör vi som Lars sa: du dokumenterar, men du deltar int.|좋아. 그럼 라르스 말대로 하는 거다. 기록은 하되 가담은 안 한다.
-Elin|B1|Bolaget fakturerar tjugofyra timmar om dygnet, men efter sex på kvällen är ingen här. Det syns i låsloggen, tre månader bakåt.|회사는 하루 24시간을 청구하는데, 저녁 6시 이후엔 아무도 없어요. 잠금장치 기록에 보여요, 석 달 전까지.
+Elin|B1|Bolaget fakturerar tjugofyra timmar om dygnet, men efter sex på kvällen är ingen här. Det syns i låsloggen, tre månader bakåt.|회사는 하루 24시간을 청구하는데, 저녁 6시 이후엔 아무도 없어요. 잠금장치 기록에 석 달 치가 다 보여요.
 Henrik|A2|Du fotade loggen?|기록 찍었어?
 Elin|B2|I tisdags, när Monika hjälpte Benny på toaletten. Hon sa ”gör det”, men hon trodde att jag ville komma ihåg hur låset fungerar, inte att jag samlade bevis.|화요일에요, 모니카가 베니 화장실 도울 때. "그래요" 하셨는데, 제가 잠금장치 쓰는 법을 기억하려는 줄 아셨지, 증거를 모으는 줄은 모르셨어요.
 Henrik|B2|Och det är Bennys dörr. Ett lås vet mer om ett hem än grannarna gör: när folk lägger sig, vem som kommer och vem som aldrig gör det.|그리고 그건 베니의 문이야. 자물쇠는 한 집에 대해 이웃보다 더 많이 알아. 언제 잠자리에 드는지, 누가 오고 누가 절대 안 오는지.
