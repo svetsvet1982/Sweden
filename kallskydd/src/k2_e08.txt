@@ -12,7 +12,7 @@ Noah|A2|Det är väl bra? Tobias låter också som en reklamfilm.|좋은 거 아
 Sofia|B1|Innan vi börjar: har Framtidsakademin svarat?|시작하기 전에. Framtidsakademin은 답이 왔어?
 Viktor|B2|Juristen svarade i fredags, som rektorn hade lovat. Två sidor utan ett ord om tillstånd för distansundervisning, vilket i sig är ett slags svar. Begäran till CSN skickade jag i går.|법무 담당이 금요일에 답했어. 교장이 약속한 대로. 두 장인데 원격 수업 허가 얘기는 한 마디도 없어. 그것 자체가 일종의 답이지. CSN 청구는 어제 보냈고.
 Sofia|A1|Bra. Amira, kör.|좋아. 아미라, 시작해.
-Amira|B1|Det här är Arbetsförmedlingens öppna lista över leverantörer i Stockholm. Alla bolag som säljer kurser till arbetssökande finns här, med antal deltagare och resultat.|이게 고용청의 공개 사업자 목록이에요. 스톡홀름이요. 구직자한테 교육을 파는 회사는 전부 여기 있어요. 참가자 수랑 성과까지.
+Amira|B1|Det här är Arbetsförmedlingens öppna lista över leverantörer i Stockholm. Alla bolag som säljer kurser till arbetssökande finns här, med antal deltagare och resultat.|이게 고용청의 스톡홀름 지역 공개 사업자 목록이에요. 구직자한테 교육을 파는 회사는 전부 여기 있어요. 참가자 수랑 성과까지.
 Sofia|A1|Och Steget Vidare?|그래서 Steget Vidare는?
 Amira|B1|Steget Vidare AB i Kista. Enligt sina egna rapporter har de hundratjugo deltagare i veckan, och så har det sett ut sedan våren 2024.|키스타의 Steget Vidare AB요. 자기들 보고로는 매주 참가자가 120명이고, 2024년 봄부터 계속 그래요.
 Noah|A2|Det är mycket folk för en kurs i Kista, va?|키스타 교육장치고 사람 엄청 많은 거죠?
@@ -48,7 +48,7 @@ Noah|A2|Jag är framme. Hör du mig?|도착했어요. 들려요?
 Viktor|A1|Ja. Var är du?|응. 어디야?
 Noah|A2|I hissen. Fjärde våningen, som det står på hemsidan.|엘리베이터요. 홈페이지에 나온 대로 4층이요.
 Viktor|A2|Vad står det på hemsidan exakt?|홈페이지에 정확히 뭐라고 돼 있어?
-Noah|B1|”Jobbsökarverkstad tisdagar nio till tre, Kistaporten 12, plan fyra.” Klockan är tio, så de borde vara mitt i.|"구직 워크숍, 매주 화요일 9시부터 3시, 키스타포르텐 12번지 4층." 지금 10시니까 한창일 때예요.
+Noah|B1|”Jobbsökarverkstad tisdagar nio till tre, Kistaporten 12, plan fyra.” Klockan är tio, så de borde vara i full gång.|"구직 워크숍, 매주 화요일 9시부터 3시, 키스타포르텐 12번지 4층." 지금 10시니까 한창일 때예요.
 Viktor|A1|Visa korridoren.|복도 보여 줘.
 Noah|A2|Där. Ser du? Ett A4 med tejp på dörren.|저기요. 보여요? 문에 테이프로 붙인 A4 한 장.
 Viktor|A1|Läs.|읽어.
@@ -63,11 +63,11 @@ Viktor|A2|Vad för reklam? Läs datumen.|무슨 광고? 날짜 읽어 봐.
 Noah|B1|Julbord på en restaurang här i Kista, sista dagen trettonde december. Och en pizzameny från november. Allt ligger kvar på golvet, ingen har plockat upp det.|여기 키스타 식당 크리스마스 뷔페요. 마지막 날이 12월 13일. 그리고 11월 피자 메뉴. 전부 바닥에 그대로예요. 아무도 안 주웠어요.
 Viktor|B2|Så sedan november har ingen gått in genom den dörren och böjt sig efter posten, men någon har brytt sig om att sätta upp en lapp utanför. Fotografera lappen och golvet så att båda syns.|그러니까 11월 이후로 저 문으로 들어가서 우편물 줍느라 허리 굽힌 사람은 없는데, 바깥에 종이 붙일 신경은 쓴 사람이 있다는 거지. 종이랑 바닥이 둘 다 보이게 찍어.
 Noah|A2|Klart. Rummet är helt tomt. Vänta, det kommer någon.|찍었어요. 방이 완전히 비어 있어요. 잠깐, 누가 와요.
-Ronny|A2|Hallå där. Letar du efter något?|어이, 거기. 뭐 찾아요?
+Ronny|A2|Hallå där. Letar du efter något?|어이, 거기. 뭐 찾아?
 Noah|B1|Ja, kursen. Steget Vidare. Jag har en kompis med i telefonen, han hör dig, bara så att du vet.|네, 교육장이요. Steget Vidare. 친구가 통화 중이라 아저씨 말 들려요. 그냥 알고 계시라고요.
 Ronny|A1|Spelar ingen roll.|상관없어.
 Noah|B1|Det står ju på dörren att det är kurs här.|문에는 여기서 교육한다고 써 있잖아요.
-Ronny|B1|Den lappen kom i december. Här har ingen suttit sedan i höstas.|그 종이는 12월에 붙은 거야. 지난가을부터 여기 아무도 없었어요.
+Ronny|B1|Den lappen kom i december. Här har ingen suttit sedan i höstas.|그 종이는 12월에 붙은 거야. 지난가을부터 여기 아무도 없었어.
 Noah|A2|Ingen alls? Inte ens en lärare?|아무도요? 강사도요?
 Ronny|B1|Jag har varit fastighetsskötare i huset i tolv år, och jag ser vem som går in och ut. Det här kontoret har stått tomt sedan oktober. Hyran betalas, så det är inte mitt problem.|난 이 건물 관리인만 12년째야. 누가 드나드는지 다 보지. 이 사무실은 10월부터 비어 있었어. 월세는 들어오니까 내 알 바 아니고.
 Noah|A2|Vem satte upp lappen?|종이는 누가 붙였어요?
@@ -76,7 +76,7 @@ Noah|A1|Okej. Tack.|네. 고맙습니다.
 Ronny|A2|Nu måste jag gå. Hissen på plan två krånglar igen.|이제 가 봐야겠다. 2층 엘리베이터가 또 말썽이야.
 Viktor|B2|Kom ner nu. Han visste inte att han pratade med en tidning, så jag går tillbaka till honom en annan dag och frågar under mitt eget namn innan vi använder ett ord av det han sa.|이제 내려와. 그 사람은 신문사랑 얘기하는 줄 몰랐어. 그러니 다른 날 내가 내 이름 걸고 다시 가서 물어볼 거야. 그 사람 말을 한 마디라도 쓰기 전에.
 Noah|B1|Jag kommer. Filmen är sparad på jobbtelefonen, och jag har skrivit upp tiden: sju minuter över tio.|갈게요. 영상은 업무 폰에 저장했고, 시각도 적어 뒀어요. 10시 7분.
-Viktor|B1|Bra. Skriv in samma tid i loggboken i kväll, med det du såg och det han sa, innan du hinner börja tolka det.|좋아. 오늘 밤 로그에 같은 시각으로 적어. 본 것과 그 사람이 한 말을. 해석하기 시작하기 전에.
+Viktor|B1|Bra. Skriv in samma tid i loggboken i kväll, med det du såg och det han sa, innan du hinner börja tolka det.|좋아. 오늘 밤 취재 일지에 같은 시각으로 적어. 본 것과 그 사람이 한 말을. 해석하기 시작하기 전에.
 # 장면 3 — 오후 1시, 키스타 갈레리아 푸드코트 (타이 음식 냄새, 물 한 잔, 토비아스의 성공담, 테이블 위로 미끄러져 오는 흰 봉투)
 Tobias|A2|Noah? Tobias. Sätt dig, grabben. Har du ätit?|노아? 토비아스야. 앉아, 친구. 밥 먹었어?
 Noah|A2|Nej, men det är lugnt. Jag tar bara vatten. Jag är inte hungrig.|아뇨, 근데 괜찮아요. 그냥 물 마실게요. 배 안 고파요.
@@ -119,10 +119,10 @@ Noah|A1|Okej.|네.
 # 장면 4 — 밤 9시 반, Källaren (자판기 커피 두 잔, 노아의 loggbok, 빅토르의 노르셰핑 이야기, 아미라의 모니터에 열린 연차보고서와 법원 기록)
 Viktor|A2|Svart, utan socker. Det är det enda automaten kan.|블랙, 설탕 없이. 자판기가 할 줄 아는 게 그거뿐이야.
 Noah|A1|Tack.|고마워요.
-Viktor|B1|Du har skrivit loggboken, läst den två gånger och skickat den till Sofia. Varför är du fortfarande kvar?|로그 다 쓰고, 두 번 읽고, 소피아한테 보냈잖아. 왜 아직 여기 있어?
+Viktor|B1|Du har skrivit loggboken, läst den två gånger och skickat den till Sofia. Varför är du fortfarande kvar?|일지 다 쓰고, 두 번 읽고, 소피아한테 보냈잖아. 왜 아직 여기 있어?
 Noah|B1|Jag vill inte åka hem än. Det känns konstigt, som om dagen inte har tagit slut.|아직 집에 가기 싫어요. 기분이 이상해요. 하루가 아직 안 끝난 것 같아요.
 Viktor|A1|Konstigt hur?|어떻게 이상한데?
-Noah|B1|Du stod utanför toaletten i gallerian i tio minuter, och jag satt därinne och fick inte stopp på händerna. Han såg det. Han sa det rakt ut.|형이 갈레리아 화장실 밖에서 10분 서 있었잖아요. 전 안에 앉아서 손이 안 멈췄어요. 그 사람도 봤어요. 대놓고 말했잖아요.
+Noah|B1|Du stod utanför toaletten i gallerian i tio minuter, och jag satt därinne och fick inte stopp på händerna. Han såg det. Han sa det rakt ut.|갈레리아 화장실 밖에서 10분 서 계셨잖아요. 전 안에 앉아서 손이 안 멈췄어요. 그 사람도 봤어요. 대놓고 말했잖아요.
 Viktor|B2|Och du svarade att det var kallt. Det var ett bättre svar än du tror, för det gav honom en förklaring utan att ge honom något annat.|그리고 넌 춥다고 했지. 네 생각보다 훨씬 좋은 대답이었어. 그 사람한테 설명은 주되 다른 건 아무것도 안 줬으니까.
 Noah|B2|Det var en lögn. Hela dagen kändes det som ett spel, typ en quest, och sedan låg det plötsligt ett kuvert på bordet och jag kände mig som en idiot som inte ens kunde hålla i ett vattenglas.|거짓말이었잖아요. 하루 종일 게임 같았어요, 퀘스트 같은 거. 그러다 갑자기 테이블에 봉투가 놓이니까, 물컵 하나 제대로 못 드는 바보가 된 기분이었어요.
 Viktor|B1|Mitt första år i Norrköping skrev jag om en bilfirma som hade brunnit. Två gånger på tre år, och båda gångerna betalade försäkringsbolaget.|노르셰핑에서 일한 첫해에 불난 자동차 판매점 기사를 썼어. 3년에 두 번. 두 번 다 보험사가 돈을 냈지.
@@ -130,7 +130,7 @@ Noah|A2|Tände ägaren på själv?|주인이 직접 불 낸 거예요?
 Viktor|B2|Det trodde polisen, men de kunde aldrig bevisa det. En kväll väntade han på mig i parkeringshuset bakom redaktionen och lade ett kuvert på motorhuven. Tiotusen kronor, för att jag skulle glömma hans namn.|경찰은 그렇게 봤는데 끝내 증명은 못 했어. 어느 날 저녁 그 사람이 편집국 뒤 주차장에서 날 기다리다가 보닛 위에 봉투를 올려놨어. 만 크로나. 자기 이름을 잊어 달라고.
 Noah|A1|Vad gjorde du?|어떻게 했어요?
 Viktor|B1|Jag sa nej och satte mig i bilen. Sedan satt jag där i en timme, för jag kunde inte vrida om nyckeln. Händerna ville inte.|싫다고 하고 차에 탔어. 그리고 한 시간을 거기 앉아 있었어. 키를 못 돌려서. 손이 말을 안 들었어.
-Noah|A2|Du? På riktigt?|형이요? 진짜요?
+Noah|A2|Du? På riktigt?|빅토르가요? 진짜요?
 Viktor|B2|Jag berättade aldrig det för min redaktör. Jag skrev artikeln dagen efter och låtsades att ingenting hade hänt, och i över tjugo år har jag trott att det pinsamma var att jag skakade.|편집장한텐 끝내 말 안 했어. 다음 날 기사를 쓰고 아무 일도 없었던 척했지. 그리고 20년 넘게, 창피한 건 내가 떨었다는 거라고 믿었어.
 Noah|A1|Var det inte det?|아니었어요?
 Viktor|B2|Att handen darrar betyder inte att du är svag. Det betyder att du förstod vad som stod på spel.|손이 떨렸다는 건 네가 약하다는 뜻이 아니야. 뭐가 걸려 있었는지 알았다는 거지.

@@ -23,7 +23,7 @@ Amira|B1|Dokumentet från april. Det som kom genom den andra dörren och som lig
 Noah|B1|Det som vi aldrig läste? Vi kollade ju bara typsnittet och datumen, och sedan stängde vi datorn.|우리가 읽지도 않은 그거요? 글꼴이랑 날짜만 확인하고 컴퓨터 닫았잖아요.
 Viktor|B2|Precis det. Någon skickade mig en hemlig handling som jag aldrig bad om, och fem månader senare utreds jag för att ha haft den. I april kallade vi det en fälla – i dag ser vi att den hade två steg.|바로 그거야. 누가 내가 청한 적도 없는 기밀문서를 보냈고, 다섯 달 뒤 나는 그걸 갖고 있었다는 이유로 수사를 받아. 4월에 우린 그걸 함정이라고 불렀지. 오늘 보니 두 단계짜리였어.
 Sofia|A2|Jag fick ditt mejl klockan fem över åtta. Lars väntar på dig klockan ett.|8시 5분에 네 메일 받았어. 라르스가 1시에 기다려.
-Viktor|A2|Jag ville inte ringa dig från tåget.|기차 안에서 전화드리고 싶지 않았어요.
+Viktor|A2|Jag ville inte ringa dig från tåget.|지하철 안에서 전화하고 싶지 않았어.
 Sofia|B1|Bra. Fram till dess säger ingen av er något om det här utanför Källaren – inte i telefon, inte i chatten och inte vid kaffemaskinen.|잘했어. 그때까지 너희 누구도 이 일에 대해 지하실 밖에서 한마디도 하지 마. 전화로도, 채팅으로도, 커피 머신 옆에서도.
 Noah|A2|Inte ens till desken?|데스크한테도요?
 Sofia|B1|Desken får veta när vi vet vad vi ska säga. Det blir i kväll, efter förhöret.|데스크는 우리가 무슨 말을 할지 정해지면 알게 돼. 오늘 저녁, 신문 끝나고.
@@ -68,11 +68,11 @@ Viktor|B1|Även om avsändaren inte är en källa, utan den som har gillrat fäl
 Lars|B2|Även då. Du vet inte vem det är, och varje gissning du gör högt i det rummet kan peka mot någon som faktiskt är en källa. Bryter en journalist sin tystnadsplikt, kan han själv dömas för det.|그래도요. 당신은 그게 누군지 모르고, 그 방에서 소리 내어 하는 추측 하나하나가 실제 취재원인 누군가를 가리킬 수 있어요. 기자가 비밀유지 의무를 어기면 그 자신이 처벌받을 수 있어요.
 Sofia|B2|Och utanför rummet? Klustret har redan bestämt sig, och jag vill inte att Viktor ska behöva läsa om sig själv under tystnad.|그럼 방 밖에서는요? 군집은 이미 결론을 냈어요. 빅토르가 자기에 대한 글을 말없이 읽고만 있어야 하는 건 싫어요.
 Lars|B2|Sekretessen i en förundersökning binder myndigheterna, inte honom. Viktor får själv säga att han är misstänkt och att han förnekar brott. Mer än så bör han inte säga, eftersom allt han säger offentligt kan läsas upp i ett förhör senare.|예비수사의 비밀은 당국을 구속하지, 이 사람을 구속하진 않아요. 빅토르는 본인이 혐의를 받고 있고 범죄를 부인한다고 직접 말해도 돼요. 그 이상은 말하지 않는 게 좋아요. 공개적으로 하는 말은 전부 나중에 신문에서 읽힐 수 있으니까요.
-Viktor|A2|Ska tidningen skriva om det?|신문이 이걸 써야 해요?
+Viktor|A2|Ska tidningen skriva om det?|신문이 이걸 쓸 건가요?
 Sofia|B2|Ja. Hellre att läsarna får veta det från oss med rätt ord, än från hundrasextio konton med fel ord.|응. 독자들이 계정 160개한테서 틀린 말로 듣느니, 우리한테서 맞는 말로 듣는 게 나아.
 Lars|B2|En sak till, och den är obekväm. I dag följer jag med dig, men jag är tidningens jurist. Ditt intresse och tidningens kan glida isär längre fram, och då behöver du en egen försvarare som inte står på vår lönelista.|하나 더, 불편한 얘기예요. 오늘은 제가 같이 가지만, 저는 신문사 변호사예요. 앞으로 당신 이익과 신문사 이익이 갈라질 수 있고, 그땐 우리 급여 명단에 없는 당신만의 변호인이 필요해요.
 Viktor|A2|Tror du att det händer?|그럴 거라고 보세요?
-Lars|B1|Jag tror ingenting. Jag ser bara till att du inte står utan försvar om det händer. Jag ringer en kollega i morgon.|아무것도 안 봐요. 그런 일이 생겨도 당신이 무방비로 서 있지 않게 하는 것뿐이죠. 내일 동료한테 전화할게요.
+Lars|B1|Jag tror ingenting. Jag ser bara till att du inte står utan försvar om det händer. Jag ringer en kollega i morgon.|전 아무것도 짐작하지 않아요. 그런 일이 생겨도 당신이 무방비로 서 있지 않게 하는 것뿐이죠. 내일 동료한테 전화할게요.
 Sofia|B2|Tidningen betalar, vad den kollegan än kommer fram till. Det vill jag ha sagt innan någon i styrelsen hinner fråga.|그 동료가 어떤 결론을 내든 비용은 신문사가 내요. 이사회에서 누가 묻기 전에 이 말을 해 두고 싶어요.
 Lars|B2|Bra. Och kom ihåg varför vi är så noga, Viktor. En förundersökning mot en journalist kan i sig vara ett sätt att tysta honom, oavsett hur den slutar.|좋아요. 그리고 우리가 왜 이렇게 꼼꼼한지 기억하세요, 빅토르. 기자에 대한 예비수사는 어떻게 끝나든, 그 자체로 그를 입 다물게 하는 방법일 수 있어요.
 Viktor|A2|Då tänker jag inte vara tyst.|그럼 전 입 다물지 않을 거예요.
@@ -85,7 +85,7 @@ Ingela|B2|Jag underrättar dig härmed om att du är skäligen misstänkt för u
 Viktor|A1|Jag förnekar brott.|범죄를 부인합니다.
 Ingela|B1|Det antecknas. Du har rätt till en försvarare, och jag ser att du har någon med dig.|기록하겠습니다. 귀하는 변호인을 둘 권리가 있고, 동반한 분이 계시군요.
 Lars|A2|Lars Mohlin, advokat. Jag biträder honom i dag, tills vidare.|라르스 몰린, 변호사입니다. 오늘은 일단 제가 보좌합니다.
-Jens|A2|Arbetar du som reporter på Stockholmsposten?|스톡홀름스포스텐에서 기자로 일합니까?
+Jens|A2|Arbetar du som reporter på Stockholmsposten?|Stockholmsposten에서 기자로 일합니까?
 Viktor|A1|Ja. I grävgruppen.|네. 탐사보도팀에서요.
 Jens|B1|Fick tidningen i april en handling från Militära underrättelse- och säkerhetstjänsten genom sin tipslåda?|신문사가 4월에 제보함을 통해 군 정보보안국 문서를 받았습니까?
 Lars|B2|Min klient kommer att lämna en skriftlig redogörelse för hur tidningen har hanterat det material som kom in. Där framgår också var materialet förvaras i dag.|제 의뢰인은 신문사가 들어온 자료를 어떻게 처리했는지 서면으로 진술할 겁니다. 그 자료가 지금 어디 보관돼 있는지도 거기 나옵니다.
@@ -114,15 +114,15 @@ Ingela|B1|En sista fråga, och den ställer jag själv. Vet du vem som har skriv
 Viktor|B1|Nej. Och jag tänker inte gissa, varken här eller någon annanstans.|아니요. 그리고 추측하지도 않을 겁니다. 여기서든 어디서든.
 Ingela|B2|Då avslutas förhöret klockan 15.41. Försvaret får en kopia av anmälan, där anmälarens uppgifter är maskade.|그럼 15시 41분에 신문을 종료합니다. 변호인 측은 고발인 정보를 가린 고발장 사본을 받게 됩니다.
 # 장면 4 — 저녁 7시 15분, Stockholmsposten 3층 회의실 (4월 10일 밤과 같은 방, 문밖 복도의 3층 프린터, 탁자 위에 엎어 둔 프레드릭의 업무폰, 라르스가 받은 고발장 사본)
-Fredrik|B1|Åklagarkammaren bekräftade vid fyra att en förundersökning pågår, utan att säga namn. Kvällsbladet har ringt sju gånger, och TT vill ha en kommentar före åtta.|검찰청이 4시쯤 예비수사가 진행 중이라고 확인했어. 이름은 안 밝히고. Kvällsbladet은 일곱 번 전화했고, TT는 8시 전에 코멘트를 원해.
+Fredrik|B1|Åklagarmyndigheten bekräftade vid fyra att en förundersökning pågår, utan att säga namn. Kvällsbladet har ringt sju gånger, och TT vill ha en kommentar före åtta.|검찰청이 4시쯤 예비수사가 진행 중이라고 확인했어. 이름은 안 밝히고. Kvällsbladet은 일곱 번 전화했고, TT는 8시 전에 코멘트를 원해.
 Sofia|A2|Och organisationerna?|단체들은?
-Fredrik|B2|Journalistförbundet och Utgivarna har gått ut gemensamt: en förundersökning mot en reporter får aldrig bli en genväg till redaktionens källor. Och en internationell pressfrihetsorganisation skriver att Sverige borde vara det sista landet där man behöver påminna om det.|기자협회와 발행인협회가 공동 성명을 냈어. 기자에 대한 예비수사가 편집국 취재원으로 가는 지름길이 돼선 절대 안 된다고. 그리고 한 국제 언론자유 단체는, 스웨덴이야말로 그런 걸 일깨워 줄 필요가 없어야 할 마지막 나라라고 썼어.
+Fredrik|B2|Journalistförbundet och Utgivarna har gått ut gemensamt: en förundersökning mot en reporter får aldrig bli en genväg till redaktionens källor. Och en internationell pressfrihetsorganisation skriver att Sverige borde vara det sista landet där man behöver påminna om det.|기자협회와 발행인협회가 공동 성명을 냈어. 기자에 대한 예비수사가 편집국 취재원으로 가는 지름길이 돼선 절대 안 된다고. 그리고 한 국제 언론자유 단체는, 스웨덴은 그런 걸 일깨워 줘야 할 마지막 나라여야 한다고 썼어.
 Viktor|A2|Fint. Men de vet inte vad som står i anmälan.|좋네. 근데 그 사람들은 고발장에 뭐가 적혔는지 몰라.
 Lars|B1|Inte vi heller, förrän nu. Jag fick kopian för tjugo minuter sedan, så jag läser högt.|우리도 지금까진 몰랐죠. 사본을 20분 전에 받았어요. 소리 내서 읽을게요.
 Amira|A1|Läs.|읽어 주세요.
 Lars|B2|”Holm tog emot handlingen den nionde april. Dagen därpå, den tionde april klockan 22.15, kopierade han den på skrivaren på plan tre, efter ett möte med tidningens ledning.” Där stannar jag.|"홀름은 4월 9일 문서를 받았다. 다음 날인 4월 10일 밤 10시 15분, 그는 신문사 지도부와의 회의를 마친 뒤 3층 프린터에서 그것을 복사했다." 여기서 멈출게요.
 Sofia|A1|Den tionde april. En fredag.|4월 10일. 금요일이었지.
-Viktor|B1|Klockan kvart över tio skrev jag ut en sida: beslutet om att vi inte skulle röra handlingen. Inte handlingen.|10시 15분에 한 장을 출력했어요. 그 문서에 손대지 않는다는 결정문이요. 문서가 아니라.
+Viktor|B1|Klockan kvart över tio skrev jag ut en sida: beslutet om att vi inte skulle röra handlingen. Inte handlingen.|10시 15분에 한 장 출력했어. 그 문서에 손대지 않는다는 결정문. 문서가 아니라.
 Sofia|B1|Vi satt här, i det här rummet. Du, jag, Lars och Fredrik. Jag ville ha beslutet underskrivet före helgen.|우리 여기 앉아 있었지, 바로 이 방에. 너, 나, 라르스, 프레드릭. 주말 전에 결정문에 서명을 받고 싶었어.
 Amira|A1|Fyra personer.|네 명.
 Viktor|B1|Den som skrev anmälan visste saker som bara fanns i det här rummet.|고발장을 쓴 사람은 이 방에만 있던 걸 알고 있었어.
@@ -150,11 +150,11 @@ Alva|A2|”Rent mjöl i påsen”? Ingen säger så, pappa. Du låter som mormor
 Viktor|B1|Det betyder att jag inte har gjort något fel. Gamla ord håller ibland bättre än nya.|아무 잘못도 안 했다는 뜻이야. 옛날 말이 가끔은 새 말보다 더 오래 버텨.
 Alva|A2|Kan du hamna i fängelse?|감옥 갈 수도 있어?
 Viktor|B2|Jag tror inte det. Och eftersom jag har lovat att inte ljuga säger jag ”jag tror” och inte ”nej” – men Lars tror samma sak, och han kan det här bättre än jag.|아닐 거라고 생각해. 거짓말 안 하기로 약속했으니까 '아니'가 아니라 '생각해'라고 하는 거야. 그런데 라르스도 같은 생각이고, 이런 건 그 사람이 나보다 잘 알아.
-Alva|A2|Okej. Godnatt. Släck inte lampan i hallen.|알았어. 잘 자. 복도 불 끄지 마.
+Alva|A2|Okej. God natt. Släck inte lampan i hallen.|알았어. 잘 자. 복도 불 끄지 마.
 Lars|A2|Viktor? Det är Lars. Klockan är kvart över tio.|빅토르? 라르스예요. 10시 15분이네요.
 Viktor|A2|Jag vet. Jag har tittat på klockan sedan tio.|알아요. 10시부터 시계만 보고 있었어요.
 Lars|B1|Jag har läst anmälan en gång till. Resten av den är vag, men just det där stycket är exakt.|고발장을 한 번 더 읽었어요. 나머지는 모호한데, 딱 그 대목만 정확해요.
-Viktor|A2|Jag skriver i boken nu. Viktor, Sofia, Lars, Fredrik – fyra namn under varandra.|지금 수첩에 쓰고 있어요. 빅토르, 소피아, 라르스, 프레드릭. 이름 네 개를 위아래로.
+Viktor|A2|Jag skriver i anteckningsboken nu. Viktor, Sofia, Lars, Fredrik – fyra namn under varandra.|지금 수첩에 쓰고 있어요. 빅토르, 소피아, 라르스, 프레드릭. 이름 네 개를 위아래로.
 Lars|B2|Bra. Mitt namn ska stå där lika tydligt som de andra, annars är listan inte ärlig. Fast Henrik skulle säga att papper också kan prata.|좋아요. 제 이름도 다른 이름만큼 또렷이 거기 있어야 해요. 아니면 정직한 목록이 아니죠. 헨릭이라면 종이도 말을 할 수 있다고 하겠지만요.
 Viktor|B1|Jag stryker mitt eget. Jag vet var jag var klockan kvart över tio: vid skrivaren.|제 이름엔 줄을 그을게요. 10시 15분에 제가 어디 있었는지는 아니까요. 프린터 앞에.
 Lars|A1|Och de andra?|나머지는요?

@@ -43,7 +43,7 @@ Maria|A2|Jag har redan beställt. Svart kaffe.|벌써 시켰어. 블랙커피.
 Viktor|A2|Du har inte druckit något av det.|한 모금도 안 마셨네.
 Maria|B1|Jag beställer alltid, men jag dricker aldrig. Då har jag en anledning att sitta kvar, eller att gå.|난 늘 시키기만 하고 마시진 않아. 그러면 더 앉아 있을 핑계도, 일어날 핑계도 생기거든.
 Viktor|A1|Varför jag?|왜 나야?
-Maria|B1|För att din chef satt i en bil med en av mina kollegor för drygt två veckor sedan och pratade om ett vittne. Ärendet hamnade på mitt bord.|너희 국장이 2주 조금 전에 내 동료랑 차 안에 앉아서 증인 얘기를 했으니까. 그 건이 내 책상으로 왔어.
+Maria|B1|För att din chef satt i en bil med en av mina kollegor för drygt två veckor sedan och pratade om ett vittne. Ärendet hamnade på mitt bord.|너희 국장이 2주 남짓 전에 내 동료랑 차 안에 앉아서 증인 얘기를 했으니까. 그 건이 내 책상으로 왔어.
 Viktor|A2|Och Uppsala? Det har du också läst.|웁살라는? 그것도 읽었겠지.
 Maria|B1|Mikael Ströms rapport, ja. Du ska höras i morgon, har jag förstått.|미카엘 스트룀 보고서, 응. 내일 조사받는다며.
 Viktor|A2|Klockan tio. I Uppsala.|10시. 웁살라에서.
@@ -67,7 +67,7 @@ Maria|B1|Jag efterforskar ingenting. Jag ställde en fråga över en kopp kaffe.
 Viktor|B2|En kopp kaffe som ni inte dricker, vid ett bord som ni själva har valt. Om ni vill veta vad som hände på Skatteverket har Skatteverket egna loggar. Fråga dem, inte mig.|안 드시는 커피 한 잔이죠. 자리도 직접 고르신 테이블에서요. 국세청에서 무슨 일이 있었는지 알고 싶으시면 국세청에도 자체 접속 기록이 있습니다. 저 말고 그쪽에 물어보세요.
 Maria|A2|Okej. Jag frågade aldrig.|알았어. 안 물어본 걸로 해.
 Viktor|A2|Bra. Då kan vi prata vidare.|좋아. 그럼 얘기 계속하자.
-Maria|B1|Om ni hittar något om min person innan jag gör det, vill jag veta det. Jag ber inte om källor, bara om tid.|너희가 나보다 먼저 내 쪽 사람에 대해 뭔가 찾으면 알고 싶어. 취재원을 달라는 게 아니야. 시간만 달라는 거지.
+Maria|B1|Om ni hittar något om den jag letar efter innan jag gör det, vill jag veta det. Jag ber inte om källor, bara om tid.|너희가 나보다 먼저 내가 찾는 사람에 대해 뭔가 찾으면 알고 싶어. 취재원을 달라는 게 아니야. 시간만 달라는 거지.
 Viktor|B1|Om polisen vill ha vårt material går det genom vår advokat, Lars Mohlin. Så har vi alltid gjort.|경찰이 우리 자료를 원하면 우리 변호사 라르스 몰린을 거쳐야 해. 우린 늘 그렇게 해 왔어.
 Maria|B2|Jag känner Lars. Han är så långsam att mina ärenden hinner bli gamla medan han läser dem.|라르스 알아. 너무 느려서 그 사람이 읽는 동안 내 사건들이 다 늙어 버려.
 Viktor|A1|Han är noggrann.|꼼꼼한 거지.
@@ -81,7 +81,7 @@ Noah|A2|Hon ringer nu. På Signal.|지금 전화 와요. 시그널로요.
 Viktor|A2|Hej, Sanna. Det är Viktor. Amira lyssnar också.|안녕하세요, 산나 씨. 빅토르예요. 아미라도 듣고 있어요.
 Sanna|A2|Okej. Asså, hej. Jag… jag vet inte om det är viktigt.|네. 그니까, 안녕하세요. 저… 이게 중요한 건지 모르겠어요.
 Viktor|A1|Berätta.|말씀해 보세요.
-Sanna|B1|Den där dagen, sjätte oktober, när jag hade skickat adressen, sa Kasso att jag skulle skicka den till en till. Typ, till "admin".|그날, 10월 6일에요, 주소를 보내고 나서 카소가 한 사람한테 더 보내라고 했어요. 뭐랄까, "관리자"한테요.
+Sanna|B1|Den där dagen, sjätte oktober, när jag hade skickat adressen, sa Kasso att jag skulle skicka den till en till. Typ, till ”admin”.|그날, 10월 6일에요, 주소를 보내고 나서 카소가 한 사람한테 더 보내라고 했어요. 뭐랄까, "관리자"한테요.
 Amira|A2|Och han skickade en kontakt?|그리고 카소가 연락처를 보냈어요?
 Sanna|B1|Ja, i Telegram. Och numret syntes, asså, det stod bara där. Jag tog en skärmdump innan jag raderade allt.|네, 텔레그램으로요. 근데 번호가 보였어요, 그니까, 그냥 거기 떠 있었어요. 다 지우기 전에 캡처했어요.
 Viktor|B1|Det var rätt gjort. Har du skickat skärmdumpen till någon annan än Elin?|잘하셨어요. 그 캡처를 엘린 말고 다른 사람한테 보낸 적 있어요?
@@ -93,7 +93,7 @@ Viktor|A2|Hur vet du att det är samma?|같은 계정인 건 어떻게 알아?
 Noah|B1|Samma användarnamn och samma profilbild med nyckeln. Jag jämförde med Milles skärm och filmade det med klockan synlig.|사용자 이름도 같고, 열쇠 프로필 사진도 같아요. 밀레 화면이랑 비교했고, 시계 보이게 찍어 뒀어요.
 Amira|B2|Sen gjorde jag det tråkiga: jag sökte på numret överallt, i gamla annonser, i arkiverade sidor och i sökmotorer som sparar kopior. I två timmar hittade jag ingenting.|그다음엔 내가 지루한 걸 했지. 그 번호를 사방에서 검색했어. 옛날 광고, 아카이브된 페이지, 사본을 저장해 두는 검색엔진까지. 두 시간 동안 아무것도 안 나왔어.
 Viktor|A1|Och sen?|그다음엔?
-Amira|B1|Sen hittade jag en annons från november 2022 på en sida som kopierar Blocketannonser. Någon som kallar sig "Tobbe" sålde fyra vinterdäck.|그다음에 블로켓 광고를 복사해 두는 사이트에서 2022년 11월 광고를 찾았어. "토베"라는 사람이 겨울 타이어 네 개를 팔았더라.
+Amira|B1|Sen hittade jag en annons från november 2022 på en sida som kopierar Blocketannonser. Någon som kallar sig ”Tobbe” sålde fyra vinterdäck.|그다음에 블로켓 광고를 복사해 두는 사이트에서 2022년 11월 광고를 찾았어. "토베"라는 사람이 겨울 타이어 네 개를 팔았더라.
 Noah|A1|Vinterdäck?|겨울 타이어요?
 Amira|B1|Han använde samma nummer för att sälja vinterdäck. Vinterdäck, Viktor!|같은 번호로 겨울 타이어를 팔았어. 겨울 타이어라니, 빅토르!
 Viktor|B2|Ett nummer kan byta ägare, och ett kontantkort som har legat i en låda i tre år kan ha sålts vidare hur många gånger som helst.|번호는 주인이 바뀔 수 있어. 3년 동안 서랍에 있던 선불 유심이면 몇 번이고 팔려 다녔을 수도 있고.
@@ -106,7 +106,7 @@ Noah|A1|Tobbe.|토베네요.
 Viktor|B1|Spara varje steg med datum och klockslag. Om någon frågar hur vi hittade honom, ska vi kunna gå samma väg igen.|단계마다 날짜랑 시각 붙여서 저장해. 누가 어떻게 찾았냐고 물으면, 같은 길을 다시 밟을 수 있어야 해.
 Noah|B1|Jag har googlat honom. Inga konton alls, men namnet står i ett förhörsprotokoll i en dom från tingsrätten förra året.|그 사람 검색해 봤어요. 계정은 하나도 없는데, 작년 지방법원 판결문에 붙은 신문 조서에 이름이 있어요.
 Viktor|A1|Som vad?|뭐로?
-Noah|A2|"Förhörsledare: Tobias Kron, civil utredare."|"신문 담당: 토비아스 크론, 민간 수사관."
+Noah|A2|”Förhörsledare: Tobias Kron, civil utredare.”|"신문 담당: 토비아스 크론, 민간 수사관."
 Amira|A1|Det här är skumt.|이거 수상해.
 Viktor|B2|Begär ut personallistan för hela enheten, inte bara hans namn. En begäran med ett enda namn blir en varning till fel person, och vi vet inte vem som läser den.|그 부서 전체 직원 명단을 청구해. 그 사람 이름만 말고. 이름 하나만 적힌 청구는 엉뚱한 사람한테 경고가 돼. 누가 그걸 읽을지 우린 모르잖아.
 Noah|A2|Okej. Jag skickar den nu.|알겠어요. 지금 보낼게요.

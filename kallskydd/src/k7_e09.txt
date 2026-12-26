@@ -3,7 +3,7 @@
 @meta 날짜|2027년 2월 15일 월요일 오후 1시 40분 ~ 3시 (스톡홀름·취리히 같은 시각 · 영하 6도 · Valvet Partners 매각 서명일까지 14일)
 @meta 장소|로센바드 정부청사 법무부 층 대기실 (오후 1시 40분) → 법무장관 집무실 옆 회의실 — 타원형 탁자, 물병 두 개, 녹음기 두 대 (오후 2시) → 로센바드 앞 스트룀가탄 물가, 얼음 낀 노르스트룀 (오후 2시 25분) → (교차) 취리히 지방법원 기록 열람실 — 판결문 서류철 여섯 권 (오후 2시 30분)
 @meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Ludvig** (루드비그 포겔베리, 30대, 법무장관 공보관 — 첫 등장) · **Märta** (메르타 엔, 52, 법무장관, Samlingspartiet — 첫 등장) · **Lars** (라르스 몰린, 62, 법률고문 — 전화) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자 — 취리히) · **Anna-Lena** (안나레나 프라이, 50, 취리히의 금융 전문 기자, 국제 공동취재 파트너) · **Noah** (노아 베리룬드, 24, 기자 — Källaren에서 원격)
-@intro **지난 이야기** — 2월 4일 두바이의 빈 아파트에서 Kungen은 돈 한 푼 받지 않고 녹음기 앞에서 말했고, 사흘 뒤 체포되어 스웨덴으로 송환됐다. 2월 10일 얼어붙은 리다르홀멘 강변에서 3부부터 Signal 너머에만 있던 참새가 처음 얼굴을 드러냈다. 법무부의 30년 차 공무원 비르기타 알름. 그녀는 송환 파일의 접근 기록과 장관 비서실 직원이 개인 메일로 Nordhavn에 보낸 메일 두 통을 가져왔다 — "M står inte för Magnus. M står för ministern." 그리고 장관이 지시한 내부 유출 조사가 금요일에 그녀를 부를 것이라고 했다.
+@intro **지난 이야기** — 2월 4일 두바이의 빈 아파트에서 Kungen은 돈 한 푼 받지 않고 녹음기 앞에서 말했고, 이틀 뒤 체포되어 스웨덴으로 송환됐다. 2월 10일 얼어붙은 리다르홀멘 강변에서 3부부터 Signal 너머에만 있던 참새가 처음 얼굴을 드러냈다. 법무부의 30년 차 공무원 비르기타 알름. 그녀는 송환 파일의 접근 기록과 장관 비서실 직원이 개인 메일로 Nordhavn에 보낸 메일 두 통을 가져왔다 — "M står inte för Magnus. M står för ministern." 그리고 장관이 지시한 내부 유출 조사가 금요일에 그녀를 부를 것이라고 했다.
 @intro 소피아는 비르기타의 출력본을 쓰지 않고 같은 접근 기록을 공문서 공개 청구로 직접 받았다. 목요일, 법무장관에게 인터뷰 요청과 질문 목록 전체가 서면으로 나갔다. 월요일 오후, 빅토르와 소피아가 로센바드의 대기실에 앉아 있다. 금요일 이후 참새에게서는 아무 소식이 없다.
 # 장면 1 — 오후 1시 40분, 로센바드 법무부 층 대기실
 Ludvig|A2|Välkomna. Jag heter Ludvig Fogelberg och är statsrådets pressekreterare.|어서 오세요. 루드비그 포겔베리입니다. 장관님 공보관이에요.
@@ -68,7 +68,7 @@ Märta|B1|Jag tänker inte redovisa mitt privatliv på en diktafon.|녹음기 �
 Sofia|A2|Det är noterat.|기록해 두겠습니다.
 Viktor|B2|Då går vi till mejlen. Den fjortonde oktober klockan 11.40 skickade en politiskt sakkunnig på ditt kansli ett mejl från sin privata adress till en adress hos Nordhavn Strategi.|그럼 메일로 넘어가겠습니다. 10월 14일 오전 11시 40분, 장관님 비서실의 정무 보좌관 한 명이 개인 메일 주소로 Nordhavn Strategi의 주소에 메일을 보냈습니다.
 Märta|A2|Vad stod det?|뭐라고 적혀 있었죠?
-Viktor|B1|"UAE har bekräftat att R.S. är tillbaka. Begäran går vidare på måndag."|"UAE가 R.S.의 귀환을 확인했음. 요청은 월요일에 진행됨."
+Viktor|B1|"Begäran om utlämning förbereds. Emiraten verkar positiva. Beslut om överlämnande inom tre veckor."|"인도 요청 준비 중. 에미리트 측은 긍정적인 듯. 3주 안에 전달 결정."
 Märta|B1|Har ni det mejlet framför er? Var har ni fått det ifrån?|그 메일을 지금 갖고 계세요? 어디서 받으셨죠?
 Viktor|A2|Det svarar vi aldrig på.|그 질문엔 절대 답하지 않습니다.
 Märta|B2|Ni kommer hit med ett påstått mejl från en privat adress och vill att jag ska stå till svars för det, utan att ens visa det.|개인 주소에서 왔다는 메일을 들고 와서, 보여 주지도 않으면서 제가 책임지길 바라시는 거군요.
@@ -112,15 +112,15 @@ Märta|A2|Det var inget hot. Jag beskrev en risk.|협박이 아니었어요. 위
 Viktor|B1|Ni sade "bränner". Det ordet kom från er, inte från oss.|'태운다'고 하셨습니다. 그 단어는 저희가 아니라 장관님 입에서 나왔습니다.
 Märta|A1|Vi är klara här.|여기까지 하죠.
 Sofia|B1|Lars, du är på högtalare. Vi står vid vattnet utanför Rosenbad, och det är ingen här.|라르스, 스피커폰이야. 로센바드 앞 물가에 서 있고, 주변엔 아무도 없어.
-Lars|A2|Hur gick det? Ni låter frusna.|어떻게 됐어? 둘 다 얼어 있는 목소리네.
+Lars|A2|Hur gick det? Ni låter frusna.|어떻게 됐어요? 둘 다 얼어 있는 목소리네요.
 Viktor|B1|Hon sa att de redan vet vem det är, och att jag bränner källan om vi publicerar. På två inspelningar, hennes egen också.|이미 누군지 안대. 그리고 우리가 보도하면 내가 취재원을 태우는 거래. 녹음 두 개에 다 들어 있어. 장관 쪽 것까지.
-Lars|B2|Lyssna noga nu. Tredje kapitlet i tryckfrihetsförordningen förbjuder en myndighet att efterforska vem som har lämnat uppgifter till medier. Det kallas efterforskningsförbud, och Regeringskansliet är en myndighet som alla andra. Har de redan letat kan själva utredningen vara ett brott, och den som uppsåtligen bryter mot förbudet kan dömas till böter eller fängelse i upp till ett år.|이제 잘 들어. 출판자유법 3장은 공공기관이 누가 언론에 정보를 줬는지 캐는 걸 금지해. 그게 efterforskningsförbud, 취재원 색출 금지야. 정부청사도 다른 기관과 똑같은 공공기관이고. 이미 찾아봤다면 조사 자체가 범죄일 수 있어. 고의로 그 금지를 어긴 사람은 벌금이나 최대 1년 징역형을 받을 수 있고.
+Lars|B2|Lyssna noga nu. Tredje kapitlet i tryckfrihetsförordningen förbjuder en myndighet att efterforska vem som har lämnat uppgifter till medier. Det kallas efterforskningsförbud, och Regeringskansliet är en myndighet som alla andra. Har de redan letat kan själva utredningen vara ett brott, och den som uppsåtligen bryter mot förbudet kan dömas till böter eller fängelse i upp till ett år.|이제 잘 들으세요. 출판자유법 3장은 공공기관이 누가 언론에 정보를 줬는지 캐는 걸 금지해요. 그게 efterforskningsförbud, 취재원 색출 금지예요. 정부청사도 다른 기관과 똑같은 공공기관이고요. 이미 찾아봤다면 조사 자체가 범죄일 수 있어요. 고의로 그 금지를 어긴 사람은 벌금이나 최대 1년 징역형을 받을 수 있고요.
 Sofia|B1|Hon kallar det en utredning av en läcka, inte ett sökande efter en källa.|장관은 그걸 취재원 찾기가 아니라 유출 조사라고 불러.
-Lars|B2|Det finns ett smalt undantag, om läckan i sig är ett av de allvarliga brott som lagen räknar upp, till exempel att någon har lämnat ut hemliga handlingar. Men då är det polis och åklagare som utreder, inte statsrådets kansli. Och loggarna lämnade departementet ut till er själva i fredags.|좁은 예외가 하나 있긴 해. 유출 자체가 법이 열거한 중대 범죄일 때, 예를 들어 누가 비밀문서를 넘겼을 때. 하지만 그럼 조사하는 건 경찰과 검사지, 장관 비서실이 아니야. 게다가 그 접속 기록은 부처가 금요일에 너희한테 직접 내줬잖아.
+Lars|B2|Det finns ett smalt undantag, om läckan i sig är ett av de allvarliga brott som lagen räknar upp, till exempel att någon har lämnat ut hemliga handlingar. Men då är det polis och åklagare som utreder, inte statsrådets kansli. Och loggarna lämnade departementet ut till er själva i fredags.|좁은 예외가 하나 있긴 해요. 유출 자체가 법이 열거한 중대 범죄일 때, 예를 들어 누가 비밀문서를 넘겼을 때요. 하지만 그럼 조사하는 건 경찰과 검사지, 장관 비서실이 아니에요. 게다가 그 접속 기록은 부처가 금요일에 두 분한테 직접 내줬잖아요.
 Viktor|A2|Och "bränna"? Vad är det?|그럼 '태운다'는 건? 그건 뭐야?
-Lars|B2|Det är den andra halvan: repressalieförbudet. Myndigheten får inte straffa någon för att hen har pratat med pressen, varken med uppsägning, omplacering eller varning. Att släppa ett namn för att stoppa en artikel är precis vad lagen förbjuder.|그게 나머지 절반이야. repressalieförbud, 보복 금지. 기관은 언론과 이야기했다는 이유로 누구도 벌할 수 없어. 해고도, 전보도, 경고도 안 돼. 기사를 막으려고 이름을 흘리는 건 법이 금지하는 바로 그 행위고.
+Lars|B2|Det är den andra halvan: repressalieförbudet. Myndigheten får inte straffa någon för att hen har pratat med pressen, varken med uppsägning, omplacering eller varning. Att släppa ett namn för att stoppa en artikel är precis vad lagen förbjuder.|그게 나머지 절반이에요. repressalieförbud, 보복 금지. 기관은 언론과 이야기했다는 이유로 누구도 벌할 수 없어요. 해고도, 전보도, 경고도 안 돼요. 기사를 막으려고 이름을 흘리는 건 법이 금지하는 바로 그 행위고요.
 Sofia|B1|Jag skriver till departementets rättschef i kväll och påminner om lagen. Skriftligt, med datum och klockslag.|오늘 밤 부처 법무 책임자한테 편지 써서 법을 상기시킬게. 서면으로, 날짜와 시각까지 넣어서.
-Lars|B2|Bra. En anmälan till JK kan vi göra senare, utan ett enda ord om vem källan är. Men Viktor: ingen kontakt på det vanliga sättet i dag, inte ens ett hej.|좋아. 법무감찰관 신고는 나중에 할 수 있어. 취재원이 누군지 한 마디도 없이. 하지만 빅토르, 오늘은 늘 하던 방식으로 연락하지 마. 인사 한 마디도.
+Lars|B2|Bra. En anmälan till JK kan vi göra senare, utan ett enda ord om vem källan är. Men Viktor: ingen kontakt på det vanliga sättet i dag, inte ens ett hej.|좋아요. 법무감찰관 신고는 나중에 할 수 있어요. 취재원이 누군지 한 마디도 없이요. 하지만 빅토르, 오늘은 늘 하던 방식으로 연락하지 마세요. 인사 한 마디도요.
 Viktor|B2|Hon gick som katten kring het gröt i en kvart, och sedan sade hon den enda mening som hon aldrig borde ha sagt.|15분 동안 뜨거운 죽 주위를 도는 고양이처럼 빙빙 돌더니, 결국 절대 해서는 안 될 단 한 문장을 말했어.
 Sofia|B2|Den inspelningen är större än artikeln, Viktor. Hon har just bevisat det vi själva aldrig hade kunnat bevisa.|그 녹음이 기사보다 더 커, 빅토르. 우리 힘으로는 절대 증명 못 했을 걸 장관이 방금 증명해 줬어.
 Viktor|B1|I fredags skulle utredningen höra någon. Vi vet fortfarande inte vad som hände där inne.|금요일에 조사단이 누군가를 부르기로 돼 있었어. 거기서 무슨 일이 있었는지 우린 아직도 몰라.
@@ -132,7 +132,7 @@ Anna-Lena|B1|This morning at Bahnhofstrasse they did not even open the door. Her
 Amira|B1|Förvaltningsbolaget hade en brevlåda och en kamera. Ingen människa.|그 자산관리 회사엔 우편함이랑 카메라뿐이었어요. 사람은 하나도 없고.
 Anna-Lena|B2|That is why we come here. A foundation can hide its beneficiaries from the register, but it cannot hide them from a judge.|그래서 여기 온 거예요. 재단은 등기부에선 수익자를 숨길 수 있어도, 판사 앞에선 못 숨기거든요.
 Amira|B1|På nätet är domen anonymiserad. Där står bara "Stiftung L." och "M.E., Stockholm".|온라인 판결문은 익명 처리돼 있잖아요. 'Stiftung L.'이랑 'M.E., 스톡홀름'만 나와요.
-Anna-Lena|B1|And M.E. could be anybody. So I asked to see the original. I am accredited at this court for eighteen years.|그리고 M.E.는 누구든 될 수 있죠. 그래서 원본 열람을 신청했어요. 난 18년째 이 법원 출입 기자예요.
+Anna-Lena|B1|And M.E. could be anybody. So I asked to see the original. I have been accredited at this court for eighteen years.|그리고 M.E.는 누구든 될 수 있죠. 그래서 원본 열람을 신청했어요. 난 18년째 이 법원 출입 기자예요.
 Amira|A2|Och det här är originalet?|그럼 이게 원본이에요?
 Anna-Lena|B1|District court 2023, high court 2024. Rechtskräftig. Final.|2023년 지방법원, 2024년 고등법원. 확정. 끝난 거예요.
 Amira|B1|En lagakraftvunnen dom. Ingen kan överklaga den längre, och ingen kan kalla den ett rykte.|확정 판결이네요. 더는 누구도 항소할 수 없고, 누구도 소문이라고 못 하죠.
@@ -142,21 +142,21 @@ Anna-Lena|B1|I interviewed him once, in 2016. He talked about taxes for an hour 
 Amira|B1|Och hans döttrar stämde stiftelsen, för att pappan hade gett bort deras arv.|그리고 그 딸들이 재단을 고소했고요. 아빠가 자기들 상속분을 줘 버렸으니까.
 Anna-Lena|A2|Yes. They wanted their legal share back.|맞아요. 법정 상속분을 돌려받고 싶었던 거죠.
 Amira|A2|Vänta, Noah ringer från Källaren.|잠깐요, 노아가 Källaren에서 전화했어요.
-Noah|B1|Luxemburg svarade på din ansökan i morse. Verklig huvudman: "ingen fysisk person identifierad".|룩셈부르크에서 오늘 아침 네 신청에 답이 왔어. 실질 소유자: "확인된 자연인 없음".
+Noah|B1|Luxemburg svarade på din ansökan i morse. Verklig huvudman: "ingen fysisk person identifierad".|룩셈부르크에서 오늘 아침 신청하신 거에 답이 왔어요. 실질 소유자: "확인된 자연인 없음".
 Amira|A1|Fan. Igen.|젠장. 또.
-Noah|B1|Bara stiftelsen, som vanligt. Hela kedjan slutar i Zürich, precis som förra månaden.|또 재단뿐이야. 사슬 전체가 취리히에서 끝나. 지난달이랑 똑같이.
+Noah|B1|Bara stiftelsen, som vanligt. Hela kedjan slutar i Zürich, precis som förra månaden.|또 재단뿐이에요. 사슬 전체가 취리히에서 끝나요. 지난달이랑 똑같이요.
 Anna-Lena|A1|Amira, look at page twelve. Sidan tolv!|아미라, 12쪽 봐요. 12쪽!
 Amira|A2|Vänta, Noah. Stanna kvar.|잠깐, 노아. 끊지 마.
-Noah|A1|Jag är här.|나 여기 있어.
+Noah|A1|Jag är här.|저 여기 있어요.
 Amira|B2|"Nebenintervenient"… Den som gick in i målet på stiftelsens sida, som förmånstagare enligt artikel fyra i stiftelsens reglemente.|"보조참가인"… 재단 편에서 소송에 들어온 사람이야. 재단 규칙 4조에 따른 수익자로.
 Anna-Lena|B1|Article four says sole beneficiary. Only one name, in a foundation that claims to support culture.|4조엔 유일한 수익자라고 돼 있어요. 문화를 지원한다는 재단에 이름이 딱 하나.
-Noah|A2|Vilket namn? Läs!|무슨 이름? 읽어 봐!
+Noah|A2|Vilket namn? Läs!|무슨 이름이요? 읽어 보세요!
 Amira|B1|Född 1967, bosatt i Stockholm, företrädd av advokaten Reto Imhof.|1967년생, 스톡홀름 거주, 변호인은 레토 임호프.
-Noah|B1|Imhof sitter i stiftelsens styrelse. Och 1967 är samma år som i Nordhavns registrering.|임호프는 재단 이사잖아. 그리고 1967년은 Nordhavn 등기에 나온 그 해랑 같고.
+Noah|B1|Imhof sitter i stiftelsens styrelse. Och 1967 är samma år som i Nordhavns registrering.|임호프는 재단 이사잖아요. 그리고 1967년은 Nordhavn 등기에 나온 그 해랑 같고요.
 Amira|A1|Jävlar.|젠장.
 Anna-Lena|B1|We can order a certified copy. It takes five working days.|공증 사본을 신청할 수 있어요. 영업일로 5일 걸려요.
 Amira|B1|Vi har fjorton dagar till den första mars. Det räcker.|3월 1일까지 14일 남았어요. 충분해요.
-Noah|A2|Ring Viktor. Nu.|빅토르한테 전화해. 지금.
+Noah|A2|Ring Viktor. Nu.|빅토르한테 전화하세요. 지금요.
 Viktor|A2|Amira. Vi kom precis ut från Rosenbad.|아미라. 우리 방금 로센바드에서 나왔어.
 Amira|B1|Viktor. Stiftelsen äger fonden. Och förmånstagaren heter Ekwall.|빅토르. 재단이 펀드를 소유해. 그리고 수익자 이름이 에크발이야.
 @@footer
