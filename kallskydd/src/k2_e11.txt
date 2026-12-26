@@ -10,7 +10,7 @@ Sofia|A2|Dörren är stängd. Är alla här?|문 닫았어. 다 왔지?
 Noah|A1|Åtta stycken. Jag räknade.|여덟 명이요. 세어 봤어요.
 Sofia|B2|Bra. Det här mötet handlar om en enda sak: att Elin kommer ut ur Trygga Händer i morgon bitti, utan att någon där hinner förstå varför. Viktor, tavlan.|좋아. 이 회의는 딱 하나 때문이야. 엘린이 내일 아침 일찍, 거기 누구도 이유를 알아채기 전에 Trygga Händer에서 빠져나오는 것. 빅토르, 칠판.
 Viktor|B1|I kväll har Elin sitt sista pass hos Benny. Det står inte på Mattias schema, eftersom Monika själv bad henne att ta natten.|오늘 밤이 엘린의 베니네 마지막 근무야. 마티아스 근무표엔 없어. 모니카가 직접 밤을 맡아 달라고 부탁했거든.
-Elin|B1|Hennes syster fyller sextio i Eskilstuna. Monika åker vid halv tio och kommer tillbaka i morgon förmiddag.|모니카 씨 동생이 에스킬스투나에서 환갑이에요. 9시 반에 출발해서 내일 오전에 돌아와요.
+Elin|B1|Hennes syster fyller sextio i Eskilstuna. Monika åker vid halv nio och kommer tillbaka i morgon förmiddag.|모니카 씨 동생이 에스킬스투나에서 환갑이에요. 8시 반에 출발해서 내일 오전에 돌아와요.
 Viktor|B1|Passet är från tio i kväll till sju i morgon, och allt som Henrik behöver veta står på det här papperet.|근무는 오늘 밤 10시부터 내일 아침 7시까지. 헨릭이 알아야 할 건 전부 이 종이에 적혀 있어.
 Henrik|B2|Jag står på parkeringen från kvart i tio, med fri sikt mot porten, och ingen går in i det huset utan att jag ser det, om det så är grannens katt.|난 9시 45분부터 주차장에 있을게. 현관이 훤히 보이는 데. 내가 못 보고 그 건물에 들어가는 건 아무도 없어. 이웃집 고양이라도.
 Amira|B1|Och baksidan? Det finns en dörr mot soprummet, som jag såg på ritningarna i bygglovet.|뒤쪽은요? 쓰레기 보관실 쪽에 문이 하나 있잖아요. 건축 허가 도면에서 봤어요.
