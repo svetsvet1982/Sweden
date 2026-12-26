@@ -51,7 +51,7 @@ Gunilla|C1|Att den låter styrelsen tro att valet är tekniskt. Det är det inte
 Elin|B2|Och du vill att det ska vara Henrik.|그리고 넌 그게 헨리크였으면 하는 거고.
 Gunilla|B2|Jag vill att det ska vara du. Partnerna träffas i december för att utse nya partner. Ditt namn står på listan – högst upp, faktiskt.|난 그게 너였으면 해. 파트너들이 12월에 모여서 새 파트너를 뽑아. 네 이름이 명단에 있어. 사실은 맨 위에.
 Elin|A2|Högst upp?|맨 위에?
-Gunilla|B2|Du har haft rätt i tre uppdrag i rad, och kunderna litar på dina siffror. Men partnerna röstar inte på siffror. De röstar på omdöme.|너는 세 건 연속으로 옳았고, 고객들은 네 숫자를 믿어. 하지만 파트너들은 숫자에 투표하지 않아. 판단력에 투표하지.
+Gunilla|B2|Du har fått rätt i tre uppdrag i rad, och kunderna litar på dina siffror. Men partnerna röstar inte på siffror. De röstar på omdöme.|너는 세 건 연속으로 옳았고, 고객들은 네 숫자를 믿어. 하지만 파트너들은 숫자에 투표하지 않아. 판단력에 투표하지.
 Elin|B1|Och mitt omdöme är att jag står bakom Jonas?|그리고 내 판단력이라는 게, 내가 요나스 편에 서 있다는 거고?
 Gunilla|B2|Om du ställer dig bakom Jonas nu kan du glömma partnerskapet i år.|지금 요나스 편에 서면 올해 파트너 자리는 잊어.
 Elin|B1|Det var tydligt. Tack för att du inte lindar in det.|분명하네. 포장하지 않아 줘서 고마워.
@@ -87,14 +87,14 @@ Elin|A2|Det var hennes förslag. Inte mitt.|그건 군닐라 제안이야. 내 �
 Daniel|A2|Du lovade att vara hemma i höst.|이번 가을엔 집에 있겠다고 약속했잖아. (국자를 내려놓는다)
 Elin|B1|Jag vet. Och jag tänker inte flytta det till januari.|알아. 그리고 1월로 옮길 생각 없어.
 Daniel|B1|Men? Det finns alltid ett men.|근데? 항상 '근데'가 있잖아.
-Elin|B1|Hallbergs styrelse är den tjugoåttonde. Jag kan inte gå mitt i det. Två veckor till – jag börjar den sextonde oktober.|Hallberg 이사회가 28일이야. 그 한가운데서 빠질 순 없어. 2주만 더. 10월 16일에 시작할게.
+Elin|B1|Hallbergs styrelse är den tjugoåttonde. Jag kan inte gå ifrån mitt i det. Två veckor till – jag börjar den sextonde oktober.|Hallberg 이사회가 28일이야. 그 한가운데서 빠질 순 없어. 2주만 더. 10월 16일에 시작할게.
 Daniel|B2|Jag har redan sagt ja till att vara mentor för en nia och leda mattelaget, eftersom du skulle hämta Maja klockan tre varje dag från oktober.|난 벌써 9학년 한 반 담임이랑 수학 교과 팀장 맡겠다고 했어. 10월부터 당신이 매일 3시에 마야 데리러 간다고 해서.
 Elin|A2|Två veckor. Jag lovar.|2주. 약속해.
 Daniel|B2|Det är andra gången du lovar samma sak, Elin. Förra gången var det också "bara två veckor".|같은 약속 두 번째야, 엘린. 지난번에도 '딱 2주'였어.
 Maja|A2|Kanelbulle är ledsen.|시나몬롤이 슬퍼. (그림 속 말을 가리키며)
 Elin|B1|Varför är han ledsen, gumman?|왜 슬퍼, 우리 딸?
 Maja|A2|Han vill att mamma ritar också.|엄마도 그림 그렸으면 좋겠대.
-Daniel|C1|Hör du? Det är inte jag som ställer villkor här. Partnerskapet kommer tillbaka om ett år eller två – men hon är aldrig två och ett halvt igen.|들었지? 여기서 조건 거는 건 내가 아니야. 파트너 자리는 1, 2년 뒤에 또 와. 근데 쟤가 두 살 반인 건 다시 없어. (엘린이 노트 대신 크레용을 집는다)
+Daniel|C1|Hör du? Det är inte jag som ställer villkor här. Partnerskapet kommer tillbaka om ett år eller två – men hon blir aldrig två och ett halvt igen.|들었지? 여기서 조건 거는 건 내가 아니야. 파트너 자리는 1, 2년 뒤에 또 와. 근데 쟤가 두 살 반인 건 다시 없어. (엘린이 노트 대신 크레용을 집는다)
 # 장면 4 — 외스테르말름, 그레브 투레가탄의 바, 밤 9시 반
 Bartendern|A2|Något mer? Vi stänger köket om tio minuter.|더 필요하신 거 있어요? 주방은 10분 뒤에 닫아요. (헨리크가 Nordkap 사람들과 연 애프터워크는 한 시간 전에 끝났다. 요나스는 혼자 바 끝자리에 남아 있다)
 Jonas|A2|Bara en lättöl, tack.|라이트 맥주 하나만요.
@@ -107,7 +107,7 @@ Jonas|B1|Var har du hört det?|어디서 들었어요?
 Linus|B1|Du vet att jag inte svarar på det. Men det kommer inte från golvet.|그거 대답 안 하는 거 알잖아요. 하지만 현장에서 나온 얘기는 아니에요.
 Jonas|B2|Då vet du mer än jag om vem som pratar. Jag kan varken bekräfta eller dementera något om en kund.|그럼 누가 떠드는지는 나보다 당신이 더 잘 알겠네요. 고객에 관해선 아무것도 확인해 드릴 수도, 부인해 드릴 수도 없어요.
 Linus|B2|Det behöver du inte. Jag har tre källor, och två av dem har sett styrelsematerialet från juni. Jag vill bara ge er en chans att kommentera.|그럴 필요 없어요. 출처가 셋이고, 그중 둘은 6월 이사회 자료를 봤어요. 당신들한테 논평할 기회를 드리고 싶을 뿐이에요.
-Jonas|B2|Varför skriver du om ett familjeägt bruk i Bergslagen? Det är inte direkt Nära Mat.|베리슬라겐의 가족 소유 공장 얘기를 왜 써요? Nära Mat 같은 건도 아닌데.
+Jonas|B2|Varför skriver du om ett familjeägt bruk i Bergslagen? Det är inte direkt Nära Mat.|베리슬라겐의 가족 소유 공장 얘기를 왜 써요? Nära Mat 같은 큰 건도 아닌데.
 Linus|C1|För att niohundra jobb och en hel kommun hänger på de där siffrorna, och för att en bank bedömer ett lån på 1,4 miljarder utifrån dem. Att bolaget inte är börsnoterat gör inte allmänintresset mindre – det gör bara insynen sämre.|일자리 900개와 지자체 하나가 통째로 그 숫자에 걸려 있으니까요. 그리고 은행이 그 숫자를 보고 14억짜리 대출을 판단하니까요. 상장사가 아니라고 공익이 작아지진 않아요. 들여다보기가 어려워질 뿐이죠.
 Jonas|B1|Hur mycket vet du om Hallsjö? Har du varit där?|할셰에 대해 얼마나 알아요? 가 본 적 있어요?
 Linus|A2|Inte än.|아직요.
@@ -152,7 +152,7 @@ Linus|B2|Jag väntar till styrelsemötet – inte en dag längre. Jag publicerar
 - **나토 가입과 국방비** — 스웨덴은 러시아의 우크라이나 전면 침공 뒤인 2022년 5월 핀란드와 함께 나토 가입을 신청했다. 핀란드는 2023년 4월 4일 회원국이 됐지만, 스웨덴은 튀르키예와 헝가리 의회의 비준을 기다리고 있었다(7월 빌뉴스 정상회의에서 튀르키예가 비준안을 의회에 보내기로 했다). 스웨덴은 결국 2024년 3월 7일 정식 회원국이 된다. 같은 시기 정부는 국방비를 GDP 2%로 끌어올리는 방침을 밝혔고, 2023년 9월 예산안에서 2024년 국방 예산을 크게 늘렸다. 유럽 방산 공급망 전체에서 부품·하청 수요가 늘어날 것이라는 기대가 컸다.
 - **금리와 크로나** — 리크스방크는 2022년 봄 0%였던 기준금리를 2023년 6월 3.75%까지 올렸고, 9월 21일 4.0%로 한 번 더 올렸다(9월 27일 시행). 변동금리 대출이 많은 스웨덴 기업에는 이자 부담이 곧바로 늘었다. 한편 크로나는 2023년 늦여름 유로당 12크로나 안팎까지 떨어져 사상 최약세권을 기록했고, 리크스방크는 9월 외환보유액 일부를 헤지하기로 했다. 유로로 파는 수출 기업의 실적은 환율 덕에 좋아 보이지만, 그것은 체질 개선이 아니다.
 - **가족기업 승계와 사모펀드** — 스웨덴 제조업에는 수 세대째 가문이 지배하는 비상장 기업이 많고, 지방 공업 도시(bruksort)는 그런 회사 한 곳에 고용을 기대고 있다. 승계가 흔들리거나 재무 압박이 커지면 사모펀드(riskkapitalbolag)가 사업부를 떼어 사들이는 카브아웃(carve-out)을 제안하곤 한다. 매각 대금으로 부채는 줄지만, 새 주인이 생산을 다른 나라 공장으로 통합할지는 매수 후의 결정이다.
-- **부모휴가와 커리어** — 스웨덴 부모는 아이 한 명당 합계 480일의 부모수당(föräldrapenning)을 받고, 각자 90일은 상대에게 넘길 수 없다. 2014년 이후 출생아의 경우 네 살 이후로 넘겨 쓸 수 있는 날은 96일뿐이라, 쓰지 못한 날은 대부분 사라진다. 부모휴가법(föräldraledighetslagen)은 휴가를 이유로 승진·보수 등에서 불이익을 주는 것을 금지한다 — 군닐라가 "그건 불법"이라고 먼저 선을 긋는 이유다. 극 중 Hallberg Bruk, Nordkap Capital, 라인펠트와 등장인물은 모두 가상이다.
+- **부모휴가와 커리어** — 스웨덴 부모는 아이 한 명당 합계 480일의 부모수당(föräldrapenning)을 받고, 각자 90일은 상대에게 넘길 수 없다. 2014년 이후 출생아의 경우 네 살 이후로 넘겨 쓸 수 있는 날은 96일뿐이라, 그보다 많이 남은 날은 사라진다. 부모휴가법(föräldraledighetslagen)은 휴가를 이유로 승진·보수 등에서 불이익을 주는 것을 금지한다 — 군닐라가 "그건 불법"이라고 먼저 선을 긋는 이유다. 극 중 Hallberg Bruk, Nordkap Capital, 라인펠트와 등장인물은 모두 가상이다.
 
 ## 비즈니스 메모
 - **NPV 비교** — 각 계획의 10년 현금흐름을 할인율로 현재 가치로 바꿔 더한다. 헨리크의 플랜 A는 매각 대금(약 11억 5천만)이 앞쪽에 들어와 NPV 약 13억에 범위가 좁고, 요나스의 플랜 B는 3년간 4억 2천만을 먼저 투자해 기본 시나리오 NPV 10억 5천만, 범위는 −1억~19억이다. 기댓값만 보면 A가 낫지만, B는 결과의 폭이 넓다 — 위로도, 아래로도. 같은 숫자를 두고 "위험하다"와 "기회가 크다"는 둘 다 맞는 말이다.

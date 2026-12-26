@@ -14,13 +14,13 @@ Amir|B1|"Elräkningen som blev en engångspost – så räknade Hallberg Bruk bo
 Elin|B2|Står det något om oss? Om Peter ser Norrströms namn i den där texten har vi förlorat mötet innan det har börjat.|우리 얘기도 있어? 페테르가 저 기사에서 노르스트룀 이름을 보면, 회의는 시작하기도 전에 진 거야.
 Amir|B1|Nej, inga namn på konsulter. Men han skriver att "ett riskkapitalbolag" har visat intresse för hydrauliken.|아니요, 컨설턴트 이름은 없어요. 근데 "한 사모펀드"가 유압 사업부에 관심을 보였다고 썼어요.
 Jonas|C1|Det visste bara styrelsen, familjen och vi. Vem det än är, så kom det inte från golvet den här gången heller – och det är den enda tröst jag hittar i texten.|그건 이사회, 가족, 그리고 우리만 알던 거야. 누구든 간에, 이번에도 현장에서 나온 얘기는 아니네. 이 기사에서 찾을 수 있는 위안은 그것 하나야.
-Sofia|B2|Han citerar "en person med insyn i styrelsearbetet". Och längre ner står det att bruket är kommunens största arbetsgivare.|"이사회 업무를 잘 아는 인물"을 인용했어요. 그리고 아래쪽엔 공장이 지자체 최대 고용주라고 나와 있고요.
+Sofia|B2|Han citerar "en person med insyn i styrelsearbetet". Och längre ner står det att bruket är kommunens största arbetsgivare.|"이사회 업무를 잘 아는 인물"을 인용했어. 그리고 아래쪽엔 공장이 지자체 최대 고용주라고 나와 있고.
 Elin|A2|Förlåt, det är Daniel.|미안, 다니엘이야. (휴대폰이 울린다. 자리에서 일어나 창가로 간다)
 Daniel|B1|Hej. Jag såg Kuriren på telefonen. Är det ert bruk de skriver om?|안녕. 휴대폰으로 쿠리렌 봤어. 거기서 말하는 게 당신네 공장이야? (전화. 쿵스홀멘 부엌, 다니엘이 마야의 도시락을 싸고 있다)
 Elin|B2|Ja. Jag kan inte prata nu – styrelsen börjar klockan tio, och artikeln har gjort allt svårare. Hur mår Maja?|응. 지금은 얘기 못 해. 이사회가 10시에 시작하는데, 기사 때문에 다 더 어려워졌어. 마야는 어때?
 Daniel|A2|Hon vill ha pannkakor till frukost. Och hon frågar var du är.|아침으로 팬케이크 먹고 싶대. 그리고 당신 어디 있냐고 물어.
 Elin|A2|Säg att jag kommer hem i kväll. Jag ringer dig sen.|오늘 밤에 집에 간다고 해 줘. 나중에 전화할게.
-Sofia|B1|Lena kommer att läsa det här före kaffet. Hela Hallsjö läser det före lunch.|레나 씨는 커피 마시기 전에 이걸 읽을 거예요. 할셰 전체가 점심 전에 읽을 거고요.
+Sofia|B1|Lena kommer att läsa det här före kaffet. Hela Hallsjö läser det före lunch.|레나 씨는 커피 마시기 전에 이걸 읽을 거야. 할셰 전체가 점심 전에 읽을 거고.
 Jonas|B2|Därför visade vi henne siffrorna i tisdags. Hon ska inte behöva läsa om sitt eget bruk i tidningen.|그래서 화요일에 숫자를 보여 드린 거야. 자기 공장 얘기를 신문으로 읽게 하면 안 되니까.
 Gunilla|B2|Jonas, jag har läst den. Säg mig en sak, och säg det rakt: har någon av er pratat med honom sedan den femte september?|요나스, 나 읽었어. 하나만 말해 줘, 똑바로. 9월 5일 이후로 너희 중에 누구라도 그 사람이랑 얘기한 적 있어? (요나스의 휴대폰, 스피커폰. 스톡홀름의 군닐라)
 Jonas|B2|Nej. Inte ett ord. Och Greta vet redan om mötet i baren – Elin ringde henne morgonen efter, innan någon annan hann göra det.|아니. 한마디도. 그리고 그레타 씨는 바에서 만난 걸 이미 알아. 엘린이 다음 날 아침에, 다른 누가 하기 전에 전화했으니까.
@@ -50,7 +50,7 @@ Elin|B2|Inte mot kovenanten. Men den 30 augusti skickade bruket ett kovenantinty
 Margit|B1|Vem har skrivit under intyget?|그 보고서엔 누가 서명했나요?
 Elin|A2|Peter. Den trettionde augusti.|페테르 씨요. 8월 30일에.
 Peter|C1|Banken får de siffror som avtalet föreskriver. Låneavtalet tillåter justeringar för poster av extraordinär karaktär, och revisorn har inte haft några invändningar.|은행은 계약이 정한 숫자를 받습니다. 대출 계약은 특별한 성격의 항목에 대한 조정을 허용하고, 감사인도 아무 이의를 제기하지 않았어요.
-Margit|C1|Revisorn granskar årsredovisningen, Peter, inte de underlag du skickar till banken mitt i året. Jag satt själv på den stolen i trettio år.|감사인은 연차보고서를 감사해요, 페테르. 당신이 연중에 은행에 보내는 자료가 아니라. 제가 그 자리에 30년을 앉아 있었어요.
+Margit|C1|Revisorn granskar årsredovisningen, Peter, inte de underlag du skickar till banken mitt i året. Jag satt själv på den stolen i trettio år.|감사인은 연차보고서를 감사해요, 페테르. 페테르 씨가 연중에 은행에 보내는 자료가 아니라. 제가 그 자리에 30년을 앉아 있었어요.
 Elin|B2|Och i junimaterialet till styrelsen nämns justeringen bara i not sju på sidan fyrtioett, i åtta punkters stil.|그리고 6월 이사회 자료에서 그 조정은 41쪽 각주 7번에만, 8포인트 글씨로 나와 있습니다.
 Peter|B2|Jag gjorde det för att köpa tid! Om banken hade sett 3,46 i somras hade de krävt nya villkor mitt i orderraset.|시간을 벌려고 그랬습니다! 은행이 여름에 3.46을 봤으면 수주가 무너지는 한가운데서 새 조건을 요구했을 거예요. (목소리가 높아진다)
 Jonas|C1|Jag tror dig, Peter. Men tid som man köper med fel siffror måste någon annan betala tillbaka – med ränta.|믿어요, 페테르 씨. 하지만 틀린 숫자로 산 시간은 결국 다른 누군가가 갚아야 해요. 이자까지 붙여서.
@@ -61,7 +61,7 @@ Greta|B2|Här inne är jag ordförande. Nästa punkt gäller verkställande dire
 Peter|B1|Jag sitter kvar i styrelsen ändå. Det kan ni inte ändra på i dag.|그래도 저는 이사회에 남습니다. 오늘 그걸 바꿀 순 없어요. (일어서며)
 Margit|B2|Det stämmer. Ledamöter väljs av stämman. Men verkställande direktören utses av styrelsen – och kan entledigas av den.|맞아요. 이사는 주주총회가 뽑죠. 하지만 대표이사는 이사회가 임명하고, 이사회가 해임할 수 있어요. (페테르가 문을 닫고 나간다. 긴 침묵)
 Carl-Johan|B1|Peter är min kusin. Men jag tänker inte rösta emot.|페테르는 제 사촌이에요. 그래도 반대표는 던지지 않겠습니다.
-Greta|B1|Styrelsen har beslutat att entlediga verkställande direktören med omedelbar verkan. Beslutet är enhälligt, och tills vidare är jag själv tillförordnad.|이사회는 대표이사를 즉시 해임하기로 결정했습니다. 만장일치이고, 당분간은 제가 직접 대표이사 직무를 대행합니다. (목소리는 흔들리지 않는다. 손은 탁자 밑에 있다)
+Greta|B1|Styrelsen har beslutat att entlediga verkställande direktören med omedelbar verkan. Beslutet är enhälligt, och tills vidare är jag själv tillförordnad VD.|이사회는 대표이사를 즉시 해임하기로 결정했습니다. 만장일치이고, 당분간은 제가 직접 대표이사 직무를 대행합니다. (목소리는 흔들리지 않는다. 손은 탁자 밑에 있다)
 Henrik|B2|Då kanske styrelsen vill höra Plan A en gång till, nu när läget har förändrats.|그렇다면 상황이 바뀌었으니, 이사회가 플랜 A를 한 번 더 들어 보시는 게 어떨까요.
 Greta|B1|Vi har läst båda planerna, Henrik. Och rekommendationen från Gunilla Ahlström.|두 계획 다 읽었어요, 헨리크 씨. 그리고 군닐라 알스트룀의 권고안도요.
 Jonas|C1|Får jag sammanfatta den? Norrström rekommenderar Plan B på tre villkor: ett undantag från Mälarbanken före årsskiftet, 150 miljoner i nytt kapital från familjen och en ledning som har både bankens och golvets förtroende. Uppfylls de inte till den 31 mars är Plan A fortfarande ett alternativ.|요약해도 될까요? 노르스트룀은 세 가지 조건으로 플랜 B를 권고합니다. 연말 전 Mälarbanken의 약정 유예, 가문의 신규 자본 1억 5천만, 그리고 은행과 현장 양쪽의 신뢰를 받는 경영진. 3월 31일까지 조건이 충족되지 않으면 플랜 A는 여전히 대안입니다.
@@ -75,8 +75,8 @@ Jonas|B1|Vi fick ett beslut. Berättelsen börjar nu.|우린 결정을 얻었지
 Henrik|B2|Det är en sak att ge råd, och en helt annan att själv bära ansvaret. Kom ihåg att jag sa det när ni sitter hos banken i december.|조언하는 것과 직접 책임을 지는 건 완전히 다른 일이야. 12월에 은행에 앉아 있을 때 내가 이 말 했던 거 기억해.
 Elin|B2|Hur visste Peter att Jonas satt i baren med Linus, Henrik? Du var den ende av oss som var där samma kväll.|페테르는 요나스가 바에서 리누스랑 앉아 있던 걸 어떻게 알았을까, 헨리크? 그날 저녁 거기 있었던 건 우리 중에 너뿐이었는데.
 Henrik|C1|Stockholm är en liten stad, Elin. Och Nordkap ger inte upp för att en familj väljer känslor framför kalkyl. Nästa gång vi ses sitter jag kanske på andra sidan bordet.|스톡홀름은 작은 도시야, 엘린. 그리고 Nordkap은 한 가문이 계산 대신 감정을 골랐다고 포기하지 않아. 다음에 만날 땐 내가 테이블 맞은편에 앉아 있을지도 모르지. (코트를 걸치고 계단을 내려간다)
-Amir|B1|Han går inte till taxin. Han går raka vägen till Peters bil.|페테르 씨 차 쪽으로 가요. (창밖을 보며)
-Sofia|B1|Och han sätter sig i den. Det där kommer vi att minnas.|그리고 타네. 저 장면, 우리 기억하게 될 거예요.
+Amir|B1|Han går inte till taxin. Han går raka vägen till Peters bil.|택시 쪽으로 안 가요. 곧장 페테르 씨 차로 가요. (창밖을 보며)
+Sofia|B1|Och han sätter sig i den. Det där kommer vi att minnas.|그리고 타네. 저 장면, 우리 기억하게 될 거야.
 Lena|B1|Är det över?|끝났어요? (계단을 올라온다. 작업복 위에 IF Metall 조끼)
 Jonas|B1|Det är över. Bruket säljer inte hydrauliken, och Peter är inte längre VD.|끝났어요. 공장은 유압 사업부를 팔지 않고, 페테르 씨는 이제 대표이사가 아니에요.
 Lena|B2|Jag vet. Halva svetsen visste det innan ni kom ut. Väggarna i det här huset har alltid varit tunna.|알아요. 당신들이 나오기도 전에 용접 반 절반이 알았어요. 이 집 벽은 원래부터 얇았거든요.
@@ -159,4 +159,4 @@ Elin|B1|Daniel … vad skulle du säga om vi flyttade till Bergslagen?|다니엘
 - **약정 보고서(kovenantintyg)** — 대출을 받은 회사는 분기마다 대표이사나 재무 책임자가 서명한 약정 보고서를 은행에 보낸다. 대출 계약이 정한 방식으로 지표(여기서는 순차입금/EBITDA)를 계산했다는 확인서다. 3.46은 상한 3.5 아래라 약정 '위반'은 아니었다. 그러나 3.0이라고 적어 보낸 것은 은행이 위험을 판단할 근거를 바꿔 놓았다 — 숫자는 거짓말하지 않아도, 침묵할 수는 있다.
 
 ## 다음 화 예고 — Hundra dagar
-**2부 *Bruket* (공장) 1화.** 2023년 10월 2일 월요일 새벽, 스톡홀름 중앙역발 열차. 엘린과 요나스는 이제 컨설턴트가 아니다 — Hallberg Bruk의 대표이사와 재무 책임자다. 마야는 첫 감기에 걸렸고, 다니엘의 문자가 온다. 할셰 구내식당에 모인 900명의 시선은 차갑고, 누군가 묻는다. "Ska ni lägga ner oss?" 요나스는 준비한 연설문을 접는다. 엘린은 첫날부터 재무 시스템 접근 권한이 '실수로' 막혀 있는 것을 발견하고, 해임된 페테르는 아직 공장에 사무실을 두고 있다. 그리고 생산 라인에서, 이제 '사장'이 된 요나스에게 레나가 말한다. "Den förra som pratade om att lyssna stängde härdverkstaden."
+**2부 *Bruket* (공장) 1화.** 2023년 10월 2일 월요일 새벽, 스톡홀름 중앙역발 열차. 엘린과 요나스는 이제 컨설턴트가 아니다 — Hallberg Bruk의 대표이사와 재무 책임자다. 마야는 첫 감기에 걸렸고, 다니엘의 문자가 온다. 할셰 구내식당에 모인 900명의 시선은 차갑고, 누군가 묻는다. "Ska ni lägga ner oss?" 요나스는 준비한 연설문을 접는다. 엘린은 첫날부터 재무 시스템 접근 권한이 '실수로' 막혀 있는 것을 발견하고, 해임된 페테르는 아직 공장에 사무실을 두고 있다. 그리고 저녁, 저택의 옛 사장실 화이트보드 앞에서, 이제 '사장'이 된 요나스에게 레나가 말한다. "Den förra som pratade om att lyssna stängde härdverkstaden."
