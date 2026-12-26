@@ -39,7 +39,7 @@ Sofia|B1|Ja, det är därför ingen vill flytta härifrån. Där borta ser du Ri
 Amir|B1|Så det är därför firman heter så. Jag trodde att det var någons efternamn.|그래서 회사 이름이 그렇군요. 누구 성인 줄 알았어요.
 Sofia|B2|Det tror alla. Okej, det viktigaste först: fikareglerna. Fika är klockan tre i köket, varje dag, och man pratar inte om kunder under fikat.|다들 그렇게 생각해. 좋아, 제일 중요한 것부터 — 피카 규칙. 피카는 매일 3시에 부엌에서, 그리고 피카 시간엔 고객 얘기 금지.
 Amir|A2|Aldrig?|절대요?
-Sofia|B1|Aldrig. Och den som tar den sista kanelbullen köper nya nästa gång. Det är regel nummer två.|절대. 그리고 마지막 시나몬롤을 먹은 사람이 다음번에 새로 사 오기. 그게 규칙 2번이야.
+Sofia|B1|Aldrig. Och den som tar den sista kanelbullen köper nya nästa gång. Det är regel nummer tre.|절대. 그리고 마지막 시나몬롤을 먹은 사람이 다음번에 새로 사 오기. 그게 규칙 3번이야.
 Amir|B2|Okej, så om jag har förstått rätt får man alltså prata om allt utom det man faktiskt jobbar med?|오케이, 그러니까 제가 제대로 이해했다면, 실제로 하는 일만 빼고 뭐든 얘기해도 된다는 거죠?
 Sofia|B1|Precis. Det är svårare än det låter. Här sitter Elin. Hon är senior manager och den som förstår siffrorna bäst av oss alla.|바로 그거야. 말처럼 쉽진 않아. 여기가 엘린 자리야. 시니어 매니저고, 우리 중에 숫자를 제일 잘 알아.
 Elin|B2|Hej, Amir. Välkommen. Du sitter bredvid mig, så räkna med att jag kommer att fråga varifrån du har fått varenda siffra.|안녕, 아미르. 환영해. 넌 내 옆자리야. 그러니까 숫자 하나하나 어디서 가져왔는지 내가 물어볼 거라고 각오해 둬.

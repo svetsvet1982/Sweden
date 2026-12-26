@@ -81,7 +81,7 @@ Amir|B1|Jag kan räkna på en version utan Klinten. Vad händer om de behåller 
 Elin|B1|Gör det. Solna och Jordbro ger tillsammans ungefär 950 miljoner. Då saknas resten.|해 봐. 솔나랑 요르드브로를 합치면 9억 5천만쯤 나와. 그럼 나머지가 비지.
 Amir|A2|Okej. Ge mig fem minuter.|오케이. 5분만 주세요.
 Fredrik|B1|Ursäkta att jag stör. Jag ville bara säga att ni gör det bra där inne.|방해해서 미안합니다. 안에서 잘하고 계신다고 말씀드리고 싶었어요. (이사회실 문을 조용히 닫고 나오며)
-Jonas|B1|Tack, Fredrik. Men du såg inte särskilt säker ut.|고마워요, 프레드리크. 근데 당신은 별로 확신 있어 보이지 않던데요.
+Jonas|B1|Tack, Fredrik. Men du såg inte särskilt säker ut.|고마워요, 프레드리크. 근데 표정은 별로 확신 있어 보이지 않던데요.
 Fredrik|C1|Jag har jobbat för familjen i tolv år, och jag vet hur mycket Klinten betyder för Staffan. Hans far hade sitt kontor på översta våningen, och där sitter Staffan fortfarande – fast huvudkontoret ligger här på Östermalm.|이 가문을 위해 12년을 일했으니, 클린텐이 스타판에게 얼마나 큰 의미인지 압니다. 그분 아버지가 꼭대기 층에 집무실을 두셨는데, 스타판은 아직도 거기 앉아요. 본사는 여기 외스테르말름에 있는데도요.
 Elin|B2|Så om Klinten säljs, måste han flytta ut ur sin pappas kontor.|그러니까 클린텐을 팔면, 아버지 집무실에서 나가야 하는 거네요.
 Fredrik|B1|Ja. Det är ingen siffra, men det är en del av ekvationen.|네. 숫자는 아니지만, 방정식의 일부죠.
@@ -122,12 +122,12 @@ Ingrid|C1|Då föreslår jag följande beslut: styrelsen föreslår årsstämman
 Staffan|B1|Inga. Familjen tecknar sin andel. Skriv det i protokollet.|없소. 가문은 자기 몫을 인수하겠소. 의사록에 그렇게 적어 주시오.
 Ingrid|A2|Då är det beslutat. Tack.|그럼 의결되었습니다. 감사합니다. (의사봉 대신 펜으로 테이블을 가볍게 두드린다)
 # 장면 5 — Norrström 부엌, 오후 3시 → 엘리베이터, 오후 5시
-Sofia|A2|Klockan är tre! Vem har köpt bullar i dag?|3시다! 오늘 번 누가 사 왔어?
+Sofia|A2|Klockan är tre! Vem har köpt bullar i dag?|3시다! 오늘 빵 누가 사 왔어?
 Amir|A2|Jag. Det var jag som tog den sista i fredags.|저요. 금요일에 마지막 거 먹은 게 저였잖아요. (시나몬롤 봉지를 테이블에 내려놓는다)
 Sofia|B1|Bra, du har koll på reglerna. Och hur gick det i morse? Nej, vänta – vi pratar inte om kunder på fikat.|좋아, 규칙 제대로 알고 있네. 그래서 아침엔 어떻게 됐어? 아니, 잠깐 — 피카 땐 고객 얘기 안 하지.
 Elin|B1|Det gick bra. Mer kan jag inte säga, för då bryter jag mot regeln.|잘됐어. 더는 말 못 해. 그럼 규칙 위반이니까.
 Sofia|B1|Okej, ett undantag. Bara i dag. Vad hände?|오케이, 예외. 오늘만. 무슨 일 있었어?
-Amir|B1|Styrelsen sa ja till allt. Och Staffan ska bli hyresgäst i sin egen pappas hus. Asså, sjukt.|이사회가 전부 '예' 했어. 그리고 스타판 씨가 자기 아빠 건물 세입자가 된대. 아니, 진짜 대박. (입에 시나몬롤을 문 채)
+Amir|B1|Styrelsen sa ja till allt. Och Staffan ska bli hyresgäst i sin egen pappas hus. Asså, sjukt.|이사회가 전부 '예' 했어요. 그리고 스타판 씨가 자기 아빠 건물 세입자가 된대요. 아니, 진짜 대박. (입에 시나몬롤을 문 채)
 Jonas|B1|Det var Amirs siffror som vände honom. Trehundra miljoner för ett hus – det förstod han direkt.|그 사람 마음을 돌린 건 아미르 숫자였어. 건물 하나에 3억 — 그건 바로 알아듣더라.
 Henrik|B1|Going down? Jag hörde att Bergsklint köpte hela paketet. Nice.|내려가? Bergsklint가 패키지 전부 샀다며. 나이스. (오후 5시, 요나스와 엘린이 탄 엘리베이터 문이 닫히기 직전, 헨리크가 손을 넣어 문을 연다)
 Jonas|B2|Det gjorde de. Staffan kände förresten redan till plan B när mötet började. Konstigt, eller hur?|샀지. 그런데 스타판은 회의 시작할 때 이미 플랜 B를 알고 있더라. 이상하지 않아?
@@ -149,7 +149,7 @@ Henrik|B2|Stockholm är en liten stad, Jonas. Grattis. Men nästa gång kommer k
 | `C1` | **Det är inte en räddningsplan, det är en expropriation.** | 그건 구조 계획이 아니라 수용이오. | *expropriation* = (공공 목적의) 강제 수용 — 과장된 수사로 감정을 드러내는 이사회 화법. *det är inte X, det är Y* 대비 구문 |
 
 ## 현안 메모
-- **리크스방크의 금리 인상 행진** — 스웨덴 중앙은행 리크스방크는 2022년 4월 마이너스 시대 이후 처음으로 기준금리를 0.25%로 올린 뒤, 6월 0.75%, 9월 20일에는 한 번에 1%포인트를 올려 1.75%로 만들었다. 이 화의 시점(11월 15일)에는 10월 물가상승률(KPIF)이 9%대에 머물러 있어 11월 24일 회의에서 또 큰 폭의 인상이 예상됐고, 실제로 0.75%포인트 올라 2.5%가 됐다. 변동금리 비중이 큰 스웨덴 기업과 가계는 인상분을 곧바로 체감한다.
+- **리크스방크의 금리 인상 행진** — 스웨덴 중앙은행 리크스방크는 2022년 4월 0%이던 기준금리를 0.25%로 올린 뒤, 6월 0.75%, 9월 20일에는 한 번에 1%포인트를 올려 1.75%로 만들었다. 이 화의 시점(11월 15일)에는 10월 물가상승률(KPIF)이 9%대에 머물러 있어 11월 24일 회의에서 또 큰 폭의 인상이 예상됐고, 실제로 0.75%포인트 올라 2.5%가 됐다. 변동금리 비중이 큰 스웨덴 기업과 가계는 인상분을 곧바로 체감한다.
 - **채권시장에 기대 온 부동산 회사들** — 스웨덴 부동산 회사들은 저금리 시절 은행 대출보다 회사채(특히 무담보 채권)로 빠르게 몸집을 불렸고, 부동산 업종은 스웨덴 회사채 시장의 가장 큰 발행자 집단이 됐다. 2022년 금리가 뛰고 채권 스프레드가 넓어지자 신용도가 낮은 발행사에는 시장이 사실상 닫혔고, 만기 상환을 은행 대출·자산 매각·증자로 메워야 했다. 상장 부동산주는 2022년 한 해 동안 많은 종목이 크게(절반 안팎) 떨어졌다.
 - **배당 중단과 신용등급** — 신용평가사는 LTV·ICR과 함께 회사가 현금을 주주에게 얼마나 내보내는지를 본다. 2022년 말~2023년에 걸쳐 여러 상장 부동산 회사가 투자등급(BBB−) 방어를 위해 배당을 줄이거나 없애고, 자산을 할인 매각하고, 증자에 나섰다. 오너 가문이 대주주인 회사에서는 "배당 = 가문의 소득"이라 결정이 더 어렵다.
 - **주주배정 유상증자(företrädesemission)** — 기존 주주에게 지분 비율대로 신주 인수권(*teckningsrätt*)을 주는 방식. 참여하지 않으면 지분이 희석(*utspädning*)된다. 상장사는 보통 임시주주총회(*extra bolagsstämma*) 의결을 거치고, 미청약분을 대신 인수하기로 약속하는 보증단(*garantikonsortium*)을 꾸려 '전액 보증(*fullt garanterad*)'으로 성공을 확실히 한다.
