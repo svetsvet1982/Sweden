@@ -6,14 +6,14 @@
 @meta 이번 화의 도구|약정 유예(covenant waiver, 스웨덴어로 dispens) 협상 — 약정 위반이 예상될 때 은행에 미리 알리고, 은행이 위반을 문제 삼지 않는 대가(가산금리·수수료·보고 의무·목표치)를 주고받는다. 그리고 BATNA(Best Alternative To a Negotiated Agreement, 협상 결렬 시 최선의 대안) — 우리의 BATNA는 무엇이고, 상대의 BATNA는 무엇인가. 은행의 BATNA는 '대출 회수'지만, 그때 회수할 수 있는 금액(청산 가치)이 협상의 진짜 바닥이다
 @meta 스웨덴 현안|고금리 속 은행의 기업 대출 심사 강화와 약정 위반 · 리크스방크의 11월 금리 동결(4.0%) · 개인 연대보증(personlig borgen)과 1990년대 금융위기의 기억 · 베리슬라겐 공장 도시(bruksort)의 쇠퇴 · 루시아와 크리스마스 시장
 @intro **지난 이야기** — 11월 6일, 엘린은 손익계산서는 흑자인데 통장은 비어 가는 이유를 찾아냈다. 재고 6억 9천만(재고일수 105일), 평균 90일 걸리는 대금 회수, 30일 만에 나가는 공급업체 대금. 창고 맨 안쪽엔 2019년 주문분 크랭크축 340개가 "만일을 위해" 쌓여 있었다. 노르스트룀의 아미르는 점심시간과 밤에 몰래 재고를 분석했고, 오사는 3월에 페테르에게 냈다가 묻힌 운전자본 메모를 꺼내 놓았다. 13주 현금흐름 예측의 결론은 "Vi har pengar till februari." 그날 밤 쿵스홀멘 부엌에서 다니엘은 말했다. "Du är här, men du är inte här." 그리고 엘린은 요나스에게 문자를 보냈다. "Om vi bryter mot kovenanten i december kan banken säga upp lånet."
-@intro 5주가 지났다. 리크스방크는 11월 23일 기준금리를 4.0%로 묶었지만, 은행들의 기업 대출 심사는 오히려 깐깐해졌다. 엘린은 11월 결산에서 진부화 재고 2,200만 크로나를 평가절하했고, 한나는 30일 넘게 밀린 고객에게 매일 전화를 돌렸다. 오늘은 12월 13일, 루시아의 날. 마야는 지금쯤 유치원 루시아 행렬에서 생강과자 인형 옷을 입고 있을 것이다. 엘린과 요나스는 노르말름의 Mälarbanken 본점 로비에 서 있다. 연말 약정 지표는 3.5배를 넘는다. 오늘 이 건물에서 유예를 받아 내지 못하면, 그레타 가문의 1억 5천만도, 플랜 B도 없다.
+@intro 5주가 지났다. 리크스방크는 11월 23일 기준금리를 4.0%로 묶었지만, 은행들의 기업 대출 심사는 오히려 깐깐해졌다. 엘린은 11월 결산에서 진부화 재고 2,200만 크로나를 평가절하했고, 한나는 30일 넘게 밀린 고객에게 매일 전화를 돌렸다. 오늘은 12월 13일, 루시아의 날. 마야는 지금쯤 어린이집 루시아 행렬에서 생강과자 인형 옷을 입고 있을 것이다. 엘린과 요나스는 노르말름의 Mälarbanken 본점 로비에 서 있다. 연말 약정 지표는 3.5배를 넘는다. 오늘 이 건물에서 유예를 받아 내지 못하면, 그레타 가문의 1억 5천만도, 플랜 B도 없다.
 # 장면 1 — Mälarbanken 본점 1층 로비, 오전 8시 40분
 Jonas|A2|Hör du? De sjunger redan.|들려? 벌써 노래하네. (Mälarbanken 본점 로비. 하얀 옷에 빨간 띠를 두른 행원들이 촛불을 들고 천천히 걸어 들어온다. 맨 앞의 루시아는 머리에 촛불 관을 썼다. "Sankta Lucia, ljusklara hägring…")
 Elin|B1|Det är bankens egen personal. Mikael sa att de övar varje år i november.|은행 직원들이야. 미카엘 말로는 매년 11월부터 연습한대.
 Jonas|A2|Har du sovit något i natt?|어젯밤에 좀 잤어?
 Elin|A2|Fyra timmar. Det räcker.|네 시간. 그 정도면 돼.
 Jonas|B1|Det räcker inte. Men det får räcka i dag.|그걸론 안 되지. 근데 오늘은 그걸로 버텨야겠네.
-Elin|B1|Maja går i luciatåg på förskolan just nu. Hon är pepparkaksgubbe.|마야는 지금 유치원에서 루시아 행렬 하고 있어. 생강과자 인형이야. (휴대폰 화면을 내려다본다. 다니엘의 문자는 아직 없다)
+Elin|B1|Maja går i luciatåg på förskolan just nu. Hon är pepparkaksgubbe.|마야는 지금 어린이집에서 루시아 행렬 하고 있어. 생강과자 인형이야. (휴대폰 화면을 내려다본다. 다니엘의 문자는 아직 없다)
 Jonas|B1|Och du står här och lyssnar på bankens lucia i stället.|그리고 넌 대신 여기 서서 은행 루시아를 듣고 있고.
 Elin|B2|Daniel filmar. Han skrev att hon vägrar ta av sig mössan och att hon tänker sjunga högre än alla andra.|다니엘이 찍고 있어. 마야가 모자를 절대 안 벗겠다고 버티고, 누구보다 크게 부르겠다고 했대.
 Jonas|A2|Klart hon gör. Hon är din dotter.|당연하지. 네 딸인데.
@@ -126,7 +126,7 @@ Jonas|A2|Två glögg, tack. Med mandel och russin.|글뢰그 두 잔이요. 아�
 Elin|B1|Mikael ringde halv fem. Kommittén sa ja – med alla villkor.|미카엘이 4시 반에 전화했어. 위원회가 승인했대. 조건 전부 그대로.
 Jonas|A2|Skål, då.|그럼, 건배.
 Elin|B2|Skål. Med Gretas 75 miljoner landar vi på 3,6 vid årsskiftet och under 3,5 i januari. Men vi har köpt tre och en halv månad, inte räddat bruket.|건배. 그레타 씨의 7,500만이 들어오면 연말엔 3.6, 1월엔 3.5 아래로 내려가. 그래도 우리가 산 건 석 달 반이야. 공장을 구한 게 아니라.
-Jonas|B1|Visa filmen från förskolan nu. Det har du väntat på hela dagen.|이제 유치원 영상 보여 줘. 하루 종일 기다렸잖아.
+Jonas|B1|Visa filmen från förskolan nu. Det har du väntat på hela dagen.|이제 어린이집 영상 보여 줘. 하루 종일 기다렸잖아.
 Elin|A2|Titta. Där är hon – längst fram, med mössan.|봐. 저기 있다. 맨 앞에, 모자 쓰고. (휴대폰 화면 속, 생강과자 인형 옷을 입은 마야가 입을 크게 벌리고 노래한다. 모자는 끝내 벗지 않았다)
 Jonas|A2|Hon sjunger högst av alla!|진짜 제일 크게 부르네!
 Mikael|B1|Där är ni. Jag tänkte att ni ville ha det här på papper.|여기 계셨네요. 이건 종이로 받고 싶으실 것 같아서요. (인파 사이로 미카엘이 나타난다. 코트 차림, 손에 은행 로고가 찍힌 봉투)
@@ -152,7 +152,7 @@ Mikael|B1|Ni har till den 31 mars. Sedan är det inte jag som bestämmer längre
 - **고금리와 은행의 대출 심사 강화** — 리크스방크는 2022년 4월부터 2023년 9월까지 기준금리를 0%에서 4.0%로 올렸고, 2023년 11월 23일 회의에서는 4.0%로 동결했다(인하는 2024년 5월에야 시작된다). 11월에 나온 리크스방크의 금융안정 보고서(Finansiell stabilitet)는 특히 상업용 부동산 회사들의 차환 위험을 경고했고, 은행들은 부동산뿐 아니라 경기에 민감한 제조업 대출에도 더 높은 가산금리와 촘촘한 약정을 요구했다. 약정(kovenant) 위반 자체가 곧 파산은 아니지만, 은행이 금리 인상·추가 담보·보고 의무·대출 회수를 요구할 수 있는 '협상권'이 된다.
 - **개인 연대보증(personlig borgen)과 1990년대의 기억** — 스웨덴 중소기업 대출에서는 오너가 회사 빚에 대해 개인적으로 보증을 서는 일이 흔하다. 1990년대 초 금융위기(부동산 거품 붕괴, 1992년 가을 크로나 방어를 위해 리크스방크가 하루짜리 정책금리를 일시적으로 500%까지 올린 일로 상징된다) 때 회사가 쓰러지자 보증을 선 많은 기업인이 집과 재산을 잃었다. 그레타의 "다시는 하지 않겠다"는 그 세대의 기억이다.
 - **베리슬라겐의 공장 도시** — 베리슬라겐(Bergslagen)은 수백 년 동안 광산과 제철소(bruk)로 먹고살던 스웨덴 중부 지역이다. 1970년대 중반 철강 위기(stålkrisen)로 국가가 대형 철강사들을 통합해 1978년 SSAB를 세웠고, 그 과정과 이후 구조조정에서 많은 소규모 제철소·압연 공장이 문을 닫았다. 한 공장이 마을 일자리의 대부분을 차지하는 bruksort에서는 공장 폐쇄가 곧 인구 유출, 집값 하락, 지역 상점·은행 지점의 철수로 이어졌다 — 미카엘 아버지의 이야기, 요나스의 "무너지는 공장 도시는 은행 지점도 끌어내린다"의 배경이다.
-- **루시아의 날(12월 13일)** — 촛불 관을 쓴 루시아와 하얀 옷의 행렬이 "Sankta Lucia"를 부르는 스웨덴의 겨울 전통. 유치원·학교·직장·교회 어디서나 행렬을 하고, 아이들은 루시아 외에도 별 소년(stjärngosse), 산타(tomte), 생강과자 인형(pepparkaksgubbe)으로 분장한다. 사프란을 넣은 노란 빵 루세카트(lussekatt)와 생강과자를 먹고, 이 무렵 스톡홀름 감라스탄의 스토르토리에트에는 크리스마스 시장이 열려 따뜻한 향신료 와인 글뢰그(glögg)에 아몬드와 건포도를 넣어 마신다.
+- **루시아의 날(12월 13일)** — 촛불 관을 쓴 루시아와 하얀 옷의 행렬이 "Sankta Lucia"를 부르는 스웨덴의 겨울 전통. 어린이집·학교·직장·교회 어디서나 행렬을 하고, 아이들은 루시아 외에도 별 소년(stjärngosse), 산타(tomte), 생강과자 인형(pepparkaksgubbe)으로 분장한다. 사프란을 넣은 노란 빵 루세카트(lussekatt)와 생강과자를 먹고, 이 무렵 스톡홀름 감라스탄의 스토르토리에트에는 크리스마스 시장이 열려 따뜻한 향신료 와인 글뢰그(glögg)에 아몬드와 건포도를 넣어 마신다.
 
 ## 비즈니스 메모
 - **약정 유예(covenant waiver / dispens) 협상** — 약정 위반이 예상되면 위반 '전에' 은행에 먼저 알리는 것이 철칙이다(8월의 3.0 확인서가 신뢰를 깎아 놓았기에 엘린은 3.8을 먼저 꺼낸다). 유예의 대가는 보통 ① 가산금리 인상 ② 유예 수수료 ③ 보고 강화(월간 보고, 13주 현금흐름) ④ 배당·투자 제한 ⑤ 새 목표치와 재측정일 ⑥ 오너의 추가 자본이나 보증이다. 이번 합의: 연말 측정 유예, 가산금리 +1%p(두 분기 연속 3.5 미만이면 해제), 수수료 0.25%(350만), 매주 월요일 13주 예측 + 월간 보고, 배당 금지, 1천만 초과 투자는 은행 승인, 가문 자본 1억 5천만(12/22 7,500만, 1/31까지 잔액), 개인 보증 없음. 3월 31일 재측정: 유동성 7,500만 이상 유지, 재고 6억 이하, 1분기 지표 3.5 미만.
