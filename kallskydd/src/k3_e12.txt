@@ -3,7 +3,7 @@
 @meta 날짜|2026년 4월 27일 월요일 오전 8시 30분 ~ 4월 29일 수요일 저녁 6시 38분
 @meta 장소|소피아의 사무실 (월 오전 8시 30분) → Källaren (월 오후 1시) → 3층 커피 머신 앞, 엘리베이터, Källaren (월 오후 3시 47분 ~ 5시) → 텅 빈 Källaren (화 밤 11시 10분) → Källaren, 노아의 모니터 앞 (수 저녁 6시 38분)
 @meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 기자) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Sasha** (사샤 코발렌코, 35, 우크라이나 전 해군 장교, Källaren 외부 자문) · **Katja** (카탸 린델, 29, 위성사진을 파는 프리랜서) · **Konsulten** (외부 IT 컨설턴트, 이름 없음) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장 — 잠깐)
-@intro **지난 이야기** — 노아가 찾아낸 접근 기록은 4월 8일 저녁 19시 52분, 게스트 계정 "Gäst-07"이 아미라의 취재원 폴더를 통째로 복사했다고 말했다. 그러나 그 계정은 카탸와 외부 IT 컨설턴트가 함께 쓰던 것이었고, 그날 저녁 두 사람 모두 건물 안에 있었다. 그리고 밤 10시, 예테보리의 아미라 어머니에게 모르는 남자가 전화를 걸어 이라크에 사는 사촌 카르완의 이름을 성까지 댔다.
+@intro **지난 이야기** — 노아가 찾아낸 접근 기록은 4월 8일 저녁 7시 52분, 게스트 계정 "Gäst-07"이 아미라의 취재원 폴더를 통째로 복사했다고 말했다. 그러나 그 계정은 카탸와 외부 IT 컨설턴트가 함께 쓰던 것이었고, 그날 저녁 두 사람 모두 건물 안에 있었다. 그리고 밤 10시, 예테보리의 아미라 어머니에게 모르는 남자가 전화를 걸어 이라크에 사는 사촌 카르완의 이름을 성까지 댔다.
 @intro 닷새 뒤, 4월 27일 월요일 아침. 카르완은 다음 날 아침 에르빌에서 "괜찮다"는 짧은 답을 보냈고, 어머니에게 두 번째 전화는 오지 않았다. 소피아는 목요일에 라르스와 두 시간을 앉아 있었고, 주말 내내 한 가지 질문만 생각했다. 오늘 아침, 그녀의 사무실 블라인드가 내려간다.
 # 장면 1 — 월요일 오전 8시 30분, 소피아의 사무실 (내려지는 블라인드, 소피아 책상 위의 손으로 쓴 조건 세 줄, 아직 비어 있는 갈색 봉투)
 Sofia|A1|Dra ner persiennen, Noah.|블라인드 내려, 노아.
@@ -24,7 +24,7 @@ Sofia|B2|Det tror vi, Amira, men vi vet det inte än. Och konsulten kan vara hel
 Amira|A1|Okej. Okej.|알겠어요. 알겠어요.
 Henrik|B2|Och vem mer? Om vi bara testade två personer, skulle folk efteråt kunna påstå att vi valde dem för att vi redan hade bestämt oss.|그리고 또 누구? 두 사람만 시험한다면, 나중에 사람들이 그렇게 주장할 수도 있어. 이미 마음을 정해 놓고 그 둘을 골랐다고.
 Viktor|A2|Sasha. Han kände till dörr två.|사샤. 그 친구는 2번 문을 알았어.
-Amira|A1|Nej. Inte igen.|안 돼요. 또요?
+Amira|A1|Nej. Inte igen.|안 돼. 또?
 Viktor|B2|Inte för att jag misstänker honom, utan för att han står på Sofias lista över dem som kände till rutinen. Och i Tallinn lovade jag att fråga honom först nästa gång, så han får veta det innan vi börjar.|의심해서가 아니야. 소피아가 만든 '절차를 알던 사람' 명단에 그 친구가 있으니까. 그리고 탈린에서 다음엔 먼저 묻겠다고 약속했어. 그러니까 시작하기 전에 알려 줄 거야.
 Noah|B1|Men om han vet att han testas, är det väl ingen riktig fälla?|근데 시험받는 걸 알면, 그건 진짜 함정이 아니잖아요?
 Viktor|B1|Nej, för hans del testar vi telefonen och mejlen, inte honom. Om hans version läcker, har någon annan varit inne i hans saker.|아니지. 그 친구 쪽은 사람이 아니라 휴대폰이랑 메일을 시험하는 거야. 그 친구 버전이 새면, 다른 누가 그 친구 물건 안에 들어와 있었다는 거고.
@@ -51,9 +51,9 @@ Viktor|B2|Vi sprider den inte, vi lämnar den hos en enda person. Om den når en
 Henrik|A2|Det låter bättre än det känns.|말은 그럴듯한데 기분은 별로다.
 Amira|B1|Och den kan inte skada någon. Marinen följer fartyg varje dag, det vet alla som läser en tidning.|그리고 아무도 해칠 수 없어. 해군은 매일 배를 쫓아. 신문 읽는 사람이면 다 알아.
 Noah|A1|Vilka hamnar?|항구는요?
-Amira|A2|Tre hamnar på Gotland. Slite, Fårösund och Visby.|고틀란드 항구 세 개. 슬리테, 파뢰순드, 비스뷔.
-Henrik|B1|Fårösund? Där låg mitt batteri 1986, så om någon frågar kan jag åtminstone låtsas att jag vet vad jag pratar om.|파뢰순드? 1986년에 내 포대가 거기 있었어. 그러니 누가 물어보면 적어도 아는 척은 할 수 있겠네.
-Amira|A2|Katja får Slite och två fartyg. IT-konsulten får Fårösund. Sasha får Visby.|카탸는 슬리테에 두 척. IT 컨설턴트는 파뢰순드. 사샤는 비스뷔.
+Amira|A2|Tre hamnar på Gotland. Slite, Fårösund och Visby.|고틀란드 항구 세 개. 슬리테, 포로순드, 비스뷔.
+Henrik|B1|Fårösund? Där låg mitt batteri 1986, så om någon frågar kan jag åtminstone låtsas att jag vet vad jag pratar om.|포로순드? 1986년에 내 포대가 거기 있었어. 그러니 누가 물어보면 적어도 아는 척은 할 수 있겠네.
+Amira|A2|Katja får Slite och två fartyg. IT-konsulten får Fårösund. Sasha får Visby.|카탸는 슬리테에 두 척. IT 컨설턴트는 포로순드. 사샤는 비스뷔.
 Noah|B1|Varför tre skillnader? Räcker det inte med hamnen?|왜 세 군데나 달라요? 항구만으로 충분하지 않아요?
 Amira|B2|Den som läcker ändrar ofta en detalj för att skydda sig, och om de byter hamn har vi fortfarande antalet och dagen kvar – förutsatt att de inte ändrar allt på en gång.|흘리는 사람은 자기를 지키려고 세부 하나를 바꾸곤 해. 항구를 바꿔도 우리한텐 숫자랑 요일이 남지. 한꺼번에 다 바꾸지만 않는다면.
 Viktor|A2|Katja: två fartyg, sedan i söndags.|카탸: 두 척, 일요일부터.
@@ -73,7 +73,7 @@ Sasha|A2|Hej. Noah sprang hela vägen upp och ner. Vad är det som är så bråt
 Viktor|B2|Inget är bråttom. Men i Tallinn lovade jag dig att fråga dig först nästa gång vi gör något som rör dig, och nu gör vi det.|급한 건 없어. 하지만 탈린에서 약속했잖아. 다음에 너와 관련된 일을 하면 먼저 묻겠다고. 지금이 그때야.
 Amira|B1|Vi lägger ut tre beten, Sasha. Katja och IT-konsulten får var sin falsk uppgift, och du får en egen.|미끼 세 개를 놓는 거예요, 사샤. 카탸랑 IT 컨설턴트가 가짜 정보를 하나씩 받고, 당신도 하나 받아요.
 Sasha|A2|Jag också? Varför?|저도요? 왜요?
-Viktor|B1|För att du kände till dörr två, och för att vi testar din telefon, inte dig. Om din version dyker upp, har någon läst ditt Signal.|2번 문을 알았으니까. 그리고 시험하는 건 네가 아니라 네 휴대폰이야. 네 버전이 나타나면, 누가 네 Signal을 읽었다는 거야.
+Viktor|B1|För att du kände till dörr två, och för att vi testar din telefon, inte dig. Om din version dyker upp, har någon läst dina meddelanden på Signal.|2번 문을 알았으니까. 그리고 시험하는 건 네가 아니라 네 휴대폰이야. 네 버전이 나타나면, 누가 네 Signal 메시지를 읽었다는 거야.
 Sasha|A2|Så jag är också en kanariefågel. Okay. Jag förstår. Men jag gillar det inte.|그러니까 나도 카나리아군요. 좋아요. 이해해요. 하지만 마음에 들진 않아요.
 Henrik|B1|Ingen här gillar det, Sasha. Om någon gör det, är det den personen som borde gå hem.|여기 좋아하는 사람 아무도 없어, 사샤. 좋아하는 사람이 있다면, 그 사람이 집에 가야지.
 Sasha|B2|I flottan kallade vi sådant här för vilseledning, och ryssarna är mästare på det. Jag hade aldrig trott att en tidning skulle göra samma sak.|해군에선 이런 걸 기만 작전이라고 불렀어요. 러시아 놈들이 이 분야의 대가죠. 신문사가 같은 짓을 할 줄은 몰랐네요.
@@ -98,25 +98,25 @@ Amira|A1|Håll dörren!|문 좀 잡아 주세요!
 Konsulten|A1|Varsågod. Vilken våning?|타세요. 몇 층이요?
 Henrik|A1|Källaren.|지하.
 Konsulten|A2|Samma här. Jag ska till serverrummet igen.|저도요. 또 서버실 가요.
-Amira|B1|Henrik, har du hört? Marinen följer ett systerfartyg utanför Fårösund, sedan i fredags. Ett enda fartyg, men stort.|헨릭, 들었어? 해군이 금요일부터 파뢰순드 앞바다에서 자매선을 쫓고 있대. 딱 한 척인데, 크대.
-Henrik|B2|Fårösund. Där frös jag i en bunker en hel vinter, och om det ligger ett ryskt fartyg utanför nu, har det tagit dem fyrtio år att komma.|파뢰순드. 내가 거기 벙커에서 겨울 한 철을 꼬박 얼었지. 지금 그 앞바다에 러시아 배가 떠 있다면, 오는 데 40년 걸린 셈이네.
-Konsulten|A2|Fårösund? Är det där militären är?|파뢰순드요? 거기가 군대 있는 데예요?
+Amira|B1|Henrik, har du hört? Marinen följer ett systerfartyg utanför Fårösund, sedan i fredags. Ett enda fartyg, men stort.|헨릭, 들었어요? 해군이 금요일부터 포로순드 앞바다에서 자매선을 쫓고 있대요. 딱 한 척인데, 크대요.
+Henrik|B2|Fårösund. Där frös jag i en bunker en hel vinter, och om det ligger ett ryskt fartyg utanför nu, har det tagit dem fyrtio år att komma.|포로순드. 내가 거기 벙커에서 겨울 한 철을 꼬박 얼었지. 지금 그 앞바다에 러시아 배가 떠 있다면, 오는 데 40년 걸린 셈이네.
+Konsulten|A2|Fårösund? Är det där militären är?|포로순드요? 거기가 군대 있는 데예요?
 Henrik|B1|Det var det förr. Nu är det mest turister och en färja som går över till Fårö.|옛날엔 그랬지. 지금은 거의 관광객이랑 포뢰섬 건너가는 페리뿐이야.
 Konsulten|A1|Spännande. Hej då!|흥미롭네요. 안녕히 가세요!
-Amira|A1|Var det för mycket?|너무 티 났어?
+Amira|A1|Var det för mycket?|너무 티 났어요?
 Henrik|A2|Nej. Du lät som du brukar. Lite för snabb bara.|아니. 평소처럼 들렸어. 좀 빨랐을 뿐이지.
 Sofia|B1|Klockslag, tack. Exakt, inte ungefär.|시각 불러. 대충 말고 정확하게.
 Viktor|A2|Katja, 15.47, kaffemaskinen på tredje våningen. Noah var med.|카탸, 15시 47분, 3층 커피 머신. 노아도 같이 있었어.
 Amira|A2|Konsulten, 16.20, i hissen. Henrik och jag.|컨설턴트, 16시 20분, 엘리베이터 안. 헨릭이랑 저요.
 Viktor|B1|Sasha fick sin version på Signal klockan 16.35. Han svarade med en tumme upp.|사샤는 16시 35분에 Signal로 받았어. 엄지 하나로 답했고.
-Sofia|B1|Och spärrorden ligger inne sedan tre: ”systerfartyg”, och ”marinen” tillsammans med Slite, Fårösund eller Visby.|금칙어는 3시부터 걸려 있어. '자매선', 그리고 '해군'이 슬리테·파뢰순드·비스뷔 중 하나랑 같이 나오는 경우.
+Sofia|B1|Och spärrorden ligger inne sedan tre: ”systerfartyg”, och ”marinen” tillsammans med Slite, Fårösund eller Visby.|금칙어는 3시부터 걸려 있어. '자매선', 그리고 '해군'이 슬리테·포로순드·비스뷔 중 하나랑 같이 나오는 경우.
 Noah|B2|Och sedan i fredags har jag läsrätt till Marts arkiv i Tallinn. Jag har lagt in larm på de tre hamnarna, på ryska, i alla fyrtio kanalerna, så att telefonen piper så fort någon av dem nämns.|그리고 금요일부터 탈린의 마르트 아카이브 열람 권한이 있어요. 세 항구에 알람을 걸어 놨어요. 러시아어로, 채널 40곳 전부에요. 그중 하나라도 언급되면 바로 휴대폰이 울리게요.
 Sofia|A2|Vet Kadri varför?|카드리는 이유를 알아?
 Noah|B1|Nej. Jag sa bara att vi bevakar Gotland, vilket är sant, och hon frågade inte mer.|아뇨. 고틀란드를 지켜보고 있다고만 했어요. 사실이기도 하고요. 더는 안 물었어요.
 Sofia|A2|Bra. Nu väntar vi.|좋아. 이제 기다리자.
 # 장면 4 — 화요일 밤 11시 10분, 텅 빈 Källaren (노아의 꺼지지 않은 모니터, 오래된 커피 주전자, 헨릭의 의자에 걸린 낡은 해군 점퍼)
 Viktor|A2|Ingenting i dag heller. Noah gick hem vid nio.|오늘도 아무것도 없어. 노아는 9시쯤 집에 갔어.
-Sofia|B2|Två dygn. Jag har läst PM:et tre gånger i kväll, och för varje gång låter det mer som en bekännelse än som en metod.|꼬박 이틀이야. 오늘 밤 메모를 세 번 읽었어. 읽을 때마다 방법이라기보다 자백처럼 들려.
+Sofia|B2|Två dagar. Jag har läst PM:et tre gånger i kväll, och för varje gång låter det mer som en bekännelse än som en metod.|벌써 이틀째야. 오늘 밤 메모를 세 번 읽었어. 읽을 때마다 방법이라기보다 자백처럼 들려.
 Viktor|B1|Läckor tar tid. Hon kanske väntar på rätt tillfälle, eller på någon som hon ska träffa.|유출엔 시간이 걸려. 적당한 때를 기다리는 걸 수도 있고, 만날 사람을 기다리는 걸 수도 있고.
 Sofia|B2|Eller så har vi fel om henne, och då har vi ljugit för en kvinna vars enda brott är att hon är född i fel stad. Om ingenting har hänt på torsdag morgon, tar jag bort spärrorden och ringer konsulten.|아니면 우리가 그 여자를 잘못 본 거고, 그럼 우린 엉뚱한 도시에서 태어난 것 말고는 죄가 없는 여자한테 거짓말한 거야. 목요일 아침까지 아무 일 없으면 금칙어 지우고 컨설턴트한테 전화할 거야.
 Viktor|B1|Hon beställde en bild två dygn innan kabeln gick av, Sofia. Det har ingenting med hennes födelsestad att göra.|그 여자는 케이블이 끊기기 이틀 전에 사진을 주문했어, 소피아. 그건 태어난 도시랑은 아무 상관 없어.
@@ -149,7 +149,7 @@ Amira|A2|Läs, Sasha. Ord för ord.|읽어 줘요, 사샤. 한 단어씩.
 Sasha|B1|”Den svenska flottan följer sedan söndag två fartyg utanför Slite. Enligt källor är det systerfartyg till Eventide Star.” Det är allt.|"스웨덴 해군이 일요일부터 슬리테 앞바다에서 배 두 척을 추적 중. 소식통에 따르면 Eventide Star의 자매선." 그게 다예요.
 Noah|A1|Slite. Två fartyg. Det är hennes.|슬리테. 두 척. 그 여자 거예요.
 Viktor|B1|Inte så fort. Kolla de andra hamnarna först, och sedan klockslaget på servern.|서두르지 마. 다른 항구부터 확인하고, 그다음에 서버 시각.
-Noah|B1|Inget om Fårösund och inget om Visby, i någon av de fyrtio kanalerna. Inlägget publicerades 16.28 UTC, alltså 18.28 här.|파뢰순드도 비스뷔도 없어요. 40개 채널 어디에도요. 게시는 UTC 16시 28분, 그러니까 여기 시각으로 18시 28분이에요.
+Noah|B1|Inget om Fårösund och inget om Visby, i någon av de fyrtio kanalerna. Inlägget publicerades 16.28 UTC, alltså 18.28 här.|포로순드도 비스뷔도 없어요. 40개 채널 어디에도요. 게시는 UTC 16시 28분, 그러니까 여기 시각으로 18시 28분이에요.
 Sasha|B1|Visby finns ingenstans. Bra, då vet vi att ingen har läst min telefon.|비스뷔는 어디에도 없네요. 좋아요. 그럼 아무도 제 휴대폰을 안 읽었다는 거죠.
 Amira|B2|Och konsulten har inte läckt något, om han inte är smartare än vi tror. Han kommer att få ett brev från Sofia och aldrig riktigt förstå varför han fick det.|그리고 컨설턴트는 아무것도 안 흘렸어. 우리 생각보다 영리한 게 아니라면. 소피아한테 편지를 받겠지만, 왜 받았는지는 끝내 제대로 모르겠지.
 Viktor|B2|Spara allt innan någon hinner radera det. Kanaler som den här brukar ta bort sina inlägg efter ett par timmar, precis som Kompas gjorde.|누가 지우기 전에 다 저장해. 이런 채널은 몇 시간 뒤에 글을 지우곤 하잖아. 콤파스가 그랬던 것처럼.
@@ -179,9 +179,9 @@ Noah|A2|Kanalen postade det för tio minuter sen. Ordagrant Katjas version.|채�
 
 ## 문화·현안 메모
 - **카나리아와 탄광** — 예전 광부들은 일산화탄소에 민감한 카나리아를 갱도에 데리고 들어가, 새가 쓰러지면 대피했다. 그래서 *kanariefågel*은 '먼저 위험을 알려 주는 존재'라는 비유로도 쓰인다. 정보 유출을 찾는 '카나리아 함정'이라는 이름은 냉전기 첩보 소설을 통해 널리 알려졌다.
-- **고틀란드 북부의 항구들** — 슬리테(Slite)는 시멘트 공장으로 알려진 동해안의 항구 마을이고, 파뢰순드(Fårösund)는 포뢰(Fårö)섬으로 건너가는 페리가 다니는 해협 마을로, 냉전기에는 해안포병대가 주둔했다. 비스뷔(Visby)는 섬의 중심 도시다. 세 곳 모두 실제 지명이지만, 극중 '해군의 자매선 추적'은 완전히 지어낸 미끼다.
+- **고틀란드 북부의 항구들** — 슬리테(Slite)는 시멘트 공장으로 알려진 동해안의 항구 마을이고, 포로순드(Fårösund)는 포뢰(Fårö)섬으로 건너가는 페리가 다니는 해협 마을로, 냉전기에는 해안포병대가 주둔했다. 비스뷔(Visby)는 섬의 중심 도시다. 세 곳 모두 실제 지명이지만, 극중 '해군의 자매선 추적'은 완전히 지어낸 미끼다.
 - **텔레그램 채널과 정보 유통** — 발트해 지역을 다루는 러시아어 텔레그램 채널들은 '소식통에 따르면' 같은 말로 확인되지 않은 정보를 빠르게 퍼뜨리고, 몇 시간 뒤 게시물을 지우기도 한다. 그래서 탐사 기자들은 서버 시각이 남는 아카이브와 화면 녹화로 증거를 보존한다.
-- **발보리(Valborg)** — 4월 30일 밤, 스웨덴 곳곳에서 모닥불을 피우고 봄노래를 부르며 겨울을 보낸다. 프레드릭이 찾는 '고틀란드 모닥불 사진'은 다음 날 저녁의 풍경이다.
+- **발보리(Valborg)** — 4월 30일 밤, 스웨덴 곳곳에서 모닥불을 피우고 봄노래를 부르며 겨울을 보낸다. 프레드릭이 웹에 올리려는 '고틀란드 모닥불 사진'은 헨릭이 작년 발보리에 류가른에서 찍은 것이다.
 - ⚠️ 이 화의 텔레그램 채널 "Baltijskij Dozor", 해군의 '자매선 추적', IT 컨설턴트, 봉인 메모의 내용은 모두 허구다.
 
 ## 다음 화 예고

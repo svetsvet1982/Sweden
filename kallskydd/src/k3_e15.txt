@@ -34,7 +34,7 @@ Viktor|B1|Frågorna gick i fredags till både Halcyon och Pelagos. Vi skriver at
 Amira|B1|Och sidan sex i årsredovisningen? Jag läste den i går. Det tredje namnet är det vi trodde, men det står inte ett ord om det i texten.|그리고 연차보고서 6쪽은? 어제 읽었어. 세 번째 이름은 우리가 생각한 그 사람이야. 근데 본문엔 그 얘기가 한 마디도 없어.
 Sofia|B1|Det tar vi efter publiceringen, Viktor. Inte nu, och inte här.|그건 보도 끝나고 얘기해, 빅토르. 지금 말고, 여기서도 말고.
 Viktor|A1|Okej. Efteråt.|알았어. 나중에.
-Sofia|B2|Klockan är fem och femtioåtta. Om någon i det här rummet har minsta tvivel kvar, är det nu man säger det, inte om en timme.|5시 58분이야. 이 방에 아직 조금이라도 의심이 남은 사람이 있으면, 말할 때는 지금이야. 한 시간 뒤가 아니라.
+Sofia|B2|Klockan är två minuter i sex. Om någon i det här rummet har minsta tvivel kvar, är det nu man säger det, inte om en timme.|5시 58분이야. 이 방에 아직 조금이라도 의심이 남은 사람이 있으면, 말할 때는 지금이야. 한 시간 뒤가 아니라.
 Lars|A1|Inga invändningar.|이의 없습니다.
 Sofia|A1|Nu publicerar vi.|이제 보도합니다.
 # 장면 2 — 일요일 오전 7시 ~ 11시, Källaren과 위층 편집국 (해외 언론의 인용, 국방부의 세 줄 성명, 프레드릭의 샴페인)
@@ -58,8 +58,8 @@ Sofia|A2|Om du har kaffe med dig, ja.|커피 가져왔으면, 응.
 Fredrik|B1|Bättre än kaffe. Två flaskor champagne och en alkoholfri för dem som ska jobba i kväll.|커피보다 나은 거요. 샴페인 두 병이랑, 오늘 밤 일할 사람들을 위한 무알코올 한 병이요.
 Noah|A1|Klockan tio?|열 시에요?
 Fredrik|B1|Klockan tio på den bästa söndagen vi har haft. Vi är över trehundratusen läsare, och de flesta läser hela texten, inte bara rubriken.|우리가 맞은 최고의 일요일 열 시죠. 독자가 30만 명을 넘었어요. 게다가 대부분 제목만이 아니라 기사 전체를 읽어요.
-Viktor|A2|Vad säger de andra?|다른 데는 뭐래요?
-Fredrik|B2|TT har ringt två gånger, och två utländska nyhetsbyråer vill citera oss. Jag har sagt att de får citera fritt, så länge de skriver ut Stockholmsposten och inte bara ”svenska medier”.|TT가 두 번 전화했고, 외국 통신사 두 곳이 인용하고 싶대요. Stockholmsposten이라고 밝히고 그냥 '스웨덴 언론'으로 뭉뚱그리지만 않으면 자유롭게 인용해도 된다고 했어요.
+Viktor|A2|Vad säger de andra?|다른 데는 뭐래?
+Fredrik|B2|TT har ringt två gånger, och två utländska nyhetsbyråer vill citera oss. Jag har sagt att de får citera fritt, så länge de skriver ut Stockholmsposten och inte bara ”svenska medier”.|TT가 두 번 전화했고, 외국 통신사 두 곳이 인용하고 싶대. Stockholmsposten이라고 밝히고 그냥 '스웨덴 언론'으로 뭉뚱그리지만 않으면 자유롭게 인용해도 된다고 했어.
 Sofia|B1|Bra. Och uppföljningarna? Det är söndag, och halva redaktionen är ledig.|좋아. 후속 기사는? 일요일이라 편집국 절반이 쉬는데.
 Fredrik|B2|Jag har två reportrar på reaktioner från Gotland och riksdagen, och i morgon gör vi en grafik över alla kablar i Östersjön som har skadats sedan 2023. Källaren behöver inte lyfta ett finger.|고틀란드랑 의회 반응에 기자 둘 붙였고, 내일은 2023년 이후 손상된 발트해 케이블 전부를 담은 그래픽을 만들어요. Källaren은 손가락 하나 까딱 안 해도 돼요.
 Henrik|A2|Då lyfter jag ett glas i stället.|그럼 난 손가락 대신 잔을 들지.
@@ -170,7 +170,7 @@ Gråsparven|A1|Följ batterierna.|배터리를 따라가십시오.
 | `B1` | **Hon ska utvisas, men Säpo vill inte säga varför.** | 그 여자는 추방되지만, Säpo는 이유를 말하려 하지 않는다. | *ska* + 수동 부정사(*utvisas*)는 '~될 예정이다'. *vill inte*는 '하려 하지 않다' — 못 하는 것(*kan inte*)과 안 하려는 것의 차이를 기자는 구별해서 쓴다 |
 | `B2` | **Den som tjänar mest på att Östersjön blir osäker är inte nödvändigtvis den som skär av kablarna.** | 발트해가 불안해져서 가장 이득을 보는 사람이 꼭 케이블을 자르는 사람은 아니다. | *den som…* (~하는 사람)이 주어와 보어에 두 번 쓰인 대칭 구조. *tjäna på något*는 '~로 이득을 보다' — 빅토르의 질문 *Vem tjänar på det?*과 같은 동사다. *inte nödvändigtvis*는 '반드시 ~인 것은 아니다' |
 | `B2` | **En anonym källa och en styrelselista är ingen artikel, Viktor. Det är en hypotes.** | 익명 출처 하나와 이사회 명단은 기사가 아니야, 빅토르. 가설이지. | *ingen* + 명사는 *inte en*보다 단호한 부정(*Det är ingen artikel* = 기사라고 할 수 없다). 발행책임자의 기준: 사실 몇 개가 모여도, 그것을 잇는 고리가 검증되지 않으면 '가설' |
-| `A2` | **Välkommen ombord. På riktigt den här gången.** | 승선을 환영해. 이번엔 진짜로. | *ombord*는 '배·비행기 안에'. *välkommen ombord*는 새 동료를 맞을 때 비유적으로도 쓴다. *på riktigt*는 '진짜로, 정말로' — 10대도 즐겨 쓰는 구어(*Lovar du? På riktigt?*) |
+| `A2` | **Välkommen ombord, Sasha. På riktigt den här gången.** | 승선을 환영해, 사샤. 이번엔 진짜로. | *ombord*는 '배·비행기 안에'. *välkommen ombord*는 새 동료를 맞을 때 비유적으로도 쓴다. *på riktigt*는 '진짜로, 정말로' — 10대도 즐겨 쓰는 구어(*Lovar du? På riktigt?*) |
 | 관용구 | **Ta det säkra före det osäkra.** | 확실한 것을 불확실한 것보다 먼저 — 돌다리도 두들겨 보고 건너라 | 위험을 감수하기보다 안전한 쪽을 고르라는 속담. 형용사가 정관사와 함께 명사처럼 쓰였다(*det säkra* = 확실한 것). 소피아는 이 말로 '보도는 미루되 취재는 계속한다'는 결정을 요약한다 |
 | 안보·법 | **LSU — lagen om särskild kontroll av vissa utlänningar** | 특정 외국인 특별통제법 | 국가 안보나 테러 위험을 이유로 외국인을 추방할 수 있게 하는 법. Säpo가 요청하고 이민청이 결정하며, 근거 자료는 대부분 비밀로 남는다. 형사재판(*åtal*)과 달리 증거가 공개 법정에서 다퉈지지 않는다 |
 

@@ -7,7 +7,7 @@
 @intro 새벽 4시 반, Källaren. 자정에 달려온 소피아는 보도를 하루 당겨 오늘 새벽 5시에 전체 기사를 내기로 했고, 토비아스 크론의 변호인에게는 답변 시한을 새벽 4시로 줄인다는 메일이 나갔다. 라르스는 집 부엌에서 스피커폰으로, 마지막 세 문장을 붙들고 있다.
 # 장면 1 — 새벽 4시 반, Källaren (모니터 위의 최종 교정본, 스피커폰 너머 라르스의 부엌)
 Sofia|A1|Hur långt har vi kvar?|얼마나 남았어?
-Amira|A1|Tre meningar.|세 문장.
+Amira|A1|Tre meningar.|세 문장이요.
 Lars|B1|Tre meningar som håller mig vaken. Jag sitter vid köksbordet hemma och har texten framför mig.|저를 잠 못 들게 하는 세 문장입니다. 집 식탁에 앉아서 본문을 보고 있습니다.
 Viktor|A1|Läs den första.|첫 번째 읽어 주세요.
 Lars|B2|”Polisen bekräftar att en anställd har sökt på vittnet.” Det har polisen aldrig gjort. Du hörde det av Maria Wennberg i förtroende, och en mening som bara kan komma från henne pekar ut henne som källa.|"경찰은 직원 한 명이 증인을 조회했다고 확인했다." 경찰은 그런 확인을 한 적이 없습니다. 당신이 마리아 벤베리에게서 사적으로 들은 거죠. 그리고 그 사람한테서만 나올 수 있는 문장은 그 사람을 취재원으로 지목하게 됩니다.
@@ -34,7 +34,7 @@ Sofia|B1|Här. ”Hennes bror hade en skuld till gänget.” Den som känner fam
 Elin|B1|Jag läste hennes stycken för Sanna klockan ett, och då missade vi den båda två. Ska vi skriva ”en närstående” i stället?|한 시에 산나한테 그 사람 단락들을 읽어 줬는데, 그때 둘 다 그걸 놓쳤어요. 대신 '가까운 사람'이라고 쓸까요?
 Sofia|A1|Ja. En närstående.|그래. 가까운 사람.
 Viktor|B2|Det är mitt namn som står över texten, Sofia, men det är ditt som står under den, och det är du som får svara i rätten om vi har fel.|기사 위에 붙는 건 내 이름이지만, 소피아, 그 아래에 서는 건 당신 이름이야. 우리가 틀리면 법정에서 답해야 하는 것도 당신이고.
-Amira|A2|Klockan är 04.53. Allt är klart.|4시 53분이야. 다 끝났어.
+Amira|A2|Klockan är 04.53. Allt är klart.|4시 53분이에요. 다 끝났어요.
 Sofia|A2|Jag är ansvarig utgivare. Det här publicerar jag. Kör.|내가 발행책임자야. 이건 내가 낸다. 내보내.
 # 장면 2 — 아침 7시~8시, Källaren (조회수 그래프, 끝없이 올라오는 댓글창, 노아의 책상 밑에 벗어 둔 신발)
 Noah|B1|Pushen gick ut klockan 05.02, och artikeln har redan lästs över trehundratusen gånger.|푸시는 5시 2분에 나갔고, 기사는 벌써 30만 번 넘게 읽혔어요.
@@ -90,7 +90,7 @@ Henrik|A2|Ta jackan, grabben. Hjältar fryser också.|재킷 받아, 이 녀석�
 Noah|A2|Hjältar? Jag tog bara bort kommentarer.|영웅이요? 전 그냥 댓글 지운 건데요.
 Henrik|B2|Du stod mellan en ung kvinna och tvåtusen främlingar hela förmiddagen. På min tid i kustartilleriet kallade vi det att hålla vakt.|너는 오전 내내 젊은 여자 하나와 낯선 사람 2천 명 사이에 서 있었어. 내가 해안포병에 있던 시절엔 그걸 보초 선다고 했지.
 Noah|A1|Tack, Hesa.|고마워요, 헤사.
-Fredrik|B1|Jag har räknat desken och Källaren. Alla är här utom två från sporten, och de satt redan på lunch vid Kungsholms torg.|데스크랑 지하실 인원 세 봤어요. 스포츠부 두 명 빼고 다 있어요. 그 둘은 이미 쿵스홀름스 광장에서 점심 먹고 있었고요.
+Fredrik|B1|Jag har räknat desken och Källaren. Alla är här utom två från sporten, och de var redan på lunch vid Kungsholms torg.|데스크랑 지하실 인원 세 봤어요. 스포츠부 두 명 빼고 다 있어요. 그 둘은 이미 쿵스홀름스 광장에서 점심 먹고 있었고요.
 Sofia|A2|Bra. Ring dem och säg att de stannar där.|좋아. 전화해서 거기 있으라고 해.
 Viktor|A2|Bengt. Kameran vid entrén. Vem lämnade paketet?|벵트 씨. 정문 카메라요. 누가 소포를 두고 갔어요?
 Bengt|B1|En kille i grå luvtröja, på cykel. Han var kanske femton, och han tittade inte upp en enda gång.|회색 후드티 입은 남자애요, 자전거 타고 왔습니다. 열다섯쯤 됐을까, 한 번도 고개를 안 들더군요.
@@ -101,7 +101,7 @@ Viktor|B1|Eller så gällde det mig, och huset var bara adressen.|아니면 내 
 Henrik|B1|Håll huvudet kallt nu. Det är precis det de vill: att vi står här och gissar i stället för att jobba.|지금은 머리를 차갑게 해. 그게 바로 그놈들이 원하는 거야. 우리가 일은 안 하고 여기 서서 추측이나 하는 거.
 Sofia|B1|Henrik har rätt. Vi gissar inte, vi jobbar. Fredrik, vad har vi ute på sajten?|헨릭 말이 맞아. 추측하지 말고 일하자. 프레드릭, 사이트에는 뭐가 나가 있어?
 Fredrik|B1|Jag skriver en kort notis från telefonen: utrymning, polisen på plats och inget om innehållet förrän bombskyddet har sagt sitt.|휴대폰으로 짧은 단신 쓰고 있어요. 대피, 경찰 현장 도착. 내용물에 대해선 폭발물처리반이 입장을 내기 전까지 아무것도 안 씁니다.
-Amira|B1|Och min dator står kvar på skrivbordet därnere, med allt vi har om Sanna.|그리고 내 컴퓨터는 저 아래 책상 위에 그대로 있어. 산나에 대한 자료 전부랑 같이.
+Amira|B1|Och min dator står kvar på skrivbordet därnere, med allt vi har om Sanna.|그리고 제 컴퓨터는 저 아래 책상 위에 그대로 있어요. 산나에 대한 자료 전부랑 같이요.
 Sofia|A2|Den är krypterad, och huset är tomt. Andas.|그건 암호화돼 있고, 건물은 비었어. 숨 쉬어.
 Noah|A1|Titta. En robot.|저기 봐요. 로봇이에요.
 Henrik|B1|Det är bombskyddet. De skickar alltid in roboten först, och sedan väntar alla.|폭발물처리반이야. 늘 로봇부터 들여보내고, 그다음엔 다들 기다리는 거지.
@@ -125,8 +125,8 @@ Fredrik|B1|Polisens presstjänst har bekräftat attrappen nu, så jag uppdaterar
 Noah|A2|Sofia. Alla tittar på dig.|소피아. 다들 국장님 보고 있어요.
 Sofia|A2|Då säger jag något. Kom närmare, allihop.|그럼 한마디 할게. 다들 가까이 와.
 Henrik|A1|Tyst nu. Lyssna.|이제 조용. 들어.
-Sofia|B2|I morse publicerade vi en granskning om hur ett skyddat vittne blev oskyddat. Sju timmar senare låg det en låtsasbomb vid vår dörr. Det är ingen slump, men det är inte heller ett skäl att sluta.|오늘 새벽 우리는 보호받던 증인이 어떻게 무방비 상태가 됐는지 파헤친 기사를 냈다. 일곱 시간 뒤 우리 문 앞에 가짜 폭탄이 놓였어. 그건 우연이 아니야. 하지만 멈출 이유도 아니야.
-Amira|B2|Aldrig. Hade vi slutat varje gång någon hotade oss, hade Källaren stått tom sedan länge.|절대. 누가 협박할 때마다 멈췄으면 지하실은 진작 텅 비었을 거야.
+Sofia|B2|I morse publicerade vi en granskning om hur ett skyddat vittne blev oskyddat. Sju timmar senare låg det en låtsasbomb vid vår dörr. Det är ingen slump, men det är inte heller ett skäl att sluta.|오늘 새벽 우리는 보호받던 증인이 어떻게 무방비 상태가 됐는지 파헤친 기사를 냈어. 일곱 시간 뒤 우리 문 앞에 가짜 폭탄이 놓였어. 그건 우연이 아니야. 하지만 멈출 이유도 아니야.
+Amira|B2|Aldrig. Hade vi slutat varje gång någon hotade oss, hade Källaren stått tom sedan länge.|절대 안 멈추죠. 누가 협박할 때마다 멈췄으면 지하실은 진작 텅 비었을 거예요.
 Sofia|B2|Ingen myndighet i Sverige får granska en text innan den publiceras. Det kallas censurförbud och står i grundlagen. Då ska inte heller någon med en kartong och lite tejp få göra det.|스웨덴의 어떤 기관도 기사가 나가기 전에 그걸 검열할 수 없어. 그걸 사전검열 금지라고 하고, 헌법에 적혀 있지. 그렇다면 상자 하나랑 테이프 몇 줄 가진 누군가도 그럴 수 없어야 해.
 Henrik|A1|Hör, hör.|옳소.
 Sofia|B2|Om vi slutar publicera för att någon hotar oss, då har de redan bestämt vad som är nyheter.|누가 협박한다고 우리가 보도를 멈추면, 무엇이 뉴스인지는 이미 그 사람들이 정한 거야.
@@ -139,7 +139,7 @@ Bengt|A2|Hundarna är klara. Ni kan gå in nu.|탐지견 수색 끝났습니다.
 Elin|A2|Dina strumpor är torra nu, Noah.|양말 다 말랐어, 노아.
 Noah|B1|Jag behåller jackan till i morgon, om inte Hesa fryser ihjäl på vägen hem.|헤사가 집 가는 길에 얼어 죽지만 않으면, 재킷은 내일까지 갖고 있을게요.
 Viktor|A1|Tyst. Det är Maria.|조용. 마리아야.
-Maria|A2|Kron är gripen. Du hörde det från mig först. Nu är vi kvitt.|크론 체포됐어. 나한테서 제일 먼저 들었지. 이제 우린 피장파장이야.
+Maria|A2|Kron är gripen. Du hörde det från mig först. Nu är vi kvitt.|크론 체포됐어. 나한테서 제일 먼저 들었지. 이제 우린 서로 빚진 거 없어.
 Viktor|A1|När?|언제?
 Maria|B2|Klockan fyra i eftermiddags, när han kom ut från gymmet. Vi hade tänkt vänta lite till, men när Kvällsbladet väl hade publicerat i natt fanns det inget val, eftersom han annars hade hunnit förstöra det som fanns kvar.|오후 네 시, 헬스장에서 나올 때. 좀 더 기다릴 생각이었는데, 어젯밤 크벨스블라데트가 일단 내 버린 이상 선택지가 없었어. 안 그러면 남아 있는 걸 그 사람이 다 없애 버렸을 테니까.
 Viktor|A2|Vad är han misstänkt för?|무슨 혐의야?
@@ -171,7 +171,7 @@ Kungen|A2|Grattis, Stockholmsposten. Ni tog en bonde. Kungen står kvar.|축하�
 | `B1` | **Polisen har gripit en civilanställd som misstänks för grovt dataintrång.** | 경찰은 중대 정보통신망 침입 혐의를 받는 민간 직원 한 명을 체포했다. | 현재완료 *har gripit*(← *gripa*, 체포하다). *som misstänks för* = ~ 혐의를 받는(-s 수동형). *civilanställd* = 경찰관이 아닌 경찰 민간 직원. 경찰 보도자료의 전형적인 문장 |
 | `B2` | **Om vi slutar publicera för att någon hotar oss, då har de redan bestämt vad som är nyheter.** | 누가 협박한다고 우리가 보도를 멈추면, 무엇이 뉴스인지는 이미 그 사람들이 정한 거야. | *om …, då …* = ~하면, 그때는. 조건절 뒤 주절을 *då*로 다시 받아 강조한다. 이유 *för att* + 절. 간접의문 *vad som är nyheter*에서 *vad*가 주어라 *som*이 들어간다 |
 | 구어 | **hålla huvudet kallt** | 머리를 차갑게 유지하다, 침착하다 | 헨릭: *Håll huvudet kallt nu.* 위기 속에서 감정에 휩쓸리지 말라는 말. 형용사 *kall*이 중성 명사 *huvudet*에 맞춰 *kallt*이 된다 |
-| 구어 | **Nu är vi kvitt.** | 이제 우린 피장파장이야. | *kvitt* = 빚이 없는, 셈이 끝난. 마리아는 "일주일 기다려 주면 제일 먼저 전화하겠다"(11화)는 거래가 끝났다고 선을 긋는다. *bli kvitt något*는 "~를 없애다, 떨쳐 내다" |
+| 구어 | **Nu är vi kvitt.** | 이제 우린 서로 빚진 거 없어. | *kvitt* = 빚이 없는, 셈이 끝난. 마리아는 "일주일 기다려 주면 제일 먼저 전화하겠다"(11화)는 거래가 끝났다고 선을 긋는다. *bli kvitt något*는 "~를 없애다, 떨쳐 내다" |
 | 언론·법 | **bombskyddet** | 경찰 폭발물처리반 | 의심 물체를 확인·해체하는 경찰 부서. 로봇이 먼저 들어가고, 실물이 아닌 모형은 *attrapp*라 부른다. 요한나: *Johanna Ek, bombskyddet.* — 소속을 부서명 하나로 말하는 경찰식 자기소개 |
 
 ## 저널리즘·법 메모
@@ -180,7 +180,7 @@ Kungen|A2|Grattis, Stockholmsposten. Ni tog en bonde. Kungen står kvar.|축하�
 ## 문화·현안 메모
 - **언론사를 겨냥한 위협** — 스웨덴에서는 기자와 언론사를 겨냥한 협박·위협이 표현의 자유에 대한 공격으로 다뤄지며, 언론사들은 보안 담당자와 위협 기록(*hotlogg*)을 두고 경찰과 협력한다. 진짜 폭약이 없는 모형(*attrapp*)이라도 공포를 노린 협박으로 수사된다.
 - **Rålambshovsparken** — 쿵스홀멘 서쪽 끝, 리다르피에르덴 호숫가의 큰 공원. 여름엔 야외 공연과 피크닉으로 붐비지만 11월에는 젖은 잔디와 찬 바람뿐이다.
-- **보스포루스의 다리들** — 이스탄불에는 보스포루스 해협을 건너는 다리가 세 개 있고, 파티흐 술탄 메흐메트 다리는 그중 두 번째(1988년 개통)다. 다리의 모양과 보는 각도는 영상의 촬영 위치를 좁히는 OSINT 단서가 된다. 튀르키예는 자국민을 외국에 인도하지 않는다 — 12화에서 확인한 대로다.
+- **보스포루스의 다리들** — 이스탄불에는 보스포루스 해협을 건너는 다리가 세 개 있고, 파티흐 술탄 메흐메트 다리는 그중 두 번째(1988년 개통)다. 다리의 모양과 보는 각도는 영상의 촬영 위치를 좁히는 OSINT 단서가 된다. 터키는 자국민을 외국에 인도하지 않는다 — 12화에서 확인한 대로다.
 - **Mårtensdagen(마르텐의 날)** — 11월 11일, 투르의 성 마르티노 축일. 거위 만찬은 전날 저녁(*Mårtensafton*)에 먹는 것이 보통이다. 13화의 거위가 식기 전에 시작된 하루가 이 날이다.
 
 ## 다음 화 예고

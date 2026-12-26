@@ -28,7 +28,7 @@ Elin|B1|Precis, alla gör fel. Men titta på det här: Gotlands regemente. Förs
 Viktor|A2|Det låter nästan likadant.|거의 같은 말처럼 들리는데.
 Elin|B2|Det låter likadant, men det betyder motsatsen: i originalet är glaset halvfullt och håller på att fyllas, hos henne är det halvtomt och läcker. Och så ser nästan vartenda fel ut.|같게 들리는데 뜻은 정반대예요. 원문에선 컵이 반쯤 차서 채워지는 중인데, 이 여자 글에선 반쯤 비어서 새고 있죠. 그리고 틀린 게 거의 다 이런 식이에요.
 Amira|A2|Fler exempel. Inte bara ett.|예를 더 들어 봐. 하나 말고.
-Elin|B1|Ett tankfartyg som lämnade svensk zon den femte, inte den fjärde som hon skriver. Med hennes datum ser det ut som att Kustbevakningen kom ett dygn för sent.|스웨덴 수역을 떠난 유조선이 있는데, 이 여자 글처럼 4일이 아니라 5일에 떠났어. 이 여자 날짜대로면 해안경비대가 하루 늦게 도착한 것처럼 보이지.
+Elin|B1|Ett tankfartyg som lämnade svensk zon den femte, inte den fjärde som hon skriver. Med hennes datum ser det ut som att Kustbevakningen kom ett dygn för sent.|스웨덴 수역을 떠난 유조선이 있는데, 이 여자가 쓴 4일이 아니라 5일에 떠났어. 이 여자 날짜대로면 해안경비대가 하루 늦게 도착한 것처럼 보이지.
 Noah|A1|Bara ett dygn.|하루 차이뿐인데.
 Elin|B2|Och en finsk tjänsteman som i en inspelad intervju säger ”vi kan inte utesluta avsikt”. I hennes text blir det ”vi kan inte bevisa någon avsikt”. Nästan samma ord, men nu låter det som att ingen har gjort något alls.|그리고 핀란드 공무원 하나가 녹화된 인터뷰에서 "고의를 배제할 수 없다"고 말해. 이 여자 기사에선 그게 "어떤 고의도 증명할 수 없다"가 돼. 단어는 거의 같은데, 이제는 아무도 아무 짓도 안 한 것처럼 들리지.
 Viktor|B1|Felen i hennes artiklar är små, men de pekar alltid åt samma håll.|그 사람 기사 속 오류는 작아. 하지만 늘 같은 방향을 가리키지.
@@ -36,13 +36,13 @@ Elin|A2|Ja. Varje röd pil går åt samma håll.|네. 빨간 화살표가 전부
 Noah|A2|Men det kan väl vara slarv? Eller hennes åsikter?|그래도 그냥 부주의일 수도 있잖아요? 아니면 그 사람 의견이거나.
 Elin|B1|Riktiga misstag är slumpmässiga. Hennes har en riktning. Försvaret ser alltid svagt ut, och Rysslands roll blir alltid lite oklar.|진짜 실수는 무작위야. 이 여자 실수엔 방향이 있어. 방위는 늘 약해 보이고, 러시아의 역할은 늘 조금 흐릿해지지.
 Viktor|B2|Mönster är inte uppsåt, Elin. Om vi ska påstå att någon medvetet vinklar fakta, måste vi kunna visa att samma fel inte uppstår hos andra som skriver om samma saker.|패턴이 고의는 아니야, 엘린. 누가 일부러 사실을 비튼다고 주장하려면, 같은 일을 다루는 다른 사람들한테선 그런 오류가 안 생긴다는 걸 보여 줄 수 있어야 해.
-Elin|B2|Därför gjorde jag en kontrollgrupp. Tre andra frilansare, fyrtio texter om samma händelser: nio fel, och de pekar åt båda hållen – fem åt ena och fyra åt andra.|그래서 대조군을 만들었어요. 다른 프리랜서 세 명이 같은 사건을 쓴 기사 40편. 오류는 9개, 방향은 양쪽으로 갈려요. 다섯은 이쪽, 넷은 저쪽.
+Elin|B2|Därför gjorde jag en kontrollgrupp. Tre andra frilansare, fyrtio texter om samma händelser: nio fel, och de pekar åt båda hållen – fem åt ena hållet och fyra åt det andra.|그래서 대조군을 만들었어요. 다른 프리랜서 세 명이 같은 사건을 쓴 기사 40편. 오류는 9개, 방향은 양쪽으로 갈려요. 다섯은 이쪽, 넷은 저쪽.
 Amira|A1|Fan. Det är tydligt.|젠장. 분명하네.
 Viktor|B1|Det är tydligt, men det bevisar fortfarande inte varför hon gör det. Den frågan kan bara hon själv svara på.|분명하지. 하지만 그 사람이 왜 그러는지는 여전히 증명 못 해. 그 질문엔 그 사람만 대답할 수 있어.
 Noah|A2|IT lovade loggarna i eftermiddag. Bara mappen och tiden, inget annat.|IT가 오늘 오후에 로그 준대요. 폴더랑 시간대만요. 다른 건 없고요.
-Viktor|B2|Bra. Och Elin, Sofia sa ja till eftermiddagen, men på villkor: du spelar bara in för vår egen dokumentation, du frågar aldrig om hennes källor – hon är också journalist – och du ljuger inte mer än du måste.|좋아. 그리고 엘린, 소피아가 오늘 오후 건 허락했어. 조건이 있어. 녹음은 우리 내부 기록용으로만, 그 사람 취재원에 대해선 절대 묻지 말 것 — 그 사람도 기자니까 — 그리고 꼭 필요한 것 이상으론 거짓말하지 말 것.
+Viktor|B2|Bra. Och Elin, Sofia sa ja till eftermiddagen, men det finns villkor: du spelar bara in för vår egen dokumentation, du frågar aldrig om hennes källor – hon är också journalist – och du ljuger inte mer än du måste.|좋아. 그리고 엘린, 소피아가 오늘 오후 건 허락했어. 조건이 있어. 녹음은 우리 내부 기록용으로만, 그 사람 취재원에 대해선 절대 묻지 말 것 — 그 사람도 기자니까 — 그리고 꼭 필요한 것 이상으론 거짓말하지 말 것.
 Elin|A2|Elin Karlsson, frilans, mest magasin. Det är nästan mitt namn.|엘린 카를손, 프리랜서, 주로 잡지. 거의 내 이름이에요.
-Viktor|B2|Jag sitter på kaféet mittemot hela tiden, och om du skriver ”regn” är jag där inom en minut, vad du än är mitt i.|난 내내 맞은편 카페에 있을게. '비'라고 문자 보내면 네가 뭘 하던 중이든 1분 안에 갈게.
+Viktor|B2|Jag sitter på kaféet mittemot hela tiden, och om du skriver ”regn” är jag där inom en minut, vad du än håller på med.|난 내내 맞은편 카페에 있을게. '비'라고 문자 보내면 네가 뭘 하던 중이든 1분 안에 갈게.
 # 장면 2 — 오후 4시, 쇠데르 본데가탄의 작은 바 "Nyckeln" (창가 자리, 하우스 레드와인 두 잔, 엘린의 노트북, 카탸가 수요일마다 앉는다는 바 끝자리)
 Katja|A2|Förlåt, sitter någon här? Det är min vanliga plats.|죄송해요, 여기 누가 앉아요? 제가 늘 앉는 자리라서요.
 Elin|A2|Ta den. Jag flyttar min dator.|앉으세요. 노트북 치울게요.
@@ -92,7 +92,7 @@ Viktor|B1|Skillnaden är att du går tillbaka och skriver ner varje lögn som du
 # 장면 3 — 저녁 6시 10분, Källaren, 노아의 모니터 앞 (스크롤되는 접근 로그, 출입 카드 기록 출력물, 노아 책상 위의 작은 USB 두 개)
 Noah|A1|Kom hit. Titta.|이리 와 봐요. 봐요.
 Amira|A2|Är det hela loggen?|그게 로그 전부야?
-Noah|B1|Bara det vi bad om: Amiras mapp, från åttonde april klockan fyra till nionde klockan tio. Sofia skrev under begäran själv.|딱 요청한 것만요. 아미라 폴더, 4월 8일 4시부터 9일 10시까지. 요청서엔 소피아가 직접 서명했고요.
+Noah|B1|Bara det vi bad om: Amiras mapp, från den åttonde april klockan fyra till den nionde klockan tio. Sofia skrev under begäran själv.|딱 요청한 것만요. 아미라 폴더, 4월 8일 4시부터 9일 10시까지. 요청서엔 소피아가 직접 서명했고요.
 Elin|A2|Varför bara det fönstret?|왜 그 시간대만이야?
 Viktor|B2|För att en logg över hela redaktionen visar vem som har pratat med vem, och då letar vi plötsligt i våra egna källor. Vi tittar bara där vi redan vet att något har läckt.|편집국 전체 로그를 보면 누가 누구랑 얘기했는지가 다 보이니까. 그럼 우리가 갑자기 우리 취재원을 뒤지는 셈이 돼. 뭔가 샜다는 걸 이미 아는 데만 보는 거야.
 Noah|A2|Okej. Klockan fyra öppnar Amira mappen och lägger in listan.|좋아요. 4시에 아미라가 폴더를 열고 명단을 올려요.
@@ -103,7 +103,7 @@ Noah|A2|Ett gästkonto. Det heter ”Gäst-07”.|게스트 계정이요. 이름
 Amira|A1|Inte Sashas?|사샤 거 아니고?
 Noah|B1|Nej. Sasha loggade inte in alls mellan den sjätte och den nionde, och hans konto når bara AIS-mappen.|아니요. 사샤는 6일부터 9일 사이에 아예 로그인을 안 했고, 사샤 계정은 AIS 폴더에만 들어갈 수 있어요.
 Viktor|A1|Och sedan?|그다음엔?
-Noah|A2|Åttonde april, 19.52. Gästkonto. Hela mappen 'Källor_AS'.|4월 8일 19시 52분. 게스트 계정. 'Källor_AS' 폴더 통째로.
+Noah|A2|Den åttonde april, 19.52. Gästkonto. Hela mappen ”Källor_AS”.|4월 8일 19시 52분. 게스트 계정. 'Källor_AS' 폴더 통째로.
 Elin|A2|Öppnad eller kopierad?|연 거야, 복사한 거야?
 Noah|B1|Kopierad. Datorn vid fönstret loggar varje usb-minne som sätts i. In 19.50, ut 19.58, sextiotre filer.|복사요. 창가 컴퓨터는 꽂히는 USB를 전부 기록해요. 19시 50분에 꽂고 58분에 뺐어요. 파일 63개.
 Amira|A1|Vems konto är det?|누구 계정인데?

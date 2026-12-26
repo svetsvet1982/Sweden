@@ -2,8 +2,8 @@
 @subtitle (개표의 밤)
 @meta 날짜|2026년 9월 13일 일요일 (총선일) 오후 2시경 ~ 9월 14일 월요일 새벽 1시 40분
 @meta 장소|후스뷔의 투표소 — 학교 체육관 입구와 투표용지 선반 (오후 2시경) → 체육관 밖 벤치 (오후 3시경) → Källaren 개표 상황실 (밤 7시 59분 ~ 11시 40분경) → 같은 상황실, 벽의 TV — Kanal Sverige 개표 방송 (밤 12시 반 ~ 1시경) → 상황실 구석의 소파 (새벽 1시 40분)
-@meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자 — 트롤 계정·영상 검증에서는 여전히 배제) · **Alva** (알바 홀름, 16, 빅토르의 딸 — 투표권 없음) · **Dejan** (데얀 페트로비치, 38, 후스뷔 청소년 활동가) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장 — 개표 생중계 총괄) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 기자) · **Elin** (엘린 셰크비스트, 28, 잠입 기자) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Camilla** (카밀라 헤딘, Kanal Sverige 개표 방송 진행자 — TV) · **Cecilia** (세실리아 알그렌, 51, Arbetarpartiet 대표 — TV) · **Tord** (토르드 쇠데르룬드, 현 총리·Samlingspartiet 대표 — TV) · **Ekwall** (망누스 에크발, 58, Nordhavn Valanalys "선거 전략가" — TV 해설, 문자)
-@intro **지난 이야기** — 선거 5일 전인 9월 8일 화요일 밤 10시, 소피아는 문장마다 여백에 출처를 단 기사를 게시했다. 400개 계정, 콘텐츠 공장, 빅토르 딥페이크의 원본, 같은 서버를 쓴 두 LVU 캠페인, 그리고 선거 48시간 전에 풀릴 예정인 알그렌의 가짜 음성 파일 "T–48"까지. 반대 진영의 60개 군집도 같은 기사에 같은 방법으로 실렸다. 테오는 질문에 답하지 않고 "흑색선전"이라는 성명만 냈고, 사주 CEO 셸베리는 자정 무렵 다시 전화해 말했다. "이사회가 이걸 기억할 거요, 소피아."
+@meta 등장인물|**Viktor** (빅토르 홀름, 47, 탐사기자 — 트롤 계정·영상 검증에서는 여전히 배제) · **Alva** (알바 홀름, 16, 빅토르의 딸 — 투표권 없음) · **Dejan** (데얀 페트로비치, 38, 후스뷔 청소년 활동가) · **Fredrik** (프레드릭 발, 44, 뉴스 데스크장 — 개표 생중계 총괄) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 기자) · **Elin** (엘린 셰크비스트, 28, 잠입 기자) · **Henrik** (헨릭 "헤사" 린드그렌, 59, 사진기자) · **Camilla** (카밀라 헤딘, Kanal Sverige 개표 방송 진행자 — TV) · **Cecilia** (세실리아 알그렌, 51, Arbetarpartiet 대표 — TV) · **Tord** (토르드 쇠데르룬드, 현 총리·Samlingspartiet 대표 — TV) · **Ekwall** (마그누스 에크발, 58, Nordhavn Valanalys "선거 전략가" — TV 해설, 문자)
+@intro **지난 이야기** — 선거 5일 전인 9월 8일 화요일 밤 10시, 소피아는 문장마다 여백에 출처를 단 기사를 게시했다. 400개 계정, 콘텐츠 공장, 빅토르 딥페이크의 원본, 같은 서버를 쓴 두 LVU 캠페인, 그리고 선거 48시간 전에 풀릴 예정인 알그렌의 가짜 음성 파일 "T–48"까지. 반대 진영의 60개 군집도 같은 기사에 같은 방법으로 실렸다. 테오는 질문에 답하지 않고 "흑색선전"이라는 성명만 냈고, 사주 CEO 셸베리는 자정 무렵 다시 전화해 말했다. "이사회가 이걸 기억할 거야, 소피아."
 @intro 닷새 뒤인 9월 13일 일요일, 총선일. 국회·광역·기초의회 선거가 한꺼번에 치러진다. 이번 주는 카린 주지만, 알바는 "첫 선거"를 직접 보고 싶다며 아빠를 따라나섰다. 빅토르는 수요일에 베링뷔에서 사전투표를 마쳤고, 오늘은 데얀의 전화를 받고 후스뷔 투표소로 간다. 그리고 금요일 밤, 예고됐던 알그렌의 가짜 음성이 정말로 풀렸다.
 # 장면 1 — 오후 2시경, 후스뷔의 투표소 (학교 체육관 입구, 줄 선 이웃들, 칸막이 뒤의 투표용지 선반, 문 옆에 선 데얀)
 Dejan|A1|Len! Här borta, vid dörren!|형! 여기야, 문 옆!
@@ -67,7 +67,7 @@ Dejan|B2|Jag såg den. Halva Husby såg den. Vet du vad de sa på centret? ”Om
 Viktor|A1|Det är rimligt.|일리 있는 말이네.
 Dejan|B1|Folk är rädda, len. De tror att någon ser vem de röstar på.|사람들이 겁먹었어, 형. 누가 자기가 누굴 찍는지 본다고 생각해.
 Viktor|B2|Då borde vi skriva om det. Inte om att Husby är farligt, utan om att någon försöker få folk här att stanna hemma.|그럼 그걸 써야겠네. 후스뷔가 위험하다는 게 아니라, 누군가 여기 사람들을 집에 붙잡아 두려 한다는 걸.
-Dejan|B1|Ingen här tror på er tidningar, len. Förra gången ni var här kallade ni oss en krigszon.|여기선 아무도 너희 신문 안 믿어, 형. 지난번에 너희가 와서는 우릴 전쟁터라고 불렀잖아.
+Dejan|B1|Ingen här tror på era tidningar, len. Förra gången ni var här kallade ni oss en krigszon.|여기선 아무도 너희 신문 안 믿어, 형. 지난번에 너희가 와서는 우릴 전쟁터라고 불렀잖아.
 Viktor|B1|Det var en tv-kanal. Men jag förstår att det ser likadant ut härifrån.|그건 방송국이었어. 근데 여기서 보면 똑같아 보인다는 거 알아.
 Dejan|B2|Om du skriver det där, så skriv också att mamman med tvillingarna kom hit med båda barnen i vagnen, fast hon var rädd. Att hon kom ändå.|그거 쓸 거면, 쌍둥이 엄마가 겁먹었는데도 유모차에 애 둘을 태우고 여기 왔다는 것도 써. 그래도 왔다는 거.
 Viktor|B2|Det skriver jag, men utan hennes namn och utan att någon kan räkna ut vilket hus hon bor i.|그거 쓸게. 대신 이름도 없이, 어느 집에 사는지 아무도 짐작 못 하게.
@@ -77,7 +77,7 @@ Fredrik|A2|Tio sekunder kvar. Alla vid skärmarna!|10초 남았어. 다들 화�
 Alva|A2|Vallokalen stänger klockan åtta. Sen får ingen rösta mer?|투표소는 8시에 닫잖아요. 그다음엔 아무도 투표 못 해요?
 Henrik|B1|Den som står i kön klockan åtta får rösta. Sedan låser de dörren och börjar räkna, och vem som helst får stå och titta på.|8시에 줄 서 있던 사람은 투표할 수 있다. 그다음 문을 잠그고 세기 시작하지. 누구든 서서 지켜봐도 되고.
 Noah|A1|Nu! Vallokalsundersökningen.|지금이에요! 출구조사.
-Fredrik|B1|Vi lägger ut Kanal Sveriges siffror direkt, med källan i rubriken. Det står ”undersökning”, inte ”resultat”. Ingen här skriver ordet ”vinner” i kväll.|칸알 스베리예 수치 바로 올린다. 제목에 출처 박고. "결과"가 아니라 "조사"라고 써. 오늘 밤 여기서 아무도 "승리"라는 단어 쓰지 마.
+Fredrik|B1|Vi lägger ut Kanal Sveriges siffror direkt, med källan i rubriken. Det står ”undersökning”, inte ”resultat”. Ingen här skriver ordet ”vinner” i kväll.|Kanal Sverige 수치 바로 올린다. 제목에 출처 박고. "결과"가 아니라 "조사"라고 써. 오늘 밤 여기서 아무도 "승리"라는 단어 쓰지 마.
 Sofia|A2|Bra, Fredrik. Det gäller hela natten.|좋아, 프레드릭. 밤새 그 원칙이야.
 Amira|B2|Enligt undersökningen ligger Söderlunds sida en procentenhet före, men felmarginalen är större än så, vilket betyder att den i praktiken inte säger någonting om vem som vinner.|조사로는 쇠데르룬드 쪽이 1퍼센트포인트 앞서. 근데 오차범위가 그보다 커. 그러니까 실제로는 누가 이기는지에 대해 아무것도 말해 주지 않는다는 뜻이야.
 Alva|A1|Så ingen vet?|그럼 아무도 모르는 거예요?
@@ -131,9 +131,9 @@ Tord|B2|Sverige har inte röstat för kaos. Väljarna vill ha en stabil regering
 Sofia|B2|Att inget av blocken fick egen majoritet gör de kommande förhandlingarna viktigare än själva valet.|어느 블록도 단독 과반을 못 얻었으니 앞으로의 협상이 선거 자체보다 더 중요해졌어.
 Alva|A2|Och Gröna Framtid? Är det de som bestämmer nu?|그럼 그뢰나 프람티드는요? 이제 걔네가 정하는 거예요?
 Amira|B1|De kan bli vågmästare. Nio mandat räcker för att avgöra vem som får bilda regering.|캐스팅보트를 쥘 수 있지. 9석이면 누가 정부를 꾸릴지 정하기에 충분해.
-Camilla|B1|Med mig i studion har jag Magnus Ekwall, valstrateg och tidigare statssekreterare.|스튜디오에는 선거 전략가이자 전 차관인 망누스 에크발 씨가 나와 계십니다.
+Camilla|B1|Med mig i studion har jag Magnus Ekwall, valstrateg och tidigare statssekreterare.|스튜디오에는 선거 전략가이자 전 차관인 마그누스 에크발 씨가 나와 계십니다.
 Henrik|A1|Där är han.|저기 있군.
-Camilla|B1|Magnus, vilka kunder har ni haft i den här valrörelsen?|망누스 씨, 이번 선거운동에서 고객은 누구였습니까?
+Camilla|B1|Magnus, vilka kunder har ni haft i den här valrörelsen?|마그누스 씨, 이번 선거운동에서 고객은 누구였습니까?
 Ekwall|B2|I kväll har jag bara en kund, Camilla, och det är demokratin. Mina uppdrag är konfidentiella, som hos alla rådgivare. Det vet du.|오늘 밤 제 고객은 하나뿐입니다, 카밀라. 민주주의죠. 제 일은 다른 모든 자문가들처럼 기밀입니다. 알잖아요.
 Viktor|B2|Där har vi svaret: en kund som heter demokratin och en faktura som ingen någonsin får se.|저게 답이지. 이름이 민주주의인 고객, 그리고 아무도 절대 볼 수 없는 청구서.
 Camilla|B1|Den här valrörelsen har handlat mycket om trollkonton och falska filmer. Har desinformationen avgjort valet?|이번 선거운동은 트롤 계정과 가짜 영상 얘기가 많았습니다. 허위정보가 선거를 결정했을까요?
@@ -165,10 +165,10 @@ Ekwall|A1|Fas två.|2단계.
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A1` | **Har du röstat?** | 투표했어? | *rösta*(투표하다)의 현재완료 *har röstat*. 선거 날 스웨덴 사람들이 서로 가장 많이 묻는 인사말이다. 대답은 *Ja, i onsdags.*(응, 수요일에)처럼 과거 시점을 말하면 과거형으로 바뀐다 — *Jag förtidsröstade.*(사전투표했어) |
+| `A1` | **Har du röstat, len?** | 투표했어, 형? | *rösta*(투표하다)의 현재완료 *har röstat*. *len*은 교외 슬랭으로 친한 남자를 부르는 말(형, 친구). 선거 날 스웨덴 사람들이 서로 가장 많이 묻는 인사말이다. 대답은 *Ja, i onsdags.*(응, 수요일에)처럼 과거 시점을 말하면 과거형으로 바뀐다 — *Jag förtidsröstade.*(사전투표했어) |
 | `A2` | **Vallokalen stänger klockan åtta.** | 투표소는 8시에 닫는다. | *vallokal* = 투표소(*val* 선거 + *lokal* 장소). 정해진 일정은 현재형으로 말한다. 사전투표소는 *röstningslokal*로 따로 부른다 — 선거 당일에는 자기 *vallokal*에서만 투표할 수 있다 |
 | `B1` | **Det skiljer bara några mandat, så vi vet inte förrän onsdagsräkningen.** | 몇 석 차이밖에 안 나서 수요일 최종 집계 때까지는 몰라. | *det skiljer* + 수량 = ~만큼 차이가 나다. *mandat* = 의석. *inte … förrän* = ~이 되어서야 비로소(~ 전에는 아니다). *onsdagsräkningen*은 '수요일 집계'라는 뜻의 고유한 말 |
-| `B1` | **Folk är rädda. De tror att någon ser vem de röstar på.** | 사람들이 겁먹었어. 누가 자기가 누굴 찍는지 본다고 생각해. | *folk*는 형태는 단수지만 '사람들'(복수 의미)이라 형용사도 복수 *rädda*. *rösta på* + 사람·정당 = ~에게 투표하다. 간접의문문 *vem de röstar på*에서 전치사 *på*는 끝에 남는다 |
+| `B1` | **Folk är rädda, len. De tror att någon ser vem de röstar på.** | 사람들이 겁먹었어, 형. 누가 자기가 누굴 찍는지 본다고 생각해. | *folk*는 형태는 단수지만 '사람들'(복수 의미)이라 형용사도 복수 *rädda*. *rösta på* + 사람·정당 = ~에게 투표하다. 간접의문문 *vem de röstar på*에서 전치사 *på*는 끝에 남는다 |
 | `B2` | **Att inget av blocken fick egen majoritet gör de kommande förhandlingarna viktigare än själva valet.** | 어느 블록도 단독 과반을 얻지 못했다는 사실이 앞으로의 협상을 선거 자체보다 더 중요하게 만든다. | *Att*-절 전체가 주어다(~라는 것이 …하게 만든다). *inget av* + 정관사 복수 = ~ 중 아무것도. *själva valet* = 선거 그 자체(*själv*의 정관사 앞 형태 *själva*) |
 | `B2` | **En förfalskning som avslöjas innan den släpps tappar det enda den har: överraskningen.** | 공개되기 전에 폭로된 위조물은 자기가 가진 유일한 것, 즉 기습 효과를 잃는다. | *avslöjas*, *släpps*는 -s 수동태. *tappa* = 떨어뜨리다 → 잃다. 콜론 뒤에 *det enda*(유일한 것)의 정체를 밝히는 구조는 신문 칼럼에서 자주 쓰는 수사다 |
 | 구어 | **jämnt skägg** | 막상막하, 비김 | 직역하면 '고른 수염'. 경기·선거·논쟁에서 아무도 앞서지 못했을 때 쓴다: *Det blev jämnt skägg.*(비겼어) 헨릭처럼 나이 든 세대가 즐겨 쓰는 표현이다 |

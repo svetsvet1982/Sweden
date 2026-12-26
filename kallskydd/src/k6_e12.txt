@@ -28,21 +28,21 @@ Sofia|B1|Bakdörren. Han sa ”bakdörren till fritidsgården” på mötet dage
 Viktor|A2|Ja. Och det hade jag bara sagt till Henrik.|응. 그리고 그건 내가 헨릭한테만 말했던 거야.
 Sofia|A2|Hur länge har du vetat?|언제부터 알았어?
 Viktor|A2|Sedan den tjugotredje november. Åtta dagar.|11월 23일부터. 8일.
-Sofia|B1|Du granskade en av mina chefer i en vecka utan att säga ett ord till mig?|내 간부 한 명을 일주일 동안, 나한테 한마디도 없이 조사했다고요?
+Sofia|B1|Du granskade en av mina chefer i en vecka utan att säga ett ord till mig?|내 간부 한 명을 일주일 동안, 나한테 한마디도 없이 조사했다고?
 Viktor|B1|Ja. Med Amira och Elin, och bara med papper som vem som helst kan begära ut.|응. 아미라랑 엘린이랑. 누구나 청구할 수 있는 서류만 갖고.
-Sofia|B2|Noah har suttit avstängd hemma i Högdalen medan du visste att han gick i gymnasiet 2019. Åtta dagar, Viktor. Vad trodde du att jag skulle göra med det här?|노아가 회그달렌 집에 정직당한 채 앉아 있는 동안, 당신은 그 애가 2019년에 고등학생이었다는 걸 알고 있었어요. 8일이요, 빅토르. 내가 이걸 갖고 뭘 할 거라고 생각했어요?
+Sofia|B2|Noah har suttit avstängd hemma i Högdalen medan du visste att han gick i gymnasiet 2019. Åtta dagar, Viktor. Vad trodde du att jag skulle göra med det här?|노아가 회그달렌 집에 정직당한 채 앉아 있는 동안, 넌 그 애가 2019년에 고등학생이었다는 걸 알고 있었어. 8일이야, 빅토르. 내가 이걸 갖고 뭘 할 거라고 생각했어?
 Viktor|B2|Jag trodde att du skulle göra det rätta, och det rätta hade kommit för tidigt. Du hade varit tvungen att agera, Hedvig hade skrivit en rapport till ägarna, och han hade fått veta det innan jag hade något i händerna.|네가 옳은 일을 할 거라고 생각했어. 근데 그 옳은 일은 너무 일렀을 거야. 넌 움직여야 했을 거고, 헤드비그는 사주한테 보고서를 썼을 거고, 그는 내가 손에 뭘 쥐기도 전에 알아챘겠지.
-Sofia|B2|Så du skyddade mig från mitt eget ansvar. Det beslutet är inte ditt att fatta, Viktor. Det är därför det heter ansvarig utgivare.|그러니까 당신이 나를 내 책임으로부터 보호해 줬다는 거네요. 그건 당신이 내릴 결정이 아니에요, 빅토르. 그래서 이름이 발행'책임자'인 거예요.
+Sofia|B2|Så du skyddade mig från mitt eget ansvar. Det beslutet är inte ditt att fatta, Viktor. Det är därför det heter ansvarig utgivare.|그러니까 네가 나를 내 책임으로부터 보호해 줬다는 거네. 그건 네가 내릴 결정이 아니야, 빅토르. 그래서 이름이 발행'책임자'인 거야.
 Viktor|A1|Du har rätt. Förlåt.|네 말이 맞아. 미안해.
-Sofia|B1|Det är andra gången i höst som du bär något ensam och kommer till mig när det redan har kostat. Först bilderna på anteckningarna, nu det här.|올가을에만 두 번째예요. 혼자 짊어지고 있다가 이미 대가를 치른 뒤에야 나한테 오는 게. 처음엔 수첩 사진, 이번엔 이거.
+Sofia|B1|Det är andra gången i höst som du bär något ensam och kommer till mig när det redan har kostat. Först bilderna på anteckningarna, nu det här.|올가을에만 두 번째야. 혼자 짊어지고 있다가 이미 대가를 치른 뒤에야 나한테 오는 게. 처음엔 수첩 사진, 이번엔 이거.
 Viktor|A2|Jag vet. Därför sitter jag här i kväll.|알아. 그래서 오늘 밤 여기 앉아 있는 거야.
 Sofia|B1|Hösten 2019 satt jag i ledningsgruppen och sa själv att läckan nog kom från hans kvarter. Jag sa det högt, på ett möte.|2019년 가을에 난 경영진 회의에 앉아서, 유출은 아마 그 애 동네에서 나왔을 거라고 직접 말했어. 회의에서, 큰 소리로.
 Viktor|B1|Det sa alla. Henrik kallar det att lägga locket på.|다들 그렇게 말했어. 헨릭은 그걸 뚜껑을 덮는 거라고 불러.
-Sofia|B2|Varför kommer du just nu, då? Med de här papperen kan vi inte publicera en rad. Skulder, en båt och en lägenhet bevisar att han fick pengar, inte varifrån eller för vad.|그럼 왜 하필 지금 왔어요? 이 서류로는 한 줄도 못 내요. 빚, 배, 아파트는 그가 돈을 받았다는 걸 증명하지, 어디서, 무엇 때문에 받았는지는 아니에요.
+Sofia|B2|Varför kommer du just nu, då? Med de här papperen kan vi inte publicera en rad. Skulder, en båt och en lägenhet bevisar att han fick pengar, inte varifrån eller för vad.|그럼 왜 하필 지금 왔어? 이 서류로는 한 줄도 못 내. 빚, 배, 아파트는 그가 돈을 받았다는 걸 증명하지, 어디서, 무엇 때문에 받았는지는 아니야.
 Viktor|B2|Precis. Papperen säger att han ljög och att någon betalade honom. De säger ingenting om att han pratar med Kungen i dag, och för det behöver jag dig.|바로 그거야. 서류는 그가 거짓말을 했고 누가 그에게 돈을 줬다는 것까지만 말해. 그가 지금 Kungen 쪽이랑 얘기한다는 건 아무것도 말해 주지 않아. 그러려면 네가 필요해.
-Sofia|B2|I våras gjorde vi det med båtar. Tre versioner, tre personer, och vi väntade på att en av dem skulle dyka upp. Den här gången behöver vi en människa som inte finns.|올봄엔 배로 했었죠. 버전 셋, 사람 셋, 그리고 그중 하나가 나타나길 기다렸어요. 이번엔 존재하지 않는 사람이 하나 필요해요.
+Sofia|B2|I våras gjorde vi det med båtar. Tre versioner, tre personer, och vi väntade på att en av dem skulle dyka upp. Den här gången behöver vi en människa som inte finns.|올봄엔 배로 했었지. 버전 셋, 사람 셋, 그리고 그중 하나가 나타나길 기다렸어. 이번엔 존재하지 않는 사람이 하나 필요해.
 Viktor|A1|En kanariefågel. Igen.|카나리아. 또.
-Sofia|A2|Bevisa det, då. Tillsammans.|그럼 증명해요. 같이.
+Sofia|A2|Bevisa det, då. Tillsammans.|그럼 증명해. 같이.
 # 장면 2 — 수요일 오전 6시 50분, 문을 잠근 Källaren (아직 켜지지 않은 모니터들, 라르스의 만년필, 손으로 그린 세 칸짜리 표, 빈 갈색 봉투)
 Lars|B1|Klockan är tio i sju och vi sitter i källaren med dörren låst. Jag antar att det här är något jag inte vill höra.|7시 10분 전에 문 잠근 지하실이라. 제가 듣고 싶지 않은 얘기겠군요.
 Sofia|B2|Viktor har gett mig skäl att tro att läckan sitter på desken, och att den har suttit där sedan 2019. Du får läsa papperen, men namnet säger vi högt bara en gång, här.|빅토르가 유출원이 데스크에 있다고, 그것도 2019년부터 있었다고 믿을 근거를 줬어요. 서류는 읽으셔도 돼요. 하지만 이름은 여기서 딱 한 번만 소리 내 말해요.
@@ -59,11 +59,11 @@ Lars|A1|Och var bor systern?|그럼 언니는 어디 살죠?
 Viktor|B1|Det beror på vem som frågar. Varje misstänkt får en egen version, så att vi vet var läckan sitter.|누가 묻느냐에 달렸죠. 용의자마다 각자의 버전을 받아요. 그래야 유출이 어디서 나는지 알 수 있으니까요.
 Lars|A2|Hur många misstänkta?|용의자가 몇 명입니까?
 Viktor|B1|Tre. Fredrik får Bagarmossen, tredje våningen. Agnes får Hagsätra, andra våningen. Noah får Tensta, femte våningen. Samma historia, samma ord, bara adressen skiljer.|셋이요. 프레드릭은 바가르모센 3층. 아그네스는 하그세트라 2층. 노아는 텐스타 5층. 같은 이야기, 같은 단어, 주소만 달라요.
-Sofia|B2|Noah? Han sitter avstängd för att vi misstänkte honom på för lite. Och nu ska vi ljuga för honom också?|노아요? 그 애는 우리가 너무 얄팍한 근거로 의심해서 정직당해 있어요. 그런데 이제 그 애한테 거짓말까지 하자고요?
+Sofia|B2|Noah? Han sitter avstängd för att vi misstänkte honom på för lösa grunder. Och nu ska vi ljuga för honom också?|노아? 그 애는 우리가 너무 얄팍한 근거로 의심해서 정직당해 있어. 그런데 이제 그 애한테 거짓말까지 하자고?
 Viktor|B2|Henriks anteckningsbok friar honom för mig, men där står Elias efternamn, och den får aldrig visas för någon. Om Noah inte får en version kommer Fredrik att säga att vi aldrig prövade honom, och Hedvigs rapport kommer att säga samma sak.|헨릭의 수첩은 나한텐 노아의 결백을 증명해 줘. 근데 거기엔 엘리아스의 성이 적혀 있어서 누구한테도 보여 줄 수 없어. 노아가 버전을 받지 않으면, 프레드릭은 우리가 노아는 시험도 안 해 봤다고 할 거고, 헤드비그 보고서에도 똑같이 남을 거야.
-Sofia|B1|Så vi friar honom genom att lura honom.|그러니까 그 애를 속여서 그 애 누명을 벗기자는 거네요.
+Sofia|B1|Så vi friar honom genom att lura honom.|그러니까 그 애를 속여서 그 애 누명을 벗기자는 거네.
 Viktor|A2|Ja. Jag tycker inte heller om det.|응. 나도 마음에 안 들어.
-Sofia|B2|Då gör vi det. Men kom ihåg att jag sa ja, Viktor. När han får veta är jag lika skyldig som du.|그럼 해요. 하지만 내가 그러자고 했다는 거 기억해요, 빅토르. 그 애가 알게 되면 나도 당신만큼 책임이 있는 거예요.
+Sofia|B2|Då gör vi det. Men kom ihåg att jag sa ja, Viktor. När han får veta är jag lika skyldig som du.|그럼 해. 하지만 내가 그러자고 했다는 거 기억해, 빅토르. 그 애가 알게 되면 나도 너만큼 책임이 있는 거야.
 Lars|B1|Ett villkor före allt annat. Ingenting av det här får någonsin publiceras. Skriv det på papper, och skriv under.|무엇보다 먼저 조건 하나. 이 중 어떤 것도 절대 보도돼선 안 됩니다. 종이에 쓰고, 서명하세요.
 Sofia|B2|Vi skapar en källa som inte finns för att skydda alla som faktiskt finns – jag hoppas att det räcker som försvar.|우리는 실제로 존재하는 모든 사람을 지키려고 존재하지 않는 취재원을 만드는 거예요 — 그게 변명으로 충분하길 바랄 뿐이에요.
 Viktor|A1|Jag skriver under också. Här.|나도 서명할게. 여기.
@@ -78,8 +78,8 @@ Maria|B2|Lastkajen. Tre lägenheter i trappuppgångar med stambyte, där hyresg�
 Sofia|B2|Vi lägger ut ett bete, och den som nappar kan vara femton år. Hur skiljer sig det från att locka fram ett brott?|우리가 미끼를 놓는 거고, 그걸 무는 애는 열다섯 살일 수도 있어요. 그게 범죄를 끌어내는 거랑 뭐가 달라요?
 Maria|B2|Polisen får inte provocera fram brott, så jag har inte hittat på någonting av det här – det har ni. Jag vet bara att tre adresser kan bli angripna, och då är det min plikt att skydda dem. Vi vaktar. Vi lockar inte.|경찰은 범죄를 유발해선 안 돼요. 그래서 이건 제가 꾸민 게 하나도 없어요 — 그쪽이 꾸민 거죠. 저는 주소 세 곳이 공격당할 수 있다는 것만 알고, 그럼 그곳을 지키는 게 제 의무예요. 우린 지키기만 해요. 꾀어내지 않아요.
 Viktor|A2|Och vilken adress som hör till vem?|그럼 어느 주소가 누구 건지는?
-Maria|B1|Det vill jag inte veta förrän det är över. Då kan ingen säga att polisen valde ut någon, och Säpo får läsa min rapport efteråt, som alla andra.|끝날 때까지 알고 싶지 않아요. 그래야 경찰이 누굴 골랐다는 말이 안 나오죠. 그리고 Säpo도 나중에 다른 사람들처럼 제 보고서를 읽게 될 거예요.
-Viktor|A2|Tabellen. Handskriven. En enda kopia.|표예요. 손으로 쓴 거. 사본은 이거 하나뿐이고.
+Maria|B1|Det vill jag inte veta förrän det är över. Då kan ingen säga att polisen valde ut någon, och Säpo får läsa min rapport efteråt, som alla andra.|끝날 때까지 알고 싶지 않아. 그래야 경찰이 누굴 골랐다는 말이 안 나오지. 그리고 Säpo도 나중에 다른 사람들처럼 내 보고서를 읽게 될 거야.
+Viktor|A2|Tabellen. Handskriven. En enda kopia.|표야. 손으로 쓴 거. 사본은 이거 하나뿐이고.
 Sofia|B2|Om Hagsätra och Tensta förblir tysta öppnas det här kuvertet aldrig utanför det här rummet. Då har två oskyldiga aldrig ens funnits i en polisanteckning.|하그세트라와 텐스타가 조용하면, 이 봉투는 이 방 밖에서 절대 열리지 않아요. 그럼 결백한 두 사람은 경찰 메모 한 줄에도 존재한 적이 없게 되는 거예요.
 # 장면 3 — 수요일, 흘리기 세 번: 오전 10시 40분 3층 커피 머신 앞 → 밤 10시 10분 정문 옆 흡연 구석의 바람 → 밤 10시 40분 주차장 빅토르의 차 안, 노아와의 통화
 Fredrik|A2|Viktor! Du ser ut som om du har sovit i bilen.|빅토르! 차에서 잔 사람 같네.
@@ -94,7 +94,7 @@ Fredrik|A1|Vilken adress?|어느 주소?
 Viktor|A2|Hon bor på tredje våningen i Bagarmossen. Hos sin syster, från i morgon kväll.|바가르모센 3층에 있어. 언니 집에. 내일 밤부터.
 Fredrik|B1|Skicka underlaget till mig, så attesterar jag direkt. Ska inte Sofia veta om det här?|증빙 보내, 바로 결재할게. 소피아는 알아야 하지 않아?
 Viktor|A1|Sofia vet. Ingen annan.|소피아는 알아. 다른 사람은 몰라.
-Fredrik|B1|Bra. Och Viktor, ett vittne till en vuxen man är guld värt. Säg till så fort vi kan köra.|좋아. 그리고 빅토르, 어른 남자를 본 목격자는 금값이야. 낼 수 있게 되면 바로 말해.
+Fredrik|B1|Bra. Och Viktor, ett vittne som har sett en vuxen man är guld värt. Säg till så fort vi kan köra.|좋아. 그리고 빅토르, 어른 남자를 본 목격자는 금값이야. 낼 수 있게 되면 바로 말해.
 Viktor|A1|När hon är trygg.|그녀가 안전해지면.
 Agnes|A2|Du röker inte, Viktor. Vad gör du här ute i blåsten?|너 담배 안 피우잖아, 빅토르. 이 바람 속에 밖에서 뭐 해?
 Viktor|A2|Jag letade efter dig. Desken har öron.|너 찾고 있었어. 데스크엔 귀가 많아서.
@@ -125,9 +125,9 @@ Maria|B1|Två i varje trappuppgång, en bil på varje gata, och räddningstjäns
 Radio|A2|Tensta här. Lugnt. Två hundar och en man med matkasse.|텐스타. 이상 없음. 개 두 마리, 장바구니 든 남자 하나.
 Sofia|B1|Kuvertet ligger i min innerficka. Det känns som om det väger ett kilo.|봉투는 제 안주머니에 있어요. 1킬로는 나가는 것 같네요.
 Maria|B1|Låt det ligga. Och torka inte rutorna. En immig bil ser ut som ett par som grälar, inte som polisen.|그냥 두세요. 그리고 유리 닦지 마세요. 김 서린 차는 경찰이 아니라 싸우는 커플처럼 보이거든요.
-Sofia|B2|Vi har grälat i tre dagar. Agnes frågade dig rakt ut om det var ett test, och du ljög henne i ansiktet – och det var jag som bad dig göra det.|우리 사흘째 싸우고 있죠. 아그네스가 테스트냐고 대놓고 물었는데, 당신은 얼굴을 보면서 거짓말을 했어요 — 그렇게 하라고 한 게 나였고요.
+Sofia|B2|Vi har grälat i tre dagar. Agnes frågade dig rakt ut om det var ett test, och du ljög henne i ansiktet – och det var jag som bad dig göra det.|우린 사흘째 싸우는 중이야. 아그네스가 테스트냐고 대놓고 물었는데, 넌 얼굴을 보면서 거짓말을 했어 — 그렇게 하라고 한 게 나였고.
 Viktor|B2|Och Noah lät gladare i telefon än han har gjort på hela hösten. En fälla gör ont även på dem som aldrig går i den.|그리고 노아는 전화로 올가을 들어 제일 기쁜 목소리였어. 함정은 거기 걸리지 않는 사람한테도 상처를 줘.
-Sofia|B1|Jag har redan skrivit två brev, ett till var och en av dem. Precis som i våras: innan jag vet om de behövs.|편지 두 통을 벌써 써 놨어요. 한 사람에 한 통씩. 봄이랑 똑같이, 필요한지 알기 전에.
+Sofia|B1|Jag har redan skrivit två brev, ett till var och en av dem. Precis som i våras: innan jag vet om de behövs.|편지 두 통을 벌써 써 놨어. 한 사람에 한 통씩. 봄이랑 똑같이, 필요한지 알기 전에.
 Viktor|B1|Vänta. Ett sms från en kollega som läser kanalerna åt mig.|잠깐. 나 대신 채널을 읽어 주는 동료한테서 문자 왔어.
 Maria|B1|Säg inte vem. Jag får inte fråga efter era källor, och jag tänker inte göra det.|누군지 말하지 마. 난 너희 취재원을 물어선 안 되고, 물을 생각도 없어.
 Viktor|B1|”Inget om Tensta. Men 21.14 kom det här i en öppen kanal: söder, torsdag natt, en dörr, bensin ingår, snabba para.”|"텐스타 얘긴 없어요. 근데 21시 14분에 공개 채널에 이게 올라왔어요. 남쪽, 목요일 밤, 문 하나, 기름 포함, 빠른 돈."
@@ -136,23 +136,23 @@ Maria|A2|Någon har nappat på kroken.|누군가 미끼를 물었네요.
 Viktor|A2|Men vi vet inte vilken krok.|근데 어느 미끼인지는 몰라.
 Maria|B1|Alla enheter, lyssna: möjligt uppdrag i söder i natt. Bagarmossen och Hagsätra, skärp er. Tensta, ni stannar där ni är.|전 대원, 잘 들어. 오늘 밤 남쪽에서 일감 가능성 있음. 바가르모센, 하그세트라, 긴장해. 텐스타는 현 위치 유지.
 Radio|A1|Uppfattat.|알았다.
-Sofia|A2|Norr är tyst, alltså.|그러니까 북쪽은 조용하네요.
+Sofia|A2|Norr är tyst, alltså.|그러니까 북쪽은 조용하네.
 Viktor|A1|Ja. Norr är tyst.|응. 북쪽은 조용해.
 Maria|B1|Jag hörde inte det där. Och jag vill inte förstå det heller.|난 그 말 못 들었어요. 그리고 알아듣고 싶지도 않고요.
 Viktor|A1|Ett sms till. Från Fredrik.|문자 하나 더. 프레드릭이야.
-Sofia|A1|Läs högt.|소리 내서 읽어요.
+Sofia|A1|Läs högt.|소리 내서 읽어.
 Viktor|B1|”Taxin till i kväll är attesterad. Kom din källa fram ordentligt? /F”|"오늘 밤 택시 결재했어. 네 취재원 무사히 도착했어? /F"
-Sofia|B1|Han frågar efter henne. Klockan kvart över tio en torsdagskväll.|그녀 안부를 묻네요. 목요일 밤 10시 15분에.
+Sofia|B1|Han frågar efter henne. Klockan kvart över tio en torsdagskväll.|그녀 안부를 묻네. 목요일 밤 10시 15분에.
 Viktor|B1|Han frågar alltid. Det är hans jobb att fråga, och han har attesterat tusen taxiresor.|그는 늘 물어. 묻는 게 그 사람 일이고, 택시 결재를 천 번은 했어.
-Sofia|B2|Du försvarar honom, efter allt du lade på mitt köksbord i tisdags.|그를 변호하네요. 화요일에 내 식탁 위에 그 모든 걸 늘어놓고 나서.
+Sofia|B2|Du försvarar honom, efter allt du lade på mitt köksbord i tisdags.|그를 변호하네. 화요일에 내 식탁 위에 그 모든 걸 늘어놓고 나서.
 Viktor|B2|Jag försvarar inte honom. Jag försvarar skillnaden mellan det vi tror och det vi kan bevisa, och den skillnaden är det du som har lärt mig.|그를 변호하는 게 아니야. 우리가 믿는 것과 증명할 수 있는 것 사이의 차이를 지키는 거야. 그 차이를 가르쳐 준 게 너고.
 Maria|B2|Jag har tänkt på brottsprovokation hela dagen. Om någon kommer i natt är det inte för att polisen bad honom komma, men det är inte heller hela sanningen.|하루 종일 함정수사 생각을 했어요. 오늘 밤 누가 온다면 경찰이 오라고 해서 오는 건 아니에요. 하지만 그게 진실의 전부도 아니죠.
 Sofia|B2|Nej. Den som kommer kan vara femton år och tro att han tjänar ihop till en moped, och det priset fick jag aldrig in i något papper med Lars.|아니죠. 오는 애는 열다섯 살일 수도 있고, 오토바이 살 돈을 번다고 생각할지도 몰라요. 그 대가는 라르스와 쓴 어떤 종이에도 넣지 못했어요.
 Viktor|B1|Han hade fått ett jobb ändå, nästa vecka eller nästa månad, mot en dörr där någon faktiskt sover.|그 애는 어차피 일감을 받았을 거야. 다음 주든 다음 달이든, 누군가 정말로 자고 있는 집 문 앞으로.
-Sofia|A2|Det är sant. Det gör det inte lättare.|맞아요. 그렇다고 쉬워지진 않네요.
+Sofia|A2|Det är sant. Det gör det inte lättare.|맞아. 그렇다고 쉬워지진 않네.
 Radio|A2|Hagsätra. Fortfarande lugnt. Någon röker på en balkong mittemot.|하그세트라. 여전히 이상 없음. 맞은편 발코니에서 누가 담배 피움.
 Viktor|A2|Ett sms till. Katten hälsar, står det, och i natt har hon inte hört någonting.|문자 또 왔어. 고양이가 안부 전한대. 그리고 오늘 밤엔 아무것도 못 들었대.
-Sofia|B2|Hon kommer att förlåta dig när hon får veta. Det är nästan det värsta.|사실을 알게 되면 당신을 용서할 거예요. 그게 거의 제일 끔찍한 부분이죠.
+Sofia|B2|Hon kommer att förlåta dig när hon får veta. Det är nästan det värsta.|사실을 알게 되면 그녀는 널 용서할 거야. 그게 거의 제일 끔찍한 부분이지.
 Radio|B1|Bagarmossen. Två personer kommer från tunnelbanan mot porten. Huvtröjor, och de bär på något tungt.|바가르모센. 두 명이 지하철역에서 입구 쪽으로 이동 중. 후드티, 뭔가 무거운 걸 들고 있음.
 Maria|A2|Ingen rör sig förrän jag säger till.|내가 말하기 전엔 아무도 움직이지 마.
 Radio|A2|De står vid porten nu. Det är dunkar. Det luktar bensin ända hit.|지금 입구 앞에 섰음. 통이다. 여기까지 기름 냄새가 남.
@@ -168,8 +168,8 @@ Sofia|A1|Fredriks.|프레드릭 거요.
 | `A2` | **Hon bor på tredje våningen i Bagarmossen.** | 바가르모센 3층에 살아요. | 층은 *på* + 서수 + *våningen*(한정형). 동네 이름 앞에는 *i*(*i Bagarmossen, i Tensta*). 스웨덴은 1층이 *bottenvåningen*이라 *första våningen*이 한국식 2층일 때가 많다 |
 | `B1` | **Varje misstänkt får en egen version, så att vi vet var läckan sitter.** | 용의자마다 각자의 버전을 받아요. 그래야 유출이 어디서 나는지 알 수 있죠. | *så att* + 평서문 어순 = 목적·결과("~하도록"). *var läckan sitter*는 간접의문문이라 주어 + 동사 순서. *sitta*는 '앉다'뿐 아니라 문제·원인이 '어디에 있다'는 뜻으로도 쓴다 |
 | `B2` | **Vi skapar en källa som inte finns för att skydda alla som faktiskt finns – jag hoppas att det räcker som försvar.** | 실제로 존재하는 모든 사람을 지키려고 존재하지 않는 취재원을 만드는 거예요 — 그게 변명으로 충분하길 바랄 뿐이에요. | *som inte finns* / *som faktiskt finns*의 대구. *för att* + 부정사 = 목적. *räcka som* + 명사 = '~로서 충분하다'. *försvar*는 '방어'이자 '정당화·변명' |
-| `B1` | **Du granskade en av mina chefer i en vecka utan att säga ett ord till mig?** | 내 간부 한 명을 일주일 동안, 나한테 한마디도 없이 조사했다고요? | 평서문 어순에 물음표 — 믿기지 않을 때 쓰는 되묻기. *utan att* + 부정사 = '~하지 않고'. 기간은 *i en vecka*(일주일 동안) |
-| `A2` | **Bevisa det, då. Tillsammans.** | 그럼 증명해요. 같이. | 명령문 끝의 *då*는 '그렇다면, 그럼' — 상대 말을 받아 조건을 거는 구어. 소피아의 신조("맞다는 것만으로는 부족해, 증명해야 해")가 한 단어로 줄었다 |
+| `B1` | **Du granskade en av mina chefer i en vecka utan att säga ett ord till mig?** | 내 간부 한 명을 일주일 동안, 나한테 한마디도 없이 조사했다고? | 평서문 어순에 물음표 — 믿기지 않을 때 쓰는 되묻기. *utan att* + 부정사 = '~하지 않고'. 기간은 *i en vecka*(일주일 동안) |
+| `A2` | **Bevisa det, då. Tillsammans.** | 그럼 증명해. 같이. | 명령문 끝의 *då*는 '그렇다면, 그럼' — 상대 말을 받아 조건을 거는 구어. 소피아의 신조("맞다는 것만으로는 부족해, 증명해야 해")가 한 단어로 줄었다 |
 | 구어 | **nappa på kroken** | 미끼를 물다 | 낚시에서 온 말. *napp*는 물고기가 미끼를 무는 것. 마리아: *"Någon har nappat på kroken."* 빅토르의 대꾸 *"Men vi vet inte vilken krok."*는 함정이 세 개라서 가능한 말장난 |
 | 보안·법 | **brottsprovokation** | 범죄 유발형 함정수사 | 스웨덴에서 경찰이 범죄를 부추기거나 꾸며 내는 것은 허용되지 않고, 그렇게 얻은 증거는 재판에서 문제가 된다. 그래서 이번 작전에서 미끼를 놓은 것은 신문사이고, 경찰은 위협받을 수 있는 세 주소를 *지키기만* 한다 |
 | 보안·법 | **spärrord** | 금칙어 | 편집 시스템에 등록해 두면 그 단어가 든 기사는 자동으로 멈추고 지정된 사람에게만 알림이 간다. 3부 12화와 같은 장치 — 가짜 정보가 실수로라도 지면에 나가지 않게 하는 안전핀 |

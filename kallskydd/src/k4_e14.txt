@@ -16,7 +16,7 @@ Seo-yeon|A2|하은아, 손 씻어. Maten är klar. Jordgubbar sen. Varsågoda.|(
 Ji-ho|B1|Seo-yeon har gjort allt själv. Sill, färskpotatis, gräddfil med gräslök – och kimchi bredvid sillen, precis som förra året.|서연이가 전부 혼자 했어요. 청어, 햇감자, 차이브 넣은 사워크림. 그리고 작년이랑 똑같이 청어 옆에 김치.
 Alva|A2|Kimchi och sill? Okej… Oj. Det är faktiskt jättegott!|김치랑 청어? 알았어요… 와. 진짜 완전 맛있다!
 Ji-ho|B2|Svenskarna säger att man ska ta seden dit man kommer, så vi äter sill. Men den som flyttar halvvägs runt jorden har väl rätt att ta med sig lite av sin egen sed också.|스웨덴 사람들은 가는 곳의 풍습을 따르라고 하잖아요. 그래서 우린 청어를 먹어요. 그래도 지구 반 바퀴를 건너온 사람이면 자기 풍습도 조금은 들고 올 권리가 있겠죠.
-Viktor|B1|진짜. Det är nog den godaste midsommarlunch jag har ätit, och jag har ätit många sura sillar i Norrköping.|(한국어로) 진짜. 제가 먹어 본 미드섬머 점심 중에 아마 제일 맛있어요. 노르셰핑에서 신 청어를 꽤 많이 먹었는데도요.
+Viktor|B1|진짜. Det är nog den godaste midsommarlunchen jag har ätit, och jag har ätit många sura sillar i Norrköping.|(한국어로) 진짜. 제가 먹어 본 미드섬머 점심 중에 아마 제일 맛있어요. 노르셰핑에서 신 청어를 꽤 많이 먹었는데도요.
 Ji-ho|A2|형, ta mer potatis. Du är för smal.|형, 감자 더 드세요. 너무 말랐어요.
 Alva|A1|Vad sa du? ”Hyung”?|뭐라고 했어요? "형"?
 Ji-ho|B1|”Hyung” säger en yngre man till en äldre man som står honom nära. Som en storebror. Hyun-woo säger det till mig, och nu säger jag det till din pappa.|"형"은 어린 남자가 가까운 나이 많은 남자한테 하는 말이에요. 큰형 같은 거요. 현우가 저를 그렇게 부르고, 이제 제가 알바 아빠를 그렇게 불러요.
@@ -53,7 +53,7 @@ Viktor|B2|Det är måndagens artikel. Alla som pekas ut ska hinna svara innan vi
 Alva|A2|Varför gör du alltid allt själv, pappa?|아빠는 왜 맨날 다 혼자 해?
 Viktor|B2|Jag gör inte allt själv. Hesa kör, Amira räknar, Noah letar och Sofia bestämmer – utan dem skulle det inte finnas någon artikel att vänta på.|다 혼자 하는 거 아니야. 헤사는 운전하고, 아미라는 계산하고, 노아는 찾고, 소피아는 결정해. 그 사람들 없으면 기다릴 기사도 없어.
 Alva|B2|Men du bär det själv. Du blir tyst och tittar rakt fram, precis som mamma säger att du gjorde när jag var liten. Jag är sexton nu, pappa. Jag märker sånt.|근데 짊어지는 건 아빠 혼자잖아. 말 없어지고 앞만 보고. 엄마 말로는 나 어렸을 때도 딱 그랬대. 나 이제 열여섯이야, 아빠. 그런 거 다 알아.
-Viktor|B2|Jag vet att du märker det. Och jag vet att det inte blir lättare av att jag låtsas att du inte gör det.|네가 안다는 거 알아. 그리고 네가 모르는 척 내가 연기한다고 해서 뭐가 쉬워지지 않는다는 것도 알아.
+Viktor|B2|Jag vet att du märker det. Och jag vet att det inte blir lättare av att jag låtsas att du inte gör det.|네가 안다는 거 알아. 그리고 네가 모른다고 내가 시치미 뗀다고 해서 뭐가 쉬워지지 않는다는 것도 알아.
 Alva|B1|Mamma sa att jag skulle ringa henne om något kändes konstigt. Hon sa det två gånger på Arlanda.|엄마가 뭔가 이상하면 전화하라고 했어. 아를란다에서 두 번이나.
 Viktor|B2|Mamma har all rätt att vara orolig, och det har hon haft sedan du var tio. Men i dag ska vi bara äta, köra och titta på solen, som om ingenting annat fanns.|엄마는 걱정할 만해. 네가 열 살 때부터 그랬지. 그래도 오늘은 그냥 먹고, 달리고, 해 구경만 하자. 다른 건 아무것도 없는 것처럼.
 Alva|A1|Lovar du?|약속해?
@@ -169,7 +169,7 @@ Ylva|B1|Skriv det. Men skriv det med oss, inte om oss.|써. 하지만 우리에 
 | `A2` | **Vi väntar. Här har renarna företräde.** | 기다리자. 여기선 순록이 우선이야. | *ha företräde* = 우선권이 있다(교통에서는 '통행 우선권'). *renarna*는 *en ren – renen – renar – renarna*. 노를란드 도로에서 순록 떼를 만나면 차를 세우고 지나가길 기다리는 것이 기본 예절이다 |
 | `B1` | **Ministern vill inte ställa upp på en intervju, men vi har gett honom chansen.** | 장관은 인터뷰에 응하지 않겠대. 그래도 우린 그에게 기회를 줬어. | *ställa upp på något* = ~에 응하다, 참여하다(관용적 분리동사). *har gett* — *ge – gav – gett/givit*의 현재완료. 반론권의 핵심은 '대답했느냐'가 아니라 '기회를 줬느냐'다 |
 | `B2` | **Frågan är inte bara vad som är sant, utan vems röst som får bära berättelsen.** | 문제는 무엇이 사실이냐만이 아니라, 누구의 목소리가 이야기를 짊어지느냐야. | *inte bara … utan (också)* = ~뿐 아니라 ~도. 간접의문문에서 주어를 묻는 *vad*·*vems röst* 뒤에는 *som*이 필요하다(*vad som är sant*, *vems röst som får*). *vems* = 누구의(*vem*의 소유격) |
-| `B1` | **Du får skriva att vi säger nej. Men skriv också varför, med våra ord.** | 우리가 반대한다고 써도 돼요. 하지만 이유도 써요, 우리 말로. | *få* + 동사 원형 = ~해도 된다(허락). 명령형 *skriv*(*skriva*). *med våra ord* = 우리 말로 — *med egna ord*(자기 말로)도 자주 쓴다. 5화의 "배경화면" 대사가 이 문장으로 바뀐다 |
+| `B1` | **Du får skriva att vi säger nej. Men skriv också varför, med våra ord.** | 우리가 반대한다고 써도 돼. 하지만 이유도 써, 우리 말로. | *få* + 동사 원형 = ~해도 된다(허락). 명령형 *skriv*(*skriva*). *med våra ord* = 우리 말로 — *med egna ord*(자기 말로)도 자주 쓴다. 5화의 "배경화면" 대사가 이 문장으로 바뀐다 |
 | 관용구 | **ta seden dit man kommer** | 가는 곳의 풍습을 따르다 | 직역은 "가는 곳에서 풍습을 취하라" — 우리말 "로마에 가면 로마법을 따르라". 지호네는 청어를 먹으면서 김치를 곁들인다. 이 말은 '나를 지우라'가 아니라 '그곳을 존중하라'는 뜻이고, 윌바의 마을에서는 "먼저 묻는 것"이 그 풍습이다 |
 | 법·언론 | **genmäle** | 반론문 | 보도에서 비판받거나 잘못 그려졌다고 여기는 사람이 같은 매체에, 되도록 같은 자리에 싣는 자기 글. 스웨덴 언론윤리 규칙(*publicitetsregler*)은 정당한 *genmäle*를 실어 주라고 요구한다. 법적 강제(정정 보도 소송)와 달리 언론의 자율 규범이다. 보도 *전*의 반론 기회(*bemötande*)와 보도 *후*의 반론문은 서로 다른 단계다 |
 

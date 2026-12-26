@@ -12,9 +12,9 @@ Amira|B2|Det spelar nästan ingen roll. Inget block har egen majoritet, och efte
 Noah|A2|Så vem blir statsminister?|그럼 누가 총리가 돼요?
 Viktor|A1|Ingen. Än.|아무도. 아직은.
 Amira|B2|Nu börjar regeringsbildningen på riktigt. Den nya talmannen väljs den tjugoåttonde, och sedan kan sonderingarna ta veckor, kanske månader, innan någon vågar gå till omröstning.|이제 정부 구성이 진짜 시작이야. 새 국회의장이 28일에 뽑히고, 그다음 의사 타진이 몇 주, 어쩌면 몇 달 걸릴 수도 있어. 누가 감히 표결까지 가 보기 전에.
-Noah|A2|Vänta. Hemlandspartiet har skickat ett pressmeddelande. Nyss.|잠깐만요. 헴란드스파르티에트가 보도자료를 냈어요. 방금요.
+Noah|A2|Vänta. Hemlandspartiet har skickat ett pressmeddelande. Nyss.|잠깐만요. Hemlandspartiet가 보도자료를 냈어요. 방금요.
 Viktor|A1|Läs.|읽어 봐.
-Noah|B1|”Partiet har i dag avslutat anställningen för vår kommunikationschef. Det Stockholmsposten har beskrivit är en enskild medarbetares agerande.”|"당은 오늘 커뮤니케이션 책임자와의 고용 관계를 종료했습니다. 스톡홀름스포스텐이 묘사한 것은 직원 한 명의 개인적 행동입니다."
+Noah|B1|”Partiet har i dag avslutat anställningen för vår kommunikationschef. Det Stockholmsposten har beskrivit är en enskild medarbetares agerande.”|"당은 오늘 커뮤니케이션 책임자와의 고용 관계를 종료했습니다. Stockholmsposten이 묘사한 것은 직원 한 명의 개인적 행동입니다."
 Amira|A2|Partiet sparkade Theo i morse. Och de skriver inte ens hans namn.|당이 오늘 아침 테오를 잘랐네. 이름조차 안 썼어.
 Viktor|B2|En enskild medarbetare som ensam skulle ha styrt fyrahundra konton, ett kontor utan skylt och en budget som ingen utanför huset någonsin har sett.|혼자서 계정 400개와 간판 없는 사무실, 그리고 바깥 사람은 아무도 본 적 없는 예산을 굴렸다는 '직원 한 명'이라.
 Amira|B1|Fyrahundra var det. Jag körde programmet igen i natt, och trehundratolv av dem lever fortfarande.|400개였지. 어젯밤에 프로그램을 다시 돌렸는데, 그중 312개가 아직 살아 있어.
@@ -22,7 +22,7 @@ Noah|B1|Lever? De har inte postat ett enda inlägg sedan valnatten, det kollade 
 Amira|B2|De har bytt namn, profilbild och beskrivning sedan i söndags, men det är samma konton med samma skapelsedatum och samma följare. Någon har gett dem nya kläder och låtit dem sova vidare.|일요일 이후로 이름, 프로필 사진, 소개 글을 다 바꿨어. 그런데 생성일도 팔로워도 똑같은 같은 계정들이야. 누가 새 옷을 입혀 놓고 계속 재우고 있는 거지.
 Viktor|A1|Vem gav dem kläderna?|누가 옷을 입혀 줬는데?
 Amira|B2|Det vet jag inte än. Men partiets nya officiella kanaler är det inte, och ingen av ändringarna har gjorts från en adress som jag känner igen.|그건 아직 몰라. 근데 당의 새 공식 채널은 아니야. 그리고 바뀐 것 중 어느 것도 내가 아는 주소에서 한 게 아니야.
-Fredrik|B1|God morgon, källaren. Desken vill ha tre saker före lunch: slutresultatet, en förklaring om regeringsbildningen och Theo Malm.|좋은 아침, 지하실. 데스크가 점심 전에 세 개를 원해. 최종 결과, 정부 구성 해설, 그리고 테오 말름.
+Fredrik|B1|God morgon, Källaren. Desken vill ha tre saker före lunch: slutresultatet, en förklaring om regeringsbildningen och Theo Malm.|좋은 아침, 지하실. 데스크가 점심 전에 세 개를 원해. 최종 결과, 정부 구성 해설, 그리고 테오 말름.
 Viktor|A2|Theo tar jag. Bara pengarna.|테오는 내가 맡을게. 돈 쪽만.
 Sofia|B2|Pengarna, ja, men varken kontona eller filmen. Du är fortfarande målsägande, Viktor, och det ändras inte bara för att partiet har hittat en syndabock.|돈은 돼. 하지만 계정도 영상도 안 돼. 넌 여전히 피해 당사자야, 빅토르. 당이 희생양을 찾았다고 그게 바뀌지는 않아.
 Fredrik|B1|Hesa åker till Sankt Eriksgatan redan nu. Om Theo bär ut en låda genom porten vill vi ha den bilden.|헤사는 지금 바로 상트 에릭스가탄으로 가. 테오가 현관으로 박스를 들고 나오면 그 사진을 원해.
@@ -69,14 +69,14 @@ Henrik|B1|Han bar lådan som en karl som vet att den är tom. Och Ida stod kvar 
 Viktor|B2|Ja. Att offra en kommunikationschef är billigt om man får behålla både strukturen och inflytandet.|응. 커뮤니케이션 책임자 하나 희생하는 건 싸게 먹히지. 구조랑 영향력을 둘 다 지킬 수 있다면.
 # 장면 3 — 9월 23일 수요일 오후 3시 20분, 소피아의 유리방 (빅토르의 업무용 휴대폰에 뜬 모르는 번호, 스피커폰, 아미라가 들고 온 9월 9일 자 기사와 여백의 출처 칸)
 Sofia|A2|Din telefon, Viktor. Okänt nummer igen.|빅토르, 전화. 또 모르는 번호야.
-Viktor|B1|Tredje gången i dag. Om det är den jag tror ska hon inte behöva ringa en fjärde gång.|오늘 세 번째예요. 제가 생각하는 그 사람이라면, 네 번째까지 걸게 하면 안 되죠.
+Viktor|B1|Tredje gången i dag. Om det är den jag tror ska hon inte behöva ringa en fjärde gång.|오늘 세 번째야. 내가 생각하는 그 사람이라면, 네 번째까지 걸게 하면 안 되지.
 Jonna|A2|Det är jag. J. Förlåt att jag ringer, jag vet att vi sa brevlådan.|저예요. J. 전화해서 미안해요. 제보함으로만 하기로 한 거 아는데.
 Viktor|A2|Vilken telefon ringer du från?|어느 전화로 거는 거예요?
 Jonna|B1|Ett kontantkort från Pressbyrån. Jag köpte det i morse, och jag har inte ens slängt kartongen.|프레스뷔론에서 산 선불 유심이요. 오늘 아침에 샀는데, 포장도 아직 안 버렸어요.
 Viktor|B1|Bra. Min chef sitter bredvid mig, och hon har samma tystnadsplikt som jag. Får jag sätta på högtalaren?|좋아요. 제 상사가 옆에 있는데, 저랑 똑같은 비밀유지 의무가 있어요. 스피커로 돌려도 될까요?
 Jonna|A1|Okej. Ja.|네. 그래요.
 Sofia|A2|Jag heter Sofia. Ta den tid du behöver.|소피아예요. 천천히 말해요.
-Jonna|B1|De ringer alla som har slutat sedan i våras. Jag är nästa, jag vet att jag… förlåt, jag kan inte…|봄 이후로 그만둔 사람들한테 다 전화하고 있어요. 다음은 나예요, 알아요, 내가… 미안해요, 못 하겠…
+Jonna|B1|De ringer alla som har slutat sedan i våras. Jag är nästa, jag vet att jag… förlåt, jag kan inte…|봄 이후로 그만둔 사람들한테 다 전화하고 있어요. 다음은 저예요, 알아요, 제가… 미안해요, 못 하겠…
 Viktor|A1|Andas. Vem ringer?|숨 쉬어요. 누가 전화해요?
 Jonna|B2|En jurist från en konsultfirma, inte någon från partiet. Han kallar det avslutningssamtal och frågar om vi har pratat med media, och om vi kan skriva under en försäkran om att vi inte har gjort det. Annars kan partiet ”behöva pröva sekretessavtalet i domstol”, säger han.|컨설팅 회사 변호사요, 당 사람이 아니라. 퇴직 면담이라고 부르면서, 언론이랑 얘기했는지, 그런 적 없다는 확인서에 서명할 수 있는지 물어요. 안 그러면 당이 "비밀유지 계약을 법원에서 따져 봐야 할 수도 있다"고요.
 Viktor|A2|Har han ringt dig?|당신한테도 전화했어요?
@@ -87,14 +87,14 @@ Sofia|B2|De gissar. ”Källan är bränd” säger vi först när ett namn har 
 Viktor|B2|Jag vill kontrollera en sak innan vi lovar något mer, för ett löfte som vi inte kan hålla är värre än inget löfte alls. Kan du ringa igen om tjugo minuter, från samma kort?|더 약속하기 전에 확인할 게 하나 있어요. 지키지 못할 약속은 약속을 안 하느니만 못하거든요. 20분 뒤에 같은 유심으로 다시 전화해 줄 수 있어요?
 Jonna|A1|Tjugo minuter. Okej.|20분. 알겠어요.
 Sofia|B1|Amira! Ta med artikeln och marginalerna, och stäng dörren efter dig.|아미라! 기사랑 여백 출처 칸 가져와. 들어오면서 문 닫고.
-Amira|B2|Jag har dem här. Elva meningar har J som källa, och varenda en har en andra källa i marginalen: mina data för alla elva och Elins loggbok för fyra av dem. Det var precis därför vi bestämde det den åttonde.|여기 있어요. J가 출처인 문장이 열한 개인데, 하나도 빠짐없이 여백에 두 번째 출처가 있어요. 열한 개 전부 제 데이터, 그중 네 개는 엘린의 업무 일지까지요. 8일에 바로 그래서 그렇게 정한 거잖아요.
+Amira|B2|Jag har dem här. Elva meningar har J som källa, och varenda en har en andra källa i marginalen: mina data för alla elva och Elins loggbok för fyra av dem. Det var precis därför vi bestämde det den åttonde.|여기 있어. J가 출처인 문장이 열한 개인데, 하나도 빠짐없이 여백에 두 번째 출처가 있어. 열한 개 전부 내 데이터, 그중 네 개는 엘린의 업무 일지까지. 8일에 바로 그래서 그렇게 정한 거잖아.
 Sofia|B2|Så om vi tänker bort henne helt står varje mening kvar. Ingen kan läsa artikeln baklänges och hitta en människa.|그러니까 그 사람을 완전히 빼고 생각해도 모든 문장이 그대로 선다는 거네. 아무도 기사를 거꾸로 읽어서 사람 하나를 찾아낼 수 없어.
-Amira|B2|Och en sak till, eftersom Theo nämnde kortet. Kontona köper fortfarande annonser, och i plattformens annonsbibliotek står det sedan första september ”betalt av” ett bolag som varken finns i Bolagsverket eller i något annat register jag kommer åt.|그리고 하나 더요, 테오가 카드 얘기를 했으니까. 그 계정들이 아직 광고를 사는데, 플랫폼 광고 라이브러리에 9월 1일부터 '비용 지불' 칸에 법인등록청에도, 제가 접근할 수 있는 다른 어떤 등기에도 없는 회사가 적혀 있어요.
+Amira|B2|Och en sak till, eftersom Theo nämnde kortet. Kontona köper fortfarande annonser, och i plattformens annonsbibliotek står det sedan första september ”betalt av” ett bolag som varken finns i Bolagsverket eller i något annat register jag kommer åt.|그리고 하나 더, 테오가 카드 얘기를 했으니까. 그 계정들이 아직 광고를 사는데, 플랫폼 광고 라이브러리에 9월 1일부터 '비용 지불' 칸에 법인등록청에도, 내가 접근할 수 있는 다른 어떤 등기에도 없는 회사가 적혀 있어.
 Viktor|A2|Vad heter bolaget?|회사 이름이 뭐야?
 Amira|B1|Fyra bokstäver och en postbox i Tallinn. Jag säger inte vems det är förrän jag kan bevisa det, fan.|글자 네 개랑 탈린의 사서함 하나. 증명할 수 있을 때까지 누구 건지는 말 안 할 거야, 젠장.
 Sofia|A2|Telefonen. Det har gått tjugo minuter.|전화. 20분 지났어.
 Jonna|A2|Det är jag igen. Vad ska jag göra?|또 저예요. 저 어떻게 해야 돼요?
-Viktor|B1|Ingenting i dag. Du jobbar inte där längre, så du måste inte gå på något samtal, och du skriver inte under något utan en egen advokat.|오늘은 아무것도 하지 마요. 이제 거기 직원이 아니니까 면담에 갈 의무가 없어요. 그리고 당신 변호사 없이는 아무것도 서명하지 마요.
+Viktor|B1|Ingenting i dag. Du jobbar inte där längre, så du behöver inte gå på något samtal, och du skriver inte under något utan en egen advokat.|오늘은 아무것도 하지 마요. 이제 거기 직원이 아니니까 면담에 갈 의무가 없어요. 그리고 당신 변호사 없이는 아무것도 서명하지 마요.
 Jonna|A2|Kan ni betala en advokat?|변호사 비용은 대 줄 수 있어요?
 Sofia|B2|Nej, och det är för din skull. Om tidningen betalar din advokat finns det plötsligt ett spår mellan oss och dig. Lars kan ge dig namnet på någon som inte har med oss att göra.|아니요. 그게 당신을 위한 거예요. 신문사가 당신 변호사 비용을 내면 갑자기 우리와 당신 사이에 흔적이 생겨요. 라르스가 우리와 아무 상관 없는 사람 이름을 알려 줄 수 있어요.
 Jonna|A2|Och om de frågar er om mig?|그 사람들이 당신들한테 저에 대해 물으면요?
@@ -105,7 +105,7 @@ Viktor|A1|Bara J. Jag lovar.|J만요. 약속해요.
 Henrik|B1|Talmannen är vald, så nu kommer de ut på trappan för att bli fotograferade.|의장이 뽑혔으니, 이제들 사진 찍히러 계단으로 나온다.
 Viktor|A2|Ser du honom?|그 사람 보여?
 Henrik|B1|Tredje trappsteget, mellan två partisekreterare. Han är den ende utan namnbricka, och den ende som ingen behöver fråga vem han är.|계단 셋째 단, 사무총장 둘 사이. 명찰 없는 건 그 사람 하나고, 누군지 아무도 물을 필요가 없는 것도 그 사람 하나다.
-Viktor|B2|Kanal Sverige kallade honom ”informell rådgivare i regeringsförhandlingarna” i morse, men ingen på redaktionen kunde säga vem som har anlitat honom eller vem som betalar.|칸알 스베리예가 오늘 아침 그를 '정부 구성 협상의 비공식 자문'이라고 불렀어. 그런데 거기 편집국 누구도 누가 그를 썼는지, 누가 돈을 내는지는 말을 못 했어.
+Viktor|B2|Kanal Sverige kallade honom ”informell rådgivare i regeringsförhandlingarna” i morse, men ingen på redaktionen kunde säga vem som har anlitat honom eller vem som betalar.|Kanal Sverige가 오늘 아침 그를 '정부 구성 협상의 비공식 자문'이라고 불렀어. 그런데 거기 편집국 누구도 누가 그를 썼는지, 누가 돈을 내는지는 말을 못 했어.
 Ekwall|A2|Viktor! Och Hesa. Vilken fin dag för demokratin.|빅토르! 그리고 헤사. 민주주의에 참 좋은 날이군.
 Viktor|A2|Vem ger ni råd, herr Ekwall?|누구에게 조언하십니까, 에크발 씨?
 Ekwall|B2|Alla som frågar. Det kostar ingenting att lyssna på en gammal statssekreterare, och just nu behöver landet människor som kan prata med båda sidor utan att någon förlorar ansiktet.|묻는 사람 누구에게나. 늙은 전직 차관 말 듣는 데 돈 드는 거 아니지. 그리고 지금 이 나라엔 아무도 체면을 잃지 않게 양쪽과 말할 줄 아는 사람이 필요하거든.
@@ -144,7 +144,7 @@ Dejan|A2|Walla, len, de har börjat igen. Samma appar, samma para. Bara nya unga
 Viktor|A1|Sedan när?|언제부터?
 Dejan|B1|Sedan valet. Två av mina killar fick erbjudanden i söndags, på Telegram, från en kanal som inte fanns i augusti.|선거 끝나고부터. 우리 애들 둘이 일요일에 텔레그램으로 제안을 받았어. 8월엔 없던 채널에서.
 Viktor|A2|Får jag skriva?|적어도 돼?
-Dejan|B1|Skriv. Men inga namn, du vet. Skriver du fortfarande på papper, len? Det är ju tjugohundratjugosex.|적어. 근데 이름은 안 돼, 알지. 형은 아직도 종이에 써? 2026년이잖아.
+Dejan|B1|Skriv. Men inga namn, du vet. Skriver du fortfarande på papper, len? Det är ju tjugotjugosex.|적어. 근데 이름은 안 돼, 알지. 형은 아직도 종이에 써? 2026년이잖아.
 Viktor|B1|Papper kan inte hackas. Boken ligger öppen framför dig, så du ser själv vad jag skriver.|종이는 해킹이 안 돼. 수첩을 네 앞에 펼쳐 놨으니까 내가 뭘 쓰는지 직접 봐.
 Dejan|B1|”Söndag, två killar, ny kanal.” Okej. Skriv det här också: de betalar mer nu. Fem lax för att filma en polisbil, tjugo för att tända på den.|"일요일, 남자애 둘, 새 채널." 좋아. 이것도 적어. 이제 더 많이 줘. 경찰차 찍으면 5천, 불 지르면 2만.
 Viktor|A2|Filma? Varför ska de filma?|찍는다고? 왜 찍어야 하는데?
@@ -167,18 +167,18 @@ Mehmet|A2|Viktor! Kom tillbaka! Dejan… Dejan är skjuten!|빅토르 아저씨!
 |---|---|---|---|
 | `A1` | **Spring!** | 뛰어! / 도망쳐! | *springa*(뛰다)의 명령형. 명령형은 원형에서 끝의 -a를 뗀 꼴이다(*springa → spring*, *stänga → stäng*). 과거형 *sprang*, 완료형 *har sprungit*. 같은 화에 데얀의 *Stäng dörren.*(문 닫아)도 같은 규칙이다 |
 | `A2` | **Partiet sparkade Theo i morse.** | 당이 오늘 아침 테오를 잘랐다. | *sparka*는 원래 '발로 차다'이고 구어로 '해고하다'(= *avskeda*, 공문체는 *avsluta anställningen*). *i morse* = 오늘 아침(이미 지난 아침), *i morgon* = 내일과 헷갈리지 말 것. 보도자료는 같은 일을 *Partiet har i dag avslutat anställningen*이라고 쓴다 |
-| `A2` | **Val kommer och går. Vi stannar.** | 선거는 왔다 가는 거야. 우리는 남고. | *komma och gå* = 왔다 가다, 오고 가다(덧없음). *stanna* = 머무르다, 남다(*stanna kvar*). 에크발의 *vi*는 누구일까 — 빅토르는 그 한 글자를 되묻는다 |
+| `A2` | **Val kommer och går, Viktor. Vi stannar.** | 선거는 왔다 가는 거야, 빅토르. 우리는 남고. | *komma och gå* = 왔다 가다, 오고 가다(덧없음). *stanna* = 머무르다, 남다(*stanna kvar*). 에크발의 *vi*는 누구일까 — 빅토르는 그 한 글자를 되묻는다 |
 | `B1` | **Följ pengarna, så ser du vem som tjänar på att ingen litar på någon.** | 돈을 따라가 봐. 그럼 아무도 서로를 안 믿는 걸로 누가 이득을 보는지 보여. | 명령형 + *så* = '~해 봐, 그러면 ~'. *tjäna på något* = ~로 이득을 보다. 간접의문문 *vem som tjänar*에서 *vem*이 주어이므로 *som*이 붙는다. *ingen … någon* = 아무도 누구도 ~ 않다 |
-| `B1` | **Jag var en leverantör. Leverantörer byts ut.** | 난 납품업자였어. 납품업자는 교체되는 거고. | *byts ut*는 *byta ut*(교체하다)의 s-수동태 현재형. 행위자를 숨기는 수동태 — 누가 교체하는지는 말하지 않는다. 테오의 사무실에서 *leverantören*은 딥페이크를 보내 오던 정체불명의 쪽이었다 |
+| `B1` | **Jag var en leverantör, Viktor. Leverantörer byts ut.** | 난 납품업자였어, 빅토르. 납품업자는 교체되는 거고. | *byts ut*는 *byta ut*(교체하다)의 s-수동태 현재형. 행위자를 숨기는 수동태 — 누가 교체하는지는 말하지 않는다. 테오의 사무실에서 *leverantören*은 딥페이크를 보내 오던 정체불명의 쪽이었다 |
 | `B2` | **Att offra en kommunikationschef är billigt om man får behålla både strukturen och inflytandet.** | 커뮤니케이션 책임자 하나 희생하는 건 싸게 먹힌다, 구조와 영향력을 둘 다 지킬 수 있다면. | *att* + 원형이 주어가 되는 부정사 주어 구문. *både … och* = ~도 ~도. *få* + 원형은 여기서 '~하게 되다, ~할 수 있다'. 체스의 '희생'(*offer*)을 떠올리면 에크발 화법과 이어진다 |
 | 구어 | **bränd** | (취재원이) 탔다, 신분이 노출됐다 | *bränna*(태우다)의 과거분사. *Källan är bränd.* = 취재원이 탔다(정체가 드러났다). 기자·정보기관 말투로, 노출된 위장 신분이나 쓸 수 없게 된 연락선에도 쓴다(*ett bränt nummer*). 소피아의 기준: 이름이 실제로 새어 나갔을 때만 이 말을 쓴다 |
 | 미디어·정치 | **regeringsbildning** | 정부 구성 | *regering*(정부) + *bildning*(형성). 스웨덴에서는 국회의장(*talman*)이 정당 대표들과 의사 타진(*sonderingar*)을 한 뒤 총리 후보를 제안하고, 국회 과반이 반대하지 않으면 통과된다(소극적 의회주의). 블록 간 차이가 작을수록 이 과정이 길어지고, 무대 뒤의 '자문'이 힘을 얻는다 |
 
 ## 저널리즘·법 메모
-제보자 보호법(*meddelarskydd*)과 취재원 색출 금지(*efterforskningsförbud*)는 국가·지자체 같은 공공기관에서 일하는 사람을 지켜 준다 — 정당은 공공기관이 아니다. 그래서 Hemlandspartiet는 '퇴직 면담'이라는 이름으로 전 직원들을 하나씩 불러 확인서를 받으려 할 수 있고, 비밀유지 계약 위반을 민사로 다툴 수도 있다. 이때 요나를 지키는 것은 법이 아니라 기자의 *källskydd*, 즉 출판자유법(TF)이 기자와 발행책임자에게 지우는 침묵의 의무(*tystnadsplikt*)뿐이다. 실무적으로 두 가지가 중요하다. 첫째, 보도에서 익명 제보자의 진술은 다른 자료로 교차 확인된 곳에만 쓴다 — 그래야 제보자를 '빼고' 읽어도 기사가 서고, 기사를 거꾸로 읽어 사람을 찾아낼 수 없다. 둘째, 취재원에 대한 질문에는 누구에게나 똑같이 답한다. 한 사람에게만 "그 사람은 아니다"라고 말하는 순간, 말하지 않은 사람이 드러나기 때문이다. 신문사가 제보자의 변호사 비용을 대지 않는 것도 같은 이유다 — 돈은 흔적을 남긴다. 테오가 "이름을 걸고는" 말하지 않겠다고 한 내용은 인용하지 않고 확인할 실마리로만 남긴다.
+제보자 보호(*meddelarskydd*) 가운데 취재원 색출 금지(*efterforskningsförbud*)와 보복 금지는 국가·지자체 같은 공공기관에서 일하는 사람을 지켜 준다 — 정당은 공공기관이 아니다. 그래서 Hemlandspartiet는 '퇴직 면담'이라는 이름으로 전 직원들을 하나씩 불러 확인서를 받으려 할 수 있고, 비밀유지 계약 위반을 민사로 다툴 수도 있다. 이때 요나를 지키는 것은 법이 아니라 기자의 *källskydd*, 즉 출판자유법(TF)이 기자와 발행책임자에게 지우는 침묵의 의무(*tystnadsplikt*)뿐이다. 실무적으로 두 가지가 중요하다. 첫째, 보도에서 익명 제보자의 진술은 다른 자료로 교차 확인된 곳에만 쓴다 — 그래야 제보자를 '빼고' 읽어도 기사가 서고, 기사를 거꾸로 읽어 사람을 찾아낼 수 없다. 둘째, 취재원에 대한 질문에는 누구에게나 똑같이 답한다. 한 사람에게만 "그 사람은 아니다"라고 말하는 순간, 말하지 않은 사람이 드러나기 때문이다. 신문사가 제보자의 변호사 비용을 대지 않는 것도 같은 이유다 — 돈은 흔적을 남긴다. 테오가 "이름을 걸고는" 말하지 않겠다고 한 내용은 인용하지 않고 확인할 실마리로만 남긴다.
 
 ## 문화·현안 메모
-- **수요일 재집계(*onsdagsräkningen*)** — 스웨덴은 선거일 밤의 예비 집계 뒤, 그 주 수요일에 늦게 도착한 사전투표·해외 투표 등을 선거관리청(*Valmyndigheten*) 감독 아래 추가로 센다. 의석 한두 개가 이때 바뀌기도 해서, 박빙인 해에는 수요일까지 아무도 승리를 장담하지 못한다.
+- **수요일 재집계(*onsdagsräkningen*)** — 스웨덴은 선거일 밤의 예비 집계 뒤, 그 주 수요일에 늦게 도착한 사전투표·해외 투표 등을 각 지자체 선거위원회(*valnämnd*)가 추가로 센다. 의석 한두 개가 이때 바뀌기도 해서, 박빙인 해에는 수요일까지 아무도 승리를 장담하지 못한다.
 - **새 국회 첫 소집(*riksmötets början*)** — 총선 15일 뒤 새 국회가 처음 모여 국회의장(*talman*)을 선출하고, 의장이 정부 구성 협상을 이끈다. 9월 13일 선거라면 첫 소집은 9월 28일이다. 이날 의사당 앞 계단은 사진기자와 정치인, 그리고 정당 바깥의 '조언자들'로 붐빈다.
 - **청소년센터(*fritidsgård*)** — 지자체가 운영하는 방과 후 청소년 공간으로, 탁구대·숙제 도움·저녁 모임이 흔하다. 교외 지역에서는 갱단의 포섭과 아이들 사이의 마지막 어른 역할을 하는 곳이기도 하다. 데얀의 센터에는 "칼 금지·식탁에서 폰 금지" 규칙이 붙어 있다.
 - **광고 라이브러리의 '비용 지불' 표시** — 큰 소셜미디어 플랫폼들은 정치·사회 이슈 광고를 공개 라이브러리에 보관하고 누가 돈을 냈는지(*betalt av*)를 표시한다. 하지만 그 이름이 실제 등기에 있는 회사인지는 플랫폼이 보증하지 않는다 — 그래서 아미라는 등기를 뒤진다.

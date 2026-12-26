@@ -102,7 +102,7 @@ Sofia|B2|Då är det ännu tydligare att den uppgiften aldrig får komma i tryck
 Viktor|A1|Ankaret.|닻.
 Sofia|B2|Ankaret. Om marinen letar efter styrbordsankaret just nu, så skriver vi att det saknas, men inte var spåret på botten slutar.|닻. 지금 해군이 우현 닻을 찾고 있다면, 닻이 없어졌다는 건 쓰되 바닥의 흔적이 어디서 끝나는지는 안 써.
 Viktor|B1|Det har jag inget emot. Positionen kommer ändå från en källa som jag aldrig får avslöja.|그건 이의 없어. 그 위치는 어차피 절대 밝힐 수 없는 취재원한테서 나온 거니까.
-Sofia|B2|Vi stryker allt som kan skada pågående marina operationer. Resten bestämmer vi – inte departementet.|진행 중인 해군 작전을 해칠 수 있는 건 다 뺍니다. 나머지는 우리가 정해요 — 부처가 아니라.
+Sofia|B2|Vi stryker allt som kan skada pågående marina operationer. Resten bestämmer vi – inte departementet.|진행 중인 해군 작전을 해칠 수 있는 건 다 빼. 나머지는 우리가 정해 — 부처가 아니라.
 Viktor|A2|Och söndag gäller?|그럼 일요일은 그대로야?
 Sofia|B1|Söndag klockan sex. Ann-Sofie och Kadri får beskedet i morgon bitti, ett dygn innan, som vi har lovat.|일요일 여섯 시. 안소피랑 카드리는 내일 아침 일찍 통보받아. 약속한 대로 하루 전에.
 Viktor|B1|Bra. Ann-Sofie frågade redan i morse, i kön till säkerhetskontrollen.|좋아. 안소피 씨가 오늘 아침에 벌써 물어봤어. 보안 검색 줄에서.
@@ -170,7 +170,7 @@ Gråsparven|A2|Läs styrelselistan. Tredje namnet.|이사회 명단을 읽어 �
 | `B1` | **Regeringen kan be oss vänta, men den kan aldrig förbjuda oss att publicera.** | 정부는 우리한테 기다려 달라고 부탁할 순 있어도, 보도를 금지할 순 절대 없다. | *be någon (att) göra*(누구에게 ~해 달라고 부탁하다)에서 *att*는 흔히 빠진다. *förbjuda någon att göra*는 '~하는 것을 금지하다'. 기관·정부를 받는 대명사는 *den*(*regeringen → den*) |
 | `B2` | **Det ligger i sakens natur att en källa som själv söker upp oss också kan vara en del av ett spel som vi ännu inte förstår.** | 스스로 우리를 찾아오는 취재원은 우리가 아직 이해하지 못하는 게임의 일부일 수도 있다는 것, 그게 이런 일의 본질이다. | *det ligger i sakens natur att…*는 '~인 것은 일의 성격상 당연하다'라는 격식 표현. *söka upp någon*은 '누구를 일부러 찾아가다'. 관계절 *som*이 두 번 겹친 긴 복문 |
 | `B2` | **Ingen ber er att avstå från att publicera. Vi ber bara om lite fingertoppskänsla.** | 아무도 보도하지 말라는 게 아니에요. 그저 약간의 섬세함을 부탁드리는 거죠. | *avstå från att göra*는 '~하는 것을 삼가다, 포기하다'. *be om något*은 '~을 청하다'. *fingertoppskänsla*(손끝 감각)는 상황을 섬세하게 읽는 감각 — 관료들이 '알아서 조심해 달라'를 부드럽게 말할 때 즐겨 쓴다 |
-| `A2` | **Ni frågar rätt saker. Kontrollera sidan fyrtiotvå.** | 맞는 걸 묻는군요. 42쪽을 확인하세요. | *rätt*는 형용사 앞에서 '올바른'(*rätt saker, rätt svar*). 참새는 상대를 *ni*로 부르고 짧은 평서문과 명령문만 쓰며, 질문은 하나도 하지 않는다 |
+| `A2` | **Ni frågar rätt saker. Kontrollera sidan fyrtiotvå.** | 맞는 걸 묻는군요. 42쪽을 확인하세요. | *rätt*는 명사 앞에서 '올바른'(*rätt saker, rätt svar*). 참새는 상대를 *ni*로 부르고 짧은 평서문과 명령문만 쓰며, 질문은 하나도 하지 않는다 |
 | 관용구 | **lägga locket på** | 뚜껑을 덮다 — 쉬쉬하며 덮어 두다 | 냄비 뚜껑을 덮어 김(소문)이 새지 않게 한다는 그림. *Kommunen försökte lägga locket på skandalen.* 빅토르는 *fingertoppskänsla*를 "*lägga locket på*를 예쁘게 말한 단어"라고 받아친다 |
 | 안보·법 | **repressalieförbud** | 보복 금지 | 공공기관은 언론에 정보를 준 직원에게 해고·전보·징계 같은 불이익을 줄 수 없다는 원칙. 제보자를 찾아내려는 시도 자체를 막는 *efterforskningsförbud*(취재원 색출 금지)와 짝을 이뤄, 공무원의 *meddelarfrihet*(제보의 자유)를 실제로 지켜 준다 |
 
@@ -185,4 +185,4 @@ Gråsparven|A2|Läs styrelselistan. Tredje namnet.|이사회 명단을 읽어 �
 - ⚠️ 이 화의 국방부 장관과 공보비서, 연금기금, 룩셈부르크 펀드와 등록번호, Halcyon Marine, 그리고 참새는 모두 허구다.
 
 ## 다음 화 예고
-> 5월 3일 일요일 새벽 5시 58분, 게시 버튼 위의 손. 라르스: "Ordet 'sabotage' får stå, men bara som misstanke."
+> 5월 3일 일요일 새벽 5시 58분, 게시 버튼 위의 손. 라르스: "Ordet ”sabotage” får stå, men bara som misstanke."

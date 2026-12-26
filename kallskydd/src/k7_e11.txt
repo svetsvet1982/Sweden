@@ -8,7 +8,7 @@
 # 장면 1 — 오후 2시, Stockholmsposten 3층 라르스의 방 (휴대폰은 문 옆 상자에, 노란 형광펜, 마흔일곱 문장짜리 기사 초안)
 Lars|B1|Sex sidor från Ekwalls advokat, Claes Norling på Granholm Wester. Jag läser bara de meningar som faktiskt betyder något.|그란홀름 베스테르의 클라에스 노를링, 에크발 변호사가 보낸 여섯 쪽이에요. 정말로 의미 있는 문장만 읽을게요.
 Viktor|A1|Hur många är det?|몇 개야?
-Lars|A2|Tre. Resten är adjektiv.|세 개. 나머진 형용사고.
+Lars|A2|Tre. Resten är adjektiv.|세 개요. 나머진 형용사고요.
 Sofia|A2|Läs den första.|첫 번째 거 읽어 주세요.
 Lars|B2|”Varje påstående om att vår klient har medverkat till penningtvätt utgör grovt förtal, och vår klient förbehåller sig rätten att väcka enskilt åtal mot ansvarig utgivare.”|"저희 의뢰인이 자금세탁에 가담했다는 모든 주장은 중대한 명예훼손에 해당하며, 저희 의뢰인은 발행책임자를 상대로 사인 소추를 제기할 권리를 유보합니다."
 Sofia|B1|Mot mig, alltså. Inte mot Viktor och inte mot tidningen.|그러니까 저를 상대로요. 빅토르도, 신문사도 아니고.
@@ -16,23 +16,23 @@ Lars|B2|Ja, så fungerar ensamansvaret. Om han går till domstol blir det sannin
 Viktor|A2|Vi kan visa det. Läs den andra.|보여 줄 수 있어. 두 번째 거 읽어.
 Lars|B2|”Vår klient har aldrig haft något bestämmande inflytande över Stiftung Lindenhof eller över Valvet Partners.”|"저희 의뢰인은 Stiftung Lindenhof나 Valvet Partners에 대해 지배적 영향력을 가진 적이 결코 없습니다."
 Sofia|B1|Lägg märke till vad som inte står där. Han förnekar inflytande, men inte att han är förmånstagare.|뭐가 안 적혀 있는지 보세요. 영향력은 부인하지만, 수익자라는 건 부인하지 않아요.
-Lars|B1|Precis. En advokat skriver aldrig ett ord för mycket. Och den tredje meningen handlar om dig, Viktor.|바로 그거예요. 변호사는 한 단어도 더 쓰지 않아요. 그리고 세 번째 문장은 네 얘기야, 빅토르.
+Lars|B1|Precis. En advokat skriver aldrig ett ord för mycket. Och den tredje meningen handlar om dig, Viktor.|바로 그거예요. 변호사는 한 단어도 더 쓰지 않아요. 그리고 세 번째 문장은 당신 얘기예요, 빅토르.
 Viktor|A1|Läs.|읽어.
 Lars|B2|”Vi utgår från att reportern inte kommer att spela in middagen i hemlighet, eftersom det skulle strida mot god publicistisk sed.”|"저희는 기자가 만찬을 몰래 녹음하지 않으리라 전제합니다. 그것은 바람직한 언론 관행에 어긋나기 때문입니다."
 Viktor|B1|Är det olagligt att spela in ett samtal som jag själv sitter i?|내가 직접 참여하는 대화를 녹음하는 게 불법이야?
-Lars|B2|Nej. I Sverige får man spela in ett samtal som man själv deltar i. Olovlig avlyssning är när någon i hemlighet lyssnar på andras samtal. Men du har ingen anledning att gömma den.|아니. 스웨덴에선 자기가 참여하는 대화는 녹음해도 돼. 불법 도청은 남의 대화를 몰래 엿듣는 거고. 하지만 넌 그걸 숨길 이유가 없잖아.
+Lars|B2|Nej. I Sverige får man spela in ett samtal som man själv deltar i. Olovlig avlyssning är när någon i hemlighet lyssnar på andras samtal. Men du har ingen anledning att gömma bandspelaren.|아니요. 스웨덴에선 자기가 참여하는 대화는 녹음해도 돼요. 불법 도청은 남의 대화를 몰래 엿듣는 거고요. 하지만 당신은 녹음기를 숨길 이유가 없잖아요.
 Viktor|B1|Den ska ligga mitt på bordet. Han ska se den hela kvällen.|녹음기는 식탁 한가운데 둘 거야. 저녁 내내 그가 보도록.
 Sofia|B1|Bra. Då kan ingen säga efteråt att han inte visste att det han sa kunde citeras.|좋아. 그럼 나중에 아무도 자기 말이 인용될 줄 몰랐다고 못 하지.
 Lars|B1|Då tar vi utkastet. Fyrtiosju meningar, och bredvid varje mening ett dokumentnummer.|그럼 초안 봅시다. 마흔일곱 문장, 문장마다 옆에 문서 번호.
 Viktor|A2|Ett är boken. Två är Ineses lista.|1번은 장부. 2번은 이네세의 목록.
 Lars|B1|Nio är domen från Zürich och fjorton är intervjun med ministern. Fyrtiofyra meningar har minst två källor.|9번은 취리히 판결문, 14번은 장관 인터뷰. 마흔네 문장은 근거가 최소 두 개예요.
 Sofia|A2|Och de tre andra?|나머지 셋은요?
-Lars|B2|Mening tolv: att Ekwall köpte vittnen inför Kungens frikännande 2022. Den vilar bara på Kungens ord. Varje mening måste kunna bära sin egen vikt i rätten. Den här klarar inte det. Stryk den.|열두 번째 문장. 에크발이 2022년 Kungen 무죄 판결을 앞두고 증인을 샀다는 것. Kungen의 말에만 기대고 있어. 모든 문장은 법정에서 스스로 무게를 견뎌야 해. 이건 못 견뎌. 지워.
+Lars|B2|Mening tolv: att Ekwall köpte vittnen inför Kungens frikännande 2022. Den vilar bara på Kungens ord. Varje mening måste kunna bära sin egen vikt i rätten. Den här klarar inte det. Stryk den.|열두 번째 문장. 에크발이 2022년 Kungen 무죄 판결을 앞두고 증인을 샀다는 것. Kungen의 말에만 기대고 있어요. 모든 문장은 법정에서 스스로 무게를 견딜 수 있어야 해요. 이건 못 견뎌요. 지우세요.
 Viktor|A2|Han sa det till mig i Dubai. Jag tror honom.|두바이에서 나한테 그렇게 말했어. 난 그 말 믿어.
-Lars|B1|Det du tror är inget dokument. Mening tjugo, koranbrännaren och adressen: samma sak. Bara Kungen.|네가 믿는 건 문서가 아니야. 스무 번째 문장, 코란 소각자와 주소. 마찬가지야. Kungen 하나뿐.
+Lars|B1|Det du tror är inget dokument. Mening tjugo, koranbrännaren och adressen: samma sak. Bara Kungen.|당신이 믿는 건 문서가 아니에요. 스무 번째 문장, 코란 소각자와 주소. 마찬가지예요. Kungen 하나뿐이에요.
 Viktor|A1|Stryk den.|지워.
-Sofia|B2|Och den sista är min: att Märta Ehn själv satt vid middagarna. Vi har två mejl från hennes kansli, inte från henne. Den stryker jag själv.|그리고 마지막 건 내 몫이야. 메르타 엔 본인이 그 만찬에 앉았다는 것. 우리한텐 장관 비서실에서 나간 메일 두 통이 있지, 장관 본인이 아니라. 그건 내가 직접 지울게.
-Lars|B2|Bra. Då återstår en sak innan du skriver under i natt, Sofia. ”Lycka till, Sofia. M.” Jag frågade dig i januari om du har jäv, och du svarade: inte i dag.|좋아요. 그럼 오늘 밤 서명하기 전에 하나 남았어요, 소피아. "행운을 빌어, 소피아. M." 1월에 이해충돌이 있냐고 물었을 때, 당신은 "오늘은 아니"라고 했죠.
+Sofia|B2|Och den sista är min: att Märta Ehn själv satt vid middagarna. Vi har två mejl från hennes kansli, inte från henne. Den stryker jag själv.|그리고 마지막 건 제 몫이에요. 메르타 엔 본인이 그 만찬에 앉았다는 것. 우리한텐 장관 비서실에서 나간 메일 두 통이 있죠, 장관 본인이 아니라. 그건 제가 직접 지울게요.
+Lars|B2|Bra. Då återstår en sak innan du skriver under i natt, Sofia. ”Lycka till, Sofia. M.” Jag frågade dig i januari om du hade jäv, och du svarade: inte i dag.|좋아요. 그럼 오늘 밤 서명하기 전에 하나 남았어요, 소피아. "행운을 빌어, 소피아. M." 1월에 이해충돌이 있냐고 물었을 때, 당신은 "오늘은 아니"라고 했죠.
 Sofia|B1|Jag har inget jäv. Inga pengar, inga tjänster, ingen relation. Men det finns en gammal historia som jag inte får berätta.|이해충돌은 없어요. 돈도, 대가도, 관계도 없어요. 하지만 제가 말해선 안 되는 옛날이야기가 하나 있어요.
 Viktor|A1|Får inte?|말하면 안 된다고?
 Sofia|B2|Den är inte min att ge bort. Jag skyddar inte honom, Viktor. Jag skyddar en regel som du själv har skyddat i åtta år.|그건 내가 마음대로 내줄 수 있는 게 아니야. 난 그 사람을 지키는 게 아니야, 빅토르. 너 자신이 8년 동안 지켜 온 규칙을 지키는 거야.
@@ -148,7 +148,7 @@ Henrik|B2|Jag tog bilden. Statssekreteraren i trappan på Rosenbad, med rocken �
 Viktor|A2|Hon visste vem som hade gett henne kuvertet.|봉투를 누가 줬는지 알았던 거야.
 Henrik|B1|Och hon har aldrig sagt det. På tjugosju år. Det kan man inte säga om särskilt många.|그리고 한 번도 말 안 했지. 27년 동안. 그렇게 말할 수 있는 사람은 많지 않다.
 Viktor|B2|Han sa att han släpper henne, som om han gav henne en present. Men det var en kniv. I natt ska hon skriva under en text om honom, och han vill att hon ska tvivla på sin egen penna.|그녀를 놓아준대. 무슨 선물이라도 주는 것처럼. 하지만 그건 칼이었어. 오늘 밤 그녀는 그 사람에 관한 기사에 서명해야 하는데, 그는 그녀가 자기 펜을 의심하길 바라는 거야.
-Henrik|B2|Som mormor i När brukade säga: den som gapar efter mycket mister ofta hela stycket.|네르의 할머니가 늘 그러셨지. 너무 많이 탐하는 자는 종종 전부를 잃는다.
+Henrik|B2|Som mormor i När brukade säga: den som gapar efter mycket mister ofta hela stycket.|네르의 외할머니가 늘 그러셨지. 너무 많이 탐하는 자는 종종 전부를 잃는다.
 Viktor|A2|Vad betyder det i kväll?|오늘 밤엔 그게 무슨 뜻이야?
 Henrik|B1|Att han ville ha både dig och Sofia i kväll. Och han fick ingen av er.|오늘 밤 너랑 소피아 둘 다 갖고 싶어 했다는 거지. 그런데 아무도 못 가졌잖아.
 Viktor|A1|Kör, Hesa.|가자, 헤사.
@@ -156,9 +156,9 @@ Henrik|A2|Din telefon. Den surrar.|네 전화. 울린다.
 Viktor|A1|Det är han.|그 사람이야.
 Henrik|A2|Ta det på högtalaren. Jag vill höra.|스피커로 받아라. 나도 듣고 싶다.
 Viktor|A2|Jag spelar in. Bandspelaren är fortfarande på.|녹음하고 있어요. 녹음기 아직 켜져 있어요.
-Ekwall|B1|Gör det. Du glömde en sak vid bordet, Viktor: din tidning är såld i morgon.|그러게. 식탁에서 자네가 하나 잊었어, 빅토르. 자네 신문은 내일이면 팔린 거야.
+Ekwall|B1|Gör det. Du glömde en sak vid bordet, Viktor: din tidning är såld i morgon.|그렇게 하게. 식탁에서 자네가 하나 잊었어, 빅토르. 자네 신문은 내일이면 팔린 거야.
 Viktor|B1|Den är inte såld förrän någon har skrivit under.|누가 서명하기 전까지는 팔린 게 아니에요.
-Ekwall|B2|Din tidning säljs i morgon klockan nio. Vad du än skriver i natt läser du det i min tidning.|네 신문은 내일 아홉 시에 팔려. 오늘 밤 네가 뭘 쓰든, 너는 그걸 내 신문에서 읽게 될 거야.
+Ekwall|B2|Din tidning säljs i morgon klockan nio. Vad du än skriver i natt läser du det i min tidning.|자네 신문은 내일 아홉 시에 팔려. 오늘 밤 자네가 뭘 쓰든, 자넨 그걸 내 신문에서 읽게 될 거야.
 @@footer
 ## 이번 화의 표현
 
@@ -169,7 +169,7 @@ Ekwall|B2|Din tidning säljs i morgon klockan nio. Vad du än skriver i natt lä
 | `B1` | **Du får en chans att svara innan vi publicerar.** | 보도하기 전에 답할 기회를 드리는 겁니다. | 반론권(*bemötande*)을 주는 기자의 표준 문장. *få* = (기회·허락을) 얻다. *innan* + 절 = ~하기 전에(전치사로는 *före*: *före publiceringen*) |
 | `B2` | **Jag har aldrig köpt någon. Jag har bara presenterat folk för varandra. Det kallas nätverk.** | 난 아무도 산 적 없어. 사람들을 서로 소개했을 뿐이지. 그걸 인맥이라고 하지. | *presentera någon för någon* = ~를 ~에게 소개하다. *varandra* = 서로. *det kallas* = 그걸 ~라고 부른다(수동 *-s*). 부인이 아니라 "이름 바꾸기"로 답하는 로비스트의 화법 |
 | `B2` | **Sverige har alltid varit till salu, Viktor. Du såg bara inte prislappen.** | 스웨덴은 늘 팔려 왔어, 빅토르. 자넨 가격표를 못 봤을 뿐이야. | *vara till salu* = 팔려고 내놓여 있다(*Till salu* = 매물 표지판). 현재완료 *har alltid varit*(지금까지 늘 ~였다)와 과거형 *såg inte*(그때 못 봤다)의 대비 |
-| `B2` | **Varje mening måste kunna bära sin egen vikt i rätten.** | 모든 문장은 법정에서 스스로 무게를 견뎌야 한다. | 조동사 두 개를 겹친 *måste kunna* + 동사원형 = ~할 수 있어야 한다. *sin egen* = 주어 자신의(재귀 소유). 라르스의 다음 두 문장 *Den här klarar inte det. Stryk den.*(이건 못 견뎌. 지워.)은 A2 단문 — 법률가의 B2 원칙이 편집의 A2 명령으로 바뀐다 |
+| `B2` | **Varje mening måste kunna bära sin egen vikt i rätten.** | 모든 문장은 법정에서 스스로 무게를 견딜 수 있어야 한다. | 조동사 두 개를 겹친 *måste kunna* + 동사원형 = ~할 수 있어야 한다. *sin egen* = 주어 자신의(재귀 소유). 라르스의 다음 두 문장 *Den här klarar inte det. Stryk den.*(이건 못 견뎌요. 지우세요.)은 A2 단문 — 법률가의 B2 원칙이 편집의 A2 명령으로 바뀐다 |
 | 구어 | **hålla god min i elakt spel** | 나쁜 판에서도 태연한 척하다 | 직역 "고약한 게임에서 좋은 표정을 유지하다". 카드 게임에서 패가 나빠도 얼굴에 드러내지 않는 데서 온 말. 헨릭: 누가 보는 동안은 *god min*, 계산서(*notan*)는 차 안에서 온다 |
 | 법 | **sanningsbevisning** | 진실 입증 | 명예훼손(*förtal*) 소송에서 피고(언론에선 발행책임자)가 주장이 사실임을, 또는 사실이라 믿을 합리적 근거(*skälig grund*)가 있었음을 증명하는 절차. 다만 먼저 그 정보를 전하는 것이 정당했는지(*försvarligt*)가 인정돼야 입증이 허용된다 |
 

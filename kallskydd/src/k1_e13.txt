@@ -121,7 +121,7 @@ Sofia|B1|Det är Mårtensafton. Min mormor i Ystad dukade alltid fram gås den t
 Henrik|B2|Det sägs att Sankt Martin gömde sig bland gässen när folk ville göra honom till biskop, men gässen kacklade så högt att de skvallrade om var han var. Därför får de betala för det varje år.|성 마르틴이 사람들이 자기를 주교로 삼으려 하자 거위들 틈에 숨었는데, 거위들이 어찌나 꽥꽥대던지 그가 어디 있는지 다 일러바쳤다지. 그래서 해마다 그 값을 치르는 거야.
 Noah|A1|Så gässen läckte?|그럼 거위들이 흘린 거네요?
 Henrik|A2|Just det. Inget källskydd för gäss.|바로 그거야. 거위한텐 취재원 보호가 없지.
-Amira|A2|Berätta om Gotland nu, Hesa. Hade ni gäss?|이제 고틀란드 얘기 해 줘, 헤사. 거위 있었어?
+Amira|A2|Berätta om Gotland nu, Hesa. Hade ni gäss?|이제 고틀란드 얘기 해 주세요, 헤사. 거위 있었어요?
 Henrik|B1|Farmor hade sex stycken i När. En av dem jagade mig runt ladan varje morgon tills jag fyllde sju.|할머니가 나르에서 여섯 마리 키웠지. 그중 한 놈이 내가 일곱 살 될 때까지 매일 아침 헛간을 돌며 날 쫓아다녔어.
 Elin|A1|Och sen?|그래서요?
 Henrik|A1|Sen åt vi upp den.|그래서 먹어 버렸지.

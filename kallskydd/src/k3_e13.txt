@@ -3,7 +3,7 @@
 @meta 날짜|2026년 4월 30일 목요일 (발보리 *Valborgsmässoafton*) 오전 7시 50분 ~ 밤 9시 35분
 @meta 장소|브롬마, 알바의 학교 앞 빅토르의 차 (오전 7시 50분) → 리다르홀멘, Säpo가 지정한 빈 사무실 (오후 4시) → 같은 사무실 (저녁 8시) → 같은 사무실, 물 건너편 발보리 모닥불이 보이는 창가 (밤 9시 30분)
 @meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Alva** (알바 홀름, 16, 빅토르의 딸) · **Sofia** (소피아 브란트, 54, 편집국장·발행책임자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Noah** (노아 베리룬드, 24, 기자) · **Rydén** (안데르스 뤼덴, 48, Säpo 방첩 담당관) · **Katja** (카탸 린델, 29, 위성사진을 파는 프리랜서)
-@intro **지난 이야기** — 소피아의 세 가지 조건 아래 카나리아 함정이 놓였다. 카탸에게는 "슬리테, 두 척, 일요일부터", IT 컨설턴트에게는 파뢰순드, 사샤에게는 비스뷔. 사흘째인 4월 29일 저녁 6시 28분, 러시아어 텔레그램 채널 "Baltijskij Dozor"에 카탸의 버전이 글자 그대로 올라왔다. 그러나 빅토르는 말했다. 이건 "어느 버전이 새었는가"를 증명할 뿐, "어떻게"는 아니라고.
+@intro **지난 이야기** — 소피아의 세 가지 조건 아래 카나리아 함정이 놓였다. 카탸에게는 "슬리테, 두 척, 일요일부터", IT 컨설턴트에게는 포로순드, 사샤에게는 비스뷔. 사흘째인 4월 29일 저녁 6시 28분, 러시아어 텔레그램 채널 "Baltijskij Dozor"에 카탸의 버전이 글자 그대로 올라왔다. 그러나 빅토르는 말했다. 이건 "어느 버전이 새었는가"를 증명할 뿐, "어떻게"는 아니라고.
 @intro 다음 날, 4월 30일 목요일. 발보리다. 소피아는 밤사이 Säpo의 안데르스 뤼덴에게 전화를 걸었고, 대면 장소는 Säpo가 정했다. 저녁 8시, 리다르홀멘의 빈 사무실. 그 전에 빅토르에게는 지켜야 할 약속이 하나 더 생긴다. 이번 주는 알바가 아빠 집에서 지내는 주다.
 # 장면 1 — 목요일 오전 7시 50분, 브롬마, 알바의 학교 앞 빅토르의 차 (교정에서 들려오는 3학년들의 봄노래 연습)
 Alva|A1|Stanna här, pappa. Inte vid grinden.|여기 세워, 아빠. 교문 앞 말고.
@@ -88,7 +88,7 @@ Viktor|B2|Det stämmer, och mina fel har kostat mer än jag tycker om att tänka
 Katja|B1|Det där är en tolkning, inte ett bevis. Det vet du bättre än någon annan här.|그건 해석이지 증거가 아니에요. 여기 있는 누구보다 당신이 더 잘 알잖아요.
 Viktor|A2|Då tar vi bilden. Den tredje.|그럼 사진 얘기 하죠. 세 번째 사진.
 Katja|A1|Vilken bild?|무슨 사진요?
-Viktor|B2|Radarbilden från den artonde mars, klockan två och fem. Du sa att du hittade den i arkivet, men enligt Orbitum beställde ditt konto den den sextonde, två dygn innan kabeln gick av.|3월 18일 2시 5분의 레이더 사진. 아카이브에서 찾았다고 했죠. 그런데 오르비툼에 따르면 당신 계정이 16일에 그걸 주문했어요. 케이블이 끊기기 이틀 전에.
+Viktor|B2|Radarbilden från den artonde mars, klockan fem över två. Du sa att du hittade den i arkivet, men enligt Orbitum beställde ditt konto bilden den sextonde, två dygn innan kabeln gick av.|3월 18일 2시 5분의 레이더 사진. 아카이브에서 찾았다고 했죠. 그런데 오르비툼에 따르면 당신 계정이 16일에 그걸 주문했어요. 케이블이 끊기기 이틀 전에.
 Katja|B2|Kunderna beställer bevakning av halva Östersjön varje natt. Jag beställde ett område, inte en händelse, och att något hände just där kan knappast vara mitt fel.|고객들은 매일 밤 발트해 절반을 감시 촬영으로 주문해요. 난 사건이 아니라 구역을 주문했어요. 하필 거기서 뭔가 일어난 게 내 잘못일 리는 없죠.
 Sofia|A2|Varför sa du ”arkivet”, då?|그럼 왜 '아카이브'라고 했죠?
 Katja|A1|Vana. Förlåt.|습관이에요. 미안해요.
@@ -106,7 +106,7 @@ Sofia|A1|Katja? Vill du svara?|카탸? 답하겠어요?
 Katja|A1|Vänta.|잠깐만요.
 Viktor|A2|Vi har tid. Hela kvällen.|시간 있어요. 저녁 내내.
 Katja|B1|Jag kan ha nämnt det för någon. På en bar, kanske, eller i telefon med en redaktör. Folk pratar.|누군가한테 얘기했을 수도 있어요. 바에서였나, 아니면 어떤 편집자랑 통화하다가. 사람들은 말을 하잖아요.
-Viktor|B2|Det kan du ha gjort, och i så fall vill jag veta vem du sa det till, eftersom just den personen skickade det vidare till en rysk kanal på mindre än två dygn.|그랬을 수도 있죠. 그렇다면 누구한테 말했는지 알고 싶어요. 바로 그 사람이 이틀도 안 돼서 그걸 러시아 채널에 넘겼으니까.
+Viktor|B2|Det kan du ha gjort, och i så fall vill jag veta vem du sa det till, eftersom just den personen skickade det vidare till en rysk kanal på drygt två dygn.|그랬을 수도 있죠. 그렇다면 누구한테 말했는지 알고 싶어요. 바로 그 사람이 이틀 남짓 만에 그걸 러시아 채널에 넘겼으니까.
 Katja|A1|Ingen. Ingen särskild.|아무도요. 특별한 사람은 없어요.
 # 장면 4 — 저녁 8시 40분, 같은 사무실 (아미라가 처음으로 봉투가 아닌 자기 수첩을 펼친다)
 Amira|B1|Karwan. Min kusin i Erbil. Hans namn stod på listan som du kopierade.|카르완. 에르빌에 사는 내 사촌이요. 당신이 복사한 명단에 그 애 이름이 있었어요.
@@ -114,7 +114,7 @@ Katja|A2|Jag vet inte vem det är.|누군지 몰라요.
 Amira|B2|Förra onsdagen klockan tio på kvällen ringde en man till min mamma i Angered. Han sa Karwans namn, med efternamn, och frågade om jag fortfarande skrev om båtar. Hon har inte sovit ordentligt sedan dess.|지난주 수요일 밤 열 시에 어떤 남자가 앙에레드에 사는 우리 엄마한테 전화했어요. 카르완 이름을 성까지 대고, 내가 아직도 배에 대해 쓰냐고 물었죠. 엄마는 그 뒤로 잠을 제대로 못 자요.
 Katja|A1|Ringde de henne?|그 사람들이 어머님한테 전화했어요?
 Amira|A2|Visste du inte det?|몰랐어요?
-Katja|B1|Nej. Jag lämnar saker. Vad de gör sedan får jag aldrig veta, och jag har slutat fråga.|몰랐어요. 난 넘기기만 해요. 그 뒤에 그들이 뭘 하는지는 절대 몰라요. 묻는 것도 그만뒀고요.
+Katja|B1|Nej. Jag lämnar bara över saker. Vad de gör sedan får jag aldrig veta, och jag har slutat fråga.|몰랐어요. 난 넘기기만 해요. 그 뒤에 그들이 뭘 하는지는 절대 몰라요. 묻는 것도 그만뒀고요.
 Viktor|A2|Vilka är ”de”, Katja?|'그들'이 누구죠, 카탸?
 Katja|B2|Jag vet inte vad de heter, och jag tror inte att de vet vad jag heter heller, inte på riktigt. Jag är ett nummer i en telefon på ett kontor som jag aldrig har sett.|그들 이름은 몰라요. 그들도 진짜로는 내 이름을 모를 거예요. 난 한 번도 본 적 없는 사무실의 어떤 전화기 속 번호일 뿐이에요.
 Sofia|A2|Varför gör du det här?|왜 이런 일을 하는 거예요?
@@ -146,7 +146,7 @@ Rydén|B1|Det räcker för i kväll. Resten berättar du för oss, i ett rum dä
 Katja|A2|Vad händer med min mamma?|우리 엄마는 어떻게 되죠?
 # 장면 5 — 밤 9시 30분, 같은 사무실의 창가 (물 건너편의 발보리 모닥불, 멀리서 들려오는 합창)
 Rydén|B1|Det kan jag inte lova något om. Men vi vet hur de arbetar, och det brukar hjälpa att prata med oss.|그건 아무것도 약속드릴 수 없습니다. 다만 우리는 그들이 어떻게 움직이는지 알고, 우리와 이야기하는 게 대개 도움이 됩니다.
-Katja|A2|Hör ni? De sjunger därute.|들려요? 밖에서 노래하네요.
+Katja|A2|Hör ni? De sjunger där ute.|들려요? 밖에서 노래하네요.
 Sofia|A2|Valborg. Brasan på andra sidan vattnet.|발보리예요. 물 건너편 모닥불.
 Katja|B1|Min första vår i Stockholm trodde jag att hela staden brann. Mamma skrattade i telefonen när jag berättade det.|스톡홀름에서 맞은 첫 봄에 도시 전체가 불타는 줄 알았어요. 엄마한테 말했더니 전화기 너머로 웃더라고요.
 Amira|B2|Jag sa Karwans namn för att knäcka dig. Det var exakt det de gjorde mot min mamma, och jag vet inte om jag är stolt eller äcklad.|당신을 무너뜨리려고 카르완 이름을 꺼냈어요. 그 사람들이 우리 엄마한테 한 짓이랑 똑같죠. 내가 자랑스러운 건지 역겨운 건지 모르겠어요.
@@ -167,7 +167,7 @@ Katja|A2|Jag var inte den enda hos er.|당신들 쪽에 나만 있었던 게 아
 |---|---|---|---|
 | `A1` | **Sätt dig.** | 앉아요. | *sätta sig*(앉다)는 재귀동사 — 명령형 *sätt* + 재귀대명사 *dig*. 여럿에게는 *Sätt er.* '앉아 있다'는 상태는 *sitta*(*Hon sitter vid fönstret*)로, 동작과 상태를 다른 동사로 구분한다 |
 | `A2` | **Lova nu. Riktigt lova, inte pappa-lova.** | 약속해. 진짜 약속, 아빠식 약속 말고. | 동사 *lova*(약속하다)를 명사처럼 써서 *pappa-lova*라는 말을 즉석에서 만든 10대 말투. 스웨덴어는 이렇게 붙여서 새 합성어를 자유롭게 만든다. 새끼손가락 약속은 *lillfingret* |
-| `A2` | **Min mamma bor kvar i Sankt Petersburg.** | 우리 엄마는 아직 상트페테르부르크에 살아요. | *bo kvar*는 '떠나지 않고 계속 살다'. *kvar*는 '남아 있는' — *stanna kvar*(남아 있다), *Det finns ingen kaffe kvar*(커피가 하나도 안 남았다) |
+| `A2` | **Min mamma bor kvar i Sankt Petersburg.** | 우리 엄마는 아직 상트페테르부르크에 살아요. | *bo kvar*는 '떠나지 않고 계속 살다'. *kvar*는 '남아 있는' — *stanna kvar*(남아 있다), *Det finns inget kaffe kvar*(커피가 하나도 안 남았다) |
 | `B1` | **De sa att hon skulle förlora sin lägenhet om jag inte gjorde som de ville.** | 내가 시키는 대로 안 하면 엄마가 아파트를 잃게 될 거라고 그들이 말했어요. | 과거 시점에서 본 미래 *skulle* + 원형. 간접화법 안의 *om*-절은 과거형(*gjorde*). *sin lägenhet*은 주어 *hon* 자신의 아파트 — *hennes*를 쓰면 다른 여자의 아파트가 된다 |
 | `B1` | **Hur Brevlådan fungerar, ja. Det gav jag dem. Men dokumentet – det var inte jag.** | Brevlådan이 어떻게 돌아가는지, 네. 그건 내가 넘겼어요. 하지만 그 문서는 — 내가 아니에요. | 목적어 *det*을 문장 맨 앞에 두고 동사를 둘째 자리에(*Det gav jag dem*) — 강조하면서도 V2 어순은 지킨다. *det var inte jag*는 '내가 한 게 아니다'의 가장 흔한 말 |
 | `B2` | **Det som skrämmer mig mest är inte vad hon har gjort, utan vad hon antyder att någon annan fortfarande gör.** | 내가 제일 무서운 건 그 여자가 한 일이 아니라, 다른 누군가가 아직도 하고 있다고 그 여자가 넌지시 말하는 거야. | *det som …*(~한 것)이 긴 주어가 되고, *inte … utan …*(~가 아니라 …)으로 대비한다. *antyda*는 '직접 말하지 않고 비치다, 암시하다' |
