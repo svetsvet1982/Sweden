@@ -26,7 +26,7 @@ Jonas|B1|Halv fem. Förlåt. Vi har blivit attackerade och alla servrar är kryp
 Elin|B2|Tåget går 5.42, så jag är där strax efter åtta. Och kom ihåg att det är måndag – Mikael väntar på prognosen före lunch.|5시 42분 기차니까 8시 조금 넘어서 도착해. 그리고 오늘 월요일인 거 잊지 마. 미카엘이 점심 전에 예측을 기다려.
 Jonas|B1|Jag vet. Har du kvar fredagens version på din egen dator?|알아. 금요일 버전, 네 컴퓨터에 남아 있어?
 Elin|B1|Ja. Den har inte varit uppkopplad mot bruket sedan i fredags. Jag ringer från tåget.|응. 금요일 이후로 공장 네트워크에 연결한 적 없어. 기차에서 전화할게. (전화를 끊고 이미 침대에서 내려와 있다)
-Daniel|A2|Åk. Jag tar Maja till förskolan.|가. 마야는 내가 유치원에 데려갈게. (벌써 마야 방 쪽으로 걸어가며)
+Daniel|A2|Åk. Jag tar Maja till förskolan.|가. 마야는 내가 어린이집에 데려갈게. (벌써 마야 방 쪽으로 걸어가며)
 Kjell|A2|Ingenting fungerar.|아무것도 작동하지 않아요. (5시 40분, 할셰 공장 생산동 입구. 출퇴근 기록기 화면에 빨간 글씨. 출입카드를 손에 든 아침조 직원들이 줄지어 서 있다)
 Jonas|A2|Ingenting? Inte ens stämpelklockan?|아무것도요? 출퇴근 기록기도요?
 Kjell|B2|Varken stämpelklockan, truckarnas skannrar eller skärmarna på linjerna. På varenda skärm står samma text, och den som läser den förstår att det inte är ett vanligt fel.|기록기도, 지게차 스캐너도, 라인 화면도요. 화면마다 똑같은 글이 떠 있는데, 읽어 보면 흔한 고장이 아니라는 걸 알게 돼요. (가장 가까운 단말기를 턱으로 가리킨다)

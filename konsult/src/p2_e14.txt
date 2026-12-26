@@ -121,7 +121,7 @@ Love|A2|Ringer han inte? Du har tittat på telefonen hela kvällen.|그 사람 �
 Jonas|B1|Carvers styrelse skulle vara klar för två timmar sedan. Det kan betyda vad som helst.|카버 이사회는 두 시간 전에 끝났어야 해. 그게 무슨 뜻이든 될 수 있지.
 Love|A2|Nu ringer den.|지금 울린다.
 Jonas|A2|Tom? Hallå?|톰? 여보세요? (모르는 스웨덴 번호다)
-Linus|B1|Det är inte Tom. Linus Falk, Stockholms-Kuriren. Har du två minuter?|톰 아닙니다. 스톡홀름스쿠리렌의 리누스 팔크예요. 2분 괜찮으세요?
+Linus|B1|Det är inte Tom. Linus Falk, Stockholms-Kuriren. Har du två minuter?|톰 아닙니다. 스톡홀름스-쿠리렌의 리누스 팔크예요. 2분 괜찮으세요?
 Jonas|B1|Det beror på vad det gäller. Det är fredag kväll.|무슨 일이냐에 따라 다르죠. 금요일 저녁이에요.
 Linus|C1|Det gäller tolv pallar hydraulcylindrar märkta Hallberg Bruk, som litauiska tullen stoppade vid gränsen mot Belarus i oktober 2022. Enligt fraktsedlarna skulle de till Almaty – och vägen dit går genom Ryssland.|2022년 10월 리투아니아 세관이 벨라루스 국경에서 멈춰 세운 할베리 브루크 각인 유압 실린더 열두 팔레트에 관한 겁니다. 운송장상으론 알마티행이었죠. 그리고 거기 가는 길은 러시아를 지나요.
 Jonas|B2|Jag kan inte kommentera enskilda leveranser i kväll. Men jag lyssnar.|오늘 밤 개별 납품에 대해선 논평할 수 없어요. 하지만 듣고는 있어요. (요나스가 일어나 창가로 간다. 러브가 라자냐 접시를 내려놓고 멈춘다)

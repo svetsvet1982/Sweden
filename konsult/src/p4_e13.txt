@@ -14,7 +14,7 @@ Jonas|B1|I maj hade du inga siffror alls på korten. I kväll har du tio. Det ka
 Annika|B1|Elin, det är torsdag. Borde du inte vara hemma med Maja?|엘린 씨, 오늘 목요일이잖아요. 마야랑 집에 있어야 하는 거 아니에요?
 Elin|B2|Det är ett undantag, och det står i boken. Daniel och jag räknade om efter midsommar, med uträkningen synlig: torsdag och fredag den här veckan byter jag mot måndag och tisdag efter valet.|예외예요. 노트에 적혀 있어요. 하지 끝나고 다니엘이랑 풀이 과정이 보이게 다시 계산했어요. 이번 주 목요일·금요일을 선거 다음 주 월요일·화요일이랑 맞바꾸기로요.
 Jonas|B1|Och Daniel gick med på det?|다니엘이 그러자고 했어?
-Elin|B1|På ett villkor: att jag lämnar Maja på förskolan i morgon bitti och hämtar henne klockan tre.|조건 하나 붙여서. 내일 아침에 내가 마야를 유치원에 데려다주고, 3시에 데리러 가는 거.
+Elin|B1|På ett villkor: att jag lämnar Maja på förskolan i morgon bitti och hämtar henne klockan tre.|조건 하나 붙여서. 내일 아침에 내가 마야를 어린이집에 데려다주고, 3시에 데리러 가는 거.
 Annika|A2|Då börjar vi. Nummer ett?|그럼 시작해요. 1번은요?
 Elin|C1|Tre komma en miljarder kronor om året. Det är vad det kostar att ha en till på varje avdelning och varje boende klockan tre på natten – ungefär fyratusen åttahundra tjänster. Men det du ska bära med dig är inte miljarderna, utan att ingen ska behöva vara ensam på ett nattpass.|1년에 31억 크로나. 새벽 3시에 모든 병동, 모든 요양 시설에 한 명씩 더 두는 비용이에요. 대략 4,800자리. 하지만 안니카 씨가 품고 가야 할 건 그 수십억이라는 돈이 아니라, 야간 근무에서 누구도 혼자일 필요가 없다는 거예요.
 Annika|A2|Tre miljarder. Ingen ska vara ensam på natten.|30억. 밤에 아무도 혼자가 아니어야 한다.

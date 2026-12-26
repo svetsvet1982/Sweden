@@ -87,7 +87,7 @@ Elin|B2|Jag ringer honom på måndag morgon. Det är bättre att han hör det fr
 Daniel|A2|Hej! Är ni i bilen? Maja vill säga något.|안녕! 차 안이야? 마야가 할 말 있대. (뒤에서 아이가 뭐라고 재촉하는 소리)
 Maja|A2|Mamma! Jag har ritat en häst!|엄마! 나 말 그렸어!
 Elin|A2|Vad fin! Heter den Kanelbulle?|예쁘겠다! 이름이 시나몬롤이야?
-Daniel|B1|Den heter Nato, tydligen. De har pratat om flaggor på förskolan i dag.|이름은 '나토'래. 유치원에서 오늘 깃발 얘기를 했나 봐.
+Daniel|B1|Den heter Nato, tydligen. De har pratat om flaggor på förskolan i dag.|이름은 '나토'래. 어린이집에서 오늘 깃발 얘기를 했나 봐.
 Elin|B1|Det är fredag, Daniel, jag vet. Jag är hemma om två timmar, och sedan är jag ledig tisdag och onsdag.|금요일인 거 알아, 다니엘. 두 시간 뒤면 집에 가. 그리고 화요일, 수요일은 쉬어.
 Daniel|C1|Jag räknar inte dagar längre, Elin. Jag räknar hur många gånger Maja frågar var du är – och i dag var det bara två.|이제 날짜는 안 세, 엘린. 마야가 엄마 어디 있냐고 몇 번 묻는지를 세지. 오늘은 두 번밖에 안 물었어. (짧은 침묵. 엘린이 노트를 덮는다)
 # 장면 4 — 할셰 저택 2층 이사회실, 화상 이사회, 3월 11일 월요일 오전 9시

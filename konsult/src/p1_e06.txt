@@ -120,7 +120,7 @@ Producenten|A2|Anders Holm? Två minuter kvar. Följ med mig, är du snäll.|안
 Amir|A2|Det börjar! Elin, skynda dig!|시작해요! 엘린, 빨리요! (화상회의 화면에 생방송을 띄워 놓았다. 테이블엔 시나몬롤 한 봉지)
 Elin|B1|Jag kommer, jag kommer. Tunnelbanan stod still vid Rådmansgatan. Var är Gunilla?|가, 가. 지하철이 로드만스가탄에서 멈춰 섰었어. 군닐라는? (외투도 벗지 않은 채 뛰어 들어오며)
 Sofia|B2|Hon står längst bak. Hon påstår att hon inte vill göra oss nervösa, men jag tror att hon är minst lika nervös själv.|맨 뒤에 서 계셔. 우리 긴장시키기 싫으시다는데, 내 생각엔 본인도 우리만큼 긴장하신 것 같아. (문가에 팔짱을 끼고 선 군닐라를 눈짓으로 가리키며)
-Programledaren|B1|I kväll har vi med oss Anders Holm, vd för Nära Mat, och Linus Falk på Stockholms-Kuriren. Linus, du har en fråga.|오늘 밤 Nära Mat의 안데르스 홀름 대표와 스톡홀름스쿠리렌의 리누스 팔크 기자가 함께합니다. 리누스 씨, 질문이 있으시죠. (TV 화면 속)
+Programledaren|B1|I kväll har vi med oss Anders Holm, vd för Nära Mat, och Linus Falk på Stockholms-Kuriren. Linus, du har en fråga.|오늘 밤 Nära Mat의 안데르스 홀름 대표와 스톡홀름스-쿠리렌의 리누스 팔크 기자가 함께합니다. 리누스 씨, 질문이 있으시죠. (TV 화면 속)
 Linus|B2|Nära Mats bruttomarginal steg från 22,8 till 24,1 procent, samtidigt som kunderna fick betala runt tjugo procent mer för maten. Har ni tjänat pengar på kundernas oro?|Nära Mat의 매출총이익률은 22.8%에서 24.1%로 올랐습니다. 같은 기간 고객들은 식료품에 20% 안팎을 더 내야 했고요. 고객들의 불안으로 돈을 버신 겁니까? (TV 화면 속)
 Holm|C1|Ja, på vissa varor har vi det. Vi har inte gjort fel i varje enskilt beslut, men summan av besluten blev fel. Därför sänker vi priset på femtio basvaror från och med måndag – just de varor som ni handlar varje vecka.|네, 일부 품목에서는 그렇습니다. 개별 결정 하나하나가 틀린 건 아니었지만, 그 결정들의 합이 틀렸던 겁니다. 그래서 월요일부터 기본 품목 50가지 가격을 내립니다. 바로 여러분이 매주 사시는 그 품목들입니다. (TV 화면 속, 홀름이 카메라를 똑바로 본다)
 Amir|A2|Han sa ja! Han sa faktiskt ja!|그렇다고 했어요! 진짜 그렇다고 했어요!

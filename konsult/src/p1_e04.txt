@@ -91,7 +91,7 @@ Amir|B2|Om kunderna bara känner av hela kassen, då spelar det ingen roll hur b
 Elin|C1|Nej, och det är just det som oroar mig. En berättelse om leverantörer och elpriser kan vara sann i varje enskild detalj och ändå kännas som en lögn för den som står i kassakön.|그래, 내가 걱정하는 게 바로 그거야. 공급사와 전기요금에 관한 이야기는 디테일 하나하나가 다 사실이어도, 계산대 줄에 선 사람한테는 거짓말처럼 느껴질 수 있어.
 Sofia|A2|Ska vi gå tillbaka?|이제 돌아갈까?
 # 장면 4 — Nära Mat 4층 프로젝트룸, 오후 2시 반
-Amir|B1|Kolla här. Stockholms-Kuriren har precis publicerat en artikel: ”Vem tjänar på din matkasse?”|이거 보세요. 스톡홀름스쿠리렌이 방금 기사를 냈어요. "당신의 장바구니로 누가 돈을 버는가?" (휴대폰 화면을 돌려 보이며)
+Amir|B1|Kolla här. Stockholms-Kuriren har precis publicerat en artikel: ”Vem tjänar på din matkasse?”|이거 보세요. 스톡홀름스-쿠리렌이 방금 기사를 냈어요. "당신의 장바구니로 누가 돈을 버는가?" (휴대폰 화면을 돌려 보이며)
 Jonas|A2|Vem har skrivit den?|누가 썼어?
 Amir|B1|Linus Falk. Han har jämfört matpriserna med kedjornas delårsrapporter. Nära Mat finns med i tredje stycket.|리누스 팔크요. 식료품 가격을 체인들 분기 보고서랑 비교했어요. Nära Mat은 세 번째 문단에 나와요.
 Elin|A2|Läs upp det.|소리 내서 읽어 봐.
@@ -125,7 +125,7 @@ Jonas|B2|Det gör han. God natt. Och svara inte på okända nummer, det är bara
 Elin|A2|God natt. Hälsa Love.|잘 가. 러브한테 안부 전해 줘.
 Linus|B1|Hej, är det Elin Bergqvist? Ursäkta att jag ringer så sent.|안녕하세요, 엘린 베리크비스트 씨 맞으세요? 늦게 전화드려 죄송합니다. (10분 뒤. 혼자 남은 엘린의 휴대폰이 울린다. 모르는 번호. 엘린이 받자 차분한 남자 목소리가 들린다)
 Elin|A2|Ja, det är jag. Vem pratar jag med?|네, 저예요. 누구시죠?
-Linus|B1|Linus Falk, Stockholms-Kuriren. Jag skrev artikeln om matpriserna i dag. Du kanske har sett den?|스톡홀름스쿠리렌의 리누스 팔크입니다. 오늘 식료품 가격 기사를 쓴 사람이에요. 혹시 보셨을까요?
+Linus|B1|Linus Falk, Stockholms-Kuriren. Jag skrev artikeln om matpriserna i dag. Du kanske har sett den?|스톡홀름스-쿠리렌의 리누스 팔크입니다. 오늘 식료품 가격 기사를 쓴 사람이에요. 혹시 보셨을까요?
 Elin|B2|Jag har sett den. Men jag är rädd att jag inte kan prata med dig, varken om den eller om något annat.|봤어요. 하지만 죄송하게도 기자님과는 얘기할 수 없어요. 그 기사에 대해서도, 다른 무엇에 대해서도요. (펜을 내려놓는다)
 Linus|C1|Det förstår jag. Jag är inte ute efter någon särskild kund; jag försöker bara begripa hur priserna sätts. Och du har ju skrivit en ganska klarsynt text om prissättning på er hemsida.|이해합니다. 특정 고객사를 캐려는 게 아니에요. 그저 가격이 어떻게 매겨지는지 이해해 보려는 거죠. 그리고 귀사 홈페이지에 가격 책정에 관해 꽤 날카로운 글을 쓰셨더라고요.
 Elin|C1|Det smickrar mig att du läser vår hemsida. Men i det här läget uttalar jag mig inte om branschen heller.|저희 홈페이지를 읽어 주셨다니 영광이네요. 하지만 지금 같은 상황에서는 업계 전반에 대해서도 발언하지 않겠습니다.
