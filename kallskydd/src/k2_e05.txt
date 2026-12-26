@@ -13,7 +13,7 @@ Elin|B1|I torsdags visade hans mamma mig allt på två timmar. Lyften, rullstole
 Henrik|B2|Då gör du som alla nya gör och frågar honom om resten. Det är int du som vet hur hans kropp fungerar, det är han, och det har han vetat i trettiofyra år.|그럼 신입들이 다 하는 대로 나머진 그 사람한테 물어. 그 사람 몸이 어떻게 돌아가는지 아는 건 네가 아니라 그 사람이야. 서른네 해 동안 알아 왔다고.
 Monika|A2|Hej, Jenny. Kom in. Han är vaken, han har varit vaken sen fem.|안녕, 제니. 들어와요. 깼어요, 다섯 시부터 깨 있었어요.
 Benny|B2|Jag hör dig, mamma. Jag ligger tre meter bort, inte i Norge, och om du fortsätter prata om mig som om jag inte vore här börjar jag ta betalt.|다 들려, 엄마. 나 3미터 떨어져 누워 있는 거지, 노르웨이에 있는 게 아니야. 계속 나 없는 사람처럼 내 얘기 하면 돈 받기 시작한다.
-Monika|B1|Jag måste gå nu, köket på restaurangen öppnar halv åtta. Ring om det är något, numret sitter på kylskåpet. Hej då!|난 이제 가야 해요. 식당 주방이 7시 반에 열거든요. 무슨 일 있으면 전화해요, 번호는 냉장고에 붙어 있어요. 갈게요!
+Monika|B1|Jag måste gå nu, köket på restaurangen öppnar halv åtta. Ring om det är något, numret sitter på kylskåpet. Hej då!|전 이제 가야 해요. 식당 주방이 7시 반에 열거든요. 무슨 일 있으면 전화해요, 번호는 냉장고에 붙어 있어요. 갈게요!
 Elin|A1|Hej då! Vem var här i natt?|안녕히 가세요! 어젯밤엔 누가 있었어요?
 Benny|A2|Ingen kom i natt. Mamma sov på soffan. Som vanligt.|어젯밤엔 아무도 안 왔어. 엄마가 소파에서 잤지. 늘 그렇듯.
 Elin|A1|Okej. Vad gör vi först?|알았어요. 뭐부터 해요?

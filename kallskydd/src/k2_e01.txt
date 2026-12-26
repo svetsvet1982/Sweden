@@ -114,9 +114,9 @@ Kjell|B1|Ingen aning. Han har alltid mössa och halsduk, och ärligt talat har j
 Henrik|A1|Vilken bil?|무슨 차요?
 Kjell|B1|En vit Volkswagen Caddy med en buckla i bakluckan. Jag har erbjudit mig att laga den två gånger, men han ville inte.|뒷문이 찌그러진 흰색 폭스바겐 캐디요. 고쳐 주겠다고 두 번이나 했는데, 싫다더라고요.
 Henrik|A2|Kommer du ihåg registreringsnumret?|번호판은 기억해요?
-Kjell|B1|Jag är mekaniker, inte polis. Men om ni vill kan jag titta lite noggrannare på fredag.|난 정비사지 경찰이 아니에요. 근데 원하면 금요일에 좀 더 자세히 봐 줄 수는 있어요.
+Kjell|B1|Jag är mekaniker, inte polis. Men om ni vill kan jag titta lite noggrannare på fredag.|전 정비사지 경찰이 아니에요. 근데 원하면 금요일에 좀 더 자세히 봐 줄 수는 있어요.
 Viktor|B2|Tack, men det vill jag inte att du gör. Om han märker att någon håller koll på honom, är det du som står här nästa fredag, inte vi.|고맙지만, 그건 안 하셨으면 해요. 누가 자기를 지켜본다는 걸 그 사람이 눈치채면, 다음 금요일에 여기 서 있는 건 저희가 아니라 사장님이니까요.
-Kjell|A2|Okej. Men ni är ju journalister. Hamnar jag i tidningen nu?|알았어요. 근데 기자들이잖아요. 나 이제 신문에 나와요?
+Kjell|A2|Okej. Men ni är ju journalister. Hamnar jag i tidningen nu?|알았어요. 근데 기자들이잖아요. 저 이제 신문에 나와요?
 Viktor|B1|Inte med namn, om du inte vill. Jag skriver ”en granne” och ingenting om verkstaden.|원하지 않으시면 이름은 안 나가요. '이웃 한 명'이라고만 쓰고, 정비소 얘기는 안 써요.
 Kjell|B1|Bra. Och om ni hittar honom, så säg åt honom att han får laga bucklan själv.|좋아요. 그리고 그 사람 찾으면, 찌그러진 건 알아서 고치라고 전해 줘요.
 Henrik|A2|Nå, Viktor? Luktar det som i höstas?|그래, 빅토르? 가을이랑 같은 냄새가 나?
