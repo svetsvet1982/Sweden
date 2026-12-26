@@ -4,7 +4,7 @@
 @meta 장소|아를란다 공항 5터미널 탑승 게이트 (목요일 아침 7시 40분) → 이스탄불 공항 입국심사대 (목요일 오후, 현지 시각 — 스톡홀름보다 2시간 빠름) → 베이올루, 갈라타탑 아래 골목의 찻집 (금요일 오전 10시) → 사르예르의 고급 주거단지 "Mavi Konak" 정문 앞 → 카바타시 선착장과 카드쾨이행 페리 (토요일 오후 3시) → 이스탄불 공항 귀국 게이트 (일요일 오후 2시)
 @meta 등장인물|**Viktor** (빅토르, 47, 탐사기자) · **Amira** (아미라 살레, 33, 데이터·OSINT 기자) · **Deniz** (데니즈 아이든, 39, 이스탄불 프리랜서 기자·픽서, 링케뷔에서 자람 — 첫 등장) · **Alva** (알바 홀름, 16, 빅토르의 딸 — 문자)
 @intro **지난 이야기** — 엘리아스의 묘 앞에서 헨릭은 "오래전에 했어야 할 말이 있다"며 말을 삼켰다. 아미라의 사슬은 텔레그램 관리자 번호에서 겨울 타이어 광고, 번호판, 동거인을 거쳐 경찰 민간 수사관 토비아스 크론의 이름에 닿았고, 경감 마리아 벤베리는 "일주일"을 요구했다. 그리고 토비아스의 동거인 요세핀은 스트란드베겐의 한 PR 회사에서 일한다.
-@intro 사흘 뒤 목요일 아침, 아를란다 공항 5터미널. 두바이 발코니의 계정 kingside.08은 10월 23일 이후 아무것도 올리지 않았고, 월요일 밤 이스탄불에서 아미라에게 전화가 왔다 — "Robban S가 터키 여권을 샀다는 말이 돈다." 탑승 30분 전, 아미라는 새 노트북 대신 휴대폰을 붙들고 있다.
+@intro 사흘 뒤 목요일 아침, 아를란다 공항 5터미널. 두바이 발코니의 계정 kingside.08은 10월 23일 이후 아무것도 올리지 않았고, 월요일 밤 이스탄불에서 아미라에게 전화가 왔다 — "Robban S가 튀르키예 여권을 샀다는 말이 돈다." 탑승 30분 전, 아미라는 새 노트북 대신 휴대폰을 붙들고 있다.
 # 장면 1 — 목요일 아침 7시 40분, 아를란다 공항 5터미널 탑승 게이트 (창밖은 아직 어둡다)
 Amira|A2|Vänta. Jag är inte klar än.|잠깐. 아직 안 끝났어.
 Viktor|A1|Vad gör du?|뭐 해?
@@ -26,7 +26,7 @@ Amira|B1|Och samma eftermiddag sa Sofia ja till Istanbul. Jag trodde att hon sku
 Viktor|B2|Hon sa ja på tre villkor: vi ringer henne klockan åtta varje morgon och klockan tio varje kväll, vi går inte in någonstans, och det är Deniz som bestämmer var vi står.|조건 세 개를 걸고 허락했어. 매일 아침 8시와 밤 10시에 자기한테 전화할 것, 어디에도 들어가지 말 것, 우리가 어디 설지는 데니즈가 정할 것.
 Amira|A2|Deniz har aldrig svikit mig. Vi jobbade ihop 2023.|데니즈는 날 실망시킨 적 없어. 2023년에 같이 일했거든.
 Viktor|B1|Han ringde dig i måndags kväll. Vad var det han sa, exakt?|월요일 밤에 너한테 전화했잖아. 정확히 뭐라고 했지?
-Amira|B2|Att alla i Rinkeby pratar om att Robban S har köpt sig ett turkiskt pass, och att en advokat han känner har sett ett svenskt bolag köpa lägenheter i ett dyrt område bakom grindar.|링케뷔에서 다들 Robban S가 터키 여권을 샀다고 떠든대. 그리고 아는 변호사가, 스웨덴 쪽 회사 하나가 담장 쳐진 비싼 단지에서 아파트를 사는 걸 봤대.
+Amira|B2|Att alla i Rinkeby pratar om att Robban S har köpt sig ett turkiskt pass, och att en advokat han känner har sett ett svenskt bolag köpa lägenheter i ett dyrt område bakom grindar.|링케뷔에서 다들 Robban S가 튀르키예 여권을 샀다고 떠든대. 그리고 아는 변호사가, 스웨덴 쪽 회사 하나가 담장 쳐진 비싼 단지에서 아파트를 사는 걸 봤대.
 Viktor|B2|Prat är inte fakta, och om vi flyger till Istanbul på ett rykte måste vi kunna komma hem med något mer än ett rykte.|소문은 사실이 아니야. 소문 하나 믿고 이스탄불까지 날아간다면, 돌아올 땐 소문보다 나은 걸 들고 와야 해.
 Amira|B1|Nej, men kingside.08 har inte lagt upp något sedan den tjugotredje oktober. Han som postade varje dag.|아니지. 근데 kingside.08이 10월 23일 이후로 아무것도 안 올렸어. 매일 올리던 사람이.
 Viktor|A1|Vänta. Det är Alva.|잠깐. 알바야.
@@ -54,7 +54,7 @@ Deniz|B2|Vänta två timmar med det. Om ambassaden ringer nu blir hon plötsligt
 Viktor|B1|Hon gjorde sina gamla inlägg privata i morse, för att hon var rädd för just det här.|오늘 아침에 옛날 게시물을 비공개로 돌렸어. 바로 이게 무서워서.
 Deniz|B2|För en journalist med kurdiskt namn är en passkontroll i Istanbul aldrig bara en formalitet.|쿠르드 이름을 가진 기자한테 이스탄불 입국심사는 절대 그냥 형식적인 절차가 아니야.
 Viktor|B2|Och du, då? Du har bott här i tio år, och jag antar att du själv har suttit i ett sånt rum någon gång.|너는? 여기서 10년을 살았으니, 너도 언젠가 그런 방에 앉아 본 적 있겠지.
-Deniz|B1|Jag heter Aydın och är född i Rinkeby. De ser bara en turk som har bott för länge i Sverige.|난 이름이 아이든이고 링케뷔에서 태어났어. 저 사람들 눈엔 스웨덴에 너무 오래 산 터키인일 뿐이지.
+Deniz|B1|Jag heter Aydın och är född i Rinkeby. De ser bara en turk som har bott för länge i Sverige.|난 이름이 아이든이고 링케뷔에서 태어났어. 저 사람들 눈엔 스웨덴에 너무 오래 산 튀르키예인일 뿐이지.
 Viktor|A2|Jag ringer dig när hon kommer ut.|그 애 나오면 전화할게.
 Amira|A1|Viktor.|빅토르.
 Viktor|A1|Hur är det?|괜찮아?
@@ -101,7 +101,7 @@ Deniz|B1|Fyrahundratusen dollar, minst, och man får inte sälja på tre år. De
 Viktor|A2|Har han fått passet?|여권은 받았어?
 Deniz|B1|Det vet ingen säkert. Med rätt advokat kan det gå på några veckor, säger folk.|그건 아무도 확실히 몰라. 제대로 된 변호사가 붙으면 몇 주면 된다고들 해.
 Viktor|B2|Då skriver vi att ett bolag med en svensk företrädare köpte tre lägenheter dagen efter att hans liv i Dubai tystnade. Om passet skriver vi ingenting förrän vi kan visa det.|그럼 우린 이렇게 쓴다. 스웨덴인이 대표인 회사가, 두바이에서의 그의 생활이 조용해진 다음 날 아파트 세 채를 샀다. 여권에 대해선 보여 줄 수 있을 때까지 한 글자도 안 써.
-Amira|B2|Och om han redan har passet kan Sverige glömma en utlämning, eftersom Turkiet inte lämnar ut sina egna medborgare.|그리고 이미 여권이 있다면 스웨덴은 범죄인 인도는 잊어야 해. 터키는 자국민을 넘겨주지 않으니까.
+Amira|B2|Och om han redan har passet kan Sverige glömma en utlämning, eftersom Turkiet inte lämnar ut sina egna medborgare.|그리고 이미 여권이 있다면 스웨덴은 범죄인 인도는 잊어야 해. 튀르키예는 자국민을 넘겨주지 않으니까.
 Viktor|B2|Följ pengarna. Ingen betalar fyrahundratusen dollar med kontanter i en påse, så någonstans finns det en bank som vet varifrån de kom.|돈을 따라가. 40만 달러를 비닐봉지에 현금으로 담아 내는 사람은 없어. 그러니 어딘가에 그 돈이 어디서 왔는지 아는 은행이 있어.
 Deniz|B1|Pengarna kom från en bank i Dubai, enligt advokaten. Mer än så kan hon inte se.|변호사 말로는 돈이 두바이의 한 은행에서 왔대. 그 이상은 그 사람도 못 봐.
 Amira|B1|Pengarna flyttade till Istanbul före honom. Han skickade dem i förväg, som en flyttfirma.|돈이 그 사람보다 먼저 이스탄불로 왔네. 이삿짐 센터처럼 먼저 보낸 거야.
@@ -175,13 +175,13 @@ Alva|A1|Grattis på fars dag. Kom hem nu.|아빠의 날 축하해. 이제 집에
 | 언론·법 | **utlämning** | 범죄인 인도 | 다른 나라에 피의자·유죄 판결자를 넘겨 달라고 요청하는 절차(*begära någon utlämnad*). 많은 나라가 자국민은 인도하지 않기 때문에, 해외 도피 범죄자에게 새 국적은 곧 방패가 된다 |
 
 ## 저널리즘·법 메모
-국경은 기자에게 가장 약한 지점이다. 많은 나라에서 입국심사관은 영장 없이 휴대폰과 노트북을 열어 보라고 요구할 수 있고, 거기 담긴 메시지·사진·연락처는 그대로 취재원의 명단이 된다. 스웨덴의 *källskydd*는 스웨덴 공공기관을 묶을 뿐 터키 공항의 심사관을 묶지 못한다. 그래서 아미라는 취재 자료가 한 번도 닿지 않은 빈 노트북과 현금으로 산 새 유심만 들고 가고, 돌아오는 날에는 호텔 와이파이에 접속했던 그 노트북마저 초기화한다. 빅토르의 종이 수첩은 그 반대편의 방법이다 — 검사할 데이터도, 동기화될 클라우드도 없다(다만 종이도 펼쳐지고 찍힐 수 있다는 위험은 남는다). 증거 자체는 기자의 몸에 지니지 않는다: 등기 사본은 데니즈의 변호사가 갖고 있다가 택배로 신문사 법률고문 라르스에게 보내고, 빅토르는 그 사본을 "어떻게 합법적으로 구했는지" 단계별로 적어 달라고 한다. 출처가 깨끗하지 않은 문서는 법정에서도, 반론 앞에서도 버티지 못하기 때문이다. 마지막으로, 같은 날 세 채라는 사실과 "여권을 샀다"는 소문 사이에는 거리가 있다. 빅토르가 "보여 줄 수 있을 때까지 여권에 대해선 한 글자도 쓰지 않는다"고 선을 긋는 것은, 확인된 사실과 정황을 기사 안에서 섞지 않는다는 원칙이다.
+국경은 기자에게 가장 약한 지점이다. 많은 나라에서 입국심사관은 영장 없이 휴대폰과 노트북을 열어 보라고 요구할 수 있고, 거기 담긴 메시지·사진·연락처는 그대로 취재원의 명단이 된다. 스웨덴의 *källskydd*는 스웨덴 공공기관을 묶을 뿐 튀르키예 공항의 심사관을 묶지 못한다. 그래서 아미라는 취재 자료가 한 번도 닿지 않은 빈 노트북과 현금으로 산 새 유심만 들고 가고, 돌아오는 날에는 호텔 와이파이에 접속했던 그 노트북마저 초기화한다. 빅토르의 종이 수첩은 그 반대편의 방법이다 — 검사할 데이터도, 동기화될 클라우드도 없다(다만 종이도 펼쳐지고 찍힐 수 있다는 위험은 남는다). 증거 자체는 기자의 몸에 지니지 않는다: 등기 사본은 데니즈의 변호사가 갖고 있다가 택배로 신문사 법률고문 라르스에게 보내고, 빅토르는 그 사본을 "어떻게 합법적으로 구했는지" 단계별로 적어 달라고 한다. 출처가 깨끗하지 않은 문서는 법정에서도, 반론 앞에서도 버티지 못하기 때문이다. 마지막으로, 같은 날 세 채라는 사실과 "여권을 샀다"는 소문 사이에는 거리가 있다. 빅토르가 "보여 줄 수 있을 때까지 여권에 대해선 한 글자도 쓰지 않는다"고 선을 긋는 것은, 확인된 사실과 정황을 기사 안에서 섞지 않는다는 원칙이다.
 
 ## 문화·현안 메모
-- **투자 시민권** — 터키는 일정 금액 이상의 부동산을 사고 3년간 팔지 않겠다는 표시를 등기(*tapu*)에 남기면 시민권을 신청할 수 있게 하는 제도를 운영해 왔다(극중 금액·절차는 단순화). 스웨덴 언론은 해외로 도피한 갱 지도자들이 이런 제도로 새 국적을 얻어 범죄인 인도를 피한다는 의혹을 여러 차례 보도했다. 극중 Kungen, 회사 Kuzey Yıldız Gayrimenkul, 주거단지 Mavi Konak은 모두 **가상**이다.
+- **투자 시민권** — 튀르키예는 일정 금액 이상의 부동산을 사고 3년간 팔지 않겠다는 표시를 등기(*tapu*)에 남기면 시민권을 신청할 수 있게 하는 제도를 운영해 왔다(극중 금액·절차는 단순화). 스웨덴 언론은 해외로 도피한 갱 지도자들이 이런 제도로 새 국적을 얻어 범죄인 인도를 피한다는 의혹을 여러 차례 보도했다. 극중 Kungen, 회사 Kuzey Yıldız Gayrimenkul, 주거단지 Mavi Konak은 모두 **가상**이다.
 - **디아스포라 기자와 국경** — 쿠르드·이란·에리트레아 등 디아스포라 출신 기자들은 출신국이나 인접국을 지날 때 이름과 가족의 고향만으로 따로 불려 가는 경험을 자주 이야기한다. 스웨덴 여권과 기자증이 있어도 국경에서 그들은 먼저 "이름"으로 읽힌다.
 - **이스탄불의 페리와 시미트** — 유럽 쪽 카바타시와 아시아 쪽 카드쾨이를 잇는 시내 페리는 출퇴근객과 관광객으로 늘 붐빈다. 깨를 듬뿍 묻힌 고리 모양 빵 *simit*은 선착장마다 파는 가장 흔한 길거리 음식이고, 튤립 모양 작은 유리잔에 담긴 차(*çay*)와 짝을 이룬다.
-- **Fars dag(아빠의 날)** — 스웨덴의 아빠의 날은 11월 둘째 일요일이다(2025년은 11월 9일). 어머니의 날(5월 마지막 일요일)만큼 크지는 않지만, 아이들이 아침에 카드와 커피를 침대로 가져다주는 집이 많다. 터키의 아빠의 날은 6월이라 이스탄불 공항에서는 아무것도 그날을 알려 주지 않는다.
+- **Fars dag(아빠의 날)** — 스웨덴의 아빠의 날은 11월 둘째 일요일이다(2025년은 11월 9일). 어머니의 날(5월 마지막 일요일)만큼 크지는 않지만, 아이들이 아침에 카드와 커피를 침대로 가져다주는 집이 많다. 튀르키예의 아빠의 날은 6월이라 이스탄불 공항에서는 아무것도 그날을 알려 주지 않는다.
 
 ## 다음 화 예고
 > 기사는 준비됐다. 남은 것은 이름이다. 노아의 제목 시안을 읽은 빅토르가 고개를 젓는다: "Nej. Rubriken dömer honom innan rätten gör det."

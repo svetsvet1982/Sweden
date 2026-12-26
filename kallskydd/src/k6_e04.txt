@@ -69,7 +69,7 @@ Deniz|B1|Det säger ingen högt. Men han är inte kung här längre. Det här ä
 Elin|B1|Vem pratar du med? Hur vet du allt det här?|누구랑 얘기하시는 거예요? 이걸 다 어떻게 아세요?
 Deniz|B2|En chaufför som körde åt honom i våras. Han vill inte träffa er, och om ni skriver att han finns, svarar han aldrig mer när jag ringer.|지난봄에 그 사람 차를 몰았던 기사. 너희를 만나고 싶어 하지 않아. 그런 사람이 있다고 쓰기만 해도, 다시는 내 전화 안 받을 거야.
 Viktor|A2|Vi skriver inte om honom. Inte ett ord.|그 사람에 대해선 안 써. 한 마디도.
-Deniz|B1|Bra. Han sa en sak till. I augusti kom det besök till Ataköy, män som inte pratade turkiska med vakterna.|좋아. 그가 하나 더 말했어. 8월에 아타쾨이에 손님들이 왔대. 경비원들이랑 터키어로 말하지 않는 남자들.
+Deniz|B1|Bra. Han sa en sak till. I augusti kom det besök till Ataköy, män som inte pratade turkiska med vakterna.|좋아. 그가 하나 더 말했어. 8월에 아타쾨이에 손님들이 왔대. 경비원들이랑 튀르키예어로 말하지 않는 남자들.
 Elin|A2|Vad pratade de, då?|그럼 뭘로 말했는데요?
 Deniz|A2|Persiska, tror han. Han är inte säker.|페르시아어 같대. 확실하진 않고.
 Viktor|B2|”Tror han” räcker inte för en artikel, men det räcker för att åka dit i morgon och fråga vakterna själva.|"같대"로는 기사가 안 돼. 그래도 내일 거기 가서 경비원들한테 직접 물어볼 이유로는 충분해.

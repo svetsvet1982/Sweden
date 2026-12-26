@@ -81,7 +81,7 @@ Viktor|B2|Trehundra bolag, och han behövde inte tänka en sekund på vilket vi 
 Eleni|B1|Här finns inget wifi och inga kameror, och ägaren har aldrig frågat vad jag heter.|여긴 와이파이도 카메라도 없어요. 주인은 제 이름을 물어본 적이 한 번도 없고요.
 Viktor|A2|Bra ställe. Vem valde apelsinträdet?|좋은 데네요. 오렌지 나무는 누가 골랐어요?
 Eleni|B1|Trädet stod här innan huset byggdes. Sätt er i skuggan, solen är starkare än ni tror.|이 집이 지어지기 전부터 나무가 여기 있었어요. 그늘에 앉으세요. 햇볕이 생각보다 세요.
-Amira|B2|Datorn bär jag på magen hela tiden. Ett kassaskåp på hotellet skyddar bara mot den som inte har huvudnyckeln, och den har personalen.|노트북은 계속 배에 매고 다녀요. 호텔 금고는 마스터키 없는 사람한테서만 지켜 주는데, 그 키는 직원들이 갖고 있잖아요.
+Amira|B2|Datorn bär jag på magen hela tiden. Ett kassaskåp på hotellet skyddar bara mot den som inte har huvudnyckeln, och den har personalen.|노트북은 계속 배에 매고 다녀요. 호텔 금고는 마스튀르키예 없는 사람한테서만 지켜 주는데, 그 키는 직원들이 갖고 있잖아요.
 Viktor|A1|Visa registret.|등기 보여 줘.
 Amira|B1|Eventide Holdings Ltd, registrerat i april 2021. Utdragen köpte jag på registrets webbplats innan vi åkte, några euro styck.|Eventide Holdings Ltd, 2021년 4월 등록. 등기 사본은 출발 전에 등기소 웹사이트에서 건당 몇 유로씩 주고 샀어.
 Eleni|A2|Det är offentligt här också. Det mesta, i alla fall.|여기도 공개예요. 대부분은요.
@@ -174,7 +174,7 @@ Amira|B1|Samma direktör sitter i ett rederi. Rederiet sköter en tanker som het
 | 용어 | **verklig huvudman** | 실소유자 | 회사를 실제로 소유하거나 지배하는 자연인. EU 자금세탁방지 지침에 따라 회원국마다 등록부가 있으나, 2022년 11월 EU 사법재판소가 일반 공개를 사생활 침해로 판단한 뒤 여러 나라가 열람을 막았다. 스웨덴에서는 *Bolagsverket*가 관리한다 |
 
 ## 저널리즘·법 메모
-스웨덴의 취재원 보호(*källskydd*)와 제보자 보호(*meddelarskydd*)는 출판자유법(TF)과 표현자유법(YGL)이라는 *스웨덴* 헌법에서 나온다. 국내에서는 어떤 기관도 기자의 취재원을 캐서는 안 되고(*efterforskningsförbud*) 기자에게는 침묵 의무가 있지만, 국경을 넘으면 그 헌법이 현지 경찰과 법원을 묶지 못한다. 그래서 해외 취재에서의 보호는 법이 아니라 *방법*이 된다 — 스웨덴 휴대폰을 끄고, 현지 유심을 쓰고(익명이 아니라 스웨덴 번호와 분리된 것뿐이다), 노트북은 마스터키가 있는 호텔 금고 대신 몸에 지니고, 연락 앱·시간·장소는 현지 파트너가 정하고, 그 파트너의 이름은 기사에도 수첩에도 남기지 않는다. 검증도 같은 원칙을 따른다. 명의 이사의 "No comment"는 기사 속 대답이 아니라 반론 기회를 준 기록이며, 그래서 빅토르는 질문을 등록 주소로 보내고 직접 건네며 답변 기한(월요일 12시)을 밝힌다. 회사 이름의 앞 단어가 같다는 것(Eventide Holdings와 Eventide Star)은 증거가 아니라 질문이다 — 아미라는 IMO 번호를 두 번째 출처와 대조한 뒤에야 이름을 소리 내 읽는다.
+스웨덴의 취재원 보호(*källskydd*)와 제보자 보호(*meddelarskydd*)는 출판자유법(TF)과 표현자유법(YGL)이라는 *스웨덴* 헌법에서 나온다. 국내에서는 어떤 기관도 기자의 취재원을 캐서는 안 되고(*efterforskningsförbud*) 기자에게는 침묵 의무가 있지만, 국경을 넘으면 그 헌법이 현지 경찰과 법원을 묶지 못한다. 그래서 해외 취재에서의 보호는 법이 아니라 *방법*이 된다 — 스웨덴 휴대폰을 끄고, 현지 유심을 쓰고(익명이 아니라 스웨덴 번호와 분리된 것뿐이다), 노트북은 마스튀르키예가 있는 호텔 금고 대신 몸에 지니고, 연락 앱·시간·장소는 현지 파트너가 정하고, 그 파트너의 이름은 기사에도 수첩에도 남기지 않는다. 검증도 같은 원칙을 따른다. 명의 이사의 "No comment"는 기사 속 대답이 아니라 반론 기회를 준 기록이며, 그래서 빅토르는 질문을 등록 주소로 보내고 직접 건네며 답변 기한(월요일 12시)을 밝힌다. 회사 이름의 앞 단어가 같다는 것(Eventide Holdings와 Eventide Star)은 증거가 아니라 질문이다 — 아미라는 IMO 번호를 두 번째 출처와 대조한 뒤에야 이름을 소리 내 읽는다.
 
 ## 문화·현안 메모
 - **키프로스의 명의 이사(*nominee director*)와 법인 서비스 업체** — 리마솔과 니코시아에는 수백, 수천 개 회사에 등록 주소·이사·비서를 빌려주는 법률·회계 사무소가 많다. 그 자체는 합법이지만, 실소유자를 버진아일랜드 같은 비공개 관할의 지주회사 뒤에 숨기면 돈의 주인을 추적하기 어려워진다. 키프로스는 2020년 투자 시민권("황금 여권") 제도를 폐지하면서 이 문제로 국제적 비판을 받았다.
