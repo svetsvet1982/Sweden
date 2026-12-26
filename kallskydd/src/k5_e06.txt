@@ -84,7 +84,7 @@ Noah|B1|Medan du kollar: jag har följt kanalerna sedan i måndags, när han mej
 Viktor|A1|Visa.|보여 줘.
 Noah|B1|Det här är öppna Telegramkanaler utomlands, med hundratusentals följare. Ingen av dem är svensk. I går började de posta samma bild: en svensk flagga och en nedräkning.|해외의 공개 텔레그램 채널들이에요. 팔로워가 수십만 명씩이고, 스웨덴 채널은 하나도 없어요. 어제부터 똑같은 이미지를 올리기 시작했어요. 스웨덴 국기랑 카운트다운.
 Amira|A2|En nedräkning till vad?|뭘 향한 카운트다운?
-Noah|A2|Till lördag. Klockan två och tio.|토요일이요. 2시 10분.
+Noah|A2|Till lördag. Tio över två.|토요일이요. 2시 10분.
 Viktor|B1|Han har sökt tillstånd från klockan två. Det stämmer på minuten.|그 사람이 허가 신청한 게 2시부터야. 분 단위로 맞아떨어지네.
 Noah|B2|Exakt. Videon är schemalagd som premiär tio minuter efter att han har tänt, och i kanalen ligger en öppen länk till undertexterna, som vem som helst kan ladda ner.|맞아요. 영상이 불붙이고 10분 뒤에 '최초 공개'로 예약돼 있고, 채널에 자막 파일 링크가 열려 있어서 누구나 받을 수 있어요.
 Amira|A1|Undertexter? Redan?|자막? 벌써?
@@ -134,7 +134,7 @@ Amira|B2|I en pdf som jag har sparat sedan november: domen efter sprängningen i
 Noah|A2|Vällingby? Pojken med dörren?|베링뷔요? 그 문 폭파한 애요?
 Amira|B2|Pojken med dörren. Kanalen skickade honom skärmdumpar på betalningar till andra pojkar, för att visa att de alltid betalar, och tingsrätten återgav hela adressen i domen.|그 문 폭파한 애. 채널이 그 애한테 다른 애들한테 보낸 송금 캡처를 보냈어. 자기들은 늘 돈을 준다는 걸 보여 주려고. 그리고 지방법원이 판결문에 그 주소를 통째로 옮겨 적었어.
 Noah|A2|Läs högt. Jag har domen här.|크게 읽어 주세요. 판결문은 제가 볼게요.
-Amira|A1|Be, ce, ett, ku. Sju, ex, fyra, em.|b, c, 1, q. 7, x, 4, m.
+Amira|A1|Be, se, ett, ku. Sju, eks, fyra, em.|b, c, 1, q. 7, x, 4, m.
 Noah|A1|Samma. Fortsätt.|같아요. 계속요.
 Amira|A1|De sista sex: noll, kå, nio, nio, te, två.|마지막 여섯 자리. 0, k, 9, 9, t, 2.
 Noah|A1|Samma. Allt är samma.|같아요. 전부 같아요.
