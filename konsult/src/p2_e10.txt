@@ -13,7 +13,7 @@ Sofia|A2|Visa mig. Jag har kaffe och hela förmiddagen.|보여 줘요. 커피도
 Rajesh|C1|"Migrationsverket har vid handläggningen av din ansökan om förlängning av arbetstillstånd funnit att underlaget är ofullständigt. Av de handlingar som har inkommit framgår inte att de anställningsvillkor som låg till grund för ditt tidigare tillstånd har uppfyllts under hela tillståndstiden."|"이민청은 귀하의 노동허가 연장 신청을 처리하는 과정에서 제출 자료가 불충분하다고 판단하였습니다. 접수된 서류로는 귀하의 이전 허가의 근거가 된 고용 조건이 허가 기간 전체에 걸쳐 충족되었음이 확인되지 않습니다." (한 문장씩 천천히, 소리 내어 읽는다)
 Sofia|B1|Okej. Det betyder: de tror inte att bruket har gjort det som stod i ditt erbjudande. Inte att du har gjort fel.|좋아요. 그 말은, 회사가 당신 채용 제안서에 적힌 대로 하지 않았다고 본다는 거예요. 당신이 잘못했다는 게 아니라.
 Rajesh|B1|Men det är jag som blir utvisad, inte bruket.|그래도 추방당하는 건 저지, 회사가 아니잖아요.
-Sofia|B2|Ingen blir utvisad av ett brev. Det här är en begäran om komplettering – de vill ha mer underlag innan de bestämmer sig. Vad står det mer?|편지 한 장으로 추방되는 사람은 없어요. 이건 보완 요청이에요. 결정하기 전에 자료를 더 달라는 거죠. 또 뭐라고 써 있어요?
+Sofia|B2|Ingen blir utvisad av ett brev. Det här är en begäran om komplettering – de vill ha mer underlag innan de bestämmer sig. Vad står det mer?|편지 한 장으로 추방되는 사람은 없어요. 이건 보완 요청이에요. 결정하기 전에 자료를 더 달라는 거죠. 또 뭐라고 쓰여 있어요?
 Rajesh|C1|"Du ges härmed möjlighet att senast den 23 september 2024 inkomma med lönespecifikationer för perioden mars–maj 2021 samt intyg om att försäkringar har tecknats från anställningens första dag. Om kompletteringen inte inkommer kan ditt ärende komma att avgöras i befintligt skick."|"이에 귀하는 2024년 9월 23일까지 2021년 3월~5월 기간의 급여 명세서와, 고용 첫날부터 보험에 가입되었음을 증명하는 확인서를 제출할 수 있습니다. 보완 자료가 제출되지 않을 경우, 귀하의 사안은 현재 상태대로 결정될 수 있습니다."
 Sofia|B2|"I befintligt skick" är myndighetssvenska för "som det ser ut nu". Och som det ser ut nu får du avslag. Så vi har två veckor på oss.|"현재 상태대로"는 관청 스웨덴어로 "지금 보이는 그대로"라는 뜻이에요. 그리고 지금 보이는 그대로라면 거부당해요. 그러니까 우리한테 2주가 있는 거예요.
 Rajesh|B1|Mars till maj 2021. Det var när bruket stod still i tre veckor. Vi hade inget stål.|2021년 3월에서 5월. 공장이 3주 동안 멈췄던 때예요. 강재가 없었거든요.
@@ -62,7 +62,7 @@ Sofia|C1|Då ska vi se till att en slarvig personalavdelning för tre år sedan 
 # 장면 3 — 할셰 고등학교 산업기술과 실습장, 9월 10일 화요일 오전 10시
 Roger|B1|Välkomna till verkstaden. Det här är hela industritekniska programmet: fjorton elever i tvåan och trean, och sex nya i ettan.|실습장에 오신 걸 환영합니다. 이게 산업기술과 전부예요. 2학년이랑 3학년 열네 명, 그리고 1학년 신입 여섯 명. (기름 냄새가 밴 실습장. 낡은 선반 네 대, 용접 부스 여섯 칸. 벽에 "1998년 할베리 브루크 기증" 명판이 붙은 밀링 머신. 요나스, 소피아, 라제시가 들어선다)
 Jonas|B1|Sex? I hela årskullen?|여섯 명이요? 한 학년 전체에서?
-Roger|B2|Sex av hundraåtta som började gymnasiet i Hallsjö i år. Programmet har sexton platser, och kommunen har sagt att den inte kan driva det vidare med under tio sökande.|올해 할셰에서 고등학교에 들어온 108명 중에 여섯 명이요. 정원은 열여섯 명인데, 시에서는 지원자가 열 명이 안 되면 더는 운영 못 한다고 했어요.
+Roger|B2|Sex av hundraåtta som började gymnasiet i Hallsjö i år. Programmet har sexton platser, och kommunen har sagt att den inte kan driva det vidare med färre än tio sökande.|올해 할셰에서 고등학교에 들어온 108명 중에 여섯 명이요. 정원은 열여섯 명인데, 시에서는 지원자가 열 명이 안 되면 더는 운영 못 한다고 했어요.
 Sofia|B1|Varför söker så få? Det finns ju jobb här.|왜 이렇게 지원을 안 해요? 여기 일자리는 있잖아요.
 Roger|B1|Fråga dem själva. Isak! Wilma! Kom hit en stund – det här är VD:n på bruket.|직접 물어보세요. 이사크! 빌마! 잠깐 이리 와 봐. 공장 사장님이셔. (작업복 차림의 학생 둘이 다가온다. 이사크는 귀에 이어폰 한쪽, 빌마는 용접 장갑을 겨드랑이에 끼고 있다)
 Isak|A2|Hej. Ska vi få jobb nu, eller?|안녕하세요. 이제 저희 일자리 주시는 거예요, 아니면?
@@ -71,7 +71,7 @@ Isak|B1|Jag kom inte in på el. Och farsan jobbar på bruket. Han kommer hem, ä
 Wilma|B2|Jag valde det själv, för jag vill svetsa. Men alla säger att bruket ska säljas och att allt ska flyttas till Polen. Varför ska jag lära mig något som inte finns kvar om fem år?|저는 제가 골랐어요. 용접을 하고 싶어서요. 그런데 다들 공장이 팔리고 다 폴란드로 옮겨 간대요. 5년 뒤에 없어질 걸 제가 왜 배워야 해요?
 Jonas|B2|Det är en rättvis fråga, och du förtjänar ett ärligt svar. Det fanns ett bud, och styrelsen sa nej i augusti. Jag kan inte lova vad som händer om tjugo år, men jag kan lova att vi behöver svetsare om fem.|정당한 질문이고, 정직한 답을 들을 자격이 있어. 인수 제안이 있었고, 이사회가 8월에 거절했어. 20년 뒤에 무슨 일이 생길지는 약속 못 해. 하지만 5년 뒤에 우리한테 용접공이 필요하다는 건 약속할 수 있어.
 Isak|A2|Hur mycket tjänar man?|얼마 벌어요?
-Rajesh|B2|En certifierad svetsare med några års erfarenhet och skifttillägg tjänar ungefär lika mycket som en nyexaminerad ingenjör. Fråga mig, jag var en.|자격증 있는 용접공이 몇 년 경력에 교대 수당까지 받으면, 갓 졸업한 엔지니어랑 거의 비슷하게 벌어. 나한테 물어봐, 내가 그 갓 졸업한 엔지니어였거든.
+Rajesh|B2|En certifierad svetsare med några års erfarenhet och skifttillägg tjänar ungefär lika mycket som en nyexaminerad ingenjör. Fråga mig, jag var själv en sådan.|자격증 있는 용접공이 몇 년 경력에 교대 수당까지 받으면, 갓 졸업한 엔지니어랑 거의 비슷하게 벌어. 나한테 물어봐, 내가 그 갓 졸업한 엔지니어였거든.
 Wilma|B1|Är det sant? Min mamma säger att man ska plugga för att slippa bruket.|진짜요? 우리 엄마는 공장 안 가려면 공부해야 한대요.
 Sofia|B2|Det sa man om industrin i trettio år. Men titta på Rajeshs surfplatta – fabriken i dag ser inte ut som den som era föräldrar minns.|30년 동안 다들 산업을 두고 그렇게 말했지. 그런데 라제시 씨 태블릿 좀 봐. 오늘의 공장은 너희 부모님이 기억하는 공장이랑 달라.
 Rajesh|B2|Det här är fyran, i realtid. Varje maskin har sensorer som mäter vibrationer och temperatur. När kurvan stiger vet vi att ett lager håller på att gå sönder – innan det ens låter.|이게 4번 라인이야, 실시간으로. 기계마다 진동이랑 온도를 재는 센서가 있어. 그래프가 올라가면 베어링이 망가지고 있다는 걸 알아. 소리가 나기도 전에. (태블릿 화면에 초록·노랑·빨강 선이 흐른다. 이사크가 이어폰을 뺀다)
