@@ -1,7 +1,7 @@
 @title 2부 6화 — Säkerhetsskyddet
 @subtitle (보안 보호)
 @meta 날짜|2024년 4월 15일 월요일 오전 8시 반 ~ 4월 22일 월요일 오후 6시 반 (취임 197일째 → 204일째. 3월 31일 은행 재측정 세 조건 모두 통과. Nordvärn 보안보호 협약의 전제인 보안 분석 마감은 4월 30일)
-@meta 장소|할셰 사무동 2층 회의실 → 쿵스홀멘 본사 3층 작은 회의실 → 쿵스홀멘의 작은 카페 → 할셰 사무동, 페테르의 사무실(사장실에서 세 칸 옆) → 스톡홀름행 저녁 열차
+@meta 장소|할셰 사무동 2층 회의실 → 쿵스홀멘 본사 3층 작은 회의실 → 쿵스홀멘의 작은 카페 → 할셰 사무동, 페테르의 사무실(영업부에서 세 칸 옆) → 스톡홀름행 저녁 열차
 @meta 등장인물|**Jonas Ekholm** (요나스 에크홀름, 42, 대표이사 VD) · **Elin Bergqvist** (엘린 베리크비스트, 35, 재무 책임자 ekonomichef) · **Johan Ek** (요한 에크, 48, 보안 책임자 säkerhetschef, 4월 2일 입사, 전 군 장교) · **Kjell Wiberg** (셸 비베리, 61, 공장장) · **Åsa** (오사, 회계팀장, 근속 22년) · **Eva** (에바, 세포 Säkerhetspolisen 직원, 성은 밝히지 않음) · **Amir Nouri** (아미르 누리, 28, 노르스트룀 애널리스트, 비공식) · **Peter Hallberg** (페테르 할베리, 46, 전 CEO, 이사)
 @meta 이번 화의 도구|공급망 실사(supplier due diligence) — 제품에 들어가는 부품마다 '누가 만들고, 누가 그 회사를 소유하며, 그 회사가 우리 정보를 얼마나 알아야 하는가'를 묻는다. 가격과 납기만 보던 공급업체 목록이 위험 목록이 된다. 그리고 실소유자(verklig huvudman) 확인 — 등기상의 주주가 아니라 지분 사슬의 맨 끝에서 실제로 지배하는 사람을 찾는 일. 사슬이 공개 등기가 닫힌 나라에서 끊긴다면, 끊긴 자리 자체가 정보다
 @meta 스웨덴 현안|보안보호법(säkerhetsskyddslagen, 2019년 4월 시행) — 보안 분석·정보·물리·인적 보안, 신원조사(säkerhetsprövning)와 동의에 기반한 기록 조회, 보안보호 조달과 보안보호 협약 · 2023년 12월 시행된 외국인 직접투자 심사법(전략물자청 ISP 소관) · 세포의 2024년 위협 평가(러시아·중국·이란)와 산업 스파이 · 실소유자 등록부(Bolagsverket)
@@ -10,7 +10,7 @@
 # 장면 1 — 할셰 사무동 2층 회의실, 4월 15일 월요일 오전 8시 반
 Johan|C1|Då börjar vi. En säkerhetsskyddsanalys besvarar tre frågor: vad i vår verksamhet som är skyddsvärt, vem som kan tänkas vilja komma åt det och hur sårbara vi är. Först därefter bestämmer vi vilka åtgärder som behövs.|그럼 시작하겠습니다. 보안 분석은 세 가지 질문에 답하는 겁니다. 우리 사업에서 무엇이 보호할 가치가 있는가, 누가 거기에 접근하고 싶어 할 수 있는가, 우리는 얼마나 취약한가. 어떤 조치가 필요한지는 그다음에 정합니다. (2층 회의실. 화이트보드 앞에 짧은 회색 머리의 요한 에크가 코팅한 A4 체크리스트를 들고 서 있다. 탁자엔 요나스, 엘린, 셸. 창밖으로 15시 사이렌탑이 보인다)
 Kjell|B1|Skyddsvärt? Menar du maskinerna?|보호할 가치요? 기계 말씀이세요?
-Johan|B2|Nej, i första hand informationen. Ritningar, toleranser, leveransplaner och framför allt hur många fordon som ska byggas och när. Den som känner till takten i produktionen vet ganska mycket om ett lands försvar.|아니요, 무엇보다 정보입니다. 도면, 공차, 납품 계획, 그리고 무엇보다 차량을 몇 대, 언제 만드느냐. 생산 속도를 아는 사람은 한 나라의 국방에 대해 꽤 많은 걸 알게 됩니다.
+Johan|B2|Nej, i första hand informationen. Ritningar, toleranser, leveransplaner och framför allt hur många fordon som ska byggas och när. Den som känner till takten i produktionen vet ganska mycket om ett lands försvar.|아니요, 우선은 정보입니다. 도면, 공차, 납품 계획, 그리고 무엇보다 차량을 몇 대, 언제 만드느냐. 생산 속도를 아는 사람은 한 나라의 국방에 대해 꽤 많은 걸 알게 됩니다.
 Jonas|B1|Och hur klassar man det? Allt kan väl inte vara hemligt?|그건 어떻게 등급을 매겨요? 전부 다 비밀일 수는 없잖아요?
 Johan|C1|Nej. Lagen har fyra nivåer. Om ett röjande kan medföra en ringa skada för Sveriges säkerhet är uppgiften begränsat hemlig, och därefter kommer konfidentiell, hemlig och topphemlig. Det mesta vi får från Nordvärn hamnar på den lägsta nivån – men det räcker för att reglerna ska gälla fullt ut.|네. 법에는 네 단계가 있습니다. 누설됐을 때 스웨덴 안보에 경미한 피해를 줄 수 있으면 '제한 비밀', 그다음이 '기밀', '비밀', '일급비밀'이에요. Nordvärn에서 받는 건 대부분 가장 낮은 단계일 겁니다. 하지만 그것만으로도 규정은 전부 적용됩니다.
 Elin|A2|Vad betyder det i praktiken?|실제로는 무슨 뜻이에요?
@@ -30,14 +30,14 @@ Elin|B2|Ventilpatronerna till ventilblocken kommer nästan alla från Nordflux H
 Johan|C1|Den var svensk. Sedan 2022 ägs Nordflux till hundra procent av Jinhai Fluid Technology i Ningbo, och enligt Kinas underrättelselag från 2017 är företag skyldiga att stödja och samarbeta med statens underrättelsearbete.|스웨덴 회사'였죠'. 2022년부터 노르드플룩스는 닝보의 진하이 유체기술이 100% 소유하고 있어요. 그리고 2017년 중국 국가정보법에 따르면 기업은 국가 정보 활동을 지원하고 협력할 의무가 있습니다.
 Kjell|B1|Men patronerna är standardvaror. De har aldrig sett en enda ritning av våra block.|하지만 카트리지는 표준품이에요. 그쪽은 우리 블록 도면을 한 장도 본 적이 없어요.
 Johan|B2|Inte än. Men om en patron ska kvalificeras för ett militärt fordon kommer leverantören att vilja veta tryck, flöden och miljökrav – och det är precis sådana uppgifter som vi ska skydda.|아직은요. 하지만 카트리지를 군용 차량용으로 인증하려면 공급업체가 압력, 유량, 환경 요건을 알고 싶어 할 겁니다. 그리고 그게 바로 우리가 보호해야 할 정보예요.
-Åsa|C1|När ni ändå pratar om ägare: analysen frågar efter alla aktieägare med mer än fem procent. Efter familjen kommer Malmberg Invest AB med 6,4 procent. Aktieboken har inte ändrats sedan 2019, men sedan Sture Malmberg dog har ingen från bolaget suttit på en stämma – bara ett ombud från en advokatbyrå i Stockholm.|소유자 얘기가 나온 김에요. 분석표에 지분 5% 넘는 주주를 전부 적으라고 돼 있어요. 가문 다음이 말름베리 인베스트, 6.4%예요. 주주명부는 2019년 이후로 바뀐 게 없어요. 그런데 스투레 말름베리가 죽은 뒤로는 그 회사 사람이 주총에 나온 적이 없어요. 스톡홀름 법무법인에서 온 대리인뿐이었죠.
+Åsa|C1|När ni ändå pratar om ägare: analysen frågar efter alla aktieägare med mer än fem procent. Efter familjen kommer Malmberg Invest AB med 6,4 procent. Aktieboken har inte ändrats sedan 2019, men sedan Sture Malmberg dog har ingen från bolaget suttit med på en stämma – bara ett ombud från en advokatbyrå i Stockholm.|소유자 얘기가 나온 김에요. 분석표에 지분 5% 넘는 주주를 전부 적으라고 돼 있어요. 가문 다음이 말름베리 인베스트, 6.4%예요. 주주명부는 2019년 이후로 바뀐 게 없어요. 그런데 스투레 말름베리가 돌아가신 뒤로는 그 회사 사람이 주총에 나온 적이 없어요. 스톡홀름 법무법인에서 온 대리인뿐이었죠.
 Jonas|B1|Sture Malmberg? Vem var han?|스투레 말름베리요? 누구였는데요?
 Åsa|C1|En industriman från Lindesberg av den gamla sorten, som gjorde affärer med ett handslag och aldrig läste ett avtal som han inte själv hade skrivit. Han jagade älg med Peters pappa i fyrtio år.|린데스베리의 옛날식 사업가요. 악수 한 번으로 거래하고, 자기가 직접 쓰지 않은 계약서는 절대 읽지 않는 사람이었죠. 페테르 대표 아버지랑 40년 동안 같이 엘크 사냥을 다녔어요. (안경 너머로 요나스를 잠깐 보고는 다시 출력물로 눈을 내린다)
 # 장면 2 — 쿵스홀멘 본사 3층 작은 회의실, 4월 16일 화요일 오전 10시
 Eva|B1|Jag heter Eva och arbetar på Säkerhetspolisen. Mitt efternamn behöver ni inte.|저는 에바이고 세포에서 일합니다. 제 성은 아실 필요 없어요. (40대 중반, 청바지에 짙은 재킷. 신분증을 2초쯤 보여 주고 다시 넣는다. 창밖으로 쿵스홀름스가탄의 버스 소리)
 Jonas|A2|Välkommen. Vill du ha kaffe?|어서 오세요. 커피 드릴까요?
 Eva|A2|Gärna. Svart, tack.|좋죠. 블랙으로요, 고맙습니다.
-Elin|B1|Vi har skickat ett utkast av vår säkerhetsskyddsanalys till Nordvärn. Ska vi gå igenom det med dig?|저희 보안 분석 초안을 Nordvärn에 보냈어요. 같이 검토해 드릴까요?
+Elin|B1|Vi har skickat ett utkast till vår säkerhetsskyddsanalys till Nordvärn. Ska vi gå igenom det med dig?|저희 보안 분석 초안을 Nordvärn에 보냈어요. 같이 살펴볼까요?
 Eva|B2|Nej, det är inte därför jag är här. Jag ska inte granska er analys. Jag är här för att berätta hur hotbilden ser ut för företag som ert – och för att ställa några frågor.|아니요, 그것 때문에 온 게 아닙니다. 저는 그 분석을 심사하지 않아요. 귀사 같은 기업에 위협 상황이 어떤지 말씀드리고, 몇 가지 질문을 드리려고 왔습니다.
 Johan|B2|Säpo träffar många underleverantörer just nu, så ni behöver inte tolka besöket som att något har hänt.|세포는 요즘 협력업체를 많이 만납니다. 그러니 이 방문을 무슨 일이 생겼다는 뜻으로 받아들이실 필요는 없어요. (요나스와 엘린 쪽을 향해, 안심시키듯)
 Eva|C1|Sedan i mars har intresset för svensk försvarsindustri ökat, och det gäller inte bara de stora bolagen. I vår senaste lägesbild pekar vi ut Ryssland, Kina och Iran som de stater som utgör det största hotet mot Sverige. Den som vill åt en teknik går sällan in genom huvudentrén. Man går via en leverantör, en ägare eller en anställd som ingen har tittat närmare på.|3월부터 스웨덴 방위산업에 대한 관심이 커졌고, 대기업만의 얘기가 아닙니다. 저희 최근 위협 평가에서 러시아, 중국, 이란을 스웨덴에 가장 큰 위협이 되는 국가로 꼽았어요. 어떤 기술을 노리는 쪽은 정문으로 들어오는 경우가 드뭅니다. 공급업체나 소유자, 혹은 아무도 눈여겨보지 않은 직원을 통해 들어오죠.
@@ -45,7 +45,7 @@ Jonas|B2|Finns det något särskilt med oss som vi borde känna till?|저희에 
 Eva|C1|Vi uttalar oss aldrig om enskilda bolag eller personer. Men jag kan ställa frågor, och ni kan själva välja vad ni gör med dem.|저희는 개별 기업이나 개인에 대해서는 절대 언급하지 않습니다. 하지만 질문은 드릴 수 있고, 그걸 어떻게 할지는 여러분이 정하시면 됩니다.
 Elin|B1|Okej. Fråga, så svarar vi så gott vi kan.|좋아요. 물어보세요. 아는 만큼 답할게요.
 Eva|B2|Vilka av era leverantörer kommer att behöva veta något om Varg 6 för att kunna leverera?|공급업체 중 납품을 하려면 바르그 6에 대해 뭔가를 알아야 하는 곳이 어디죠?
-Johan|B2|Ett tiotal. Den känsligaste är leverantören av ventilpatroner, som sedan två år ägs från Kina.|열 곳 정도요. 가장 민감한 곳은 밸브 카트리지 공급업체인데, 2년 전부터 중국 쪽이 소유하고 있습니다.
+Johan|B2|Ett tiotal. Den känsligaste är leverantören av ventilpatroner, som sedan två år tillbaka ägs från Kina.|열 곳 정도요. 가장 민감한 곳은 밸브 카트리지 공급업체인데, 2년 전부터 중국 쪽이 소유하고 있습니다.
 Eva|B1|Och vem äger era ägare?|그럼 여러분의 주주는 누가 소유하고 있죠?
 Elin|B2|Familjen Hallberg har 62 procent. Resten är institutioner och privatpersoner – och ett holdingbolag som vi just nu inte riktigt kan förklara.|할베리 가문이 62%예요. 나머지는 기관과 개인이고요. 그리고 지금으로선 저희가 제대로 설명할 수 없는 지주회사가 하나 있어요.
 Eva|B2|Då har ni redan börjat. Har någon hört av sig till era anställda och velat ha tekniska uppgifter, mot betalning eller i utbyte mot ett jobb?|그럼 이미 시작하신 거네요. 누군가 직원들에게 연락해서 돈이나 일자리를 대가로 기술 정보를 원한 적이 있나요?
@@ -72,11 +72,11 @@ Amir|B1|En advokat på Cypern som heter Andreas Christodoulou. Och en suppleant.
 Elin|A2|Peter.|페테르. (화면을 보고, 아주 작게)
 Amir|B2|Peter Hallberg, suppleant sedan september 2021. Födelsedatumet stämmer med det som står för er egen styrelse, jag har dubbelkollat. Sjukt, va?|페테르 할베리, 2021년 9월부터 예비이사. 생년월일이 할베리 이사회 명단에 있는 거랑 일치해요. 두 번 확인했어요. 미쳤죠?
 Jonas|B2|När köptes holdingbolaget, då? Aktieboken i Hallberg har ju inte ändrats sedan 2019.|그럼 그 지주회사는 언제 팔린 거야? 할베리 주주명부는 2019년 이후로 안 바뀌었잖아.
-Amir|B2|Exakt, det är det som är grejen. Aktierna i Hallberg har aldrig bytt ägare. Det är ägaren till ägaren som har bytts. Enligt årsredovisningen för 2021 har Malmberg Invest ett nytt moderbolag, Kestrel Holdings Ltd, registrerat på Cypern.|바로 그거예요. 할베리 주식은 주인이 바뀐 적이 없어요. 바뀐 건 주인의 주인이에요. 2021년 연차보고서를 보면 말름베리 인베스트에 새 모회사가 생겼어요. 키프로스에 등록된 케스트럴 홀딩스요.
+Amir|B2|Exakt, det är det som är grejen. Aktierna i Hallberg har aldrig bytt ägare. Det är ägaren till ägaren som har bytts. Enligt årsredovisningen för 2021 har Malmberg Invest ett nytt moderbolag, Kestrel Holdings Ltd, registrerat på Cypern.|바로 그거예요. 할베리 주식은 주인이 바뀐 적이 없어요. 바뀐 건 주인의 주인이에요. 2021년 연차보고서를 보면 말름베리 인베스트에 새 모회사가 생겼어요. 키프로스에 등록된 케스트렐 홀딩스요.
 Elin|C1|Och därför utlöstes aldrig hembudsförbehållet i vår bolagsordning. Familjen hade haft rätt att lösa in aktierna om de hade sålts – men eftersom ingen sålde en enda Hallbergaktie fick ingen ens veta att något hade hänt.|그래서 우리 정관의 선매권 조항이 한 번도 발동되지 않은 거야. 주식이 팔렸다면 가문이 그걸 사들일 권리가 있었어. 그런데 할베리 주식은 한 주도 팔리지 않았으니까, 무슨 일이 있었는지 아무도 알 수조차 없었던 거지.
 Jonas|B1|Utom suppleanten.|예비이사만 빼고.
 Amir|B2|Utom suppleanten, ja. Sedan blir det svårare. Det cypriotiska bolagsregistret visar styrelse och adress, men deras register över verkliga huvudmän är inte öppet för allmänheten. Där tar det stopp.|네, 예비이사만 빼고요. 거기서부턴 어려워져요. 키프로스 회사 등록부에는 이사랑 주소는 나오는데, 실소유자 등록부는 일반에 공개가 안 돼요. 거기서 막혀요.
-Elin|B1|Vem sitter i Kestrels styrelse, då?|그럼 케스트럴 이사회엔 누가 있어?
+Elin|B1|Vem sitter i Kestrels styrelse, då?|그럼 케스트렐 이사회엔 누가 있어?
 Amir|B2|En enda direktör, och det är ett bolag som säljer styrelseuppdrag och postadresser till typ tvåtusen kunder. Kontoret ligger i Dubai.|이사는 딱 하나인데, 그게 회사예요. 이사 자리랑 우편 주소를 고객 2,000곳쯤한테 파는 회사요. 사무실은 두바이에 있고요.
 Jonas|B2|Kan du säga det där som om du stod inför en styrelse? Jag kommer att behöva upprepa det ordagrant.|그거 이사회 앞에 선 것처럼 말해 줄 수 있어? 나중에 내가 토씨 하나 안 틀리고 반복해야 할 테니까.
 Amir|C1|Givetvis. Malmberg Invest AB, som innehar 6,4 procent av aktierna i Hallberg Bruk, kontrolleras sedan 2021 av ett cypriotiskt bolag vars verkliga huvudman inte går att fastställa med hjälp av offentliga källor. Den enda svenska person som har en formell koppling till ägarkedjan är Peter Hallberg.|물론입니다. 할베리 브루크 지분 6.4%를 보유한 말름베리 인베스트는 2021년부터 키프로스 법인의 지배를 받고 있으며, 그 법인의 실소유자는 공개 자료로는 확정할 수 없습니다. 이 소유 사슬과 공식적인 연결 고리가 있는 유일한 스웨덴인은 페테르 할베리입니다. (등을 곧게 펴고, 목소리가 반 톤 낮아진다)
@@ -89,14 +89,14 @@ Amir|B1|Han har slutat ljuga om var han är. Nu svarar han bara inte när jag fr
 Elin|B2|Ring mig om du vill prata. Och om du ändå kör adressen i Dubai mot något: jag skickar kund- och leverantörsreskontran i kväll. Styrelsen har beslutat att vi ska granska alla distributörer, Hydropol också.|얘기하고 싶으면 전화해. 그리고 어차피 그 두바이 주소를 뭔가랑 대조해 볼 거면, 오늘 밤에 매출처·매입처 원장을 보내 줄게. 이사회가 모든 유통업체를 점검하라고 결정했거든. 하이드로폴도.
 Amir|B1|Deal. Ge mig en vecka. Och säg ingenting till Gunilla.|좋아요. 일주일만 주세요. 그리고 군닐라 대표님한텐 아무 말도 하지 마세요. (노트북을 덮고 시계를 본다. 12시 52분)
 # 장면 4 — 할셰 사무동, 페테르의 사무실, 4월 22일 월요일 오전 9시
-Jonas|A2|Har du en minut, Peter?|잠깐 시간 있어요, 페테르 씨? (사장실에서 세 칸 옆. 벽에 엘크 뿔과 사냥 사진들, 창틀에 오래된 쇠망치 모형. 문간에 요나스, 엘린, 요한이 나란히 서 있다)
+Jonas|A2|Har du en minut, Peter?|잠깐 시간 있어요, 페테르 씨? (사무동 복도, 영업부에서 세 칸 옆. 벽에 엘크 뿔과 사냥 사진들, 창틀에 오래된 쇠망치 모형. 문간에 요나스, 엘린, 요한이 나란히 서 있다)
 Peter|B2|För dig har jag alltid en minut, Jonas. Men ni är tre, ser jag, och en av er har jag aldrig träffat. Ska det här föreställa en rättegång?|당신을 위해선 언제든 시간이 있죠, 요나스 씨. 그런데 셋이나 왔네요. 그중 한 명은 처음 보는 얼굴이고. 이게 재판 흉내라도 내는 건가요?
 Elin|B1|Nej. Vi har några frågor om Malmberg Invest.|아니요. 말름베리 인베스트에 관해 몇 가지 여쭤볼 게 있어요.
 Peter|B1|Stures bolag. Vad är det med det?|스투레의 회사요. 그게 왜요?
 Johan|B2|I säkerhetsskyddsanalysen ska vi redovisa alla ägare med mer än fem procent och vem som står bakom dem. Malmberg Invest ägs sedan 2021 av ett bolag på Cypern, och någon verklig huvudman går inte att fastställa.|보안 분석에는 지분 5% 이상 주주 전부와 그 뒤에 누가 있는지를 적어야 합니다. 말름베리 인베스트는 2021년부터 키프로스 회사가 소유하고 있고, 실소유자는 확정할 수 없습니다.
 Peter|A2|Och vem är du?|그런데 당신은 누구죠?
 Johan|B1|Johan Ek, säkerhetschef sedan den andra april. Innan dess var jag tjugoett år i Försvarsmakten.|요한 에크, 4월 2일부터 보안 책임자입니다. 그전엔 21년 동안 군에 있었습니다.
-Peter|C1|Då ska jag förklara för dig, Johan Ek, hur det gick till. Sture Malmberg jagade älg med min pappa i fyrtio år. När han dog ville barnen inte ha något med bruket att göra, och en advokat i Stockholm hittade en köpare som betalade bra. De bad mig sitta kvar som suppleant för kontinuitetens skull, och jag skriver under det som advokaten skickar, två gånger om året.|그럼 설명해 드리죠, 요한 에크 씨. 어떻게 된 일인지. 스투레 말름베리는 우리 아버지와 40년 동안 엘크 사냥을 다녔어요. 그가 죽자 자식들은 공장과 엮이고 싶어 하지 않았고, 스톡홀름의 한 변호사가 값을 잘 쳐주는 매수자를 찾았죠. 연속성을 위해 예비이사로 남아 달라고 해서 남았고, 1년에 두 번 그 변호사가 보내는 서류에 서명해요.
+Peter|C1|Då ska jag förklara för dig, Johan Ek, hur det gick till. Sture Malmberg jagade älg med min pappa i fyrtio år. När han dog ville barnen inte ha något med bruket att göra, och en advokat i Stockholm hittade en köpare som betalade bra. De bad mig gå in som suppleant för kontinuitetens skull, och jag skriver under det som advokaten skickar, två gånger om året.|그럼 설명해 드리죠, 요한 에크 씨. 어떻게 된 일인지. 스투레 말름베리는 우리 아버지와 40년 동안 엘크 사냥을 다녔어요. 그가 죽자 자식들은 공장과 엮이고 싶어 하지 않았고, 스톡홀름의 한 변호사가 값을 잘 쳐주는 매수자를 찾았죠. 연속성을 위해 예비이사로 들어와 달라고 해서 들어갔고, 1년에 두 번 그 변호사가 보내는 서류에 서명해요.
 Jonas|B1|Har du någon gång träffat köparen?|매수자를 한 번이라도 만나 본 적 있어요?
 Peter|C1|Nej, varför skulle jag ha gjort det? Det rör sig om 6,4 procent, och den som äger 6,4 procent av ett familjebolag har i praktiken ungefär lika mycket att säga till om som en gäst på ett bröllop. De har aldrig röstat emot någonting.|아니요, 내가 왜 그래야 하죠? 6.4%짜리 얘기예요. 가족회사 지분 6.4%를 가진 쪽은 사실상 결혼식 하객만큼의 발언권밖에 없어요. 그쪽은 한 번도 반대표를 던진 적이 없고요.
 Elin|B2|De har röstat genom ombud på varje stämma sedan 2021 – och alltid på samma sätt som du.|2021년 이후 모든 주총에서 대리인을 통해 표를 던졌죠. 그리고 늘 당신과 똑같이요.
@@ -108,7 +108,7 @@ Jonas|B2|Ingen har anklagat någon, men frågorna försvinner inte för att vi b
 Peter|B2|Frågorna? Någon har suttit och sökt på mitt namn hos Bolagsverket. Vem? Någon av era gamla kompisar på Norrström?|질문이요? 누군가 등기소에서 내 이름을 검색하고 앉아 있었잖아요. 누구죠? 노르스트룀의 옛 친구 중 하나인가요?
 Elin|B1|Det är offentliga uppgifter. Vem som helst kan läsa dem.|공개 정보예요. 누구나 볼 수 있어요.
 Peter|A2|Det var inget svar.|그건 대답이 아니잖아요.
-Jonas|B2|Nej, och jag tänker inte ge dig något. Det vi ber dig om är enkelt: namnet på advokaten i Stockholm och allt du har fått från Cypern sedan 2021.|네, 대답할 생각도 없어요. 우리가 부탁하는 건 간단해요. 스톡홀름 변호사의 이름, 그리고 2021년 이후 키프로스에서 받은 서류 전부.
+Jonas|B2|Nej, och jag tänker inte ge dig något svar heller. Det vi ber dig om är enkelt: namnet på advokaten i Stockholm och allt du har fått från Cypern sedan 2021.|네, 대답할 생각도 없어요. 우리가 부탁하는 건 간단해요. 스톡홀름 변호사의 이름, 그리고 2021년 이후 키프로스에서 받은 서류 전부.
 Peter|B1|Och om jag säger nej?|싫다고 하면요?
 Johan|C1|Då skriver vi i analysen att en styrelseledamot med koppling till ägarkedjan har avböjt att lämna uppgifter. Analysen går till Nordvärn, och Nordvärn ska samråda med tillsynsmyndigheten innan något säkerhetsskyddsavtal tecknas.|그럼 분석에 소유 사슬과 연결된 이사 한 명이 정보 제공을 거부했다고 적겠습니다. 분석은 Nordvärn으로 가고, Nordvärn은 보안보호 협약을 맺기 전에 감독 당국과 협의해야 합니다.
 Peter|B1|Är det där ett hot, Jonas?|그거 협박이에요, 요나스 씨?
@@ -129,7 +129,7 @@ Elin|B1|Ja. Och Kjell kommer att hata det.|응. 그리고 셸 씨는 그걸 싫�
 Jonas|B1|Kjell hatar allt nytt i en vecka. Sedan gör han det bättre än vi hade tänkt oss.|셸 씨는 새로운 건 뭐든 일주일 동안 싫어해. 그다음엔 우리가 생각한 것보다 더 잘해 내고.
 Elin|C1|Det som oroar mig mest står inte i något av alternativen. Vi har köpt de här patronerna i tre år utan att någon av oss visste vem som ägde leverantören – och vi hade aldrig frågat om inte Nordvärn hade tvingat oss.|제일 걱정되는 건 어느 선택지에도 없어. 우린 3년 동안 이 카트리지를 사면서 그 공급업체 주인이 누군지 아무도 몰랐어. Nordvärn이 억지로 시키지 않았으면 끝까지 묻지도 않았을 거고.
 Jonas|A2|Din telefon. Det är Amir.|네 전화야. 아미르네. (노트 위에서 휴대폰이 진동한다. 엘린이 스피커폰을 켜고 볼륨을 낮춘다)
-Amir|B1|Är ni på tåget? Bra. Det tog inte en vecka. Jag har kört adressen mot Kestrel, mot era leverantörer och mot hela kundreskontran sedan 2020.|기차예요? 잘됐다. 일주일도 안 걸렸어요. 그 주소를 케스트럴, 공급업체들, 그리고 2020년 이후 매출처 원장 전체랑 대조해 봤어요.
+Amir|B1|Är ni på tåget? Bra. Det tog inte en vecka. Jag har kört adressen mot Kestrel, mot era leverantörer och mot hela kundreskontran sedan 2020.|기차예요? 잘됐다. 일주일도 안 걸렸어요. 그 주소를 케스트렐, 공급업체들, 그리고 2020년 이후 매출처 원장 전체랑 대조해 봤어요.
 Jonas|A2|Och? Vad hittade du?|그래서? 뭘 찾았어?
 Amir|B1|Det finns en adress i Dubai som dyker upp tre gånger. Det kan vara slumpen. Det kan vara något annat.|두바이 주소 하나가 세 번 나와요. 우연일 수도 있고, 아닐 수도 있죠. (열차가 터널로 들어간다. 엘린의 노트 위에서 'NORDFLUX' 아래 빈칸이 어둠에 잠긴다)
 @@footer
@@ -142,7 +142,7 @@ Amir|B1|Det finns en adress i Dubai som dyker upp tre gånger. Det kan vara slum
 | `B1` | **Alla som jobbar med projektet måste säkerhetsprövas.** | 이 프로젝트에 참여하는 사람은 모두 신원조사를 받아야 합니다. | *måste* + s-수동태 부정사 *säkerhetsprövas*(신원조사를 받다). 관계절 *som jobbar med projektet*가 주어 *alla*를 꾸민다 |
 | `B1` | **Det är offentliga uppgifter. Vem som helst kan läsa dem.** | 공개 정보예요. 누구나 볼 수 있어요. | *vem som helst* = 누구든지(*vad som helst* 무엇이든, *var som helst* 어디든). *uppgifter* = 정보·자료(관청 문체에서 *information*보다 자주 쓰인다) |
 | `B2` | **Ingen har anklagat någon, men frågorna försvinner inte för att vi blundar.** | 아무도 누구를 고발하진 않았지만, 눈을 감는다고 질문이 사라지진 않아요. | *ingen … någon* — 부정 주어 뒤의 목적어는 *någon*. *för att* + 평서문 어순 = '~한다고 해서'. *blunda* = 눈을 감다 → 못 본 척하다 |
-| `B2` | **Aktierna har aldrig bytt ägare. Det är ägaren till ägaren som har bytts.** | 주식은 주인이 바뀐 적이 없어요. 바뀐 건 주인의 주인이에요. | 분열문 *Det är … som …*로 초점 강조. *byta ägare*(주인을 바꾸다, 능동) vs *bytas*(바뀌다, s-수동). 지분 사슬을 설명하는 핵심 문장 |
+| `B2` | **Aktierna i Hallberg har aldrig bytt ägare. Det är ägaren till ägaren som har bytts.** | 할베리 주식은 주인이 바뀐 적이 없어요. 바뀐 건 주인의 주인이에요. | 분열문 *Det är … som …*로 초점 강조. *byta ägare*(주인을 바꾸다, 능동) vs *bytas*(바뀌다, s-수동). 지분 사슬을 설명하는 핵심 문장 |
 | `B2` | **Den som vill åt en teknik går sällan in genom huvudentrén.** | 어떤 기술을 노리는 쪽은 정문으로 들어오는 경우가 드뭅니다. | *vilja åt något* = ~에 손대고 싶어 하다, 노리다(*komma åt* 접근하다). *den som …* = ~하는 사람. 부사 *sällan*은 동사 바로 뒤 |
 | `C1` | **Säkerhetspolisen uttalar sig aldrig om enskilda fall, men den som lyssnar noga förstår ändå.** | 세포는 개별 사안에 대해 절대 말하지 않지만, 잘 들으면 이해하게 되죠. | 재귀동사 *uttala sig om* = ~에 대해 공식 입장을 밝히다. *enskilda fall* = 개별 사안(관청 문체 단골). *ändå* = 그래도, 그럼에도 |
 | `C1` | **Om ett röjande kan medföra en ringa skada för Sveriges säkerhet är uppgiften begränsat hemlig.** | 누설됐을 때 스웨덴 안보에 경미한 피해를 줄 수 있으면 그 정보는 '제한 비밀'입니다. | 법조문 문체. *röjande* = 누설(동사 *röja*의 명사형), *medföra* = 초래하다, *ringa* = 경미한(격식어, 불변 형용사). *Om*-절이 앞에 오면 주절은 동사부터(V2) |

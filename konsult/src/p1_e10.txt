@@ -37,7 +37,7 @@ Elin|B2|Om femtiotusen hushåll tackar ja och var och en förbrukar niotusen kil
 Sara|C1|Jag vet hur det låter. Men det kostar oss sex–sjuhundra kronor att värva tillbaka en kund som har lämnat, och varje kund vi förlorar tar med sig flera tusen kronor i framtida marginaler. Gör vi ingenting stort riskerar vi att krympa tills vi är för små för att överleva.|어떻게 들릴지 알아요. 하지만 떠난 고객 한 명을 다시 데려오는 데 600~700크로나가 들고, 잃는 고객 한 명 한 명이 앞으로의 마진 수천 크로나를 들고 나가요. 뭔가 크게 하지 않으면, 살아남기엔 너무 작아질 때까지 쪼그라들 위험이 있어요.
 Jonas|B2|Då föreslår jag att vi börjar i andra änden. Innan vi bestämmer hur ni ska vinna tillbaka kunderna vill jag veta varför de gick – det är frågan bakom frågan. Får vi lyssna på samtal i er kundtjänst?|그럼 반대쪽 끝에서 시작하자고 제안할게요. 고객을 어떻게 되찾을지 정하기 전에, 왜 떠났는지 알고 싶어요. 그게 질문 뒤의 질문이에요. 고객센터 통화를 들어 봐도 될까요? (벽의 바랜 슬로건 "El som du förstår"를 잠깐 바라본다)
 # 장면 2 — 같은 건물 1층, Klarström 고객센터, 오전 11시
-Tove|B1|Här sitter vi. Sextio medarbetare i vintras, fyrtiotvå i dag. Ta på er hörlurarna, så spelar jag upp några samtal från januari.|여기가 저희 자리예요. 지난겨울엔 60명, 지금은 42명이에요. 헤드폰 쓰세요, 1월 통화 몇 개 틀어 드릴게요. (칸막이 책상들. 벽 모니터에 "대기 0통 · 평균 대기 2분")
+Tove|B1|Här sitter vi. Sextio medarbetare i vintras, fyrtiotvå i dag. Ta på er hörlurarna, så spelar jag upp några samtal från i vintras.|여기가 저희 자리예요. 지난겨울엔 60명, 지금은 42명이에요. 헤드폰 쓰세요, 지난겨울 통화 몇 개 틀어 드릴게요. (칸막이 책상들. 벽 모니터에 "대기 0통 · 평균 대기 2분")
 Sofia|B1|Hur många samtal fick ni under vintern, ungefär?|겨울 동안 통화가 대략 몇 건이나 왔어요?
 Tove|B2|Från oktober till mars tog vi emot runt 410 000 samtal – mer än tre gånger så många som en normal vinter. Som värst var kötiden sjuttio minuter.|10월부터 3월까지 41만 건쯤 받았어요. 평년 겨울의 세 배가 넘어요. 최악일 땐 대기 시간이 70분이었고요.
 Amir|A2|Sjuttio minuter? Sjukt.|70분이요? 미쳤다. (소피아에게 작게)
@@ -129,7 +129,7 @@ Elin|C1|Och parallellt räknar vi på vad en begriplig produkt skulle kosta: ett
 Sara|B2|God morgon. Tove skickade mig era anteckningar i går kväll, och jag har läst dem två gånger – en gång som vd och en gång som kund.|좋은 아침이에요. 토베가 어젯밤에 메모를 보내 줘서 두 번 읽었어요. 한 번은 CEO로, 한 번은 고객으로. (화상회의 화면 속 사라. 순드뷔베리의 사무실)
 Jonas|C1|Då vet du redan vad vi tänker säga till styrelsen. I en marknad där priset ändras varje timme blir begriplighet en konkurrensfördel.|그럼 저희가 이사회에 뭐라고 할지 이미 아시겠네요. 가격이 매시간 바뀌는 시장에서는, 이해하기 쉽다는 것 자체가 경쟁우위가 됩니다.
 Sara|C1|Jag köper halva. Jag vill se ert test innan jag river upp Vinterlöftet. Men det finns en sak till som styrelsen vill att ni tittar på, och den handlar inte om hushållen. Industrin i norr – stålverk, batterifabriker, serverhallar – vill teckna elavtal på tio, femton år, och någon kommer att sälja den elen till dem. Frågan är om det ska vara vi.|절반은 받아들일게요. '겨울 약속'을 접기 전에 테스트를 보고 싶어요. 그런데 이사회가 봐 달라는 게 하나 더 있어요. 가정 고객 얘기가 아니에요. 북쪽 산업체들, 제철소, 배터리 공장, 데이터센터가 10년, 15년짜리 전력 계약을 맺으려고 해요. 누군가는 그 전기를 팔 거고요. 문제는 그게 저희여야 하느냐죠.
-Amir|B1|Ni menar långa elavtal med industrin, så kallade PPA:er? Det kan vi börja modellera här.|산업체와의 장기 전력 계약, 이른바 PPA 말씀이시죠? 그건 여기서 모델링부터 시작할 수 있습니다.
+Amir|B1|Du menar långa elavtal med industrin, så kallade PPA:er? Det kan vi börja modellera här.|산업체와의 장기 전력 계약, 이른바 PPA 말씀이시죠? 그건 여기서 모델링부터 시작할 수 있습니다.
 Elin|B2|Vi har redan data om nätkapacitet, förbrukningsprognoser och vilka projekt som har fått tillstånd. Vi kan ha en första marknadsmodell klar om två veckor.|송전망 용량, 수요 전망, 인허가 받은 프로젝트 데이터는 이미 있어요. 2주면 첫 시장 모델을 만들 수 있어요.
 Sara|B1|Nej. Om ni vill förstå elen måste ni åka dit den kommer ifrån. Norrut.|아뇨. 전기를 이해하고 싶으면 전기가 오는 곳으로 가 봐야 해요. 북쪽으로. (화면이 꺼진다. 요나스가 창밖의 노르스트룀 강을 오래 바라본다)
 @@footer

@@ -1,7 +1,7 @@
 @title 2부 7화 — Gisslan
 @subtitle (인질)
-@meta 날짜|2024년 5월 20일 월요일 새벽 4시 12분 ~ 오후 6시 40분 (취임 232일째. 3월 31일 재측정 통과 7주 뒤, 2분기 부채비율 측정일인 6월 30일까지 41일. Nordvärn과 보안보호 협약을 맺은 지 엿새째)
-@meta 장소|할셰 여관(Hallsjö Gästgivaregård) 2층 방 ↔ 쿵스홀멘 엘린의 아파트 (새벽 전화) → 할셰 공장 생산동 입구 → 사무동 2층 회의실, 위기대응실 → 같은 방, 경찰과의 화상회의 → 4번 라인 옆 현장 사무실 → 사장실 (소피아와 영상통화)
+@meta 날짜|2024년 5월 20일 월요일 새벽 4시 12분 ~ 오후 6시 40분 (취임 232일째. 3월 31일 재측정 통과 7주 뒤, 2분기 부채비율 측정일인 6월 30일까지 41일. Nordvärn과 보안보호 협약을 맺은 지 엿새 뒤)
+@meta 장소|할셰 여관(Hallsjö Gästgivaregård) 2층 방 ↔ 쿵스홀멘 엘린의 아파트 (새벽 전화) → 할셰 공장 생산동 입구 → 사무동 2층 회의실, 위기대응실 → 같은 방, 경찰과의 화상회의 → 4번 라인 옆 현장 사무실 → 저택 1층 사장실 (소피아와 영상통화)
 @meta 등장인물|**Jonas Ekholm** (요나스 에크홀름, 42, 대표이사 VD) · **Elin Bergqvist** (엘린 베리크비스트, 35, 재무 책임자 ekonomichef) · **Patrik Sundin** (파트리크 순딘, 39, 사내 IT 책임자 IT-ansvarig, 직원 셋 — 외레브로 IT 지원 업체와 함께 일함) · **Kjell Wiberg** (셸 비베리, 61, 공장장) · **Johan Ek** (요한 에크, 48, 보안 책임자) · **Mats Granberg** (마츠 그란베리, 56, 영업이사) · **Sanna Öhman** (산나 외만, 38, 경찰 국가작전국 국가 IT범죄센터 경위 kriminalinspektör) · **Lena Johansson** (레나 요한손, 52, IF Metall 지부장) · **Leif Mattsson** (레이프 맛손, 63, 4번 라인 선반공, 1979년 입사) · **Sofia Mäkinen** (소피아 매키넨, 30, 노르스트룀 변화관리 컨설턴트, 영상통화) · **Daniel** (다니엘, 엘린의 남편) · **Birgitta** (비르기타, 그레타 저택의 가정부)
 @meta 이번 화의 도구|위기 커뮤니케이션 — 첫 24시간 원칙. 사건이 터지면 이야기는 누군가가 반드시 하게 된다. 그 '누군가'가 우리이려면 빨라야 하고, 네 가지를 말해야 한다. 아는 것, 모르는 것, 지금 하고 있는 것, 그리고 다음 소식을 언제 줄지. 내부(직원)가 외부(언론)보다 먼저다. 그리고 사업연속성계획(BCP) — 시스템이 없을 때 회사가 최소한 무엇을 계속할 수 있는지 미리 정해 두는 것. 핵심 숫자는 두 개다. 언제까지 복구해야 하는가(RTO), 어느 시점의 데이터까지 되살릴 수 있는가(RPO)
 @meta 스웨덴 현안|랜섬웨어 — 2024년 1월 IT 서비스업체 티에토에브리(Tietoevry)의 스웨덴 데이터센터 공격으로 여러 관청·지자체·기업 서비스가 마비 · 2021년 쿱(Coop) 800여 매장 휴업 · 경찰과 CERT-SE의 '몸값 지불 반대' 권고 · 보안보호 사고 보고 의무와 개인정보 사고 72시간 신고(IMY) · 암호화와 유출 협박을 겹친 '이중 갈취'
@@ -54,7 +54,7 @@ Patrik|B2|Om de gör det. Dekrypteringsverktygen från sådana här grupper är 
 Johan|C1|Dessutom löser en betalning inte vårt egentliga problem. Uppgifterna är redan kopierade, vi har ingen möjlighet att kontrollera att de raderas, och vi skulle betala en kriminell organisation för ett löfte.|게다가 돈을 낸다고 진짜 문제가 풀리지 않습니다. 정보는 이미 복사됐고, 그게 지워지는지 확인할 방법이 없어요. 우리는 범죄 조직에 약속 하나 값을 치르는 셈이 됩니다.
 Mats|B1|Ett löfte är bättre än ingenting.|약속이라도 없는 것보단 낫죠.
 Jonas|B2|Ett löfte är ett löfte, Mats – när det kommer från någon som man kan hitta igen. De här kan vi inte ens ringa.|약속은 약속이죠, 마츠 씨. 다시 찾아갈 수 있는 사람이 한 약속이라면요. 이놈들한텐 전화조차 못 해요.
-Elin|C1|Det finns en sak till som ingen har nämnt. En lösensumma kan inte bokföras som något annat än en kostnad, och tretton miljoner skulle lyfta nyckeltalet med mer än en tiondel – i ett kvartal där vi behöver ligga under 3,5 för att slippa räntepåslaget.|아무도 말 안 한 게 하나 더 있어. 몸값은 비용 말고 다른 걸로는 회계 처리가 안 돼. 1,300만이면 부채비율이 0.1 넘게 올라가. 가산금리를 벗으려면 3.5 아래에 있어야 하는 바로 이번 분기에.
+Elin|C1|Det finns en sak till som ingen har nämnt. En lösensumma kan inte bokföras som något annat än en kostnad, och tretton miljoner skulle lyfta nyckeltalet med mer än en tiondel – i ett kvartal där vi behöver ligga under 3,5 för att slippa räntepåslaget.|아무도 말 안 한 게 하나 더 있어요. 몸값은 비용 말고 다른 걸로는 회계 처리가 안 돼요. 1,300만이면 부채비율이 0.1 넘게 올라가요. 가산금리를 벗으려면 3.5 아래에 있어야 하는 바로 이번 분기에 말이에요.
 Kjell|B2|Och stilleståndet, då? Om vi inte betalar står vi ju still ännu längre, och det slår också mot resultatet.|그럼 멈춰 있는 건요? 돈을 안 내면 더 오래 멈춰 있을 거고, 그것도 이익을 깎잖아요.
 Elin|C1|Precis lika mycket. En hel vecka utan produktion skulle lyfta nyckeltalet över 3,5 igen, strax innan banken mäter den sista juni. Därför är frågan inte bara om vi ska betala, utan hur snabbt vi kan få igång något alls utan datorer.|똑같이 깎죠. 생산 없이 일주일이 가면, 은행이 6월 30일에 측정하기 직전에 지표가 다시 3.5를 넘어요. 그러니까 문제는 돈을 낼지만이 아니라, 컴퓨터 없이 뭐라도 얼마나 빨리 돌릴 수 있느냐예요.
 Mats|B2|Med all respekt, Jonas, det är inte du som ska ringa Rheinfeld och förklara att vi har valt principer framför deras leveranser.|실례지만 요나스 씨, 라인펠트에 전화해서 우리가 자기들 납품보다 원칙을 골랐다고 설명할 사람은 당신이 아니잖아요.
@@ -73,7 +73,7 @@ Sanna|B2|Bra. Då kan vi säkra spår i minnet. Vi skickar en tekniker i eftermi
 Johan|B2|Meddelandet nämner en försvarskund och ett projektnamn. Vi tecknade ett säkerhetsskyddsavtal med kunden i tisdags. Påverkar det hur ni hanterar ärendet?|협박문에 방산 고객과 프로젝트 이름이 나옵니다. 그 고객과는 지난 화요일에 보안보호 협약을 맺었고요. 그게 사건 처리 방식에 영향을 줍니까?
 Sanna|C1|Det ändrar inte vår utredning, men det ändrar era skyldigheter. Den som bedriver säkerhetskänslig verksamhet ska rapportera en säkerhetsskyddsincident utan dröjsmål – och det här är en, oavsett hur skyddsvärda de kopierade uppgifterna till slut visar sig vara.|저희 수사는 달라지지 않지만, 귀사의 의무는 달라집니다. 보안 관련 사업을 하는 쪽은 보안보호 사고를 지체 없이 보고해야 하고, 이건 그런 사고예요. 복사된 정보가 결국 얼마나 보호 가치가 있는 것으로 드러나든 상관없이요.
 Johan|B2|Jag ringde Nordvärns säkerhetschef kvart över sex. Den skriftliga rapporten går till dem och till tillsynsmyndigheten i eftermiddag.|6시 15분에 Nordvärn 보안 책임자에게 전화했습니다. 서면 보고는 오후에 그쪽과 감독 당국에 동시에 보냅니다.
-Elin|B2|Det finns också personuppgifter. I lönesystemet ligger personnummer och kontonummer för nio hundra anställda.|개인정보도 있어요. 급여 시스템에 직원 900명의 주민등록번호와 계좌번호가 들어 있어요.
+Elin|B2|Det finns också personuppgifter. I lönesystemet ligger personnummer och kontonummer för niohundra anställda.|개인정보도 있어요. 급여 시스템에 직원 900명의 주민등록번호와 계좌번호가 들어 있어요.
 Sanna|C1|Då ska en personuppgiftsincident anmälas till Integritetsskyddsmyndigheten inom sjuttiotvå timmar från det att ni fick kännedom om den. Varna dessutom de anställda för mejl och sms som utger sig för att komma från er eller från deras bank.|그럼 개인정보 사고를 알게 된 때부터 72시간 안에 개인정보보호청(IMY)에 신고해야 합니다. 그리고 직원들에게 경고하세요. 회사나 거래 은행을 사칭하는 메일과 문자가 올 수 있다고요.
 Jonas|B2|Vi har bestämt oss för att inte betala. Jag skulle vilja veta hur polisen ser på det beslutet.|저희는 돈을 내지 않기로 했습니다. 경찰은 그 결정을 어떻게 보는지 알고 싶습니다.
 Sanna|C1|Att det är ett beslut som polisen står bakom. Vi avråder alltid från att betala. Det är visserligen inte olagligt i sig, men pengarna finansierar nästa angrepp, och ingenting garanterar att ni får tillbaka det ni har förlorat.|경찰이 지지하는 결정이라고 봅니다. 저희는 항상 지불하지 말라고 권고해요. 지불 자체가 불법은 아니지만, 그 돈은 다음 공격의 자금이 되고, 잃은 걸 돌려받는다는 보장은 어디에도 없어요.
@@ -116,7 +116,7 @@ Leif|B1|Jag har inte fyllt i ett sånt kort på trettiofem år. Men det är som 
 Elin|B2|Jag behöver en sak av er: en lista varje kväll över vad som har levererats och till vem. Utan den kan jag inte fakturera, och utan fakturor tar kassan slut.|저도 하나 부탁드릴게요. 매일 저녁, 뭘 누구한테 납품했는지 적은 목록이요. 그게 없으면 청구서를 못 내고, 청구서가 없으면 현금이 바닥나요.
 Lena|A2|Du får den. På papper.|드릴게요. 종이로요.
 Jonas|B2|Då startar vi fyran klockan ett. Kjell, ring mig när den första detaljen är klar – jag vill stå där när den kommer ut.|그럼 1시에 4번 라인 돌립시다. 셸 씨, 첫 부품이 나오면 전화 줘요. 그게 나올 때 그 자리에 서 있고 싶어요.
-# 장면 5 — 사장실, 소피아와의 영상통화 → 저녁, 오후 4시 ~ 6시 40분
+# 장면 5 — 저택 1층 사장실, 소피아와의 영상통화 → 저녁, 오후 4시 ~ 6시 40분
 Sofia|B1|Hej! Jag har tjugo minuter innan nästa möte. Vad behöver ni hjälp med?|안녕하세요! 다음 회의까지 20분 있어요. 뭘 도와드리면 돼요? (엘린의 노트북 화면 속, 스트룀가탄 4층 부엌의 소피아. 사장실 창밖에서 4번 라인의 기계 소리가 다시 들린다)
 Jonas|B2|Ett meddelande till de anställda och ett till kunderna, och båda ska ut i kväll. Det här är vad vi har hittills.|직원용 공지 하나, 고객용 하나. 둘 다 오늘 밤에 나가야 해. 지금까지 쓴 건 이거야. (노란 노트에서 찢은 종이 한 장을 카메라 앞에 든다)
 Sofia|B2|"Hallberg Bruk har drabbats av en it-incident som påverkar vissa system." Nej. Det låter som om ni gömmer er bakom orden. Vad har faktiskt hänt?|"할베리 브루크는 일부 시스템에 영향을 미치는 IT 사고를 겪었습니다." 아니에요. 단어 뒤에 숨는 것처럼 들려요. 실제로 무슨 일이 있었어요?
