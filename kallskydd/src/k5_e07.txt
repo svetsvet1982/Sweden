@@ -31,7 +31,7 @@ Viktor|B2|Om jag bara förnekar det, blir det mitt ord mot en film som hundratus
 Alva|A1|Okej. Jag går in till mig.|알았어. 나 방에 들어갈게.
 Karin|B2|Hon stängde dörren. Det har hon inte gjort sedan i våras, när du lovade att komma till brasan vid sjön och dök upp när den redan hade slocknat.|문 닫았어. 지난봄 이후로 저런 적 없었는데. 네가 호숫가 모닥불에 온다고 약속해 놓고 불이 다 꺼진 다음에야 나타났을 때 말이야.
 Viktor|B1|Jag ringer henne i kväll, eller så kommer jag dit om hon vill.|오늘 밤에 전화할게. 아니면 알바가 원하면 그리로 갈게.
-Karin|B2|Viktor, jag är advokat och jag vet vad förtal är. Men jag tänker inte bli din advokat i det här, och jag tänker inte en gång till förklara för henne varför ditt jobb hamnar vid vårt köksbord.|빅토르, 나 변호사고, 명예훼손이 뭔지 알아. 하지만 이번 일에서 네 변호사가 될 생각은 없어. 그리고 네 일이 왜 우리 식탁까지 들이닥치는지 걔한테 또 한 번 설명할 생각도 없고.
+Karin|B2|Viktor, jag är advokat och jag vet vad förtal är. Men jag tänker inte bli din advokat i det här, och jag tänker inte förklara för henne en gång till varför ditt jobb hamnar vid vårt köksbord.|빅토르, 나 변호사고, 명예훼손이 뭔지 알아. 하지만 이번 일에서 네 변호사가 될 생각은 없어. 그리고 네 일이 왜 우리 식탁까지 들이닥치는지 걔한테 또 한 번 설명할 생각도 없고.
 Viktor|B1|Jag har inte bett dig om det. Och jag har ingenting att förklara, Karin.|그런 부탁 한 적 없어. 그리고 난 설명할 게 하나도 없어, 카린.
 Karin|B1|Du har en dotter att förklara för. Det är inte samma sak.|넌 설명해야 할 딸이 있어. 그건 다른 얘기야.
 Viktor|A1|Jag vet. Förlåt.|알아. 미안해.
@@ -50,7 +50,7 @@ Viktor|A1|Hur mycket fel?|얼마나 어긋나?
 Amira|B2|Ljudet och läpparna glider isär med ungefär två tiondels sekund, ibland före och ibland efter. Om en vanlig mobilfilm är osynkad, är felet detsamma hela vägen, men här ändras det från mening till mening.|소리랑 입술이 0.2초쯤 어긋나. 앞섰다가 뒤처졌다가 해. 보통 휴대폰 영상이면 어긋나더라도 처음부터 끝까지 똑같이 어긋나는데, 이건 문장마다 달라.
 Viktor|A2|Och händerna? Du skrev något om händerna.|손은? 손 얘기 써 보냈잖아.
 Amira|B1|Titta på händerna – han har sex fingrar i en av bildrutorna.|손을 봐. 한 프레임에서 손가락이 여섯 개야.
-Noah|A2|Bildruta 847. Precis när kuvertet byter hand.|847번 프레임이요. 딱 봉투가 손을 바꿀 때.
+Noah|A2|Bildruta 847. Precis när kuvertet byter ägare.|847번 프레임이요. 딱 봉투가 건너가는 순간이요.
 Amira|B2|Händer som håller i något är fortfarande det svåraste för de här programmen. Fyra händer och ett kuvert som rör sig samtidigt, och någonstans där tappar modellen räkningen.|뭘 쥐고 있는 손이 아직도 이런 프로그램한테 제일 어려운 부분이야. 손 네 개랑 봉투 하나가 동시에 움직이면, 어디선가 모델이 수를 놓쳐.
 Viktor|B2|Det räcker inte. Den som vill tro på filmen kommer att säga att det bara är en dålig mobilkamera, och den som redan tvivlar behöver inga fingrar.|그걸로는 부족해. 영상을 믿고 싶은 사람은 그냥 휴대폰 카메라가 구려서 그렇다고 할 거고, 이미 의심하는 사람한텐 손가락 같은 거 필요 없어.
 Noah|B1|Därför tittade vi på ljuset också. Fönstret är till vänster om er, men skuggan från kuvertet faller också åt vänster.|그래서 빛도 봤어요. 창문이 두 사람 왼쪽에 있는데, 봉투 그림자도 왼쪽으로 떨어져요.
@@ -84,7 +84,7 @@ Albin|A2|Har du sett filmen? Journalisten med kuvertet?|그 영상 봤어? 봉�
 Moa|B1|Asså, den är typ överallt. Min mamma skickade den till mig i morse med tre arga emojis.|아, 그거 완전 어디에나 있잖아. 우리 엄마가 아침에 화난 이모지 세 개랑 같이 보냈어.
 Albin|B1|Kolla här, den här är skarpare. Det som ligger ute är komprimerat, men det här är originalet.|여기 봐, 이게 더 선명해. 밖에 돌아다니는 건 압축된 거고, 이게 원본이야.
 Moa|A1|Varför har du den?|그걸 네가 왜 갖고 있어?
-Albin|B1|Ida lade den i nedåt-mappen i morse. Jag ska klippa korta versioner, sex sekunder med text, till de ljusa kontona.|이다가 아침에 '아래층용' 폴더에 넣어 줬어. 텍스트 넣은 6초짜리 짧은 버전을 잘라서 라이트 계정들에 줘야 돼.
+Albin|B1|Ida lade den i Nedåt-mappen i morse. Jag ska klippa korta versioner, sex sekunder med text, till de ljusa kontona.|이다가 아침에 '아래층용' 폴더에 넣어 줬어. 텍스트 넣은 6초짜리 짧은 버전을 잘라서 라이트 계정들에 줘야 돼.
 Moa|A1|Spela den då.|그럼 틀어 봐.
 Albin|A2|Lyssna nu. Här kommer kuvertet.|잘 들어 봐. 이제 봉투 나온다.
 Moa|A2|Åh. Han låter typ som en riktig människa.|와. 완전 진짜 사람 목소리 같아.

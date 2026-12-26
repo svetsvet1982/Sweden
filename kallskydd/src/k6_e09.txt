@@ -8,27 +8,27 @@
 @intro 닷새 뒤, 11월 18일 수요일 오전. 지난 일요일 아미라는 덴마크 경찰 발표문의 한 줄 — "스웨덴에 있는 주문자" — 을 덴마크 텔레그램 채널과 대조하다, Doktorn과 같은 습관을 가진 계정 하나를 찾아냈다. 빅토르와 헨릭은 새벽 기차로 스톡홀름을 떠나 말뫼에서 외레순 열차로 갈아탔다. 기차가 휘레역을 지나 다리로 올라선다.
 # 장면 1 — 오전 11시 20분, 외레순 다리 위의 열차 → 카스트루프역 (창밖의 회색 해협, 덴마크 쪽 첫 역에서 객차에 오르는 덴마크 경찰)
 Henrik|A1|Där är bron.|저기 다리다.
-Viktor|A2|Du har åkt över den hundra gånger.|저 다리는 백 번은 건너 보셨잖아요.
+Viktor|A2|Du har åkt över den hundra gånger.|저 다리 백 번은 건넜잖아.
 Henrik|B1|Förr åkte man över sundet utan att någon frågade nånting. Man köpte en öl på färjan, och innan glaset var tomt var man i Danmark.|예전엔 해협 건너는데 아무도 아무것도 안 물었지. 배에서 맥주 한 잔 사면, 잔이 비기도 전에 덴마크였다.
-Viktor|B1|Nu kontrollerar danskarna alla tåg från Sverige. Det började efter sprängningarna i Köpenhamn för några år sedan.|이젠 덴마크가 스웨덴에서 오는 열차를 다 검사해요. 몇 년 전 코펜하겐 폭발 사건들 이후로 시작됐죠.
+Viktor|B1|Nu kontrollerar danskarna alla tåg från Sverige. Det började efter sprängningarna i Köpenhamn för några år sedan.|이젠 덴마크가 스웨덴에서 오는 열차를 다 검사해. 몇 년 전 코펜하겐 폭발 사건들 이후로 시작됐지.
 Henrik|A2|Och nu skickar vi ungar med pistoler i stället.|그리고 이젠 권총 든 애들을 대신 보내고.
-Viktor|B2|Danska polisen skrev om ”en beställare i Sverige”, och Amira hittade ett konto i en dansk Telegramkanal som har exakt samma vanor som Doktorn.|덴마크 경찰이 "스웨덴에 있는 주문자"라고 썼는데, 아미라가 덴마크 텔레그램 채널에서 Doktorn이랑 습관이 똑같은 계정을 하나 찾았어요.
+Viktor|B2|Danska polisen skrev om ”en beställare i Sverige”, och Amira hittade ett konto i en dansk Telegramkanal som har exakt samma vanor som Doktorn.|덴마크 경찰이 "스웨덴에 있는 주문자"라고 썼는데, 아미라가 덴마크 텔레그램 채널에서 Doktorn이랑 습관이 똑같은 계정을 하나 찾았어.
 Henrik|A1|Samma stavfel?|같은 철자 실수?
-Viktor|A2|Det får vi veta i dag. Mette har domen.|오늘 알게 되겠죠. 메테가 판결문을 갖고 있어요.
+Viktor|A2|Det får vi veta i dag. Mette har domen.|오늘 알게 되겠지. 메테가 판결문을 갖고 있어.
 Henrik|B1|Kjær? Hon som satt bredvid dig på grävkonferensen i Bergen och rättade din danska?|크예르? 베르겐 탐사보도 콘퍼런스에서 네 옆에 앉아서 네 덴마크어 고쳐 주던 그 여자?
-Viktor|A2|Jag har aldrig pratat danska.|전 덴마크어 해 본 적 없는데요.
+Viktor|A2|Jag har aldrig pratat danska.|난 덴마크어 해 본 적 없는데.
 Henrik|A1|Just det.|바로 그거다.
-Viktor|B1|Hon har två källor åt oss. Men hon ville inte säga något mer i telefon.|우리한테 연결해 줄 취재원이 둘 있대요. 근데 전화로는 더 말 안 하겠대요.
+Viktor|B1|Hon har två källor åt oss. Men hon ville inte säga något mer i telefon.|우리한테 연결해 줄 취재원이 둘 있대. 근데 전화로는 더 말 안 하겠대.
 Henrik|B2|Klok kvinna. Hemma litar vi inte ens på våra egna telefoner längre, så varför skulle hon lita på dem?|똑똑한 여자군. 집에선 우리도 이제 자기 전화조차 못 믿는데, 그 여자가 왜 믿겠냐.
-Viktor|A2|Titta, en segelbåt. I november.|저기 보세요, 요트예요. 11월에.
+Viktor|A2|Titta, en segelbåt. I november.|저기 봐, 요트야. 11월에.
 Henrik|B2|Det finns alltid någon som inte kan låta bli. Om Fredrik fick välja skulle han ligga där ute nu, hellre än att sitta på desken och jaga folk.|못 참는 놈은 꼭 있지. 프레드릭도 고를 수만 있으면 데스크에 앉아 사람 잡으러 다니느니 지금 저기 떠 있을 거다.
-Viktor|B1|Han seglade hit en sommar med sonen, sa han. Ända in i Nyhavn.|언젠가 여름에 아들을 데리고 여기까지 요트로 왔었대요. 뉘하운까지.
+Viktor|B1|Han seglade hit en sommar med sonen, sa han. Ända in i Nyhavn.|언젠가 여름에 아들을 데리고 여기까지 요트로 왔었대. 뉘하운까지.
 Henrik|B2|Ja, han har seglat sedan hösten tjugonitton. Jag minns när båten kom, för det var samma höst som… äh. Gammal gubbe som pratar.|그래, 그 친구는 2019년 가을부터 배를 탔지. 배가 들어온 때가 기억나. 왜냐면 그게 같은 가을이었거든… 에이. 늙은이 헛소리다.
-Viktor|B2|Du sa inte ett ord i fredags, och det brukar du inte göra när någon i laget behandlas orättvist – om det nu var orättvist.|지난 금요일엔 한마디도 안 하셨어요. 팀에서 누가 부당하게 당하면 늘 한마디 하시잖아요 — 그게 정말 부당한 거였다면요.
+Viktor|B2|Du sa inte ett ord i fredags, och det brukar du inte göra när någon i laget behandlas orättvist – om det nu var orättvist.|지난 금요일엔 한마디도 안 했잖아. 팀에서 누가 부당하게 당하면 늘 한마디 하면서 — 그게 정말 부당한 거였다면.
 Henrik|B2|Pojken är ingen tjuv, Viktor. Men jag har lärt mig att den som pratar först och mest i ett sådant rum sällan är den som vet mest.|그 녀석은 도둑이 아니다, 빅토르. 그런데 그런 방에서 제일 먼저, 제일 많이 떠드는 놈이 제일 많이 아는 놈인 경우는 드물더라.
-Viktor|A1|Kastrup. Nu kommer de.|카스트루프예요. 이제 오네요.
+Viktor|A1|Kastrup. Nu kommer de.|카스트루프야. 이제 오네.
 Mads|A1|[da] Pas, tak.|여권 주세요. (sv. Pass, tack.)
-Viktor|A1|Pass, tack, Henrik. Han menar dig.|여권요, 헨릭. 헨릭한테 하는 말이에요.
+Viktor|A1|Pass, tack, Henrik. Han menar dig.|여권, 헨릭. 헨릭한테 하는 말이야.
 Mads|A2|[da] Hvor skal I hen i dag?|오늘 어디 가십니까? (sv. Vart ska ni i dag?)
 Viktor|A2|Till Köpenhamn. Vi är journalister från Stockholm.|코펜하겐이요. 스톡홀름에서 온 기자들입니다.
 Mads|B1|[da] Journalister. Så I skal skrive om de svenske drenge, kan jeg forestille mig.|기자라. 그럼 스웨덴 애들 얘기 쓰러 오셨겠군요. (sv. Så ni ska skriva om de svenska pojkarna, kan jag tänka mig.)
@@ -46,7 +46,7 @@ Mette|B1|[da] Den tolvte september, halv ti om aftenen, på et hjørne ved Nørr
 Viktor|A1|Fel man?|엉뚱한 사람?
 Mette|B1|[da] Ja. Han lignede bare en anden. Drengene havde fået et billede, ikke et navn.|응. 그냥 다른 사람이랑 닮았을 뿐이야. 애들은 이름이 아니라 사진 한 장을 받았거든. (sv. Pojkarna hade fått en bild, inte ett namn.)
 Henrik|A2|Ett foto och en tid. Det är samma sak som hemma.|사진 한 장에 시간 하나. 집에서랑 똑같군.
-Mette|B2|[da] Den yngste fik ti tusind på forhånd og et løfte om halvtreds tusind – svenske kroner, vel at mærke. Han havde aldrig været i Danmark før.|제일 어린 애는 선금 만 크로나에, 5만을 약속받았어 — 스웨덴 크로나로, 잊지 마. 덴마크엔 한 번도 와 본 적 없는 애였어. (*halvtreds* = 50, 덴마크식 20진법. sv. femtio tusen)
+Mette|B2|[da] Den yngste fik ti tusind på forhånd og et løfte om halvtreds tusind – svenske kroner, vel at mærke. Han havde aldrig været i Danmark før.|제일 어린 애는 선금 만 크로나에, 5만을 약속받았어 — 그것도 스웨덴 크로나로. 덴마크엔 한 번도 와 본 적 없는 애였어. (*halvtreds* = 50, 덴마크식 20진법. sv. femtio tusen)
 Viktor|B1|De svenska tonåringarna får betalt för att skjuta i ett land de aldrig har besökt.|스웨덴 10대들이 한 번도 가 본 적 없는 나라에서 총 쏘는 값을 받는 거네.
 Mette|B2|[da] Præcis. Og når vi spørger dem, hvorfor lige Danmark, svarer de, at her kender ingen dem. Ingen betjent ved, hvem de er.|바로 그거야. 왜 하필 덴마크냐고 물으면, 여긴 아무도 자기들을 모르니까래. 어느 경찰도 걔들이 누군지 모른다고. (sv. Ingen polis vet vilka de är.)
 Henrik|B2|Smart, på det där sjuka sättet. Hemma har varje polis i Järva sett deras ansikten sedan de gick i fyran.|영리하네, 그 병든 방식으로. 집에선 야르바 경찰들이 다 그 애들 얼굴을 초등학교 4학년 때부터 봐 왔으니.
@@ -80,20 +80,20 @@ Henrik|B1|Roligt? Hos oss betyder det att något är kul. Ni danskar skrattar å
 # 장면 3 — 오후 3시 50분, 뇌레브로, 뇌레브로가데 옆 골목의 5층 건물 (현관의 우편함, 엘리베이터 없는 나무 계단, 4층 층계참)
 Mette|B1|[da] Lejligheden på fjerde sal bliver lejet ud en uge ad gangen. Ingen spørger om noget, når man betaler med en app.|4층 집은 일주일 단위로 세를 줘. 앱으로 돈 내면 아무도 아무것도 안 물어. (sv. Lägenheten på fjärde våningen hyrs ut en vecka i taget.)
 Henrik|A2|Titta på brevlådorna. Tre namn på samma lapp.|우편함 봐라. 한 쪽지에 이름이 셋.
-Viktor|A1|Vilka namn?|무슨 이름요?
+Viktor|A1|Vilka namn?|무슨 이름?
 Henrik|B1|Inga riktiga. ”Gæst, 4. th.” och två som någon har strukit över med tusch. Jag tar bilden så att lappen syns men inte gatan.|진짜 이름은 없다. "Gæst, 4. th."(4층 오른쪽 손님)이랑, 누가 매직으로 그어 버린 두 개. 쪽지는 보이고 거리는 안 보이게 찍으마.
-Viktor|A1|Bra. Ingen adress i tidningen.|좋아요. 신문엔 주소 안 나가요.
+Viktor|A1|Bra. Ingen adress i tidningen.|좋아. 신문엔 주소 안 나가.
 Mette|B1|[da] Kvinden overfor har boet her i halvtreds år. Hun vil gerne tale med jer, men kun på trappen.|맞은편 집 여자가 여기서 50년을 살았어. 너희랑 얘기하겠대, 근데 계단에서만.
 Henrik|A1|Fjärde våningen.|4층이라.
 Viktor|A2|Finns det ingen hiss?|엘리베이터 없어?
 Mette|A2|[da] Det her er Nørrebro, ikke Östermalm.|여긴 뇌레브로야, 외스테르말름이 아니라고.
 Henrik|A1|Vänta lite.|잠깐만.
-Viktor|A2|Ska vi stanna en stund?|좀 쉬었다 갈까요?
+Viktor|A2|Ska vi stanna en stund?|좀 쉬었다 갈까?
 Henrik|B1|Det är bara trapporna. På Gotland har vi inga trappor, bara backar.|그냥 계단 때문이야. 고틀란드엔 계단이 없어, 언덕뿐이지.
-Viktor|A2|Ta det lugnt, gubben. Vi har tid.|무리하지 마세요, 영감님. 시간 있어요.
+Viktor|A2|Ta det lugnt, gubben. Vi har tid.|무리하지 마, 영감. 시간 있어.
 Henrik|B1|Viktor… det är en sak jag har gått och tänkt på sedan i fredags. När vi kommer hem måste vi…|빅토르… 금요일부터 줄곧 생각해 온 게 있다. 집에 가면 우리…
 Grethe|A2|[da] Er det jer fra Sverige? Kom op, kom op. Jeg har ikke hele dagen.|스웨덴에서 온 사람들이야? 올라와, 올라와. 나 하루 종일 한가한 거 아니야.
-Viktor|B1|Sedan, Henrik. – Hej, jag heter Viktor. Mette säger att du såg pojkarna i september.|나중에요, 헨릭. — 안녕하세요, 빅토르입니다. 메테 말로는 9월에 그 애들을 보셨다고요.
+Viktor|B1|Sedan, Henrik. – Hej, jag heter Viktor. Mette säger att du såg pojkarna i september.|나중에, 헨릭. — 안녕하세요, 빅토르입니다. 메테 말로는 9월에 그 애들을 보셨다고요.
 Grethe|B1|[da] Tre drenge. De kom med toget, med hver sin lille rygsæk. De sad på trappen og spiste pizza, fordi de ikke måtte ryge indenfor.|사내애 셋. 기차 타고 왔는데 다들 작은 배낭 하나씩이었지. 안에서 담배 못 피우게 해서 계단에 앉아 피자를 먹더라고. (sv. De satt i trappan och åt pizza.)
 Henrik|A2|Pratade de svenska?|스웨덴어로 말하던가요?
 Grethe|B1|[da] Ja, men ikke som i fjernsynet. Hurtigt, med mange ord, jeg ikke kendte. ”Walla” og ”len” og den slags.|그래, 근데 텔레비전에서처럼은 아니고. 빠르게, 내가 모르는 말을 잔뜩 섞어서. "walla"니 "len"이니 그런 거.
@@ -110,9 +110,9 @@ Mette|B1|[da] Du er min kilde, Grethe. De skriver bare ”en nabo”. Det har vi
 Grethe|A2|[da] Og fotografen? Han ser ikke godt ud.|그리고 저 사진사 양반은? 안색이 안 좋은데.
 Henrik|B2|Jag är bara gammal, frun. Hade jag vetat att halva Köpenhamn bor på fjärde våningen, hade jag tränat i backarna i Visby först.|그냥 늙어서 그래요, 부인. 코펜하겐 사람 절반이 4층에 사는 줄 알았으면, 비스뷔 언덕에서 미리 연습 좀 하고 왔을 텐데.
 Grethe|B1|[da] Min mand sagde det samme. Sæt Dem ned og få et glas vand, før De går ned igen.|우리 영감도 똑같은 소리 했지. 앉아서 물 한 잔 마시고 내려가요. (sv. Min man sa samma sak.)
-Viktor|B2|Du är grå i ansiktet, Henrik. Om du hade sett dig själv i spegeln skulle du inte skämta.|안색이 잿빛이에요, 헨릭. 거울로 자기 얼굴을 보셨으면 농담 안 하실걸요.
+Viktor|B2|Du är grå i ansiktet, Henrik. Om du hade sett dig själv i spegeln skulle du inte skämta.|얼굴이 잿빛이야, 헨릭. 거울로 자기 얼굴 봤으면 농담 안 할걸.
 Henrik|B2|Det är ljuset i trappuppgången, danskarna snålar med glödlamporna. Och jag vill komma tillbaka i kväll, halv tio, när ljuset är som när han gick ut – en bild av hörnet i rätt timme säger mer än tio bilder av en dörr.|계단 조명 탓이다, 덴마크 사람들이 전구를 아끼거든. 그리고 오늘 밤 다시 오고 싶다. 9시 반, 그 애가 나갔을 때랑 같은 빛일 때. 제시간의 모퉁이 사진 한 장이 문짝 사진 열 장보다 많은 걸 말하지.
-Viktor|B2|Okej. Men hade jag fått bestämma, hade du legat på hotellet med fötterna i högläge i stället. Vi tar taxi.|알았어요. 근데 제가 정할 수 있었으면, 헨릭은 지금 호텔에서 다리 올리고 누워 계셨을 거예요. 택시 타요.
+Viktor|B2|Okej. Men hade jag fått bestämma, hade du legat på hotellet med fötterna i högläge i stället. Vi tar taxi.|알았어. 근데 내가 정할 수 있었으면, 헨릭은 지금 호텔에서 다리 올리고 누워 있었을 거야. 택시 타.
 Henrik|A2|Vi tar Mettes bil. Hon har lovat.|메테 차 타자. 약속했다.
 Mette|A1|[da] Har jeg?|내가?
 # 장면 4 — 밤 9시 25분, 뇌레브로가데 모퉁이 (자전거길, 버스 불빛, 길가에 세운 메테의 낡은 차)
@@ -120,16 +120,16 @@ Henrik|A2|Där. Hörnet vid cykelbanan. Där stod han.|저기. 자전거길 옆 
 Mette|B1|[da] Ifølge dommen ventede han tyve minutter. Han kiggede på sin telefon hele tiden.|판결문에 따르면 20분을 기다렸대. 내내 휴대폰만 봤고. (sv. Han tittade på sin telefon hela tiden.)
 Viktor|B2|Precis som i Husby. Den som står och tittar på telefonen i tjugo minuter väntar inte på en människa, utan på ett meddelande om att det är dags.|후스뷔랑 똑같네. 20분 동안 서서 휴대폰만 보는 애는 사람을 기다리는 게 아니야. 때가 됐다는 메시지를 기다리는 거지.
 Henrik|A2|En bild till. Ljuset från bussen…|한 장만 더. 버스 불빛이…
-Viktor|A2|Henrik? Vad är det?|헨릭? 왜 그래요?
+Viktor|A2|Henrik? Vad är det?|헨릭? 왜 그래?
 Henrik|A1|Bröstet. Det trycker.|가슴이. 짓눌러.
-Viktor|A1|Sätt dig. Sätt dig ner!|앉아요. 앉으세요!
+Viktor|A1|Sätt dig. Sätt dig ner!|앉아. 앉으라고!
 Mette|A1|[da] Jeg ringer 112. Nu.|112 부를게. 지금.
 Viktor|A1|Henrik! Titta på mig. Andas. Bara andas.|헨릭! 나 봐. 숨 쉬어. 그냥 숨만 쉬어.
 Mette|B1|[da] De spørger, om han har ondt i armen, og om han har taget noget medicin.|팔이 아픈지, 약 먹은 게 있는지 묻고 있어. (sv. De frågar om han har ont i armen.)
-Viktor|A1|Har du ont i armen?|팔 아파요?
+Viktor|A1|Har du ont i armen?|팔 아파?
 Henrik|A2|Sedan i morse. Jag trodde att det var väskan.|아침부터. 가방 때문인 줄 알았지.
 Mette|B1|[da] Ambulancen er her om fem minutter. Han skal tygge en aspirin, hvis vi har en. Det har vi ikke.|구급차 5분 뒤에 와. 아스피린 있으면 씹으래. 우린 없는데.
-Viktor|A1|Stanna hos mig.|제 곁에 있어요.
+Viktor|A1|Stanna hos mig.|내 곁에 있어 줘.
 Henrik|A2|Jag går ingenstans, pojk. Benen vill inte.|아무 데도 안 간다, 얘야. 다리가 말을 안 들어.
 Rikke|A2|[da] Hej, jeg hedder Rikke. Kan du høre mig? Hvad hedder du?|안녕하세요, 저는 리케예요. 제 말 들려요? 성함이 어떻게 되세요?
 Henrik|A1|Henrik. Från Gotland.|헨릭. 고틀란드에서 왔소.
@@ -157,9 +157,9 @@ Alva|B1|Du säger aldrig det. Inte ens när det var Liam.|아빠는 그런 말 �
 Viktor|B2|Jag har låtsats i sju år att jag aldrig blir rädd, Alva. I kväll orkar jag inte låtsas längre.|칠 년 동안 안 무서운 척했어, 알바. 오늘 밤은 더는 그럴 힘이 없네.
 Alva|B1|Säg till honom att jag övar på Luciasången. Han får höra den när han kommer hem.|아저씨한테 내가 루시아 노래 연습하고 있다고 전해 줘. 집에 오면 들려줄 거라고.
 Sidsel|B1|[da] Det gik godt. Han har fået en stent, og han er vågen. Du må komme ind i to minutter. Kun to.|잘 됐어요. 스텐트 넣었고, 깨어 계세요. 2분만 들어가셔도 돼요. 딱 2분. (sv. Det gick bra. Du får komma in i två minuter.)
-Viktor|A2|Hej, gubben. Du skrämde mig.|영감님. 놀랐잖아요.
+Viktor|A2|Hej, gubben. Du skrämde mig.|영감. 놀랐잖아.
 Henrik|A2|Jag skrämde mig själv, pojk.|나도 놀랐다, 얘야.
-Viktor|A1|Vila nu.|이제 쉬세요.
+Viktor|A1|Vila nu.|이제 쉬어.
 Henrik|B1|Det är en sak jag borde ha sagt dig för sju år sen, Viktor…|칠 년 전에 너한테 말했어야 하는 게 있어, 빅토르…
 @@footer
 ## 이번 화의 표현
@@ -169,7 +169,7 @@ Henrik|B1|Det är en sak jag borde ha sagt dig för sju år sen, Viktor…|칠 �
 | `A1` | **Pass, tack.** | 여권 주세요. | 국경·공항의 가장 짧은 요청문. 덴마크 경찰은 *Pas, tak.*라고 말한다 — 철자도 소리도 조금씩 다를 뿐 같은 단어다. *tack*는 '고맙다'이자 '~ 주세요'의 공손한 꼬리 |
 | `A1` | **Har du ont i armen?** | 팔 아파요? | *ha ont i* + 신체 부위 = '~가 아프다'. *Jag har ont i huvudet / i magen / i bröstet.* 덴마크어도 같은 구조 *have ondt i armen* |
 | `A2` | **Polisen kontrollerar alla som kommer över bron.** | 경찰이 다리 건너오는 사람을 전부 검사해요. | *alla som …*(~하는 모든 사람) — 관계대명사 *som*이 주어 역할. *komma över bron*은 '다리를 건너오다'(*över* = 넘어, 건너) |
-| `A2` | **Ta det lugnt, gubben.** | 무리하지 마세요, 영감님. | *ta det lugnt*(진정해, 천천히 해)는 아주 흔한 구어. *gubben*(영감)은 친한 사이에서만 쓰는 애정 섞인 호칭. 덴마크어로는 *tag det roligt* — 그런데 스웨덴어 *rolig*는 '재밌는'이라 헨릭이 놀린다 |
+| `A2` | **Ta det lugnt, gubben.** | 무리하지 마, 영감. | *ta det lugnt*(진정해, 천천히 해)는 아주 흔한 구어. *gubben*(영감)은 친한 사이에서만 쓰는 애정 섞인 호칭. 덴마크어로는 *tag det roligt* — 그런데 스웨덴어 *rolig*는 '재밌는'이라 헨릭이 놀린다 |
 | `B1` | **De svenska tonåringarna får betalt för att skjuta i ett land de aldrig har besökt.** | 스웨덴 10대들이 한 번도 가 본 적 없는 나라에서 총 쏘는 값을 받는 거네. | *få betalt för att* + 동사원형(~하는 대가로 돈을 받다). *ett land (som) de aldrig har besökt* — 목적어 관계절에서는 *som*을 생략할 수 있다. 현재완료 + *aldrig* |
 | `B1` | **Det är bara trapporna. På Gotland har vi inga trappor, bara backar.** | 그냥 계단 때문이야. 고틀란드엔 계단이 없어, 언덕뿐이지. | 부사구 *På Gotland*가 앞에 나오면 동사가 둘째 자리(V2): *har vi*. *backe*(언덕, 비탈) — 평평한 고틀란드를 아는 사람에겐 이 농담 자체가 허세다 |
 | `B2` | **Gränskontrollen kan stoppa en bil, men inte en beställning som skickas via Telegram.** | 국경 통제는 차는 멈출 수 있어도, 텔레그램으로 보내는 주문은 못 멈춰. | *skickas*는 *-s* 수동형(보내지다). 대조 구조 *kan X, men inte Y*에서 두 번째 동사는 생략된다. 이번 화의 주제문 |

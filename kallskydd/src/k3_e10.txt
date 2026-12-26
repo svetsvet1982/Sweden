@@ -8,7 +8,7 @@
 # 장면 1 — 금요일 오전 10시, 탈린 구시가지 비루 문 옆 성벽 (자갈길, 자전거를 끌고 오는 카드리, 관광객이 없는 이른 봄의 골목)
 Kadri|A1|Tere! Ni måste vara Viktor och Amira.|(에스토니아어로) 안녕하세요! (스웨덴어로) 빅토르 씨랑 아미라 씨죠?
 Viktor|A1|Det stämmer. Kadri?|맞아요. 카드리 씨?
-Kadri|A1|Välkommen till Tallinn!|탈린에 오신 걸 환영해요!
+Kadri|A1|Välkomna till Tallinn!|탈린에 오신 걸 환영해요!
 Amira|A2|Tack. Kom du på cykel, över de här stenarna?|고마워요. 이 돌길을 자전거로 왔어요?
 Kadri|B1|Kullerstenarna är ju hemska, men i gamla stan är cykeln snabbare än bilen. Och den låter inte när jag följer efter någon.|자갈길은 끔찍하죠. 그래도 구시가지에선 자전거가 차보다 빨라요. 그리고 누굴 따라갈 때 소리도 안 나고요.
 Viktor|A2|Följer du efter folk ofta?|사람들 자주 따라다녀요?
@@ -55,7 +55,7 @@ Kadri|B2|Ta tjugo – lösenordet till wifi sitter på kylskåpet. Och medan hon
 Viktor|A1|Vem betalar?|누가 내는데요?
 Kadri|B2|Normalt försäkringen. En P&I-klubb täcker oljeutsläpp upp till enorma belopp, och därför släpper ingen seriös hamn in ett fartyg utan ett sådant bevis. Men om beviset är falskt betalar vi – du, jag och alla skattebetalare runt Östersjön.|보통은 보험이죠. P&I 클럽이 기름 유출을 엄청난 금액까지 보상해요. 그래서 제대로 된 항구는 그런 증서 없는 배를 안 받아 주고요. 그런데 증서가 가짜면 우리가 내요. 당신, 나, 그리고 발트해 주변 모든 납세자가.
 Viktor|A2|Och om hon läcker här?|그럼 그 배가 여기서 기름을 흘리면요?
-Kadri|B2|Titta på kartan. Fyrtio tusen ton råolja utanför Porkala når vår kust på två dygn. Sedan har vi ett grunt innanhav som byter vatten ungefär vart trettionde år, is som gör sanering omöjlig på vintern och fiskebyar som kan förlora ett helt decennium.|지도를 봐요. 포르칼라 앞바다에서 원유 4만 톤이 새면 이틀 만에 우리 해안에 닿아요. 그다음엔 물이 30년쯤에 한 번 바뀌는 얕은 내해, 겨울엔 방제를 불가능하게 만드는 얼음, 그리고 10년을 통째로 잃을 수 있는 어촌들이 남죠.
+Kadri|B2|Titta på kartan. Fyrtiotusen ton råolja utanför Porkala når vår kust på två dygn. Sedan har vi ett grunt innanhav som byter vatten ungefär vart trettionde år, is som gör sanering omöjlig på vintern och fiskebyar som kan förlora ett helt decennium.|지도를 봐요. 포르칼라 앞바다에서 원유 4만 톤이 새면 이틀 만에 우리 해안에 닿아요. 그다음엔 물이 30년쯤에 한 번 바뀌는 얕은 내해, 겨울엔 방제를 불가능하게 만드는 얼음, 그리고 10년을 통째로 잃을 수 있는 어촌들이 남죠.
 Amira|A1|Jag är tillbaka.|나 왔어요.
 Kadri|A1|Och?|그래서요?
 Amira|B2|Halcyon Marine registrerades 2023 med tusen euro i aktiekapital och en direktör som sitter i fyrtio andra bolag. Bolaget finns inte i Cyperns register över försäkringsbolag med tillstånd, och jag har gått igenom alla tolv klubbarna i den internationella P&I-gruppen.|핼시온 마린은 2023년에 자본금 천 유로로 등록됐고, 이사 한 명은 다른 회사 40곳에도 이름이 올라 있어요. 키프로스의 허가받은 보험사 등록부에도 없고, 국제 P&I 그룹 12개 클럽도 전부 뒤져 봤어요.
@@ -84,7 +84,7 @@ Amira|B1|Sju namn. Saga Tern, Vinga Star, Ocean Lark, Baltic Wren… Det är min
 Kadri|B2|Då är det här inte min sak längre. Det är ert hus och era källor, och jag vill inte veta mer än jag redan har sett. Ni får rummet och arkivet resten av eftermiddagen.|그럼 이건 이제 제 일이 아니네요. 당신들 집이고 당신들 취재원이에요. 이미 본 것보다 더 알고 싶지 않아요. 남은 오후 동안 이 방이랑 아카이브는 마음대로 쓰세요.
 Viktor|A1|Tack, Kadri.|고마워요, 카드리.
 Kadri|A2|Mart, lähme! Vi går ut med Kilu.|(에스토니아어로) 마르트, 가자! (스웨덴어로) 킬루 데리고 나가자.
-Amira|B1|Viktor, Sasha hade den listan. Jag skickade den till honom så att han kunde leta efter besättningarna, men jag minns inte vilken dag. Vi ringer Noah.|빅토르, 사샤가 그 명단 갖고 있었어. 선원들 찾아보라고 내가 보냈어. 근데 무슨 요일이었는지 기억이 안 나. 노아한테 전화하자.
+Amira|B1|Viktor, Sasha hade den listan. Jag skickade den till honom så att han kunde leta efter besättningarna, men jag minns inte vilken dag. Vi ringer Noah.|빅토르, 사샤가 그 명단 갖고 있었어. 선원들 찾아보라고 내가 보냈어. 근데 며칠이었는지 기억이 안 나. 노아한테 전화하자.
 Noah|A1|Hallå! Jag ser er. Sitter ni i ett akvarium?|여보세요! 보여요. 어항 속에 앉아 있는 거예요?
 Viktor|B1|Ett mötesrum av glas. Noah, jag behöver tre tider, och jag vill att du läser dem direkt ur källan, inte ur minnet.|유리로 된 회의실이야. 노아, 시각 세 개가 필요해. 기억 말고 원본에서 바로 읽어 줘.
 Noah|B1|Okej, protokollet från mötet då Amira visade listan. Onsdag den åttonde april, klockan nio, och jag skrev det själv: ”Amira: sju fartyg som passerade den tionde mars. Listan läggs i hennes mapp i eftermiddag.”|알겠어요, 아미라 씨가 명단 보여 준 회의 회의록이요. 4월 8일 수요일 9시, 제가 직접 썼어요. "아미라: 3월 10일 통과 선박 7척. 명단은 오후에 본인 폴더에 올림."
@@ -165,7 +165,7 @@ Amira|A2|Hon beställde bilden två dygn innan kabeln gick av.|그 여자, 케�
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A1` | **Välkommen till Tallinn!** | 탈린에 오신 걸 환영해요! | *välkommen till* + 장소. 여러 사람을 맞을 때는 복수형 *välkomna*: 장면 2의 편집실에서처럼 *Välkomna till Uurija*라고도 한다. 에스토니아어 인사 *Tere!*(안녕하세요)는 스웨덴어 *Hej!*에 해당한다 |
+| `A1` | **Välkomna till Tallinn!** | 탈린에 오신 걸 환영해요! | *välkommen till* + 장소. 형용사라서 맞는 사람 수에 따라 형태가 바뀐다: 한 사람에게는 *Välkommen!*, 여러 사람에게는 복수형 *Välkomna!* — 카드리는 빅토르와 아미라 두 사람을 맞으니 *välkomna*다. 에스토니아어 인사 *Tere!*(안녕하세요)는 스웨덴어 *Hej!*에 해당한다 |
 | `A2` | **Försäkringsbolaget har bara en adress och en brevlåda.** | 그 보험사엔 주소 하나랑 우편함 하나뿐이에요. | *försäkring*(보험) + *bolag*(회사) = *försäkringsbolag*, 끝의 *-et*는 정관사(그 보험사). *bara*(~뿐)가 동사 바로 뒤에서 목적어 전체를 한정한다. 서류상 회사를 비꼬는 이 시리즈의 단골 표현: *ett brevlådeföretag*(우편함 회사) |
 | `B1` | **Utan giltig försäkring borde fartyget aldrig ha fått segla genom Östersjön.** | 유효한 보험 없이는 그 배가 발트해를 지나가게 해선 절대 안 됐다. | *borde ha* + 과거분사(supinum)는 '~했어야 했다 / ~하지 말았어야 했다'는 과거에 대한 판단. 여기에 *få*(허락받다)의 supinum *fått*가 겹쳐 *borde … ha fått segla*(항해하도록 허락받지 말았어야 했다)가 된다. *giltig*(유효한) ↔ *ogiltig*(무효인) |
 | `B2` | **Bilden beställdes två dygn innan kabeln skadades, vilket innebär att någon visste exakt var fartyget skulle befinna sig.** | 그 사진은 케이블이 손상되기 이틀 전에 주문됐다. 그 말은 누군가 배가 정확히 어디 있을지 알고 있었다는 뜻이다. | *beställdes*, *skadades*는 과거 수동(-*des*). 앞 문장 전체를 받는 관계사 *vilket*(그리고 그것은) + *innebär att*(~을 의미하다). *skulle befinna sig*는 과거에서 본 미래(~에 있게 될). *ett dygn*은 24시간 한 바퀴 — '이틀'이 정확히 48시간일 때 쓴다 |

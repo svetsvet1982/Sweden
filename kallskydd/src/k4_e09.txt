@@ -8,15 +8,15 @@
 # 장면 1 — 오전 9시, Stålgryning 정문과 수소 전해조 홀 (형광 조끼와 안전모, 귀마개, 낮게 웅웅거리는 홀, 멀리 샤프트로의 탑)
 Henrik|B2|Din andra telefon har surrat tre gånger sedan vi parkerade, och jag tror inte att det är någon som vill gratulera dig.|네 다른 휴대폰이 주차한 뒤로 세 번이나 울렸어. 축하하려고 거는 사람은 아닌 것 같은데.
 Viktor|B2|Rydbergs kontor. De påminner mig om att avtalet borde ha varit underskrivet redan i går, som om det vore en självklarhet.|뤼드베리 사무실이야. 계약서가 벌써 어제 서명됐어야 한다고 상기시켜 주네. 무슨 당연한 일이라도 되는 것처럼.
-Henrik|A1|Underskrivet?|서명해서?
+Henrik|A1|Underskrivet?|서명은?
 Viktor|A1|Aldrig. Ljudlöst nu.|절대 안 하지. 이제 무음.
 Henrik|B1|Bra. Här inne är du Viktor Holm från Stockholmsposten, och Erik får vänta i bilen.|좋아. 여기 안에선 넌 스톡홀름스포스텐의 빅토르 홀름이고, 에릭은 차에서 기다리는 거다.
 Viktor|B2|Och inga bilder på mig, Hesa. Om Lindbäck får se en bild av Holm i Boden samma vecka som Erik åt middag i Luleå, behöver han inte ha något särskilt bra minne.|그리고 내 사진은 안 돼, 헤사. 에릭이 룰레오에서 만찬을 한 바로 그 주에 보덴에 있는 홀름 사진을 린드베크가 보면, 기억력이 특별히 좋을 필요도 없을 테니까.
-Karolina|A2|Holm? Karolina Nordqvist. Ni är i tid.|홀름 씨? 카롤리나 노르드크비스트이에요. 시간 딱 맞췄네요.
+Karolina|A2|Holm? Karolina Nordqvist. Ni är i tid.|홀름 씨? 카롤리나 노르드크비스트예요. 시간 딱 맞췄네요.
 Viktor|A2|Tack för att vi fick komma.|와도 된다고 해 주셔서 고마워요.
 Karolina|B1|Jag svarar inte på alla mejl själv. Men du skrev att du ville se fabriken innan du skrev om den, och det är ovanligt.|모든 메일에 직접 답하진 않아요. 그런데 기사를 쓰기 전에 공장을 보고 싶다고 썼죠. 그건 드문 일이에요.
 Henrik|A1|Får jag fotografera?|사진 찍어도 될까요?
-Karolina|A2|Maskinerna, ja. Människorna frågar du själv. Ta på er hjälm och väst.|기계는 돼요. 사람들은 직접 물어보세요. 헬멧이랑 조끼 쓰시고요.
+Karolina|A2|Maskinerna, ja. Människorna frågar du själv. Ta på er hjälm och väst.|기계는 돼요. 사람들은 직접 물어보세요. 헬멧 쓰고 조끼 입으세요.
 Henrik|B2|Senast jag bar orange väst låg jag i lumpen vid kustartilleriet. Då trodde vi att allt farligt skulle komma över havet – det var innan någon kom på att man kan köpa ett land utan att landstiga.|마지막으로 주황 조끼를 입은 게 해안포병대에서 군 복무할 때였지요. 그땐 위험한 건 다 바다 건너서 올 줄 알았어요. 상륙하지 않고도 나라를 살 수 있다는 걸 누가 생각해 내기 전이었죠.
 Karolina|A1|Här gör vi stål.|여기서 강철을 만들어요.
 Viktor|A2|Det hörs. Vad är det som brummar?|소리로도 알겠네요. 뭐가 웅웅거리는 거예요?
@@ -47,7 +47,7 @@ Karolina|B2|Formellt Riksgälden. Men ramen för gröna kreditgarantier är näs
 Henrik|A1|Varför är den slut?|왜 다 찼어요?
 Karolina|B1|Nordcell fick en stor bit av den i februari. Den biten kommer ingen att få tillbaka.|Nordcell이 2월에 그중 큰 덩어리를 가져갔어요. 그건 아무도 돌려받지 못하겠죠.
 Viktor|A2|Och var ligger beslutet nu?|그럼 지금 결정은 어디에 있어요?
-Karolina|B1|På departementet. Jag har ringt dit varje vecka sedan påsk, och varje vecka säger de att ärendet "bereds".|부처에요. 부활절 이후로 매주 전화했는데, 매주 그 건은 "검토 중"이래요.
+Karolina|B1|På departementet. Jag har ringt dit varje vecka sedan påsk, och varje vecka säger de att ärendet ”bereds”.|부처에요. 부활절 이후로 매주 전화했는데, 매주 그 건은 "검토 중"이래요.
 Viktor|A1|Av vem?|누가 검토하는데요?
 Karolina|A2|Det vet jag inte. Det är just det som är konstigt.|그걸 몰라요. 바로 그게 이상한 거예요.
 Viktor|A2|Och om pengarna inte kommer? Ni har fyrahundratrettio anställda.|돈이 안 들어오면요? 직원이 430명이잖아요.
@@ -71,7 +71,7 @@ Viktor|B2|Obligationerna har pant i fabriken. Om ni inte klarar hösten, är det
 Karolina|B2|Och den som äger mer än en tredjedel kan stoppa förlängningen i juni. Utan förlängning får vi ingen garanti, och utan garanti inga lån. Så enkelt är det.|그리고 3분의 1 넘게 가진 쪽은 6월 연장을 막을 수 있어요. 연장이 없으면 보증도 없고, 보증이 없으면 대출도 없어요. 그렇게 간단한 거예요.
 Viktor|B1|Vem som äger fonden vet vi inte säkert än. Därför ber jag dig att inte säga var du fick namnet ifrån.|펀드를 누가 소유하는지는 아직 확실히 몰라요. 그래서 이름을 어디서 들었는지는 말하지 말아 달라고 부탁드리는 거예요.
 Karolina|B1|Min styrelse måste få veta. Men var det kom ifrån säger jag inte, nä.|이사회는 알아야 해요. 하지만 어디서 나왔는지는 말 안 해요, 안 하죠.
-Viktor|A2|Får jag citera "pengar till september"?|"9월까지 쓸 돈"이라는 말, 인용해도 될까요?
+Viktor|A2|Får jag citera ”pengar till september”?|"9월까지 쓸 돈"이라는 말, 인용해도 될까요?
 Karolina|A1|Nej. Inte än.|안 돼요. 아직은.
 Viktor|A2|Och fonden? Vill du kommentera den?|펀드는요? 거기에 대해 한마디 하시겠어요?
 Karolina|B1|Inte innan jag har pratat med styrelsen. Men skriv det här: vi kastar inte in handduken.|이사회랑 얘기하기 전엔 안 해요. 하지만 이건 쓰세요. 우린 수건 안 던져요.
@@ -84,9 +84,9 @@ Henrik|A1|Mats! Du här?|마츠 씨! 여기 계셨어요?
 Mats|B1|Jo, sedan april. Det var int svårt att få jobb här när Nordcell stängde, för de behövde folk som kan fabriker.|그래요, 4월부터. Nordcell 문 닫았을 때 여기서 일 구하는 건 어렵지 않았어요. 공장 일 아는 사람이 필요했거든요.
 Hyunwoo|A2|형! 밥 먹었어요? Sätt dig, sätt dig.|(한국어로) 형! 밥 먹었어요? 앉아요, 앉아요.
 Ji-ho|B1|Det här är Hyun-woo. Vi jobbade ihop på Nordcell, och nu servar han elektrolysörerna här.|이쪽은 현우예요. Nordcell에서 같이 일했고, 지금은 여기서 전해조를 정비해요.
-Henrik|A2|Vad sa han nyss? Något med "hjong"?|방금 뭐라고 했어요? "형" 어쩌고 하던데?
-Ji-ho|B1|"형" – så säger en yngre man till en äldre man som han tycker om. Som storebror, fast inte i blodet.|"형"은 어린 남자가 좋아하는 나이 많은 남자를 부르는 말이에요. 큰형 같은 거요. 피는 안 섞였어도.
-Hyunwoo|B1|Och "밥 먹었어요?" betyder "har du ätit?". I Korea är det ungefär som att fråga hur någon mår.|그리고 "밥 먹었어요?"는 "식사했어요?"라는 뜻이에요. 한국에선 잘 지내냐고 묻는 거랑 비슷해요.
+Henrik|A2|Vad sa han nyss? Något med ”hjong”?|방금 뭐라고 했어요? "형" 어쩌고 하던데?
+Ji-ho|B1|”형” – så säger en yngre man till en äldre man som han tycker om. Som storebror, fast inte i blodet.|"형"은 어린 남자가 좋아하는 나이 많은 남자를 부르는 말이에요. 큰형 같은 거요. 피는 안 섞였어도.
+Hyunwoo|B1|Och ”밥 먹었어요?” betyder ”har du ätit?”. I Korea är det ungefär som att fråga hur någon mår.|그리고 "밥 먹었어요?"는 "식사했어요?"라는 뜻이에요. 한국에선 잘 지내냐고 묻는 거랑 비슷해요.
 Viktor|A1|Bap mogŏssŏyo?|밥 먹었어요?
 Mats|A2|Han lär sig fort, journalisten. Men kan han säga surströmming?|이 기자 양반 빨리 배우네. 근데 수르스트뢰밍은 말할 줄 아나?
 Hyunwoo|B1|Mats tog med sig surströmming till fikarummet i augusti. Hela Nordcell luktade i tre dagar.|마츠 형님이 8월에 휴게실에 수르스트뢰밍을 가져왔어요. Nordcell 전체에서 사흘 동안 냄새가 났어요.
@@ -116,22 +116,22 @@ Henrik|B2|Härifrån ser man hela stan, och fabriken där borta ser ut som en le
 Viktor|B1|Fästningen byggdes för att stoppa en armé från öster. Nu kommer de med advokater i stället.|이 요새는 동쪽에서 오는 군대를 막으려고 지었지. 요즘은 대신 변호사들을 데리고 오고.
 Amira|A2|Hör ni mig? Sofia är också med.|내 말 들려? 소피아도 들어와 있어.
 Sofia|A1|Jag är här. Börja.|나 여기 있어. 시작해.
-Amira|B1|Okej. Allt började med avtalet till Erik. Det skickades från en advokat på Wessel Advokatbyrå, alltså samma adress som de fyra bolagen med nio komma nio procent.|좋아. 전부 에릭한테 온 계약서에서 시작됐어. Wessel 법률사무소 변호사가 보냈는데, 그러니까 9.9% 회사 네 개랑 같은 주소야.
+Amira|B1|Okej. Allt började med avtalet till Erik. Det skickades från en advokat på Wessel Advokatbyrå, alltså samma adress som de fyra bolagen med nio komma nio procent.|네. 전부 에릭한테 온 계약서에서 시작됐어요. Wessel 법률사무소 변호사가 보냈는데, 그러니까 9.9% 회사 네 개랑 같은 주소예요.
 Viktor|A2|Det visste vi redan i Kiruna.|그건 키루나에서 이미 알았잖아.
 Amira|B2|Ja, men i helgen sökte jag fram alla bolag hos Bolagsverket som har c/o Wessel som adress, och ett av dem registrerades i oktober: Snöfjäll Förvaltning AB. Det är komplementär i en fond i Luxemburg.|응, 근데 주말에 Bolagsverket에서 c/o Wessel 주소를 쓰는 회사를 전부 뽑아 봤거든. 그중 하나가 작년 10월에 등록됐어. 스뇌피엘 푀르발트닝 AB. 룩셈부르크 펀드의 무한책임사원이야.
 Sofia|A1|Vilken fond?|어떤 펀드?
-Amira|B1|Snöfjäll Credit Opportunities. Den är registrerad som specialfond, och sådana fonder måste lämna en årsrapport med alla innehav.|스뇌피엘 크레디트 오퍼튜니티스. 전문투자펀드로 등록돼 있는데, 그런 펀드는 보유 자산이 전부 적힌 연차보고서를 내야 해.
+Amira|B1|Snöfjäll Credit Opportunities. Den är registrerad som specialfond, och sådana fonder måste lämna en årsrapport med alla innehav.|스뇌피엘 크레디트 오퍼튜니티스요. 전문투자펀드로 등록돼 있는데, 그런 펀드는 보유 자산이 전부 적힌 연차보고서를 내야 해요.
 Viktor|A2|Och där står Stålgryning.|그리고 거기 Stålgryning이 있고.
 Amira|B1|Fyrahundratio miljoner nominellt den sista december, köpta för mindre än sjuttio öre per krona.|12월 31일 기준 액면 4억 1천만. 1크로나당 70외레도 안 되는 값에 샀어.
 Sofia|A2|Och efter nyår?|새해 이후는?
-Amira|B2|Där har jag bara börsens handelsdata, och de visar volymer, inte namn. Men sedan mars har obligationer för över femhundra miljoner bytt ägare, medan kursen föll från sextio till fyrtioett.|거기부턴 증시 거래 데이터뿐인데, 거래량은 보여 줘도 이름은 안 보여 줘. 그래도 3월 이후로 5억 넘는 채권이 주인을 바꿨고, 그동안 가격은 60에서 41로 떨어졌어.
+Amira|B2|Där har jag bara börsens handelsdata, och de visar volymer, inte namn. Men sedan mars har obligationer för över femhundra miljoner bytt ägare, medan kursen föll från sextio till fyrtioett.|거기부턴 증시 거래 데이터뿐인데, 거래량은 보여 줘도 이름은 안 보여 줘요. 그래도 3월 이후로 5억 넘는 채권이 주인을 바꿨고, 그동안 가격은 60에서 41로 떨어졌어요.
 Viktor|B2|Om fonden har köpt det mesta, har den redan passerat en tredjedel, vilket betyder att den ensam kan stoppa förlängningen som Karolina behöver i juni.|펀드가 그 대부분을 샀다면 이미 3분의 1을 넘었어. 그 말은 카롤리나가 6월에 필요한 연장을 펀드 혼자서 막을 수 있다는 거야.
 Amira|A1|Jävlar. Ett veto.|젠장. 거부권이네.
 Viktor|B2|Då faller Stålgryning i höst, obligationsägarna tar över panten, och den som har flest obligationer får en färdig vätgasfabrik för fyrtio öre per krona. Rydberg sa det själv: någon plockar upp bitarna.|그럼 Stålgryning은 가을에 무너지고, 채권자들이 담보를 넘겨받고, 채권을 제일 많이 가진 쪽이 다 지어진 수소 공장을 1크로나당 40외레에 갖는 거야. 뤼드베리가 직접 말했잖아. 누군가 조각을 주워 간다고.
 Sofia|B1|Har vi något som visar att Arktis äger Snöfjäll?|Arktis가 스뇌피엘을 소유한다는 걸 보여 주는 게 있어?
-Amira|B1|En adress och ett mönster. Lavskog, Isälv, Fjällgran, Tjäle – och nu Snöfjäll. Någon på Wessel gillar naturnamn.|주소 하나랑 패턴 하나. 라브스코그, 이세엘브, 피엘그란, 셸레 — 그리고 이번엔 스뇌피엘. Wessel의 누군가가 자연 이름을 좋아하나 봐.
+Amira|B1|En adress och ett mönster. Lavskog, Isälv, Fjällgran, Tjäle – och nu Snöfjäll. Någon på Wessel gillar naturnamn.|주소 하나랑 패턴 하나요. 라브스코그, 이세엘브, 피엘그란, 셸레 — 그리고 이번엔 스뇌피엘. Wessel의 누군가가 자연 이름을 좋아하나 봐요.
 Henrik|A2|Och styrelsen? Samma två pensionärer?|이사회는? 그 은퇴자 두 사람이야?
-Amira|A2|Samma två. Jag kollade i morse.|같은 두 사람. 오늘 아침에 확인했어.
+Amira|A2|Samma två. Jag kollade i morse.|같은 두 사람이요. 오늘 아침에 확인했어요.
 Sofia|A1|Det räcker inte.|그걸론 부족해.
 Viktor|B1|Det räcker för att ställa frågor. Och departementet har suttit på garantin i sju veckor, medan Nordcell fick sin en vecka efter en middag.|질문하기엔 충분해. 그리고 부처는 보증을 7주째 깔고 앉아 있어. Nordcell은 만찬 일주일 뒤에 받았는데.
 Sofia|B2|Det är två saker som du vill ska hänga ihop, och det kan de mycket väl göra. Men just nu har vi en fond, en adress och ett departement som är långsamt – tre fakta, ingen historia.|그건 네가 연결되길 바라는 두 가지고, 정말 연결될 수도 있어. 하지만 지금 우리한테 있는 건 펀드 하나, 주소 하나, 느린 부처 하나야. 사실 세 개지, 이야기는 아니야.
@@ -146,17 +146,17 @@ Viktor|A2|Hur länge då?|그럼 얼마나?
 Sofia|B1|Till omröstningen i juni, eller tills vi har ett papper som binder ihop Snöfjäll med Arktis. Under tiden begär du ut allt Riksgälden har om garantiramen.|6월 투표까지, 아니면 스뇌피엘과 Arktis를 묶어 주는 서류가 생길 때까지. 그동안 넌 국가채무청이 보증 한도에 대해 가진 걸 다 청구해.
 Viktor|A1|Redan gjort. I morse.|이미 했어. 오늘 아침에.
 Amira|A2|Och Erik? Rydbergs kontor har mejlat igen.|에릭은? 뤼드베리 사무실에서 또 메일 왔어.
-Viktor|B1|"Vi ser fram emot det undertecknade avtalet senast fredag klockan tolv." Och i går sa Rydberg i telefon att arvodet – och ett framgångsarvode när ministern har beslutat – kommer först när avtalet är påskrivet.|"늦어도 금요일 12시까지 서명된 계약서를 기다리겠습니다." 그리고 어제 뤼드베리가 전화로, 보수는 — 장관이 결정하면 주는 성공 보수까지 — 계약서에 서명한 다음에야 준다고 했어.
+Viktor|B1|”Vi ser fram emot det undertecknade avtalet senast fredag klockan tolv.” Och i går sa Rydberg i telefon att arvodet – och ett framgångsarvode när ministern har beslutat – kommer först när avtalet är påskrivet.|"늦어도 금요일 12시까지 서명된 계약서를 기다리겠습니다." 그리고 어제 뤼드베리가 전화로, 보수는 — 장관이 결정하면 주는 성공 보수까지 — 계약서에 서명한 다음에야 준다고 했어.
 Sofia|A1|Erik skriver inte under.|에릭은 서명 안 해.
 Viktor|B2|Jag vet. Inte på fredag, inte någonsin. Skrev Erik under i ett namn som inte är hans, vore det den första lögnen som inte går att ta tillbaka.|알아. 금요일에도, 언제라도. 에릭이 자기 것도 아닌 이름으로 서명하면, 그건 되돌릴 수 없는 첫 번째 거짓말이 될 거야.
 Sofia|B2|Lars föreslår att Eriks advokat svarar att hon inte kan godta punkt sex, vitet på fem miljoner. Det är en invändning som varje seriös jurist skulle göra, och den köper oss en vecka utan att någon skriver under något.|라르스 제안은, 에릭의 변호사가 6조 — 위약금 5백만 크로나 — 는 받아들일 수 없다고 답하는 거야. 제대로 된 법률가라면 누구나 할 이의고, 아무도 아무것도 서명하지 않은 채 일주일을 벌 수 있어.
 Henrik|B2|Och om Rydberg tröttnar? En sådan man brukar inte vänta på en advokat med synpunkter, såvida han inte har något att vinna på att vänta.|뤼드베리가 지쳐 버리면? 그런 사람은 이의를 다는 변호사를 기다려 주지 않아. 기다려서 얻을 게 있지 않은 한.
 Sofia|B1|Då är rollen slut. Det är ett pris jag kan betala, men en falsk namnteckning är det inte.|그럼 배역은 끝이야. 그건 내가 치를 수 있는 대가야. 하지만 가짜 서명은 아니야.
-Amira|B1|Fast avtalet har redan gett oss Wessel. Det är det bästa avtal som ingen av oss någonsin kommer att skriva under.|그래도 그 계약서가 벌써 Wessel을 줬잖아. 우리 중 누구도 절대 서명하지 않을 계약서 중에 최고야.
+Amira|B1|Fast avtalet har redan gett oss Wessel. Det är det bästa avtal som ingen av oss någonsin kommer att skriva under.|그래도 그 계약서 덕에 벌써 Wessel을 찾았잖아요. 우리 중 누구도 절대 서명하지 않을 계약서 중에 최고예요.
 Viktor|A2|Vänta. Karolina ringer. Jag tar det.|잠깐. 카롤리나 전화야. 받을게.
 Karolina|B1|Jag har pratat med min ordförande. Han ringde banken, och banken visste redan vilka Snöfjäll var.|이사회 의장이랑 얘기했어요. 의장이 은행에 전화했더니, 은행은 스뇌피엘이 누군지 이미 알고 있었어요.
 Viktor|A1|Vilka är de?|누구래요?
-Karolina|B1|Det ville de inte säga. Bara att fonden "har visat intresse för en lösning" om vi inte klarar oss själva.|그건 말하지 않으려 했어요. 우리가 스스로 못 버티면 그 펀드가 "해결책에 관심을 보였다"는 것만.
+Karolina|B1|Det ville de inte säga. Bara att fonden ”har visat intresse för en lösning” om vi inte klarar oss själva.|그건 말하지 않으려 했어요. 우리가 스스로 못 버티면 그 펀드가 "해결책에 관심을 보였다"는 것만.
 Viktor|B1|Vi skriver ingenting om Stålgryning i dag. Men jag lovade att höra av mig innan vi gör det.|오늘은 Stålgryning에 대해 아무것도 안 써요. 하지만 쓰기 전에 연락드리겠다고 약속했죠.
 Karolina|B2|Skriver ni det här i dag är vi döda i morgon. Väntar ni är vi döda om en månad.|오늘 쓰면 우린 내일 죽어요. 기다리면 한 달 뒤에 죽고요.
 @@footer
@@ -184,4 +184,4 @@ Karolina|B2|Skriver ni det här i dag är vi döda i morgon. Väntar ni är vi d
 - ⚠️ Stålgryning, Snöfjäll Credit Opportunities, Snöfjäll Förvaltning AB, Wessel Advokatbyrå, Arktis Mineral AB와 이 화의 인물·부처는 모두 허구다. 채권 서면 절차·국가 신용보증·명예훼손에 관한 제도는 실제를 배경으로 했으나 단순화했다.
 
 ## 다음 화 예고
-> 6월의 말뫼, 레일라의 냉장고엔 아직 지난겨울 전기요금 독촉장이 붙어 있다. 아미라와 노아는 혹한의 다섯 밤, 한 시간 만에 세 배로 뛴 가격 곡선의 모양을 쫓는다.
+> 6월의 말뫼, 라니아의 냉장고엔 아직 지난겨울 전기요금 독촉장이 붙어 있다. 아미라와 노아는 혹한의 다섯 밤, 한 시간 만에 세 배로 뛴 가격 곡선의 모양을 쫓는다.

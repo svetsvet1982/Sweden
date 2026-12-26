@@ -46,9 +46,9 @@ Elin|A2|Det var ljust när jag gick från Benny. Klockan tre, och solen var fort
 Viktor|B1|Det är kyndelsmäss i dag. Mormor i Norrköping sa alltid att halva vintern är över då, men att den andra halvan är den kallaste.|오늘이 성촉절이야. 노르셰핑 외할머니가 늘 그랬어. 그날이면 겨울 절반이 지나간 거라고. 근데 남은 절반이 제일 춥다고.
 Amira|A2|Hej, Elin. Henrik kom med kuvertet halv tio. Sen åkte han hem och sov.|안녕, 엘린. 헨릭이 9시 반에 봉투 가져왔어. 그러고는 집에 가서 잤어.
 Elin|A1|Hur många sidor?|몇 장이에요?
-Amira|B1|Åttiosju. Jag har skannat allt till den gamla datorn, och originalet ligger i Sofias kassaskåp tills du lämnar tillbaka det i morgon.|87장. 낡은 노트북으로 전부 스캔했고, 원본은 네가 내일 돌려줄 때까지 소피아 금고에 있어.
+Amira|B1|Åttiosju. Jag har skannat in allt på den gamla datorn, och originalet ligger i Sofias kassaskåp tills du lämnar tillbaka det i morgon.|87장. 낡은 노트북으로 전부 스캔했고, 원본은 네가 내일 돌려줄 때까지 소피아 금고에 있어.
 Viktor|A1|Hur tog han det?|그 사람은 어떻게 받아들였어?
-Elin|B2|Bättre än jag förtjänade. Han frågade om skrattet också var teater, och sedan ställde han villkor som en förhandlare. Sofia gav honom citatkontroll och rätten att själv bestämma om namn och ansikte.|제가 받을 자격보다 훨씬 잘요. 웃음도 연기였냐고 묻더니, 협상가처럼 조건을 걸었어요. 소피아가 인용 확인이랑 이름·얼굴 공개를 직접 정할 권리를 줬어요.
+Elin|B2|Bättre än jag förtjänade. Han frågade om skrattet också var teater, och sedan ställde han villkor som en förhandlare. Sofia gav honom citatkontroll och rätten att själv bestämma om namn och ansikte.|제가 그럴 자격도 없을 만큼 잘 받아들였어요. 웃음도 연기였냐고 묻더니, 협상가처럼 조건을 걸었어요. 소피아가 인용 확인이랑 이름·얼굴 공개를 직접 정할 권리를 줬어요.
 Noah|A1|Får jag visa nu?|이제 보여 드려도 돼요?
 Viktor|A2|Strax. Amira först. Tidrapporterna.|잠깐. 아미라 먼저. 근무 기록.
 Amira|B1|Tre månader, sju namn. Monika står med åtta timmar om dagen, och Ahmed står kvar i november med hundrasextio timmar, fast han slutade i oktober.|석 달, 이름 일곱 개. 모니카는 하루 8시간으로 올라 있고, 아흐메드는 10월에 그만뒀는데 11월에도 160시간으로 남아 있어.
@@ -67,7 +67,7 @@ Viktor|B1|Kan någon annan ha sprungit med hennes klocka? En sambo, en kompis?|�
 Amira|B2|För en enda runda kan man aldrig utesluta det. Men det är elva rundor i Göteborg på morgnar då hon enligt papperen har jobbat natt i Norrvik, och på profilen står det att hon bor i Majorna.|한 번이라면 절대 배제 못 하지. 근데 서류상 노르비크에서 밤샘 근무를 한 날 아침에 예테보리에서 뛴 게 열한 번이야. 그리고 프로필에는 마요르나에 산다고 돼 있어.
 Noah|A1|Min tur nu?|이제 제 차례죠?
 Viktor|A1|Kör.|해 봐.
-Noah|A2|Bro, hon är literally i Phuket. Nummer tre. Kolla!|형, 이 사람 진짜 말 그대로 푸껫에 있어요. 3번이요. 보세요!
+Noah|A2|Bro, hon är literally på Phuket. Nummer tre. Kolla!|형, 이 사람 진짜 말 그대로 푸껫에 있어요. 3번이요. 보세요!
 Elin|A1|Hon är i Thailand. Just nu?|태국에 있다고요. 지금요?
 Noah|A2|Ja. Hon lade upp bilden klockan tre i natt. Det var en story, så jag filmade den med klockan synlig innan den försvann.|네. 새벽 3시에 사진 올렸어요. 스토리라서, 사라지기 전에 시계 보이게 녹화해 뒀어요.
 Elin|B1|Och hennes namn står på februarischemat för natten till i dag. Men ingen kom. Monika sov på soffan, det sa Benny klockan sju i morse.|그리고 그 사람 이름이 2월 근무표의 오늘로 넘어오는 밤에 있어요. 근데 아무도 안 왔어요. 모니카 씨가 소파에서 잤다고, 아침 7시에 베니 씨가 그랬어요.
@@ -76,13 +76,13 @@ Noah|A2|Men november finns. Titta här.|근데 11월은 있잖아요. 여기 보
 Viktor|A2|Vad ser jag på?|내가 뭘 보는 건데?
 Noah|A2|Nio bilder från samma strand. Upplagda den fjortonde november.|같은 해변 사진 아홉 장이요. 11월 14일에 올라왔어요.
 Amira|B2|Men upplagd är inte samma sak som tagen. Instagram tar bort all metadata, så vi vet inte om bilderna är från november eller från en semester för två år sedan.|근데 올린 거랑 찍은 건 같은 게 아니야. 인스타그램은 메타데이터를 다 지우니까, 11월 사진인지 2년 전 휴가 사진인지 우린 몰라.
-Noah|B1|Exakt. Kolla skylten bakom henne, bro. Det hotellet finns bara i Phuket, och det öppnade i oktober i fjol, så bilden kan inte vara äldre än så.|그러니까요. 뒤에 간판 봐, 형. 그 호텔은 푸껫에만 있어. 그리고 작년 10월에 문을 열었으니까, 사진이 그보다 오래됐을 수는 없어요.
+Noah|B1|Exakt. Kolla skylten bakom henne, bro. Det hotellet finns bara på Phuket, och det öppnade i oktober i fjol, så bilden kan inte vara äldre än så.|그러니까요. 뒤에 간판 보세요. 그 호텔은 푸껫에만 있어요. 그리고 작년 10월에 문을 열었으니까, 사진이 그보다 오래됐을 수는 없어요.
 Viktor|A2|Det ger oss månaden. Inte dagen.|그걸로 달은 알지. 날짜는 아니고.
 Noah|B1|Hennes kompis lade upp samma strand, med datum, och taggade henne i bilden. Den elfte november.|친구가 같은 해변 사진을 날짜랑 같이 올리고 그 사람을 태그했어요. 11월 11일이요.
 Elin|A1|Och klockan?|시각은요?
-Noah|B2|Skuggorna. Hennes skugga pekar rakt västerut och är ungefär lika lång som hon, så solen står lågt i öster. Det är förmiddag i Phuket, alltså mitt i natten här, eftersom vi ligger sex timmar efter.|그림자요. 그림자가 정서쪽을 가리키고 키랑 거의 같은 길이니까, 해가 동쪽에 낮게 떠 있는 거예요. 푸껫은 오전이고, 여긴 한밤중이에요. 우리가 여섯 시간 늦으니까요.
+Noah|B2|Skuggorna. Hennes skugga pekar rakt västerut och är ungefär lika lång som hon, så solen står lågt i öster. Det är förmiddag på Phuket, alltså mitt i natten här, eftersom vi ligger sex timmar efter.|그림자요. 그림자가 정서쪽을 가리키고 키랑 거의 같은 길이니까, 해가 동쪽에 낮게 떠 있는 거예요. 푸껫은 오전이고, 여긴 한밤중이에요. 우리가 여섯 시간 늦으니까요.
 Amira|A2|Och natten till den elfte?|그럼 11일로 넘어가는 밤은?
-Noah|B1|Enligt tidrapporten satt hon hos Benny samtidigt som hon badade i Phuket. Från tio till sju.|근무 기록상으로는 그 사람이 푸껫에서 수영하던 그 시간에 베니 씨 곁에 있었어요. 10시부터 7시까지.
+Noah|B1|Enligt tidrapporten satt hon hos Benny samtidigt som hon badade på Phuket. Från tio till sju.|근무 기록상으로는 그 사람이 푸껫에서 수영하던 그 시간에 베니 씨 곁에 있었어요. 10시부터 7시까지.
 Elin|B1|Och låsloggen för november säger samma sak: efter sex på kvällen öppnade ingen annan nyckel än Monikas.|그리고 11월 잠금장치 기록도 같은 말을 해요. 저녁 6시 이후엔 모니카 씨 열쇠 말고는 아무 열쇠도 문을 안 열었어요.
 Noah|B1|Jag har gjort ett dokument med alla bilder, alla tider och alla länkar. Fyrtio flikar. Jag har inte ens ätit lunch.|사진, 시각, 링크 다 넣어서 문서를 만들었어요. 탭이 마흔 개예요. 점심도 안 먹었어요.
 Viktor|B1|Det syns. Vi går ut och äter, allihop. Amira, ta med siffrorna, men på papper.|티 난다. 다 같이 나가서 먹자. 아미라, 숫자는 챙겨 와. 대신 종이로.
@@ -106,7 +106,7 @@ Amira|B1|Bara på Benny blir det flera miljoner om året. Och Trygga Händer har
 Noah|A2|Hundrafyrtio! Då kan vi ju räkna ut alltihop!|140명! 그럼 전부 계산할 수 있잖아요!
 Viktor|B2|Nej, det kan vi inte. Benny är ett fall som vi kan bevisa, inte ett genomsnitt. Multiplicerar vi honom med hundrafyrtio skriver vi en gissning, och den gissningen är det första som Omsorgias advokater kommer att slå sönder.|아니, 못 해. 베니는 우리가 증명할 수 있는 사례지 평균이 아니야. 140을 곱하면 추측을 쓰는 거고, 그 추측은 Omsorgia 변호사들이 제일 먼저 박살 낼 거야.
 Amira|B1|Så vi skriver ”minst”, och vi visar hur vi har räknat. Varje gång vi är osäkra räknar vi till deras fördel.|그러니까 "최소"라고 쓰고, 어떻게 계산했는지 보여 주는 거야. 확실하지 않을 땐 매번 그쪽에 유리하게 계산하고.
-Noah|B1|Okej. Men kvinnan i Phuket tar ju pengarna. Kan jag inte bara skriva till henne på Instagram och fråga?|알겠어요. 근데 푸껫 그 여자는 돈을 받는 거잖아요. 그냥 인스타그램으로 메시지 보내서 물어보면 안 돼요?
+Noah|B1|Okej. Men kvinnan på Phuket tar ju pengarna. Kan jag inte bara skriva till henne på Instagram och fråga?|알겠어요. 근데 푸껫 그 여자는 돈을 받는 거잖아요. 그냥 인스타그램으로 메시지 보내서 물어보면 안 돼요?
 Viktor|A1|Nej. Inte nu.|안 돼. 지금은.
 Noah|A2|Varför inte? Hon ljuger ju.|왜요? 거짓말하는 거잖아요.
 Viktor|B2|Det vet vi inte. Vi vet att hennes namn står på en tidrapport. Hon kan ha fått femhundra kronor i månaden för att låna ut det, eller så vet hon inte ens om att hon står där. Därför skriver vi aldrig ut de sju namnen.|그건 몰라. 우리가 아는 건 그 사람 이름이 근무 기록에 있다는 것뿐이야. 이름 빌려주고 한 달에 500크로나를 받았을 수도 있고, 거기 자기 이름이 있는 줄도 모를 수도 있어. 그래서 일곱 이름은 절대 기사에 안 써.
@@ -119,18 +119,18 @@ Elin|B2|En sak till om fredagen. Mattias sa på inspelningen att han skriver und
 Viktor|A2|Då är det en förfalskning.|그럼 위조지.
 Elin|B1|Och den kan vi bara se om Benny begär ut akten en gång till. Han sa att han ringer Försäkringskassan i morgon bitti.|그리고 그건 베니 씨가 서류철을 한 번 더 신청해야만 볼 수 있어요. 내일 아침 일찍 사회보험청에 전화하겠대요.
 Viktor|A2|Har Mattias hört av sig sedan dess?|그 뒤로 마티아스한테 연락 왔어?
-Elin|B1|Bara söndagssmset, som vanligt. Måndag till onsdag, sju till tre. Han tror att jag är trög, inte farlig.|일요일 문자뿐이에요, 늘 그렇듯. 월요일부터 수요일, 7시부터 3시. 저를 위험한 애가 아니라 굼뜬 애라고 생각해요.
+Elin|B1|Bara söndags-sms:et, som vanligt. Måndag till onsdag, sju till tre. Han tror att jag är trög, inte farlig.|일요일 문자뿐이에요, 늘 그렇듯. 월요일부터 수요일, 7시부터 3시. 저를 위험한 애가 아니라 굼뜬 애라고 생각해요.
 Viktor|B1|Åtta minuter från fredagen och tjugotre från torsdagen. Lägg in båda i loggboken i kväll, så att Sofia hinner läsa dem.|금요일 8분, 목요일 23분. 둘 다 오늘 밤 업무일지에 올려. 소피아가 읽을 수 있게.
 Elin|A2|När vi är tillbaka. Inte här.|돌아가서요. 여기선 말고요.
 # 장면 4 — 저녁 7시 반, Källaren (제보함 단말기 화면, 아미라의 낡은 노트북, 업무일지를 읽으러 내려온 소피아)
 Amira|A1|Brevlådan. Nu.|제보함. 지금요.
 Sofia|A2|Jag kom ner för att läsa loggboken. Vad har vi?|업무일지 읽으러 내려왔어. 뭐가 왔어?
-Amira|B1|Ett meddelande och två skärmbilder, klockan sju och tjugo. Texten först: ”Jag arbetar på Försäkringskassan. Ni frågade oss om Trygga Händer i januari. Titta på handläggare H.L. Hennes siffror stämmer inte.”|메시지 하나랑 스크린샷 두 장이요, 7시 20분에 왔어요. 글부터요. "저는 사회보험청에서 일합니다. 1월에 Trygga Händer에 대해 문의하셨죠. 심사관 H.L.을 보세요. 그 사람 숫자가 맞지 않아요."
+Amira|B1|Ett meddelande och två skärmbilder, tjugo över sju. Texten först: ”Jag arbetar på Försäkringskassan. Ni frågade oss om Trygga Händer i januari. Titta på handläggare H.L. Hennes siffror stämmer inte.”|메시지 하나랑 스크린샷 두 장이요, 7시 20분에 왔어요. 글부터요. "저는 사회보험청에서 일합니다. 1월에 Trygga Händer에 대해 문의하셨죠. 심사관 H.L.을 보세요. 그 사람 숫자가 맞지 않아요."
 Noah|A1|H.L.? Vem är det?|H.L.? 누구예요?
 Viktor|A2|Vi vet inte. Än. Bilderna, Amira.|몰라. 아직은. 사진, 아미라.
-Amira|B2|Innan jag öppnar dem: jag ser att det finns ett användar-id och en klocka i hörnet på den första. Jag läser det inte. Jag beskär bort hörnet nu, innan någon av oss har tittat, och originalet raderas.|열기 전에요. 첫 번째 사진 구석에 사용자 ID랑 시계가 있는 게 보여요. 읽지는 않을게요. 우리 중 누가 보기 전에 지금 그 구석을 잘라 내고, 원본은 지울게요.
+Amira|B2|Innan jag öppnar dem: jag ser att det finns ett användar-id och en klocka i hörnet på den första. Jag läser det inte. Jag klipper bort hörnet nu, innan någon av oss har tittat, och originalet raderas.|열기 전에요. 첫 번째 사진 구석에 사용자 ID랑 시계가 있는 게 보여요. 읽지는 않을게요. 우리 중 누가 보기 전에 지금 그 구석을 잘라 내고, 원본은 지울게요.
 Noah|B1|Men id:t skulle kunna visa att det är äkta. Man kunde kolla att personen verkligen jobbar där.|근데 그 ID로 진짜라는 걸 증명할 수도 있잖아요. 그 사람이 정말 거기서 일하는지 확인할 수 있고요.
-Sofia|B2|Nej. Myndigheten får inte efterforska vem som har pratat med oss, det skyddar grundlagen. Men om vi själva börjar leta efter källan gör vi precis det som myndigheten är förbjuden att göra, och då kan ingen på Försäkringskassan någonsin lita på oss igen.|안 돼. 기관은 누가 우리랑 얘기했는지 캐면 안 돼, 그건 헌법이 보호해. 근데 우리가 직접 취재원을 찾기 시작하면, 기관한테 금지된 바로 그 짓을 우리가 하는 거고, 그럼 사회보험청 누구도 다시는 우릴 못 믿어.
+Sofia|B2|Nej. Myndigheten får inte efterforska vem som har pratat med oss, det skyddas av grundlagen. Men om vi själva börjar leta efter källan gör vi precis det som myndigheten är förbjuden att göra, och då kan ingen på Försäkringskassan någonsin lita på oss igen.|안 돼. 기관은 누가 우리랑 얘기했는지 캐면 안 돼, 그건 헌법이 보호해. 근데 우리가 직접 취재원을 찾기 시작하면, 기관한테 금지된 바로 그 짓을 우리가 하는 거고, 그럼 사회보험청 누구도 다시는 우릴 못 믿어.
 Noah|A2|Okej. Jag fattar.|알겠어요. 이해했어요.
 Elin|A2|Det är en tabell. Beviljade ärenden per handläggare.|표네요. 심사관별 승인 건수.
 Amira|B1|År 2024 beviljade H.L. trettioåtta nya ärenden om assistans. År 2025 hundrafjorton. Resten av enheten ligger runt fyrtio var, båda åren.|2024년에 H.L.은 개인보조 신규 건 38건을 승인했어요. 2025년엔 114건. 부서 나머지는 두 해 다 각자 40건 안팎이고요.
@@ -164,12 +164,12 @@ Amira|B1|”Hanna stänger alltid dörren när hon pratar i telefon. Och det är
 
 | 레벨 | 표현 | 뜻 | 포인트 |
 |---|---|---|---|
-| `A1` | **Hon är i Thailand.** | 그 사람 태국에 있어. | *vara i + 나라 이름* = ~에 있다. 국가·도시 앞에는 늘 *i*를 쓴다(*i Sverige, i Phuket, i Göteborg*). 섬과 일부 지역은 *på*(*på Gotland, på Söder*) — 엘린이 사는 호른스툴은 "쇠데르에" 있다 |
+| `A1` | **Hon är i Thailand.** | 그 사람 태국에 있어. | *vara i + 나라 이름* = ~에 있다. 국가·도시 앞에는 늘 *i*를 쓴다(*i Sverige, i Thailand, i Göteborg*). 섬과 일부 지역은 *på*(*på Gotland, på Phuket, på Söder*) — 엘린이 사는 호른스툴은 "쇠데르에" 있다 |
 | `A2` | **Hon lade upp bilden klockan tre i natt.** | 그 사람이 새벽 3시에 사진을 올렸어. | *lägga upp* (과거 *lade upp*) = (SNS에) 올리다, 게시하다. 일상 구어에서는 *la upp*으로 발음·표기하기도 한다. *i natt*는 과거형과 함께 쓰면 "지난밤", 미래와 쓰면 "오늘 밤" |
-| `B1` | **Enligt tidrapporten satt hon hos Benny samtidigt som hon badade i Phuket.** | 근무 기록에 따르면, 그 사람은 푸껫에서 수영하던 바로 그 시간에 베니 곁에 앉아 있었다. | *enligt* = ~에 따르면(출처를 밝히는 기자의 기본 단어). *samtidigt som* = ~하는 동시에. 서류가 말하는 것과 사진이 말하는 것을 한 문장에 맞세운다 |
+| `B1` | **Enligt tidrapporten satt hon hos Benny samtidigt som hon badade på Phuket.** | 근무 기록에 따르면, 그 사람은 푸껫에서 수영하던 바로 그 시간에 베니 곁에 앉아 있었다. | *enligt* = ~에 따르면(출처를 밝히는 기자의 기본 단어). *samtidigt som* = ~하는 동시에. 서류가 말하는 것과 사진이 말하는 것을 한 문장에 맞세운다 |
 | `B2` | **Att antalet beviljade ärenden har tredubblats på ett år kan förklaras på många sätt, men inte alla är lika oskyldiga.** | 승인 건수가 1년 만에 세 배가 된 건 여러 방식으로 설명될 수 있지만, 그 설명이 다 똑같이 무고한 건 아니다. | *Att …*로 시작하는 명사절이 문장 전체의 주어. *kan förklaras* 는 조동사 + 수동(-s) 형태. 의혹을 단정하지 않으면서도 질문을 열어 두는, 발행책임자다운 문장 |
 | `B1` | **Det här är min historia också. Jag vill läsa vad du skriver om mig innan nån annan gör det.** | 이건 내 이야기이기도 해. 남들보다 먼저 네가 나에 대해 쓴 걸 읽고 싶어. | *nån* = *någon*의 구어형. *innan nån annan gör det*에서 *gör det*은 앞의 동사(*läsa*)를 대신 받는다 — 스웨덴어는 같은 동사를 반복하는 대신 *göra*로 받는 일이 많다 |
-| `A2` | **Kolla skylten bakom henne, bro. Det hotellet finns bara i Phuket.** | 뒤에 간판 봐, 형. 그 호텔은 푸껫에만 있어. | *kolla* = 보다·확인하다(구어). *bro*는 영어에서 온 젊은 층 호칭. *finnas* = 존재하다, 있다 — "그 호텔은 푸껫에만 있다"는 위치를 특정하는 OSINT의 핵심 논리다 |
+| `A2` | **Kolla skylten bakom henne, bro. Det hotellet finns bara på Phuket.** | 뒤에 간판 보세요. 그 호텔은 푸껫에만 있어요. | *kolla* = 보다·확인하다(구어). *bro*는 영어에서 온 젊은 층 호칭. *finnas* = 존재하다, 있다 — "그 호텔은 푸껫에만 있다"는 위치를 특정하는 OSINT의 핵심 논리다 |
 | 구어 | **Nu snackar vi!** | 이제야 말이 통하네! / 바로 그거야! | *snacka* = 수다 떨다, 말하다(구어). 상대가 마침내 원하던 조건이나 제안을 내놓았을 때 쓰는 말. 베니는 소피아의 타협안에 이 한마디로 거래를 받아들인다 |
 | 용어 | **partsinsyn** | 당사자 열람권 | *part*(당사자) + *insyn*(들여다봄). 행정 사건의 당사자가 자기 사건의 서류를 볼 권리로, 행정절차법(*förvaltningslagen*)에 근거한다. 일반인의 공문서 청구(*offentlighetsprincipen*)로는 비밀인 건강 정보도 당사자 본인은 볼 수 있다 — 그래서 베니의 서류철에는 기자가 절대 받을 수 없는 근무 기록이 들어 있다 |
 
@@ -177,7 +177,7 @@ Amira|B1|”Hanna stänger alltid dörren när hon pratar i telefon. Och det är
 사회보험청 직원이 제보함에 승인 통계를 보낸 것은 헌법(출판자유법 TF)이 보장하는 제보자 보호(*meddelarskydd*)의 영역이다. 공공기관은 누가 언론에 정보를 줬는지 캐서는 안 되고(*efterforskningsförbud*), 제보를 이유로 불이익을 줄 수도 없다. 그러나 이 금지는 기관에 대한 것이고, 기자가 스스로 제보자를 찾아 나서면 그 보호는 안에서부터 무너진다 — 그래서 아미라는 스크린샷 구석의 사용자 ID를 읽기 전에 잘라 내고, 답장은 제보함 안에서만 한다. 한편 공개 SNS와 스트라바 기록을 모아 근무 기록과 대조할 수 있는 근거는 개인정보보호규정(GDPR)과 스웨덴 데이터보호법의 저널리즘 예외(*journalistiska undantaget*)다. 예외는 "검증할 권리"를 줄 뿐 "드러낼 의무"를 주지 않는다. 근무 기록의 일곱 이름은 이름을 빌려준 사람일 수도, 도용당한 사람일 수도 있기에 보도하지 않으며, 당사자에게는 보도 전에 서면 질문과 답변 기한(반론권)이 주어진다. 소피아가 베니에게 기사 전문의 사전 열람 대신 인용·사실 확인권을 준 것도 같은 원칙이다. 편집 독립은 지키되, 취재원이 자기 말과 자기 삶에 대해서는 마지막으로 확인할 수 있게 한다.
 
 ## 문화·현안 메모
-- ***Kyndelsmäss*(성촉절, 2월 2일)** — 성모 마리아의 정결례와 아기 예수 봉헌을 기리는 교회 절기로, 옛 농촌에서는 겨울의 한가운데를 넘는 날로 여겼다. 스톡홀름의 낮은 동지 무렵 6시간 남짓에서 이날 8시간 가까이로 늘어난다. 오늘날 교회력에서는 2월 2일에 가까운 일요일로 옮겨 지키며, 양초를 축복하던 전통에서 이름이 왔다(*kyndel* = 촛불).
+- ***Kyndelsmäss*(성촉절, 2월 2일)** — 성모 마리아의 정결례와 아기 예수 봉헌을 기리는 교회 절기로, 옛 농촌에서는 겨울의 한가운데를 넘는 날로 여겼다. 스톡홀름의 낮은 동지 무렵 6시간 남짓에서 이날 8시간 남짓으로 늘어난다. 오늘날 교회력에서는 2월 2~8일 사이의 일요일로 옮겨 지키며, 양초를 축복하던 전통에서 이름이 왔다(*kyndel* = 촛불).
 - **근무 기록(*tidredovisning*)과 위임장(*fullmakt*)** — 개인보조 업체는 매달 보조인별 근무 시간을 사회보험청에 보고하고, 사회보험청은 그 시간에 시간당 표준 단가(*schablonbelopp*, 2020년대 중반 기준 340크로나 안팎)를 곱해 지급한다. 보고서에는 보조인과 이용자(또는 그 대리인)가 서명한다. 이용자가 업체 관리자에게 서명 위임장을 써 주는 일은 흔하지만, 그 순간 감시의 마지막 고리가 업체 손에 넘어간다.
 - **SNS와 메타데이터** — 인스타그램·페이스북 같은 플랫폼은 사진을 올릴 때 촬영 일시·GPS 같은 EXIF 메타데이터를 지운다. 그래서 공개 정보 분석(OSINT)에서는 배경의 간판, 같은 날 올라온 다른 사람의 게시물, 그림자의 방향과 길이 같은 "사진 밖의 시계"로 날짜와 시각을 고정한다. 스트라바처럼 운동 기록을 공개로 두면 경로와 시각이 그대로 남는다 — 2018년에는 군인들의 공개 달리기 기록이 해외 기지 위치를 드러내 국제적 논란이 됐다.
 

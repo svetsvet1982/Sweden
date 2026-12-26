@@ -43,7 +43,7 @@ Viktor|A2|Bra. Ät. Vi har tid.|좋아. 먹어. 시간 많아.
 # 장면 2 — 오후 2시 반, 같은 피자집 (두 번째 조각, 빅토르의 종이 수첩)
 Liam|A2|Ebba sa att du vill veta om Snap-grejen.|누나가 그러는데 스냅 일 알고 싶다면서요.
 Viktor|B2|Bara om du vill berätta. Du får sluta när du vill, och det du inte vill att jag ska veta behöver du aldrig säga.|네가 말하고 싶으면. 언제든 그만해도 돼. 내가 알았으면 하지 않는 건 절대 말 안 해도 되고.
-Liam|B1|Det började i september. Någon som jag inte kände lade till mig på Snap och skrev "lätta para".|9월에 시작됐어요. 모르는 사람이 스냅에서 날 추가하더니 '쉬운 돈'이라고 썼어요.
+Liam|B1|Det började i september. Någon som jag inte kände lade till mig på Snap och skrev ”lätta para”.|9월에 시작됐어요. 모르는 사람이 스냅에서 날 추가하더니 '쉬운 돈'이라고 썼어요.
 Viktor|A1|Vem var det?|누구였어?
 Liam|B1|Vet inte. Ingen bild, bara ett namn. Han sa att en kompis till en kompis hade tipsat om mig.|몰라요. 사진도 없고 이름만. 친구의 친구가 날 추천했대요.
 Viktor|A1|Och jobbet?|그리고 일은?
@@ -86,10 +86,10 @@ Noah|B1|Hej Liam, Noah här. Jag är praktikant, och jag har inte ens en penna f
 Viktor|A1|Var är din telefon?|폰 어디 있어?
 Liam|A2|Här. Men snapsen försvinner ju. Det finns nästan ingenting kvar.|여기요. 근데 스냅은 사라지잖아요. 남은 게 거의 없어요.
 Noah|B1|Om du har sparat dem i chatten finns de kvar. Läs dem högt, bara texten. Jag vill inte se några bilder.|채팅에 저장해 뒀으면 남아 있어. 소리 내서 읽어 줘, 글자만. 사진은 보고 싶지 않아.
-Liam|B1|Det första kontot hette "hassel.jobb" och försvann efter en vecka. Sen kom "lattpara.08" och "fixarn.08". Det är samma person, för han skriver likadant, men namnet byts varje måndag.|첫 계정 이름은 'hassel.jobb'였는데 일주일 뒤에 없어졌어요. 그다음엔 'lattpara.08', 그리고 'fixarn.08'. 같은 사람이에요. 쓰는 게 똑같거든요. 근데 이름이 매주 월요일마다 바뀌어요.
-Noah|B2|Varje måndag, alltså. Det är ingen slump, Viktor. Om kontot byts innan någon hinner anmäla det, finns det aldrig något att stänga av. Och ".08" är bara riktnumret till Stockholm, så det bevisar ingenting.|매주 월요일이라. 우연 아니에요, 빅토르. 누가 신고하기 전에 계정을 바꾸면 정지시킬 게 아예 없는 거죠. 그리고 '.08'은 그냥 스톡홀름 지역번호예요. 그러니까 아무것도 증명 못 해요.
+Liam|B1|Det första kontot hette ”hassel.jobb” och försvann efter en vecka. Sen kom ”lattpara.08” och ”fixarn.08”. Det är samma person, för han skriver likadant, men namnet byts varje måndag.|첫 계정 이름은 'hassel.jobb'였는데 일주일 뒤에 없어졌어요. 그다음엔 'lattpara.08', 그리고 'fixarn.08'. 같은 사람이에요. 쓰는 게 똑같거든요. 근데 이름이 매주 월요일마다 바뀌어요.
+Noah|B2|Varje måndag, alltså. Det är ingen slump, Viktor. Om kontot byts innan någon hinner anmäla det, finns det aldrig något att stänga av. Och ”.08” är bara riktnumret till Stockholm, så det bevisar ingenting.|매주 월요일이라. 우연 아니에요, 빅토르. 누가 신고하기 전에 계정을 바꾸면 정지시킬 게 아예 없는 거죠. 그리고 '.08'은 그냥 스톡홀름 지역번호예요. 그러니까 아무것도 증명 못 해요.
 Viktor|A2|Läs tisdagens meddelande, Liam.|화요일 메시지 읽어 봐, 리암.
-Liam|B1|"Ett jobb, sen är du fri." Och två emojis, en dörr och en sån där smäll. Men de sa att det inte är farligt, man ska bara lämna en grej vid en dörr och gå därifrån.|'일 하나, 그럼 넌 자유야.' 그리고 이모지 두 개요. 문이랑, 그 '쾅' 같은 거. 근데 위험한 거 아니래요. 그냥 문 앞에 뭐 하나 두고 가면 된대요.
+Liam|B1|”Ett jobb, sen är du fri.” Och två emojis, en dörr och en sån där smäll. Men de sa att det inte är farligt, man ska bara lämna en grej vid en dörr och gå därifrån.|'일 하나, 그럼 넌 자유야.' 그리고 이모지 두 개요. 문이랑, 그 '쾅' 같은 거. 근데 위험한 거 아니래요. 그냥 문 앞에 뭐 하나 두고 가면 된대요.
 Noah|B2|Liam, en dörr och en smäll är en kod som vi har sett förut, exakt likadan. Den betyder en sprängning och ingenting annat.|리암, 문이랑 '쾅'은 우리가 전에 본 암호야. 똑같아. 그건 폭파라는 뜻이야. 다른 뜻은 없어.
 Viktor|B2|För snart tre veckor sedan lämnade en femtonåring en sådan grej vid en dörr i Vällingby, ett par hundra meter härifrån. Två gamla människor sov där inne.|3주쯤 전에 열다섯 살짜리가 여기서 몇백 미터 떨어진 베링뷔의 어느 문 앞에 그런 걸 두고 갔어. 안에서 노인 두 분이 자고 있었어.
 Liam|A2|Jag har inte svarat dem. Jag lovar.|저 답장 안 했어요. 진짜예요.
@@ -109,7 +109,7 @@ Dejan|B2|Han svarar inte, han går inte ut ensam i kväll, och i morgon klockan 
 Liam|A1|Var då?|어디서요?
 Dejan|A2|Jag skickar en adress. Har du en penna, Viktor?|주소 보낼게. 펜 있어, 빅토르?
 Viktor|B1|Ge mig din hand, Liam. Om de tar din telefon har du numret kvar, för en hand kan ingen radera.|손 줘 봐, 리암. 걔네가 네 폰을 가져가도 번호는 남아. 손은 아무도 못 지우니까.
-Dejan|A2|Spara mitt nummer som "Pizza", bror. Ingen kollar ett pizzanummer.|내 번호 '피자'로 저장해, 브로. 피자집 번호는 아무도 안 봐.
+Dejan|A2|Spara mitt nummer som ”Pizza”, bror. Ingen kollar ett pizzanummer.|내 번호 '피자'로 저장해, 브로. 피자집 번호는 아무도 안 봐.
 Liam|A1|Pizza? Seriöst?|피자요? 진짜로요?
 Dejan|A2|Seriöst. Och ät upp din pizza nu.|진짜로. 그리고 이제 네 피자 다 먹어.
 # 장면 4 — 토요일 밤 8시 반, 헤셀뷔 고르드 리암의 집 부엌 (출근 준비 중인 페트라)
@@ -136,8 +136,8 @@ Petra|B2|Jag ringde dem nyss. De säger att det inte är akut så länge han är
 Liam|A2|Mamma, jag är ju hemma. Chilla. Jag ska bara spela lite.|엄마, 나 집에 있잖아. 진정해. 게임 좀 할 거야.
 Petra|A2|Ge mig en kram först. Sen får du spela.|먼저 안아 줘. 그다음에 게임해.
 Viktor|B1|Liam. Numret på handen. Har du sparat det?|리암. 손에 적은 번호. 저장했어?
-Liam|A2|Som "Pizza". Tolv i morgon. Jag fattar, len.|'피자'로요. 내일 12시. 알아요, 형.
-Alva|B1|Du hoppade inte av, va? Du sa ju till Sofia att du skulle göra det.|아빠, 안 빠졌네? 소피아 아줌마한테 빠진다고 했잖아.
+Liam|A2|Som ”Pizza”. Tolv i morgon. Jag fattar, len.|'피자'로요. 내일 12시. 알아요, 형.
+Alva|B1|Du hoppade inte av, va? Du sa ju till Sofia att du skulle göra det.|아빠, 안 빠졌네? 소피아 국장님한테 빠진다고 했잖아.
 Viktor|B1|Det här är inget jobb, gumman. Det är Ebbas lillebror.|이건 일이 아니야, 우리 딸. 에바 동생이잖아.
 Alva|B2|Det är det du alltid säger om dina källor också, att de är människor och inte jobb. Jag har bara aldrig sett dig visa det förut.|아빠가 취재원 얘기할 때도 맨날 그렇게 말하잖아. 그 사람들은 일이 아니라 사람이라고. 근데 그걸 진짜로 보여 주는 건 처음 봤어.
 # 장면 5 — 일요일 아침 7시, 헤셀뷔 고르드 리암의 집 → 라크스타 역 승강장의 빅토르 (시계를 한 시간 되돌린 아침)
@@ -172,14 +172,14 @@ Petra|A2|Hans säng är tom. Han har inte sovit här.|침대가 비어 있어요
 | `B2` | **Skulden är inte verklig, den är ett verktyg för att göra barnen beroende.** | 빚은 진짜가 아니야. 애들을 붙잡아 두는 도구지. | *ett verktyg för att* + 동사원형 = ~하기 위한 도구. *göra någon beroende* = ~를 의존하게(매이게) 만들다 — *göra* + 목적어 + 형용사 구문 |
 | `B2` | **Om kontot byts innan någon hinner anmäla det, finns det aldrig något att stänga av.** | 누가 신고하기 전에 계정을 바꾸면 정지시킬 게 아예 없는 거죠. | *byts* = *bytas*(바뀌다) 수동형. *hinna* + 동사원형 = (시간 안에) ~할 여유가 있다. *om*-절 뒤 주절은 동사부터(*finns det*) |
 | 구어 | **bli blåst** | 속다, 사기당하다 | *Jag blev blåst, va?* *blåsa*(불다)의 수동 의미 구어. *blåsa någon* = ~를 속이다(*Det är de som har blåst dig*) |
-| 언론·법 | **vårdnadshavare** | 법적 보호자(양육권자) | 미성년자의 법적 책임을 지는 사람, 대개 부모. 미성년자를 인터뷰할 때 기자가 원칙적으로 먼저 알려야 할 사람이다. 빅토르: *Du ska veta det först, före polisen, före tidningen.* |
+| 언론·법 | **vårdnadshavare** | 법적 보호자(양육권자) | 미성년자의 법적 책임을 지는 사람, 대개 부모. 미성년자를 인터뷰할 때 기자가 원칙적으로 먼저 알려야 할 사람이다. 빅토르: *Du ska veta det först, före polisen, före tidningen och före alla andra.* |
 
 ## 저널리즘·법 메모
-미성년자를 인터뷰할 때 기자가 지켜야 할 것은 법조문보다 윤리에서 먼저 나온다. 스웨덴의 언론윤리 규칙(*publicitetsregler*)은 아이와 청소년에 관한 보도에서 특별한 배려를 요구하고, 실무에서는 세 가지가 기본이 된다. 첫째, 법적 보호자(*vårdnadshavare*)가 알게 한다 — 빅토르가 "네 엄마가 알기 전에는 신문에 아무것도 안 나간다"는 조건을 먼저 내건 것도, 그날 밤 직접 페트라를 찾아간 것도 그래서다. 둘째, 아이를 알아볼 수 있는 정보(이름, 사진, 목소리, 동네, 학교, 운동화 같은 세부까지)를 기사에서 지운다. 셋째, 무엇보다 기사보다 아이의 안전이 먼저다. 빅토르가 녹음기를 꺼내지 않고 날짜와 금액만 리암의 허락을 받아 수첩에 적은 것, 노아가 사진은 보지 않고 글자만 읽어 달라고 한 것, 메시지를 복사하지 않고 "경찰과 사회복지에 보여 주라"고 한 것은 모두 기자가 아이의 증거를 "가져가는" 사람이 되지 않으려는 선택이다. 그리고 기사 대신 건넨 데얀의 번호는, 기자가 줄 수 있는 도움과 줄 수 없는 도움의 경계가 어디인지를 보여 준다.
+미성년자를 인터뷰할 때 기자가 지켜야 할 것은 법조문보다 윤리에서 먼저 나온다. 스웨덴의 언론윤리 규칙(*publicitetsregler*)은 아이와 청소년에 관한 보도에서 특별한 배려를 요구하고, 실무에서는 세 가지가 기본이 된다. 첫째, 법적 보호자(*vårdnadshavare*)가 알게 한다 — 빅토르가 "네 엄마가 알기 전에는 신문에 아무것도 안 나간다"는 조건을 먼저 내건 것도, 그날 밤 직접 페트라를 찾아간 것도 그래서다. 둘째, 아이를 알아볼 수 있는 정보(이름, 사진, 목소리, 동네, 학교, 운동화 같은 세부까지)를 기사에서 지운다. 셋째, 기사보다 아이의 안전이 먼저다. 빅토르가 녹음기를 꺼내지 않고 날짜와 금액만 리암의 허락을 받아 수첩에 적은 것, 노아가 사진은 보지 않고 글자만 읽어 달라고 한 것, 메시지를 복사하지 않고 "경찰과 사회복지에 보여 주라"고 한 것은 모두 기자가 아이의 증거를 "가져가는" 사람이 되지 않으려는 선택이다. 그리고 기사 대신 건넨 데얀의 번호는, 기자가 줄 수 있는 도움과 줄 수 없는 도움의 경계가 어디인지를 보여 준다.
 
 ## 문화·현안 메모
 - **서머타임 해제(*vintertid*)** — 스웨덴은 10월 마지막 일요일 새벽 3시에 시계를 2시로 되돌린다. 2025년에는 10월 26일이었다. 사람들은 "한 시간 더 잔다(*en timme extra*)"며 반기지만, 그날 밤 야간 근무를 서는 간호사나 기관사에게는 한 시간 더 일하는 밤이다. 페트라의 "7시, 몸은 8시 같지만"이 그 뜻이다.
-- **스웨덴식 피자집** — 거의 모든 동네 센트룸에는 이탈리아보다 스웨덴 교외의 맛에 가까운 피자집이 있다. 햄을 올린 *Vesuvio*, 케밥 고기와 소스를 얹은 *kebabpizza*가 대표 메뉴이고, 양배추 샐러드(*pizzasallad*)가 공짜로 따라 나온다. 빅토르가 질문 대신 피자 두 판을 시킨 것은 십 대에게 가장 덜 위협적인 자리다.
+- **스웨덴식 피자집** — 거의 모든 동네 센트룸에는 이탈리아보다 스웨덴 교외의 맛에 가까운 피자집이 있다. 햄을 올린 *Vesuvio*, 케밥 고기와 소스를 얹은 *kebabpizza*가 대표 메뉴이고, 양배추 샐러드(*pizzasallad*)가 공짜로 따라 나온다. 빅토르가 질문보다 피자 두 판을 먼저 시킨 것도 그래서다. 피자집은 십 대에게 가장 덜 위협적인 자리다.
 - **socialjouren** — 지자체 사회복지과가 업무 시간 밖(밤·주말)에 운영하는 긴급 대응 창구. 아동이 위험에 처했다고 의심될 때 누구나 전화할 수 있다. 다만 "급박하지 않다"고 판단되면 정식 조사는 평일 담당자(*handläggare*)에게 넘어간다. 경찰 비긴급 신고 번호는 *114 14*, 긴급은 *112*.
 - **베링뷔와 "ABC 도시"** — 베링뷔는 1950년대 스톡홀름이 계획한 위성도시로, 일터(*Arbete*)·주거(*Bostad*)·센트룸(*Centrum*)을 지하철역 주변에 모은 "ABC-stad"의 본보기였다. 그린 라인을 따라 라크스타 – 베링뷔 – 요한넬룬드 – 헤셀뷔 고르드 – 헤셀뷔 스트란드가 몇 분 간격으로 이어진다.
 

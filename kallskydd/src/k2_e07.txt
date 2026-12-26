@@ -29,10 +29,10 @@ Kevin|A1|Nej. Var ligger det ens?|아뇨. 그게 어디 있는데요?
 Yonas|B1|Han sa att vi inte behövde komma. Vi skulle bara svara om någon ringde och frågade, men ingen har ringt.|안 와도 된다고 했어요. 누가 전화해서 물어보면 대답만 하면 된다고요. 근데 아무도 전화 안 했어요.
 Dejan|A2|Walla, de får para bara för att stå på listan.|진짜, 얘네는 명단에 올라 있기만 해도 돈을 받아.
 Viktor|A2|Gick ni i en annan skola innan?|그 전엔 다른 학교 다녔어?
-Yonas|B1|Jag hoppade av i fjol. Kevin gick på ett introduktionsprogram i Kista, men han var aldrig där heller.|저는 작년에 그만뒀어요. 케빈은 키스타에서 입문 과정을 다녔는데, 거기도 안 갔어요.
+Yonas|B1|Jag hoppade av i fjol. Kevin gick på ett introduktionsprogram i Kista, men han var aldrig där heller.|저는 작년에 그만뒀어요. 케빈은 키스타 입문 과정에 등록돼 있었는데, 거기도 안 나갔어요.
 Kevin|A2|Och nu får jag CSN också. Tolvhundrafemtio i månaden.|그리고 이제 CSN 학업 수당도 받아요. 한 달에 1,250크로나.
 Viktor|B2|Då kan ni ha fått pengar som ni inte har rätt till. Jag är inte jurist, men det är inte er jag skriver om, och ni får veta det innan något publiceras.|그럼 받을 자격 없는 돈을 받았을 수도 있어. 난 법률가는 아니야. 근데 내가 쓰는 건 너희 얘기가 아니고, 뭐가 보도되기 전에 너희가 먼저 알게 될 거야.
-Dejan|B2|Fattar du vad som är värst? Så länge de står inskrivna på en skola tror kommunen att allt är lugnt, så ingen ringer och frågar vad de gör på dagarna. Det gör bara folk som har fel jobb att erbjuda.|제일 최악이 뭔지 알아? 학교에 등록돼 있는 한 시는 다 괜찮은 줄 알아. 그러니까 아무도 전화해서 낮에 뭐 하고 지내냐고 안 물어. 그런 건 엉뚱한 일감 주려는 놈들만 묻지.
+Dejan|B2|Fattar du vad som är värst? Så länge de står inskrivna på en skola tror kommunen att allt är lugnt, så ingen ringer och frågar vad de gör på dagarna. Det gör bara folk som har fel jobb att erbjuda.|뭐가 최악인지 알아? 학교에 등록돼 있는 한 시는 다 괜찮은 줄 알아. 그러니까 아무도 전화해서 낮에 뭐 하고 지내냐고 안 물어. 그런 건 엉뚱한 일감 주려는 놈들만 묻지.
 Viktor|A2|Får jag fotografera kartongen? Bara kartongen, inga händer.|상자 찍어도 돼? 상자만, 손은 빼고.
 Kevin|A1|Okej. Bara kartongen.|네. 상자만요.
 Dejan|A2|Ingen av dem har ens sett skolan, len. De fick en dator och sa tack.|둘 다 학교 구경도 못 했어, 형. 컴퓨터 받고 고맙다고 했지.
@@ -42,7 +42,7 @@ Viktor|A1|Vill hon träffa mig?|나 만나겠대?
 Dejan|B1|Klockan tolv, två stationer från Norrvik. Hon vill inte synas i stan där hon jobbar. Och len, hon är rädd på riktigt.|12시, 노르비크에서 두 정거장 떨어진 데. 일하는 동네에선 눈에 띄기 싫대. 그리고 형, 걔 진짜로 겁먹었어.
 # 장면 2 — 낮 12시, 노르비크에서 통근열차로 두 정거장 떨어진 역 앞 카페 구석 자리 (마야의 식은 라테, 그녀의 휴대폰에 열린 출석부 사진, 빅토르의 종이 수첩)
 Maja|B1|Förlåt, jag tog ett tidigare tåg. Jag har lunchrast till ett, och sedan har jag en lektion där jag ska se ut som vanligt.|죄송해요, 한 대 일찍 탔어요. 1시까지 점심시간이고, 그다음엔 평소처럼 보여야 하는 수업이 있어요.
-Viktor|B1|Då börjar jag med det viktigaste: jag spelar inte in, och ditt namn skriver jag varken i tidningen eller i mina papper.|그럼 제일 중요한 것부터요. 녹음 안 하고, 선생님 이름은 신문에도 제 서류에도 안 적어요.
+Viktor|B1|Då börjar jag med det viktigaste: jag spelar inte in, och ditt namn skriver jag varken i tidningen eller i mina papper.|그럼 제일 중요한 것부터요. 녹음 안 하고, 선생님 이름은 신문에도 제 메모에도 안 적어요.
 Maja|A1|Inte ens där?|거기에도요?
 Viktor|A2|Där står bara ”M”. Och tid och plats.|거긴 'M'이라고만 적어요. 시간이랑 장소랑.
 Maja|B1|Okej. Jag har svenska och samhällskunskap i fem klasser. Titta, det här är närvarolistan i lärplattformen från i måndags. Jag fotade skärmen med min egen mobil.|알겠어요. 다섯 반에서 스웨덴어랑 사회를 맡고 있어요. 보세요, 월요일 학습 플랫폼 출석부예요. 제 폰으로 화면을 찍었어요.
@@ -104,7 +104,7 @@ Jari|A1|Alla får en dator. Det är standard.|모두 노트북을 받아요. 기
 Viktor|A2|Vem bestämmer här? Du eller Omsorgia?|여기선 누가 결정합니까? 교장 선생님입니까, Omsorgia입니까?
 Jari|B2|Omsorgia äger huvudmannen, men jag är rektor, och enligt skollagen är det rektorn som leder och ansvarar för undervisningen. Om något är fel här är det alltså mitt ansvar, inte någon annans i Stockholm.|Omsorgia가 운영 주체를 소유하지만 교장은 저고, 학교법상 수업을 이끌고 책임지는 건 교장입니다. 그러니까 여기 뭔가 잘못됐다면 그건 제 책임이지, 스톡홀름에 있는 다른 누구 책임이 아니에요.
 Viktor|A1|Jag förstår.|알겠습니다.
-Jari|B1|Ni tittar på bröllopsfotot på hyllan. Det var i Tammerfors sommaren 2021, sista gången som hela släkten var samlad.|책장 위 결혼식 사진을 보고 계시네요. 2021년 여름 탐페레였어요. 친척들이 다 모인 마지막 날이었죠.
+Jari|B1|Ni tittar på bröllopsfotot på hyllan. Det var i Tammerfors sommaren 2021, sista gången som hela släkten var samlad.|책장 위 결혼식 사진을 보고 계시네요. 2021년 여름 탐페레였어요. 친척들이 다 모인 건 그때가 마지막이었죠.
 Viktor|A2|En fin bild. Stor släkt.|좋은 사진이네요. 대가족이군요.
 Jari|B2|Finska släkter är alltid stora, och de håller ihop, även när några av dem har flyttat långt bort. Min mamma och min moster ringer varandra varje söndag.|핀란드 집안은 늘 크고, 똘똘 뭉쳐요. 몇몇이 멀리 떠나도요. 어머니랑 이모는 일요일마다 서로 전화하세요.
 Viktor|A2|Jag har en sista fråga.|마지막 질문이 하나 있습니다.

@@ -46,7 +46,7 @@ Sofia|A2|Tack, Fredrik. Vi ses på eftermiddagsmötet.|고마워, 프레드릭. 
 Fredrik|A1|Klockan tre. Ses.|3시죠. 이따 봬요.
 Sofia|A2|Henrik, du sa att du hade något från i morse.|헨릭, 오늘 아침 일로 할 얘기 있다며.
 Henrik|B1|En gammal vän från kustartilleriet. Han säger att Säpo utreder en analytiker på MUST, eller rättare sagt hans storebror.|해안포병대 시절 옛 친구야. Säpo가 MUST 분석관 하나를, 정확히 말하면 그 사람 형을 조사하고 있대.
-Amira|A1|Fan. Är du säker?|젠장. 확실해?
+Amira|A1|Fan. Är du säker?|젠장. 확실해요?
 Henrik|B2|Jag är säker på att han tror det, och han är inte en man som brukar tro saker i onödan. Men han gav mig inte ett enda namn, bara siffror på fingrarna.|그 친구가 그렇게 믿는다는 건 확실해. 그리고 괜히 뭘 믿는 사람이 아니야. 하지만 이름은 하나도 안 줬어. 손가락으로 숫자만.
 Viktor|A2|Trettionio år gammal. Nio år på MUST. En storebror.|서른아홉 살. MUST에서 9년. 형이 하나.
 Elin|B2|Och storebrodern har träffat en rysk diplomat? Då påminner det ju om fallet för några år sedan, där två bröder dömdes för att ha sålt hemligheter till Ryssland.|그리고 형이 러시아 외교관을 만났다고요? 그럼 몇 년 전 그 사건이 떠오르네요. 형제 둘이 러시아에 기밀을 팔아서 유죄 판결을 받았던.
@@ -54,7 +54,7 @@ Sofia|B2|Det gör det, och just därför måste vi vara extra försiktiga. Ett m
 Viktor|B1|Säpo vet vem han är. MUST vet det också. Vi vet bara en ålder och ett antal år.|Säpo는 그 사람이 누군지 알아. MUST도 알고. 우린 나이랑 햇수만 알지.
 Elin|B2|Jag har letat sedan Viktor skickade siffrorna i morse. MUST publicerar inga namn på sina anställda, men den som jobbar i hemlighet lämnar ofta spår överallt annars.|빅토르가 아침에 숫자 보내 준 뒤로 계속 찾았어요. MUST는 직원 이름을 하나도 공개 안 하지만, 비밀스럽게 일하는 사람일수록 다른 데 온갖 흔적을 남기거든요.
 Amira|A2|Hur många hittade du?|몇 명 찾았어?
-Elin|B1|Först fjorton män som skriver ”Försvarsmakten” och ”ryska” på Linkedin. Sedan tog jag bort alla som inte är födda 1986 eller 1987.|먼저 링크드인에 '국군'이랑 '러시아어'라고 써 놓은 남자 열네 명이요. 그다음 1986년이나 87년생이 아닌 사람은 다 뺐어요.
+Elin|B1|Först fjorton män som skriver ”Försvarsmakten” och ”ryska” på LinkedIn. Sedan tog jag bort alla som inte är födda 1986 eller 1987.|먼저 링크드인에 '국군'이랑 '러시아어'라고 써 놓은 남자 열네 명. 그다음 1986년이나 87년생이 아닌 사람은 다 뺐어.
 Viktor|A1|Hur vet du åldern?|나이는 어떻게 알아?
 Elin|B2|Loppresultat, mest. Midnattsloppet och orienteringsklubbarna publicerar födelseår, och den som har sprungit samma lopp i tio år har sällan tänkt på att resultatlistorna ligger kvar på nätet.|주로 대회 기록이요. 미드나트스로페트랑 오리엔티어링 클럽들은 출생연도를 공개하거든요. 같은 대회를 10년째 뛴 사람은 결과표가 인터넷에 남아 있다는 걸 생각해 본 적이 거의 없고요.
 Henrik|A2|Och hur många blev kvar?|그래서 몇 명 남았어?
@@ -62,11 +62,11 @@ Elin|A1|Tre.|셋이요.
 Sofia|A2|Berätta om dem. Utan namn.|그 사람들 얘기해 봐. 이름은 빼고.
 Elin|B2|Den första har bott i Boden i två år och tränar ett pojklag i hockey där, enligt lokaltidningen. Det är långt att pendla till ett kontor i Stockholm, även om det inte är omöjligt.|첫 번째는 2년째 보덴에 살고, 지역 신문에 따르면 거기서 소년 하키팀을 가르쳐요. 스톡홀름 사무실까지 통근하기엔 멀죠. 불가능하진 않지만요.
 Amira|A1|Och tvåan?|두 번째는?
-Elin|B1|Han har ingen bror. Hans mammas dödsannons från 2022 nämner bara honom, ”vår älskade son”.|형이 없어요. 2022년 어머니 부고에 그 사람 하나만 나와요. '사랑하는 우리 아들'.
+Elin|B1|Han har ingen bror. Hans mammas dödsannons från 2022 nämner bara honom, ”vår älskade son”.|형이 없어. 2022년 어머니 부고에 그 사람 하나만 나와. '사랑하는 우리 아들'.
 Viktor|A2|Och den tredje?|그럼 세 번째는?
 Elin|A2|Han har ett öppet Instagramkonto. Det heter bara ”Mikael S”.|공개 인스타그램 계정이 있어요. 이름은 그냥 'Mikael S'고요.
 Amira|B1|En analytiker på den militära underrättelsetjänsten med ett öppet konto. Jävlar, det är nästan för lätt.|군 정보국 분석관이 공개 계정이라니. 젠장, 거의 너무 쉬운데.
-Elin|A2|Här. Fiskeresa i Härjedalen, 'med storebror'. Bilen syns, registreringsnumret också.|여기. 헤리에달렌 낚시 여행, '형이랑'. 차가 보이고, 번호판도 보여.
+Elin|A2|Här. Fiskeresa i Härjedalen, ”med storebror”. Bilen syns, registreringsnumret också.|여기. 헤리에달렌 낚시 여행, '형이랑'. 차가 보이고, 번호판도 보여.
 Henrik|B2|Två män vid en fjällsjö och en svart Volvo med takbox bakom dem. Om datumet stämmer togs bilden i augusti, långt innan någon på Säpo hade börjat ställa frågor i korridorerna.|산속 호숫가에 남자 둘, 그 뒤에 루프박스 얹은 검은 볼보. 날짜가 맞다면 8월에 찍은 사진이야. Säpo 누가 복도에서 질문하고 다니기 한참 전이지.
 Viktor|A1|Vems bil?|누구 차야?
 Elin|B1|Jag förstorade bilden tills skylten gick att läsa. Ägaruppgifter i vägtrafikregistret är offentliga, och bilen ägs av en Tobias Strand, fyrtiofyra år, i Upplands Väsby.|번호판이 읽힐 때까지 사진을 확대했어요. 차량등록부의 소유자 정보는 공개거든요. 차 주인은 토비아스 스트란드, 마흔네 살, 웁란스 베스뷔 거주예요.
@@ -116,16 +116,16 @@ Viktor|B1|Ett meddelande utan text. Bara en bifogad fil, en pdf på fjorton sido
 Amira|A2|Rör den inte, för fan! Först till offline-datorn, sen kollar vi hashen.|건드리지 마, 젠장! 먼저 오프라인 컴퓨터로, 그다음 해시 확인.
 Viktor|B1|Jag har inte öppnat den. Jag har bara sett filnamnet, eftersom det syns i notisen.|안 열었어. 알림에 보이니까 파일 이름만 봤어.
 Amira|A1|Vad heter den?|이름이 뭔데?
-Viktor|A2|”Bedömning Eventide Star.” Inget mer.|'평가 Eventide Star.' 그게 다야.
+Viktor|A2|”Bedömning Eventide Star.” Inget mer.|'Eventide Star 평가.' 그게 다야.
 Elin|B2|Det är ju just det fartyget vi har jagat i tre veckor. Antingen är det en slump, eller så vet någon precis vad vi håller på med.|그거 우리가 3주째 쫓고 있는 바로 그 배잖아요. 우연이거나, 아니면 누가 우리가 뭘 하고 있는지 정확히 아는 거예요.
 Amira|B2|Eller så läser någon bara tidningen. Vi har skrivit om Eventide Star varje dag sedan finländarna bordade henne, och adressen till Brevlådan står på vår hemsida.|아니면 그냥 신문을 읽는 사람이거나. 핀란드가 그 배에 올라탄 뒤로 우리 매일 Eventide Star 기사 썼잖아. 그리고 Brevlådan 주소는 우리 홈페이지에 있어.
 Viktor|A1|Isolera den, då.|그럼 격리해.
 Amira|B1|USB-minnet är nytt, direkt ur förpackningen. Jag flyttar filen dit och sedan in i den gamla datorn, som aldrig har varit uppkopplad.|USB는 새거야, 포장에서 막 꺼낸. 파일을 거기로 옮기고, 그다음 한 번도 인터넷에 연결된 적 없는 낡은 노트북에 넣을 거야.
-Elin|A2|Varför kan vi inte bara öppna den här?|그냥 여기서 열면 왜 안 돼요?
+Elin|A2|Varför kan vi inte bara öppna den här?|그냥 여기서 열면 왜 안 돼?
 Amira|B2|För att en pdf kan innehålla kod som ringer hem i samma sekund som du öppnar den. Då vet avsändaren att vi har läst, när vi läste och kanske vilken dator vi satt vid.|PDF엔 여는 순간 집으로 신호를 보내는 코드가 들어 있을 수 있거든. 그러면 보낸 사람이 우리가 읽었다는 것, 언제 읽었는지, 어쩌면 어느 컴퓨터로 읽었는지까지 알게 돼.
 Viktor|A2|Och hashen? Förklara för Elin.|그리고 해시는? 엘린한테 설명해 줘.
 Amira|B1|En hash är filens fingeravtryck, en lång rad siffror och bokstäver. Ändras en enda punkt i dokumentet, blir fingeravtrycket ett helt annat.|해시는 파일의 지문이야. 숫자랑 글자로 된 긴 줄. 문서에서 점 하나만 바뀌어도 지문이 완전히 달라져.
-Elin|B1|Så om någon senare påstår att vi har ändrat i den, kan vi visa att den är exakt som när den kom.|그러니까 나중에 누가 우리가 손댔다고 주장하면, 도착했을 때 그대로라는 걸 보여 줄 수 있는 거네요.
+Elin|B1|Så om någon senare påstår att vi har ändrat i den, kan vi visa att den är exakt som när den kom.|그러니까 나중에 누가 우리가 손댔다고 주장하면, 도착했을 때 그대로라는 걸 보여 줄 수 있는 거네.
 Amira|A2|Precis. Jag skriver den på papper också. Viktor, läs högt.|바로 그거. 종이에도 적어 둘게. 빅토르, 소리 내서 읽어 줘.
 Viktor|A2|Fyra, a, sju, f… Jag läser de första och sista åtta tecknen. Resten står på lappen.|4, a, 7, f… 앞뒤 여덟 자리만 읽을게. 나머지는 쪽지에 있어.
 Amira|B1|Okej. Nu öppnar jag den, men bara första sidan. Ingen läser mer förrän Sofia har sagt ja.|좋아. 이제 열게. 근데 첫 쪽만. 소피아가 허락하기 전엔 아무도 더 안 읽어.

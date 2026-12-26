@@ -13,11 +13,11 @@ Viktor|B1|Ärendenumret. Petra fick det i går morse när hon ringde polisen, oc
 Henrik|A2|Ingen alls? Inte ens socialtjänsten?|아무도? 사회복지과도?
 Viktor|B2|Handläggaren skulle ringa i dag, men det är höstlov och hon är ledig hela veckan. Petra fick prata med en vikarie som inte ens hade läst anmälan.|담당자가 오늘 전화하기로 했는데, 가을방학이라 일주일 내내 휴가래. 페트라는 신고서도 안 읽은 대리하고 통화했고.
 Henrik|A1|Och polisen?|경찰은?
-Viktor|B1|De har klassat det som "ingen akut fara". En fjortonåring som tog sina skor och gick själv, säger de.|"급박한 위험 없음"으로 분류했어. 열네 살짜리가 자기 신발 챙겨서 제 발로 나갔다는 거지.
+Viktor|B1|De har klassat det som ”ingen akut fara”. En fjortonåring som tog sina skor och gick själv, säger de.|"급박한 위험 없음"으로 분류했어. 열네 살짜리가 자기 신발 챙겨서 제 발로 나갔다는 거지.
 Henrik|B2|Så läser man det när man inte vet det du vet. På papperet ser det ut som en pojke som har stuckit till en kompis och kommer hem när mobilen dör.|네가 아는 걸 모르면 그렇게 읽는 거야. 서류상으론 친구네로 내뺀 애가 폰 배터리 나가면 돌아오는 걸로 보이지.
 Viktor|B1|Petra berättade om skulden och meddelandena. De skrev upp det, men det ändrade ingenting.|페트라가 빚이랑 메시지 얘기도 했어. 받아 적긴 했는데, 바뀐 건 없어.
 Henrik|A2|Därför åker vi till Gurra.|그래서 구라한테 가는 거야.
-Viktor|B2|Vem är han? Du har bara sagt "en gammal vän", och det brukar betyda att du inte vill att jag ska ställa fler frågor.|그 사람 누군데? "옛 친구"라고만 했잖아. 너 그렇게 말할 땐 보통 더 묻지 말라는 뜻이던데.
+Viktor|B2|Vem är han? Du har bara sagt ”en gammal vän”, och det brukar betyda att du inte vill att jag ska ställa fler frågor.|그 사람 누군데? "옛 친구"라고만 했잖아. 너 그렇게 말할 땐 보통 더 묻지 말라는 뜻이던데.
 Henrik|B1|Gunnar Hedlund. Han har varit polis i Södertälje i trettiofem år, och snart går han i pension. Vi delade tält en sommar på åttiotalet, under en övning på Gotland.|군나르 헤들룬드. 쇠데르텔리에에서 35년째 경찰이고, 곧 은퇴해. 80년대 어느 여름 고틀란드 훈련 때 같은 텐트를 썼지.
 Viktor|A2|Vet han varför vi kommer?|우리가 왜 가는지 알아?
 Henrik|B1|Han vet att jag ringde en söndag kväll. Det har jag inte gjort på tio år, så han förstår att det är allvar.|내가 일요일 밤에 전화했다는 건 알지. 10년 동안 그런 적이 없으니 심각한 줄은 알 거야.
@@ -34,7 +34,7 @@ Henrik|A2|Den långe i grön jacka. Han har alltid stått så, som en lyktstolpe
 Gunnar|A2|Du har int' blitt snabbare, Hesa. Volvon int' heller.|넌 하나도 안 빨라졌구나, 헤사. 볼보도 마찬가지고.
 Henrik|B1|Och du har inte blivit kortare. Sätt dig bak, så slipper du slå huvudet i taket.|넌 하나도 안 작아졌네. 뒤에 타, 그럼 천장에 머리 안 박아.
 Gunnar|A2|Gotlänningar. Ni kör som ni pratar. Långsamt.|고틀란드 놈들. 말하는 것처럼 운전한다니까. 느릿느릿.
-Henrik|B1|Och norrlänningar säger "int'" för att de inte orkar säga hela ordet.|노를란드 사람들은 단어 끝까지 말하기 귀찮아서 "int'"라고 하고.
+Henrik|B1|Och norrlänningar säger ”int'” för att de inte orkar säga hela ordet.|노를란드 사람들은 단어 끝까지 말하기 귀찮아서 "int'"라고 하고.
 Gunnar|A2|Vi sparar på orden. Det är en dygd. Och du är Viktor?|말을 아끼는 거지. 그게 미덕이야. 그리고 자네가 빅토르?
 Viktor|A2|Ja. Tack för att du ville träffa oss.|네. 만나 주셔서 고맙습니다.
 Gunnar|B1|Tacka int' än. Hesa säger att en pojke är borta, och jag vet int' om jag kan göra nåt alls.|아직 고마워하지 마. 헤사 말로는 애가 하나 없어졌다던데, 내가 뭘 할 수 있을지는 모르겠어.
@@ -44,7 +44,7 @@ Henrik|B2|Det ordnar sig, sa flickan, hon fick tvillingar. Fast den här gången
 Gunnar|A1|Här stannar vi.|여기 세워.
 Henrik|A2|Vid torget? Det är ju gågata.|광장 옆에? 여긴 보행자 거리잖아.
 Gunnar|A2|Jag är polis. Jag får parkera dåligt.|난 경찰이야. 주차 좀 엉망으로 해도 돼.
-Viktor|A2|Vad står det på lappen där?|저기 붙은 종이엔 뭐라고 써 있어요?
+Viktor|A2|Vad står det på lappen där?|저기 붙은 종이엔 뭐라고 쓰여 있어요?
 Gunnar|B1|Att det här området är en visitationszon till och med den sjunde november. Beslutet gäller två veckor i taget.|이 구역이 11월 7일까지 수색구역이라는 거야. 결정은 한 번에 2주씩이고.
 Viktor|A2|Vad betyder det i praktiken?|실제로는 무슨 뜻이에요?
 Gunnar|A2|Polisen får visitera folk här utan konkret misstanke. Väskor, fickor, bilar.|여기선 경찰이 구체적인 혐의 없이도 사람을 수색할 수 있어. 가방, 주머니, 차.
@@ -95,17 +95,17 @@ Henrik|A1|Och i dag?|요즘은?
 Gunnar|B1|Förr visste man vem som bestämde, nu kan vem som helst köpa våld på nätet.|예전엔 누가 결정하는지 알았는데, 이젠 누구든 온라인에서 폭력을 살 수 있어.
 Viktor|A2|Med en app och en fjortonåring.|앱 하나랑 열네 살짜리 하나로요.
 Gunnar|B2|Precis. Den som beställer har aldrig satt sin fot i Södertälje, och den som utför vet int' vem han jobbar åt. De gamla hade ansikten. De nya har bara appar.|바로 그거야. 주문하는 놈은 쇠데르텔리에에 발 한 번 디뎌 본 적 없고, 실행하는 애는 자기가 누구 일을 하는지도 몰라. 옛날 놈들한텐 얼굴이 있었어. 새 놈들한텐 앱만 있지.
-Viktor|A2|Liams ärende. "Ingen akut fara." Vad betyder det?|리암 건이요. "급박한 위험 없음." 그게 무슨 뜻이에요?
+Viktor|A2|Liams ärende. ”Ingen akut fara.” Vad betyder det?|리암 건이요. "급박한 위험 없음." 그게 무슨 뜻이에요?
 Gunnar|B1|Att den som tog emot samtalet int' såg nåt brott, bara en pojke som gick hemifrån. Då hamnar det i högen, och under lovet är högen hög.|전화 받은 사람이 범죄는 못 보고 집 나간 애 하나만 봤다는 거지. 그럼 서류 더미로 들어가는 거고, 방학 땐 그 더미가 높아.
 Viktor|B1|Kan du titta i ärendet? Bara se om någon har läst det Petra sa om skulden.|사건 기록 좀 봐 주실 수 있어요? 페트라가 말한 빚 얘기를 누가 읽기라도 했는지만요.
-Gunnar|B2|Nej. Om jag slår upp ett ärende som int' är mitt, åt en journalist, då är jag precis det jag tänkte varna dig för.|안 돼. 내 사건도 아닌 걸 기자 부탁으로 조회하면, 내가 바로 너한테 경고하려던 그런 사람이 되는 거야.
+Gunnar|B2|Nej. Om jag slår upp ett ärende som int' är mitt, åt en journalist, då är jag precis det jag tänkte varna dig för.|안 돼. 내 사건도 아닌 걸 기자 부탁으로 조회하면, 내가 바로 자네한테 경고하려던 그런 사람이 되는 거야.
 Henrik|B2|Han menade det inte så, Gurra. Han har knappt sovit sedan i lördags, och då säger man saker som man ångrar innan man ens har hört dem själv.|그런 뜻 아니었어, 구라. 토요일부터 거의 못 잤거든. 그러면 자기 귀로 듣기도 전에 후회할 말이 나오는 법이야.
 Viktor|B1|Jo, jag menade det. Förlåt. Det var fel av mig att fråga.|아니, 그런 뜻 맞았어. 죄송해요. 여쭌 제가 잘못했어요.
 Gunnar|B2|Bra. Då vet vi var gränsen går. Det är fler än du tror som har glömt bort den, och de flesta märkte int' ens själva när det hände.|좋아. 그럼 선이 어딘지는 알았네. 그 선을 잊어버린 사람이 생각보다 많아. 대부분은 그게 언제였는지 스스로도 몰랐고.
 Viktor|A2|Vad tänkte du varna mig för?|뭘 경고하시려던 거예요?
 Gunnar|A1|Stäng boken först.|수첩부터 덮어.
 Viktor|B1|Den är stängd. Det här är ett bakgrundssamtal. Inga namn, ingen tjänstegrad, ingen stad.|덮었어요. 이건 배경 설명이에요. 이름도, 계급도, 도시도 안 나가요.
-Gunnar|B1|Det här säger jag int' som polis, utan som gammal vän. Skriver du nåt, så har jag aldrig sagt det.|이건 경찰로서가 아니라 오랜 친구로서 하는 말이야. 네가 뭘 쓰면 난 그런 말 한 적 없는 거야.
+Gunnar|B1|Det här säger jag int' som polis, utan som gammal vän. Skriver du nåt, så har jag aldrig sagt det.|이건 경찰로서가 아니라 오랜 친구로서 하는 말이야. 자네가 뭘 쓰면 난 그런 말 한 적 없는 거야.
 Henrik|A1|Vi lyssnar.|듣고 있어.
 Gunnar|B2|Ni tror att det handlar om en enda person som har sålt en adress. Men varje gång vi planerar ett tillslag vet de på andra sidan om det några timmar innan.|너희는 주소 하나 판 사람 하나 얘기라고 생각하지. 근데 우리가 단속을 계획할 때마다 저쪽은 몇 시간 전에 벌써 알아.
 Viktor|A2|Vem vet om tillslagen?|단속은 누가 알아요?
@@ -171,7 +171,7 @@ Ebba|A2|Han är i Uppsala! Hans prick lyste i tre sekunder.|웁살라에 있어�
 | `B1` | **Förr visste man vem som bestämde, nu kan vem som helst köpa våld på nätet.** | 예전엔 누가 결정하는지 알았는데, 이젠 누구든 온라인에서 폭력을 살 수 있어. | *förr … nu …* = 예전엔 … 이젠. 간접의문문에서 주어를 묻는 *vem*에는 *som*이 붙는다(*vem som bestämde*). *vem som helst* = 누구든 |
 | `B1` | **Det här säger jag int' som polis, utan som gammal vän.** | 이건 경찰로서가 아니라 오랜 친구로서 하는 말이야. | *inte A utan B* = A가 아니라 B. *som* + 명사 = ~로서. *int'*는 *inte*의 노를란드식 줄임 — 군나르의 말투 |
 | `B2` | **Visitationszoner kan skapa trygghet på kort sikt men riskerar att skada förtroendet för polisen.** | 수색구역은 단기적으로는 안전감을 줄 수 있지만 경찰에 대한 신뢰를 해칠 위험이 있어. | *på kort sikt / på lång sikt* = 단기적으로 / 장기적으로. *riskera att* + 동사원형 = ~할 위험이 있다. *förtroende för* = ~에 대한 신뢰 |
-| 구어 | **inget att hänga i julgranen** | 자랑할 만한 것 아님, 별것 아님 | 직역하면 "크리스마스트리에 걸 만한 게 아니다". 군나르: *Det är int' nåt att hänga i julgranen.* — 2주 동안 칼 두 자루와 가스총 하나 |
+| 구어 | **inget att hänga i julgranen** | 자랑할 만한 것 아님, 별것 아님 | 직역하면 "크리스마스트리에 걸 만한 게 아니다". 군나르: *Det är int' nåt att hänga i julgranen, men cheferna kallar det framgång i varje pressmeddelande.* — 2주 동안 칼 두 자루와 가스총 하나 |
 | 언론·법 | **bakgrundssamtal** | 배경 설명(비보도 대화) | 취재원이 이름을 밝히지 않는 조건으로 맥락을 설명해 주는 대화. 들은 내용은 이해에 쓰되 인용하지 않는다. 빅토르: *Det här är ett bakgrundssamtal. Inga namn, ingen tjänstegrad, ingen stad.* |
 
 ## 저널리즘·법 메모

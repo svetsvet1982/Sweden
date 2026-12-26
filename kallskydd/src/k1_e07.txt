@@ -49,13 +49,13 @@ Karin|B1|Har ni skrivit något om honom som han kan ha läst?|그 사람이 읽�
 Viktor|B1|Nej. Sofia stoppade det i går kväll, för att skydda andra människor.|아니. 소피아가 어젯밤에 막았어. 다른 사람들을 보호하려고.
 Karin|B2|Andra människor. Det är intressant, för jag minns ett samtal i det här köket för sex år sedan, när du också pratade om att skydda människor.|다른 사람들. 흥미롭네. 6년 전 바로 이 부엌에서 했던 대화가 기억나거든. 그때도 당신은 사람들을 보호하는 얘기를 했지.
 Viktor|A2|Jag minns det också.|나도 기억해.
-Karin|B1|Jag citerar dig ordagrant: 'Det kommer aldrig att drabba er.' Det sa du 2019.|네 말을 그대로 인용할게: '절대 너희한테 닥치지 않을 거야.' 2019년에 그렇게 말했어.
+Karin|B1|Jag citerar dig ordagrant: ”Det kommer aldrig att drabba er.” Det sa du 2019.|당신 말을 그대로 인용할게: '절대 너희한테 닥치지 않을 거야.' 2019년에 그렇게 말했어.
 Viktor|B1|Jag vet. Och jag trodde på det när jag sa det.|알아. 그리고 그 말 할 때 난 진심으로 믿었어.
 Karin|B1|Du lovade att det aldrig skulle hända igen.|다시는 그런 일 없을 거라고 약속했잖아.
 Viktor|B2|Det gjorde jag, och jag har inget försvar. Jag kan bara berätta vad vi gör nu, om du vill höra det.|그랬지. 변명할 말은 없어. 지금 우리가 뭘 하고 있는지만 말해 줄 수 있어. 듣고 싶다면.
 Karin|A2|Sluta. Prata inte så med mig.|그만해. 나한테 그런 식으로 말하지 마.
 Viktor|A1|Hur då?|어떻게?
-Karin|B2|Som om jag vore en källa som du måste lugna. Du blir så där artig när du är rädd, Viktor. Det har du alltid blivit.|내가 달래야 하는 취재원인 것처럼. 당신은 무서우면 그렇게 정중해져, 빅토르. 언제나 그랬어.
+Karin|B2|Som om jag vore en källa som du måste lugna. Du blir så där artig när du är rädd, Viktor. Så har du alltid varit.|내가 달래야 하는 취재원인 것처럼. 당신은 무서우면 그렇게 정중해져, 빅토르. 언제나 그랬어.
 Viktor|B1|Jag är rädd. Och jag är arg, men på mig själv, inte på dig.|무서워. 그리고 화도 나. 근데 당신한테가 아니라 나 자신한테.
 Karin|B2|Som jurist skulle jag säga att det här är ett olaga hot och att polisen gör det den ska. Som mamma vill jag bara veta en sak.|변호사로서는 이건 불법 협박이고 경찰은 할 일을 하고 있다고 말하겠지. 엄마로서는 딱 하나만 알고 싶어.
 Viktor|A1|Fråga.|물어봐.
@@ -63,9 +63,9 @@ Karin|A2|Är det samma människor som då?|그때랑 같은 사람들이야?
 Viktor|B2|Jag vet inte. Jag vet ju inte ens vem som läckte då, och det är det värsta, för så länge jag inte vet kan jag inte utesluta någon.|몰라. 그때 누가 흘렸는지도 아직 모르잖아. 그게 제일 끔찍해. 모르는 한, 누구도 배제할 수 없으니까.
 Karin|B2|Efter Elias kollade jag låset på ytterdörren varje kväll i ett helt år. Alva trodde att det var en lek, och jag lät henne tro det.|엘리아스 일 이후로 1년 내내 매일 밤 현관 자물쇠를 확인했어. 알바는 그게 놀이인 줄 알았고, 난 그렇게 믿게 놔뒀어.
 Viktor|A2|Det visste jag inte.|그건 몰랐어.
-Karin|B2|Nej, för du var aldrig hemma. Du satt på redaktionen dygnet runt och letade efter den som hade läckt hans namn, som om det skulle ha gjort honom levande igen.|그렇겠지, 당신은 집에 없었으니까. 밤낮으로 편집국에 앉아서 그 애 이름 흘린 사람을 찾고 있었잖아. 그러면 그 애가 다시 살아나기라도 할 것처럼.
+Karin|B2|Nej, för du var aldrig hemma. Du satt på redaktionen dygnet runt och letade efter den som hade läckt hans namn, som om det skulle väcka honom till liv igen.|그렇겠지, 당신은 집에 없었으니까. 밤낮으로 편집국에 앉아서 그 애 이름 흘린 사람을 찾고 있었잖아. 그러면 그 애가 다시 살아나기라도 할 것처럼.
 Viktor|A2|Ja. Och jag hittade ingen.|응. 그리고 아무도 못 찾았지.
-Karin|B2|Och nu sitter du i en bil utanför mitt hus i nästan fyra timmar i stället för att ringa på. Förstår du hur det känns att väckas av polisen?|그리고 이번엔 초인종 누르는 대신 우리 집 앞 차 안에 네 시간 가까이 앉아 있었고. 경찰 때문에 잠이 깨는 게 어떤 기분인지 알아?
+Karin|B2|Och nu har du suttit i en bil utanför mitt hus i nästan fyra timmar i stället för att ringa på. Förstår du hur det känns att väckas av polisen?|그리고 이번엔 초인종 누르는 대신 우리 집 앞 차 안에 네 시간 가까이 앉아 있었고. 경찰 때문에 잠이 깨는 게 어떤 기분인지 알아?
 Viktor|B1|Jag ville att ni skulle få sova en natt till innan allt började.|모든 게 시작되기 전에 너희가 하룻밤이라도 더 잘 수 있게 해 주고 싶었어.
 Karin|A1|En natt till.|하룻밤 더.
 Alva|A2|Mamma? Gråter du?|엄마? 울어?
@@ -128,7 +128,7 @@ Viktor|B1|Jag vet. Det har jag själv sagt på seminarier i tjugo år.|알아. 2
 Sofia|A2|Men nu är det din dotter.|근데 이번엔 네 딸이지.
 Viktor|A1|Ja.|응.
 Sofia|B2|Tidningen ändrar inte vad vi granskar för att någon skickar ett sms. Men vi ändrar hur vi skyddar människorna runt den som granskar, och det har vi gjort i dag.|신문사는 누가 문자 하나 보냈다고 취재 대상을 바꾸지 않아. 하지만 취재하는 사람 주변 사람들을 어떻게 지킬지는 바꾸지. 그리고 그건 오늘 했어.
-Viktor|B2|Han skickade det samma natt som vi hittade balkongen. Det kan knappast vara en slump, om inte någon har berättat för honom.|우리가 발코니를 찾은 바로 그날 밤에 보냈어. 누가 그 사람한테 말한 게 아니라면, 우연일 리가 없어.
+Viktor|B2|Han skickade det samma natt som vi hittade balkongen. Det kan knappast vara en slump. Någon har berättat för honom.|우리가 발코니를 찾은 바로 그날 밤에 보냈어. 우연일 리가 없어. 누가 그 사람한테 말한 거야.
 Sofia|B2|Kanske. Eller så räckte det att han såg ditt namn under texterna från Vällingby och letade i en kväll. Vi vet inte, och vi gissar inte högt.|그럴지도. 아니면 베링뷔 기사들 밑에 붙은 네 이름을 보고 저녁 한나절 뒤져 본 걸로 충분했을 수도 있고. 우린 몰라. 그리고 소리 내서 추측하지도 않아.
 Viktor|A2|Så vad säger du? Får jag gå?|그래서 뭐라는 거야? 빠져도 돼?
 Sofia|B2|Om du kliver av ska det vara ditt beslut, inte deras.|그만둔다면 네 결정이어야 해, 그들의 결정이 아니라.
@@ -145,7 +145,7 @@ Alva|A1|Nu är den slut.|이제 끝났어.
 Viktor|A2|Den var fin. Lite sorglig.|좋더라. 좀 슬프고.
 Alva|B1|Den handlar om en kille som aldrig vågar säga något till sin pappa. Jag tyckte att den passade, typ.|아빠한테 아무 말도 못 하는 남자애 얘기야. 딱 맞는 것 같았어, 뭐.
 Viktor|A1|Är du rädd?|무서워?
-Alva|B1|Lite. Men mest var det pinsamt, när polisbilen stod utanför skolan och hela klassen fattade att den var där för mig.|조금. 근데 제일은 쪽팔렸어. 경찰차가 학교 앞에 서 있고, 반 애들이 다 그게 나 때문이라는 걸 눈치챘을 때.
+Alva|B1|Lite. Men mest var det pinsamt, när polisbilen stod utanför skolan och hela klassen fattade att den var där för mig.|조금. 근데 그보다 쪽팔린 게 더 컸어. 경찰차가 학교 앞에 서 있고, 반 애들이 다 그게 나 때문이라는 걸 눈치챘을 때.
 Viktor|A2|Vad sa du till dem?|애들한테 뭐라고 했어?
 Alva|B1|Att mamma har en klient som är galen. Alla trodde på det direkt, för mamma är ju advokat.|엄마 의뢰인 중에 미친 사람이 있다고. 다들 바로 믿었어. 엄마 변호사잖아.
 Viktor|A2|Du ljög för dem. För min skull.|애들한테 거짓말했네. 나 때문에.
@@ -168,7 +168,7 @@ Alva|A2|Pappa… Ebbas lillebror har fått ett jobberbjudande på Snapchat.|아�
 | `A1` | **Är du rädd?** | 무서워? | 의문문은 동사가 맨 앞(*Är du …?*). *rädd* = 무서워하는, 복수형은 *rädda*. "~를 무서워하다"는 *rädd för* |
 | `A2` | **Jag tar bussen till skolan varje dag.** | 매일 버스 타고 학교 가요. | 교통수단에는 동사 *ta*를 쓴다(*ta bussen / tunnelbanan / taxi*). *varje dag* = 매일 — 문장 끝에 둔다 |
 | `B1` | **Du lovade att det aldrig skulle hända igen.** | 다시는 그런 일 없을 거라고 약속했잖아. | 과거 시점에서 본 미래 *skulle* + 동사원형. 부정어 *aldrig*는 *att*-종속절 안에서 조동사 *skulle* **앞**에 온다 |
-| `B1` | **Typ, ska jag sluta leva?** | 그러니까, 나 사는 거 그만둬야 돼? | *typ*(그러니까, 뭐랄까)는 10대 말투의 대표 군말. *sluta* + 동사원형 = ~하기를 그만두다(*sluta röka*) |
+| `B1` | **Typ, ska jag sluta leva?** | 그러니까, 저 사는 거 그만둬야 돼요? | *typ*(그러니까, 뭐랄까)는 10대 말투의 대표 군말. *sluta* + 동사원형 = ~하기를 그만두다(*sluta röka*) |
 | `B2` | **Ett hot mot en journalist är i grunden ett försök att bestämma vad som får publiceras.** | 기자에 대한 협박은 근본적으로 무엇을 보도해도 되는지를 정하려는 시도다. | *i grunden* = 근본적으로. *vad som* — 의문사가 종속절의 주어일 때는 *som*이 붙는다. *får publiceras* = 보도되어도 된다(조동사 + 수동형 *-s*) |
 | `B2` | **Om du kliver av ska det vara ditt beslut, inte deras.** | 그만둔다면 네 결정이어야 해, 그들의 결정이 아니라. | *kliva av* = (버스에서) 내리다 → (일에서) 빠지다. 빅토르의 *hoppa av*(뛰어내리다, 그만두다)와 짝. *om*-절 뒤 주절은 동사부터(*ska det*) |
 | 구어 | **sjukt pinsamt** | 완전 쪽팔려 | *sjukt*(아픈 → "완전, 엄청")은 10대가 강조어로 쓰는 말. *sjukt bra, sjukt jobbigt*처럼 무엇이든 앞에 붙인다. *pinsam* = 창피한 |

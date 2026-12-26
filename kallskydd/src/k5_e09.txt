@@ -60,7 +60,7 @@ Noah|B1|Ett annat mejl nämner ”kongressen den fjortonde april”, och den sto
 Fredrik|B2|Då har vi äkta mejl, ett allmänintresse som knappast kan bli större och en partiledardebatt om två timmar. Elva redaktioner har samma fil. Om någon annan kör först har vi förlorat – och läsarna kommer att undra varför vi satt på den.|그럼 진짜 메일이 있고, 이보다 더 클 수 없는 공익이 있고, 두 시간 뒤엔 당 대표 토론이 있어. 열한 곳이 같은 파일을 갖고 있고. 다른 데서 먼저 내면 우리가 진 거야. 독자들은 우리가 왜 깔고 앉아 있었는지 궁금해할 거고.
 Sofia|B1|Vi publicerar inte efter hackarnas schema. Var kommer filen ifrån, Amira?|우린 해커들 일정표대로 보도하지 않아. 파일 어디서 온 거야, 아미라?
 Amira|B1|Från ett krypterat mejlkonto som skapades i förrgår. Men sökvägarna inne i zip-filen är mer intressanta: alla börjar med kd-mail01, norrvik, psandell.|그저께 만들어진 암호화 메일 계정에서. 근데 압축 파일 안의 경로가 더 흥미로워. 전부 kd-mail01, norrvik, psandell로 시작해.
-Noah|A2|Jag har sett de namnen förut. På en läckasajt.|그 이름들, 전에 본 적 있어요. 유출 사이트에서요.
+Noah|A2|Jag har sett de namnen förut. På en läcksajt.|그 이름들, 전에 본 적 있어요. 유출 사이트에서요.
 Fredrik|A1|Var då?|어디서?
 Noah|B2|Jag följer ett par hackerforum sedan i våras, bara för att läsa. Den nittonde augusti lade en utpressningsgrupp som kallar sig NightLedger upp Kommundata på sin sajt, med fyrtio skärmbilder som bevis – och mappnamnen är exakt desamma som här.|봄부터 해커 포럼 몇 개를 보고 있거든요, 읽기만요. 8월 19일에 NightLedger라는 랜섬웨어 그룹이 자기네 사이트에 Kommundata를 올렸어요. 증거로 스크린샷 40장이랑 같이요. 폴더 이름이 여기랑 똑같아요.
 Amira|B2|Du har ett konto på ett hackerforum, Noah? Varje inloggning lämnar spår, och en dag kan någon tolka dem på ett sätt som du inte gillar.|너 해커 포럼에 계정 있어, 노아? 로그인할 때마다 흔적이 남아. 언젠가 누가 그걸 네 마음에 안 드는 식으로 해석할 수도 있어.
@@ -146,7 +146,7 @@ Fredrik|A2|Du också. Godnatt, Viktor.|너도. 잘 자, 빅토르.
 Viktor|A1|Godnatt.|잘 자.
 Sofia|B2|Det är det ingen som berättar när man blir utgivare: att man ibland har rätt alldeles ensam, och att det ser precis likadant ut som att ha fel.|발행책임자가 될 때 아무도 말해 주지 않는 게 그거야. 가끔은 완전히 혼자서 옳아야 한다는 것, 그리고 그게 틀린 것과 똑같아 보인다는 것.
 Viktor|B2|I kväll ser det likadant ut. Men när någon om en vecka frågar var mejlen kom ifrån, kommer det att synas vem som ställde den frågan först.|오늘 밤엔 똑같아 보이지. 하지만 일주일 뒤에 누가 그 메일이 어디서 왔냐고 물으면, 누가 그 질문을 먼저 던졌는지 보일 거야.
-Sofia|A2|Kanske inte. Noah, är du kvar?|아마도. 노아, 아직 있어?
+Sofia|A2|Kanske inte. Noah, är du kvar?|아닐 수도 있지. 노아, 아직 있어?
 Noah|B1|Avsändaren skickade ett nytt mejl till alla elva klockan 23.41. Bara en rad: ”Lösenordet till resten.” Och sedan ett ord.|발신자가 23시 41분에 열한 곳 전부한테 새 메일을 보냈어요. 딱 한 줄요. "나머지 비밀번호." 그리고 단어 하나.
 Viktor|A1|Har du öppnat den?|열어 봤어?
 Noah|B1|Nej. Amira sa att jag inte får göra något utan Sofia. Datorn sitter fortfarande inte på nätet.|아니요. 아미라가 소피아 없인 아무것도 하지 말랬어요. 컴퓨터는 아직 인터넷에 안 물려 있어요.

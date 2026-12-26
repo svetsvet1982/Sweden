@@ -10,7 +10,7 @@ Henrik|A1|Hör du vinden?|바람 소리 들리냐?
 Viktor|A1|Ja. Den slutar aldrig.|응. 그치질 않네.
 Amira|A1|Fan, vad kallt det är!|젠장, 엄청 춥네!
 Henrik|B1|Det är den tjugonde maj, men i skuggan ligger snön kvar. Bertil sa i telefon att den brukar ligga där till midsommar.|5월 20일인데 그늘엔 눈이 그대로네. 베르틸 씨가 전화로 그러던데, 하지 무렵까지 남아 있곤 한대.
-Amira|A2|Jag bad inte om en väderleksrapport, Hesa. Jag fryser bara.|일기예보 해 달라고 한 적 없어, 헤사. 그냥 추운 거야.
+Amira|A2|Jag bad inte om en väderleksrapport, Hesa. Jag fryser bara.|일기예보 해 달라고 한 적 없어요, 헤사. 그냥 추운 거예요.
 Viktor|B1|Det var ju du som ville följa med hit upp i stället för att sova ut på hotellet.|호텔에서 늦잠 자는 대신 여기 따라오겠다고 한 건 너잖아.
 Amira|B1|Jag ville se masten med egna ögon, eftersom den har stått i varenda bilaga som jag har läst sedan i fredags.|마스트를 내 눈으로 보고 싶었어. 금요일부터 읽은 첨부 서류마다 이게 나왔거든.
 Henrik|A2|Där är den. Den höga med de röda lamporna.|저기 있다. 빨간 불 달린 높은 거.
@@ -27,11 +27,11 @@ Viktor|B1|Men strömmen går väl inte i en egen kabel hela vägen upp till Kiru
 Amira|B1|Nej, den går ut på nätet som all annan el. Avtalet handlar om pengar, och om att Arktis får kalla sina magneter gröna.|아니, 다른 전기랑 똑같이 전력망으로 들어가. 계약은 돈 문제야. 그리고 Arktis가 자기네 자석을 '녹색'이라고 부를 수 있게 해 주는 거고.
 Viktor|A1|Följ pengarna.|돈을 따라가.
 Henrik|A2|Jag tar några bilder nu, innan ljuset blir platt.|빛이 밋밋해지기 전에 몇 장 찍을게.
-Amira|A2|Varför sänker du stativet?|삼각대는 왜 낮춰?
+Amira|A2|Varför sänker du stativet?|삼각대는 왜 낮춰요?
 Henrik|B1|För att vinden tar tag i det annars. Lågt och brett, så står det stilla även när det blåser så här.|안 그러면 바람이 낚아채거든. 낮고 넓게. 그래야 이렇게 불어도 가만히 서 있어.
 Viktor|A2|Vad ser du i sökaren?|뷰파인더에 뭐가 보여?
 Henrik|B2|Myr, fjällbjörk och en mast som ingen här uppe har bett om. Vinden här uppe har blåst i tusen år. Nu ska den plötsligt tjäna pengar.|습지, 산자작나무, 그리고 여기 사는 누구도 원한 적 없는 마스트. 여기 바람은 천 년을 불었어. 이제 갑자기 돈을 벌어야 한다네.
-Amira|B1|Det låter som en bildtext, Hesa, men du får inte skriva bildtexter. Det är Viktors jobb.|사진 설명 같네, 헤사. 근데 사진 설명은 쓰면 안 돼. 그건 빅토르 일이야.
+Amira|B1|Det låter som en bildtext, Hesa, men du får inte skriva bildtexter. Det är Viktors jobb.|사진 설명 같네요, 헤사. 근데 사진 설명은 쓰시면 안 돼요. 그건 빅토르 일이에요.
 Viktor|B1|Jag har slutat skriva ingresser i bilen sedan i lördags.|난 지난 토요일 이후로 차 안에서 리드 쓰는 거 그만뒀어.
 Henrik|B2|Bra. Ylva hade sagt att den som skriver ingressen innan han har lyssnat färdigt redan har bestämt sig, och där hade hon haft rätt.|잘했다. 윌바라면 끝까지 듣기도 전에 리드를 쓰는 사람은 이미 결론을 내린 거라고 했을 거야. 그 말이 맞았을 거고.
 Amira|A2|Bertil väntar klockan tio. Vi borde åka nu.|베르틸 씨가 10시에 기다려. 이제 가야 해.
@@ -115,7 +115,7 @@ Marit|B2|Gör det. Och skicka begäran till kommunen, inte till ledamöterna –
 Viktor|A1|Det gör vi. Tack, Marit.|그렇게 하겠습니다. 고맙습니다, 마리트 씨.
 # 장면 4 — 오후 4시, 코뮌 청사 주차장, 헨릭의 렌터카 안 (히터, 아미라 무릎 위의 노트북, 스톡홀름의 노아와 화상회의)
 Henrik|A2|Nu sätter jag på värmen. Amira, du är blå om läpparna.|이제 히터 틀게. 아미라, 입술이 파래.
-Amira|A1|Tack. Noah? Hör du oss?|고마워. 노아? 들려?
+Amira|A1|Tack. Noah? Hör du oss?|고마워요. 노아? 들려?
 Noah|A2|Ja! Jag ser er. Ni ser frusna ut.|네! 보여요. 다들 얼어 보이네요.
 Viktor|A2|Har du skickat begäran?|청구서 보냈어?
 Noah|B1|Till kommunen skickade jag den för tjugo minuter sedan: alla mejl till och från ledamöterna och kommunkansliet om Hällsjöåsen, tre månader före och tre månader efter omröstningen.|코뮌에는 20분 전에 보냈어요. Hällsjöåsen에 관해 의원들이랑 코뮌 사무국이 주고받은 메일 전부요. 표결 전 석 달, 후 석 달.
@@ -129,7 +129,7 @@ Amira|A1|Typiskt.|그럼 그렇지.
 Viktor|A2|Amira, visa pengarna nu.|아미라, 이제 돈 보여 줘.
 Amira|B1|Okej. Fjällvinds årsredovisning för 2025, not sju: miljökonsulttjänster, två komma fyra miljoner kronor. Det står inte till vem.|좋아. Fjällvind의 2025년 연차보고서, 주석 7. 환경 컨설팅 용역비 240만 크로나. 누구한테 줬는지는 안 나와.
 Henrik|A2|Hur hittade du mottagaren då?|그럼 받은 쪽은 어떻게 찾았어?
-Amira|B2|I tillståndsansökan, där miljökonsekvensbeskrivningen måste redovisa vem som har inventerat naturvärdena. Där står ett enda bolag: Höglandet Konsult AB. Och Höglandets egen årsredovisning visar en omsättning på två komma fyra miljoner samma år – med en enda anställd.|허가 신청서에서. 환경영향평가서에는 누가 자연 가치 조사를 했는지 밝혀야 하거든. 거기 회사가 딱 하나 적혀 있어. Höglandet Konsult AB. 그리고 Höglandet 자체 연차보고서를 보면 같은 해 매출이 240만 크로나야. 직원은 한 명이고.
+Amira|B2|I tillståndsansökan, där miljökonsekvensbeskrivningen måste redovisa vem som har inventerat naturvärdena. Där står ett enda bolag: Höglandet Konsult AB. Och Höglandets egen årsredovisning visar en omsättning på två komma fyra miljoner samma år – med en enda anställd.|허가 신청서에서요. 환경영향평가서에는 누가 자연 가치 조사를 했는지 밝혀야 하거든요. 거기 회사가 딱 하나 적혀 있어요. Höglandet Konsult AB. 그리고 Höglandet 자체 연차보고서를 보면 같은 해 매출이 240만 크로나예요. 직원은 한 명이고요.
 Viktor|A1|Samma summa.|같은 액수네.
 Amira|B1|Exakt samma summa. Och bolaget registrerades i september 2023, sju månader innan Fjällvind började köpa mark.|정확히 같은 액수. 그리고 그 회사는 2023년 9월에 등록됐어. Fjällvind가 땅을 사기 시작하기 일곱 달 전에.
 Noah|A2|Vem äger bolaget?|회사 주인은 누구예요?
@@ -145,7 +145,7 @@ Viktor|B2|Bra, Hesa, men fråga Bertil först och säg inget om varför. Vi kont
 Amira|B2|Och om ingen har sett någon inventerare, då har Fjällvind betalat två komma fyra miljoner för en rapport som kanske är kopierad. Jag har redan hittat tre hela stycken som står ordagrant i en ansökan för en park i Västernorrland.|그리고 아무도 조사원을 본 적이 없다면, Fjällvind는 베낀 걸지도 모르는 보고서에 240만 크로나를 낸 거야. 벌써 베스테르노를란드의 어느 단지 신청서랑 토씨 하나 안 틀리고 똑같은 문단을 세 개나 찾았어.
 Noah|B1|Begäran till länsstyrelsen är skickad. Den automatiska kvittensen har kommit, men diarienumret får vi först i morgon.|도청 청구 보냈어요. 자동 수신 확인은 왔는데, 접수번호는 내일에야 나온대요.
 Henrik|A2|Du är tyst, Amira. Vad är det?|조용하네, 아미라. 왜 그래?
-Amira|B2|Det är det här jag både älskar och hatar med jobbet. I morse var det bara siffror i en tabell, och nu är det ett gult hus med en barncykel på gräsmattan.|이게 내가 이 일에서 좋아하면서도 싫어하는 부분이야. 오늘 아침엔 그냥 표 속 숫자였는데, 이젠 잔디밭에 아이 자전거가 놓인 노란 집이잖아.
+Amira|B2|Det är det här jag både älskar och hatar med jobbet. I morse var det bara siffror i en tabell, och nu är det ett gult hus med en barncykel på gräsmattan.|이게 제가 이 일에서 좋아하면서도 싫어하는 부분이에요. 오늘 아침엔 그냥 표 속 숫자였는데, 이젠 잔디밭에 아이 자전거가 놓인 노란 집이잖아요.
 Henrik|B2|Min far brukade säga att den som har smör på huvudet inte ska gå ut i solen. Men det är aldrig barnen som har smöret, Amira – kom ihåg det när vi skriver.|우리 아버지가 늘 그러셨지. 머리에 버터를 얹은 사람은 햇볕에 나가면 안 된다고. 근데 버터를 얹은 건 절대 애들이 아니야, 아미라. 쓸 때 그걸 기억해.
 Viktor|A1|Vad heter han?|그 남자 이름이 뭐야?
 Amira|A2|Vänta. Jag vill vara säker först.|잠깐. 먼저 확실히 하고 싶어.

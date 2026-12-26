@@ -43,10 +43,10 @@ Raj|B1|Paper is good. Since the police came, Pavel takes our phones every night 
 Viktor|A1|Pavel? Vem är det?|파벨? 그게 누구예요?
 # 장면 2 — 오전 10시 40분, 같은 뒷방 (빅토르의 수첩에 적힌 시간표, 화면에 금이 간 라즈의 휴대폰, 케이블로 연결한 오프라인 노트북)
 Raj|A2|He came on board in Primorsk. Him and another man, a quiet one.|(영어로) 프리모르스크에서 탔어요. 그 사람이랑 다른 남자 하나. 말 없는 사람이요.
-Sasha|A2|Han kom ombord i Primorsk. Två ryssar, säger han.|프리모르스크에서 탔대요. 러시아인 둘이래요.
+Sasha|A2|Han kom ombord i Primorsk. Han och en till, en tyst typ.|프리모르스크에서 탔대요. 그 사람이랑 한 명 더, 말 없는 사람이요.
 Viktor|A1|När?|언제?
 Raj|A2|The third of March. The ship was empty. The captain said they were security from the charterer.|(영어로) 3월 3일이요. 배는 비어 있었어요. 선장이 그러는데 용선주 쪽에서 보낸 보안요원이래요.
-Sasha|B2|Säkerhetsvakter från den som hyr fartyget, sa kaptenen. Men ett tomt fartyg har ingen last att vakta, så antingen skulle de vakta något annat – eller någon.|배를 빌린 쪽에서 보낸 보안요원이라고 선장이 했대요. 근데 빈 배엔 지킬 화물이 없잖아요. 그럼 다른 무언가를 지키러 온 거죠. 아니면 누군가를요.
+Sasha|B2|Säkerhetsvakter från den som hyr fartyget, sa kaptenen. Men ett tomt fartyg har ingen last att vakta, så antingen skulle de vakta något annat – eller någon.|배를 빌린 쪽에서 보낸 보안요원이라고 선장이 그랬대요. 근데 빈 배엔 지킬 화물이 없잖아요. 그럼 다른 무언가를 지키러 온 거죠. 아니면 누군가를요.
 Viktor|B1|Fråga honom om Pavel är hans riktiga namn, eller bara något han säger.|파벨이 진짜 이름인지, 아니면 그냥 그렇게 부르라는 건지 물어봐.
 Raj|B1|He said, "Call me Pavel." The bosun laughed and said that on ships like ours everybody is called Pavel.|(영어로) "파벨이라고 불러"라고 했어요. 갑판장이 웃으면서, 우리 같은 배에선 다들 이름이 파벨이라고 하더라고요.
 Viktor|B2|Då skriver jag "Pavel" inom citattecken. Det är vad han kallade sig, inte nödvändigtvis vem han är, och den skillnaden måste synas i varje mening vi skriver.|그럼 '파벨'은 따옴표 안에 쓸게. 그건 그 사람이 자칭한 이름이지, 꼭 그 사람이 누군지는 아니니까. 그 차이는 우리가 쓰는 문장마다 드러나야 해.
@@ -61,7 +61,7 @@ Raj|B1|Our ship, going fast to the north. But we were not moving – I looked ou
 Sasha|B2|Två fartyg, ett på skärmen och ett i vattnet – precis det som Amira hittade i loggarna, och precis det som ingen hade kunnat ordna utan en dator på bryggan.|배가 두 척인 거죠. 화면에 한 척, 물 위에 한 척. 아미라가 로그에서 찾아낸 거랑 똑같아요. 그리고 브리지에 컴퓨터 없이는 아무도 못 꾸미는 거고요.
 Viktor|A2|Och ankaret? När kom ordern?|그럼 닻은? 명령은 언제 내려왔어?
 Raj|B1|Later. Pavel told the captain: starboard anchor, let it go, and keep going slowly, like nothing happened. The captain shouted "nelzja, nelzja" – that is Russian for no.|(영어로) 나중에요. 파벨이 선장한테 그랬어요. 우현 닻, 내려, 그리고 아무 일 없는 것처럼 천천히 계속 가. 선장은 "넬쟈, 넬쟈" 하고 소리를 질렀어요. 러시아어로 안 된다는 뜻이에요.
-Sasha|B1|Han sa att vi skulle släppa ankaret och sedan fortsätta som om ingenting hade hänt.|파벨이 그랬대요. 닻을 내리고, 그다음엔 아무 일도 없었던 것처럼 계속 가라고.
+Sasha|B1|Han sa att de skulle släppa ankaret och sedan fortsätta som om ingenting hade hänt.|파벨이 그랬대요. 닻을 내리고, 그다음엔 아무 일도 없었던 것처럼 계속 가라고.
 Viktor|A1|Och sedan?|그다음엔?
 Raj|B1|Then Pavel spoke to him very quietly, very close. After that the captain said to us: do what the man says, I have a family.|(영어로) 그러자 파벨이 아주 가까이 붙어서 조용히 뭐라고 했어요. 그 뒤로 선장이 우리한테 그랬어요. 저 사람 말대로 해, 나도 가족이 있어.
 Viktor|A2|Vem stod vid ankaret? Var han själv där?|닻 옆엔 누가 있었어? 본인도 거기 있었어?
@@ -77,16 +77,16 @@ Sasha|A1|Raj – which clock?|(영어로) 라즈, 어느 시계 기준이야?
 Raj|B1|Moscow time. Pavel's rule: every clock on board is in Moscow time, our phones too.|(영어로) 모스크바 시간이요. 파벨 규칙이에요. 배 안 시계는 전부 모스크바 시간, 우리 휴대폰도요.
 Sasha|B2|I mars låg Moskva två timmar före svensk tid, så om telefonen säger två och sexton, var klockan sexton över tolv hos oss – och Pavel kom en minut innan.|3월엔 모스크바가 스웨덴보다 두 시간 빨랐어요. 그러니까 휴대폰이 2시 16분이면 우리 시간으로는 12시 16분이에요. 그리고 파벨은 그 1분 전에 왔고요.
 Viktor|A2|Läs här. Bara klockslaget.|여기 읽어 봐. 시각만.
-Sasha|A2|Kvart över tolv. Det stämmer med radarn på minuten.|열두 시 15분. 레이더랑 분 단위로 맞아요.
+Sasha|A2|Kvart över tolv. Det stämmer med radarn på minuten.|12시 15분. 레이더랑 분 단위로 맞아요.
 Viktor|B2|Men klockan i en telefon kan vem som helst ställa om. Innan jag tror på bilden vill jag se originalfilen och dess metadata, inte en skärmdump.|하지만 휴대폰 시계는 누구든 바꿀 수 있어. 이 사진을 믿기 전에 원본 파일이랑 메타데이터를 봐야겠어. 화면 캡처 말고.
 Raj|B1|You can take the cable. I trust the sailor, and the photo is the only thing I have.|(영어로) 케이블 꽂으셔도 돼요. 전 선원 아저씨를 믿어요. 그리고 그 사진이 제가 가진 전부예요.
-Sasha|B1|Filen skapades 02.16.43 i samma telefonmodell som han håller i handen, och den har aldrig redigerats. Platsdata saknas – han hade stängt av platstjänsterna.|파일 생성 시각 02시 16분 43초, 지금 손에 든 것과 같은 기종이고, 편집된 적이 없어요. 위치 정보는 없어요. 꺼 놨었대요.
+Sasha|B1|Filen skapades 02.16.43 med samma telefonmodell som den han håller i handen, och den har aldrig redigerats. Platsdata saknas – han hade stängt av platstjänsterna.|파일 생성 시각 02시 16분 43초, 지금 손에 든 것과 같은 기종이고, 편집된 적이 없어요. 위치 정보는 없어요. 꺼 놨었대요.
 Viktor|A1|Och bilden? Vad syns?|사진은? 뭐가 보여?
 Sasha|B2|Ankarspelet, kättingen som löper ut över kanten och märket på sjunde längden. Den bevisar inte var de var, men den visar vad de gjorde och när.|양묘기, 갑판 끝 너머로 풀려 나가는 사슬, 그리고 일곱 번째 마디의 표시요. 어디 있었는지는 증명 못 해도, 뭘 했는지, 언제 했는지는 보여 줘요.
 Raj|B1|In Finland it was the same man. I was at the wheel, and Pavel just pulled the cable out of the AIS. The screen went black.|(영어로) 핀란드에서도 같은 사람이었어요. 제가 키를 잡고 있었는데, 파벨이 AIS에서 케이블을 그냥 뽑았어요. 화면이 까매졌어요.
 Sasha|A1|What time?|(영어로) 몇 시?
 Raj|A2|Twelve minutes past two. Same clock.|(영어로) 2시 12분이요. 같은 시계로요.
-Sasha|B2|Och sedan förra söndagen har Finland sommartid, så där är Moskvatid och finsk tid samma sak. 02.12 – exakt den minut då signalen slocknade i Amiras logg.|그리고 지난 일요일부터 핀란드는 서머타임이라, 거기선 모스크바 시간이랑 핀란드 시간이 같아요. 02시 12분. 아미라 로그에서 신호가 꺼진 바로 그 분이에요.
+Sasha|B2|Och sedan i söndags har Finland sommartid, så där är Moskvatid och finsk tid samma sak. 02.12 – exakt den minut då signalen slocknade i Amiras logg.|그리고 지난 일요일부터 핀란드는 서머타임이라, 거기선 모스크바 시간이랑 핀란드 시간이 같아요. 02시 12분. 아미라 로그에서 신호가 꺼진 바로 그 분이에요.
 Viktor|B2|Två nätter, två metoder, samma man vid samma apparat. Om han hade hittat på det här, hade han aldrig kunnat träffa båda klockslagen på minuten.|이틀 밤, 두 가지 방법, 같은 기계 앞의 같은 남자. 이걸 지어낸 거라면 두 시각을 다 분 단위로 맞출 수는 절대 없었을 거야.
 Raj|B1|Sir, one more thing. On Wednesday, when I lifted my hand to your boat – the man in the black jacket was Pavel. He saw me.|(영어로) 선생님, 하나 더요. 수요일에 제가 그쪽 배를 향해 손을 들었을 때요. 그 검은 재킷 입은 남자가 파벨이었어요. 그 사람이 절 봤어요.
 Mikaela|A2|Bussen går om tio minuter. Han måste ut nu, före de andra.|버스가 10분 뒤에 떠나요. 지금 나가야 해요. 다른 사람들보다 먼저.
@@ -167,11 +167,11 @@ Ann-Sofie|A2|Hans rum är tomt. Passet ligger kvar på bordet.|(경찰에 전화
 |---|---|---|---|
 | `A1` | **Jag är rädd.** | 저 무서워요. | *rädd*(두려운)는 형용사라 *vara*와 함께 쓴다: *Jag är rädd.* 무엇이 무서운지는 *för*: *Jag är rädd för honom.*(그 사람이 무서워요) 걱정되는 일은 *för att*: *Jag är rädd för att han ska försvinna.* 라즈가 목요일에 미카엘라에게 배워 와서 맨 먼저 꺼낸 스웨덴어 문장이다 |
 | `A2` | **Han kom ombord i Primorsk.** | 그는 프리모르스크에서 배에 탔다. | *komma ombord*(승선하다)의 과거형 *kom*. 장소는 *i* + 도시 이름. 반대말은 *gå i land*(상륙하다), 장면 3의 *i land*(육지에)도 같은 말이다. *ombord*는 원래 *om bord*(뱃전 안에) — 비행기·기차에도 쓴다 |
-| `B1` | **Han sa att vi skulle släppa ankaret och sedan fortsätta som om ingenting hade hänt.** | 그가 그랬다. 닻을 내리고, 그다음엔 아무 일도 없었던 것처럼 계속 가라고. | 명령을 간접화법으로 옮길 때는 *skulle* + 원형(~하라고). *som om*(마치 ~인 것처럼) 뒤에는 흔히 과거·과거완료가 온다: *som om ingenting hade hänt.* *släppa ankaret*(닻을 내리다/놓다) ↔ *hiva ankaret*(닻을 올리다) |
+| `B1` | **Han sa att de skulle släppa ankaret och sedan fortsätta som om ingenting hade hänt.** | 그가 그랬다. 닻을 내리고, 그다음엔 아무 일도 없었던 것처럼 계속 가라고. | 명령을 간접화법으로 옮길 때는 *skulle* + 원형(~하라고). *som om*(마치 ~인 것처럼) 뒤에는 흔히 과거·과거완료가 온다: *som om ingenting hade hänt.* *släppa ankaret*(닻을 내리다/놓다) ↔ *hiva ankaret*(닻을 올리다) |
 | `B2` | **Om vi publicerar hans namn nu, innan han har lämnat landet, kan vi i värsta fall sätta hans liv på spel.** | 지금, 그가 이 나라를 떠나기 전에 이름을 내보내면, 최악의 경우 그의 목숨을 위험에 빠뜨릴 수 있다. | *om*절이 앞에 오면 주절은 동사부터: *…, kan vi…*(V2 어순). *innan han har lämnat* — 미래의 일이라도 '먼저 끝나 있을 일'은 현재완료. *i värsta fall*(최악의 경우), *sätta något på spel*(무엇을 걸다, 위태롭게 하다) |
 | `A1` | **Vilken tid? Exakt.** | 몇 시였죠? 정확히. | *Vilken tid?*는 *Hur mycket är klockan?*보다 짧은 '시각 확인' 질문. 빅토르식 인터뷰의 기본형 — 두 단어 질문으로 증언을 숫자로 바꾼다. 시각 읽기: *kvart över tolv*(12시 15분), *tjugo i åtta*(8시 20분 전 = 7시 40분), *sexton över tolv*(12시 16분) |
 | `A2` | **Artikeln kan vänta en vecka. Raj har bara ett liv.** | 기사는 일주일 기다릴 수 있어. 라즈 목숨은 하나뿐이고. | 짧은 두 문장의 대구. *kan vänta*(기다릴 수 있다) — 조동사 + 원형. *bara ett liv*: *liv*는 중성 명사라 *ett*. 이 화에서 빅토르가 내린 결정 전체가 이 두 문장에 들어 있다 |
-| 관용구 | **ha hjärtat i halsgropen** | 심장이 목구멍까지 올라오다 — 몹시 조마조마하다 | *halsgrop*은 목 아래 쇄골 사이의 오목한 곳. 긴장하면 심장 박동이 거기까지 느껴진다는 표현이다. 과거형으로 자주 쓴다: *Jag hade hjärtat i halsgropen hela tiden.* 비슷한 말: *vara nervös som en kiss*(구어) |
+| 관용구 | **ha hjärtat i halsgropen** | 심장이 목구멍까지 올라오다 — 몹시 조마조마하다 | *halsgrop*은 목 아래 쇄골 사이의 오목한 곳. 긴장하면 심장 박동이 거기까지 느껴진다는 표현이다. 과거형으로 자주 쓴다: *Jag hade hjärtat i halsgropen hela tiden.* 비슷한 말: *darra som ett asplöv*(사시나무 떨듯 떨다) |
 | 안보·법 | **utreseförbud** | 출국 금지 | *utresa*(출국) + *förbud*(금지). 동사는 *häva*(해제하다): *Polisen har hävt utreseförbudet.*(경찰이 출국 금지를 풀었다) 관련어: *beslag*(압류), *flaggstat*(선적국), *bemanningsagentur*(선원 송출 에이전시) |
 
 ## 저널리즘·법 메모

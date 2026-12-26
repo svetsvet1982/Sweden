@@ -149,13 +149,13 @@ Elin|B1|Nej. Färjan går i dag, Hesa. I morgon också. De suddade ut tavlan, s�
 Henrik|B1|Du höll masken hela dagen, och det är det ingen som ser utom jag. Bra.|하루 종일 표정 관리를 했구나. 그건 나 말고는 아무도 못 봐. 잘했다.
 Elin|B2|Det farligaste med planen var inte lögnen i sig, utan att den skulle släppas när ingen hann granska den.|그 계획에서 가장 위험한 건 거짓말 자체가 아니었어요. 아무도 검증할 시간이 없을 때 풀린다는 거였죠.
 Henrik|A2|Där är tåget. Gå av i Liljeholmen, som Moa.|기차 온다. 릴리에홀멘에서 내려라, 모아처럼.
-Amira|A2|Hesa! Hoppa in. Har du den?|헤사! 타. 그거 있어?
+Amira|A2|Hesa! Hoppa in. Har du den?|헤사! 타세요. 그거 있어요?
 Henrik|B2|I tidningen. Läs den här i bilen, men skriv inget i datorn förrän originalet ligger i Sofias kassaskåp i kväll.|신문 속에. 여기 차 안에서 읽어. 하지만 원본이 오늘 밤 소피아 금고에 들어가기 전엔 컴퓨터에 아무것도 치지 마라.
-Amira|B1|Jag skriver av den för hand först, precis som med J:s lista. ”Alla röster – samma kväll.” Fan. Det betyder fyrahundra konton på en kväll, Hesa.|먼저 손으로 옮겨 적을게. J의 목록 때처럼. "모든 목소리 — 같은 날 밤." 젠장. 하룻밤에 계정 사백 개라는 뜻이야, 헤사.
+Amira|B1|Jag skriver av den för hand först, precis som med J:s lista. ”Alla röster – samma kväll.” Fan. Det betyder fyrahundra konton på en kväll, Hesa.|먼저 손으로 옮겨 적을게요. J의 목록 때처럼요. "모든 목소리 — 같은 날 밤." 젠장. 하룻밤에 계정 사백 개라는 뜻이에요, 헤사.
 Henrik|A1|Går det? Tekniskt?|가능하냐? 기술적으로?
-Amira|B2|I torsdags gick tvåhundraåttio ut på en minut. De hundratjugo andra har legat tysta sedan juli, men de har bytt profilbild de senaste tio dagarna, och det syns helt öppet. Någon väcker dem. Med ett schemaläggningsverktyg räcker det med en person och en timme.|지난 목요일엔 280개가 1분 만에 움직였어. 나머지 120개는 7월부터 조용했는데, 최근 열흘 사이에 프로필 사진을 바꿨어. 완전히 공개적으로 보여. 누가 깨우고 있는 거야. 예약 도구만 있으면 한 사람이 한 시간이면 돼.
+Amira|B2|I torsdags gick tvåhundraåttio ut på en minut. De hundratjugo andra har legat tysta sedan juli, men de har bytt profilbild de senaste tio dagarna, och det syns helt öppet. Någon väcker dem. Med ett schemaläggningsverktyg räcker det med en person och en timme.|지난 목요일엔 280개가 1분 만에 움직였어요. 나머지 120개는 7월부터 조용했는데, 최근 열흘 사이에 프로필 사진을 바꿨어요. 완전히 공개적으로 보여요. 누가 깨우고 있는 거예요. 예약 도구만 있으면 한 사람이 한 시간이면 돼요.
 Henrik|B1|Och de sextio på andra sidan? Sofia vill ha samma mått på båda.|반대편 육십 개는? 소피아는 양쪽에 같은 잣대를 원한다.
-Amira|B2|Jag kör samma metod på dem i natt. Om de också börjar vakna, skriver vi det med samma ord och på samma sida, annars är det inte journalistik.|오늘 밤 그쪽에도 같은 방법을 돌릴게. 그쪽도 깨어나기 시작하면 같은 단어로, 같은 면에 쓰는 거야. 안 그러면 저널리즘이 아니지.
+Amira|B2|Jag kör samma metod på dem i natt. Om de också börjar vakna, skriver vi det med samma ord och på samma sida, annars är det inte journalistik.|오늘 밤 그쪽에도 같은 방법을 돌릴게요. 그쪽도 깨어나기 시작하면 같은 단어로, 같은 면에 쓰는 거예요. 안 그러면 저널리즘이 아니죠.
 Theo|A2|Moa? Theo här. Är du hemma än?|모아? 테오야. 아직 집 아니야?
 Moa|A2|Typ nästan, asså. Jag står i Liljeholmen. Har det hänt något?|거의요. 지금 릴리에홀멘이에요. 무슨 일 있어요?
 Theo|A2|Din telefon är ren, Moa. Lite för ren.|네 폰은 깨끗해, 모아. 좀 지나치게 깨끗해.
@@ -174,7 +174,7 @@ Theo|A2|Din telefon är ren, Moa. Lite för ren.|네 폰은 깨끗해, 모아. �
 | 미디어·정치 | **valrörelsens slutspurt** | 선거운동 막판 스퍼트 | *valrörelse*(선거운동) + *slutspurt*(결승 직전 전력 질주, 스포츠 용어). 스웨덴 언론은 선거 전 마지막 1~2주를 이렇게 부른다. 사전투표가 이미 시작된 시기라 이 기간의 허위정보는 정정이 닿기 전에 표가 된다 |
 
 ## 저널리즘·법 메모
-잠입 기자의 휴대폰은 압수되거나 검사당할 것을 전제로 준비한다. 모아 폰에는 모아의 삶만 있고, 신문사·핸들러·취재원(J)의 흔적은 처음부터 없다 — 그래서 이다가 화면을 아무리 넘겨도 *källskydd*는 무너지지 않는다. 위험한 정보는 종이에 적어 사람 손으로만 옮기고, 원본은 발행책임자의 금고에, 작업은 손으로 옮긴 사본으로 한다(2화 J의 목록과 같은 원칙). 다만 이번 화가 보여 주듯 "너무 깨끗한" 기기는 그 자체로 신호가 된다: 매일 밤 비운 검색 기록은 아무것도 말하지 않지만, 스물세 살의 휴대폰으로서는 이상하다. 엘린이 유리문 틈으로 듣고 입 모양으로 읽은 것은 범죄가 아니다 — 형법의 *olovlig avlyssning*(불법 도청)은 기술 장비로 남의 대화를 몰래 듣거나 녹음하는 행위를 처벌하며, 그래서 4화 이후 녹음기를 반납한 엘린은 자기 눈과 귀와 기억만 썼다. 그러나 기억에 의존한 메모는 증거로서 약하다: 언제, 어떤 조건(10초, 반쯤 내려온 블라인드, 열린 문)에서 무엇을 확실히 봤고 무엇은 추론했는지(C. A. = 알그렌은 엘린의 추론이다)를 나눠 기록하고, 다른 자료로 교차 확인한 부분만 기사에 쓴다. 마지막으로 소피아의 철수 조건은 문자 그대로 지켜진다 — 이다가 모아에게 한 것은 명령 세 개였고 질문은 없었으므로 조건은 발동하지 않았지만, 계속할지 판단하는 사람은 기자 본인도 핸들러도 아닌 발행책임자다.
+잠입 기자의 휴대폰은 압수되거나 검사당할 것을 전제로 준비한다. 모아 폰에는 모아의 삶만 있고, 신문사·핸들러·취재원(J)의 흔적은 처음부터 없다 — 그래서 이다가 화면을 아무리 넘겨도 *källskydd*는 무너지지 않는다. 위험한 정보는 종이에 적어 사람 손으로만 옮기고, 원본은 발행책임자의 금고에, 작업은 손으로 옮긴 사본으로 한다(2화 J의 목록과 같은 원칙). 다만 이번 화가 보여 주듯 "너무 깨끗한" 기기는 그 자체로 신호가 된다: 매일 밤 비운 검색 기록은 아무것도 말하지 않지만, 스물세 살의 휴대폰으로서는 이상하다. 엘린이 유리문 틈으로 듣고 입 모양으로 읽은 것은 범죄가 아니다 — 형법의 *olovlig avlyssning*(불법 도청)은 기술 장비로 남의 대화를 몰래 듣거나 녹음하는 행위를 처벌하며, 그래서 5화 이후 녹음기를 반납한 엘린은 자기 눈과 귀와 기억만 썼다. 그러나 기억에 의존한 메모는 증거로서 약하다: 언제, 어떤 조건(10초, 반쯤 내려온 블라인드, 열린 문)에서 무엇을 확실히 봤고 무엇은 추론했는지(C. A. = 알그렌은 엘린의 추론이다)를 나눠 기록하고, 다른 자료로 교차 확인한 부분만 기사에 쓴다. 마지막으로 소피아의 철수 조건은 문자 그대로 지켜진다 — 이다가 모아에게 한 것은 명령 세 개였고 질문은 없었으므로 조건은 발동하지 않았지만, 계속할지 판단하는 사람은 기자 본인도 핸들러도 아닌 발행책임자다.
 
 ## 문화·현안 메모
 - **스톡홀름 지하철 빨간 선(*röda linjen*)** — 시내 중심 T-Centralen에서 감라스탄·슬루센을 지나 쇠데르말름의 마리아토리에트·진켄스담·호른스툴을 거쳐 릴리에홀멘으로 이어진다. 역마다 개찰구(*spärrarna*)가 있고, 승강장 전광판이 다음 열차까지 남은 분을 보여 준다. 사람이 많은 퇴근 시간의 개찰구는 낯선 두 사람이 어깨를 스쳐도 아무도 눈여겨보지 않는 곳이다.

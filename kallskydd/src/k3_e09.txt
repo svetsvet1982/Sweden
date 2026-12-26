@@ -12,7 +12,7 @@ Rydén|A2|Är det en hemlighet hur ni dricker ert kaffe?|커피를 어떻게 드
 Viktor|B1|Nej. Men ni ringde mitt privata nummer i går kväll, och det står inte på tidningens hemsida.|아뇨. 그런데 어젯밤 제 개인 번호로 전화하셨죠. 그 번호는 신문사 홈페이지에 없는데요.
 Rydén|A2|Är det ett problem?|그게 문제가 됩니까?
 Viktor|A1|Det beror på.|경우에 따라서요.
-Rydén|B1|Det här är inget förhör, och jag skriver inte ner något. Vi är två män som dricker kaffe på Kungsholmen.|이건 신문이 아닙니다. 아무것도 적지 않을 거고요. 쿵스홀멘에서 남자 둘이 커피를 마시는 것뿐입니다.
+Rydén|B1|Det här är inget förhör, och jag skriver inte ner något. Vi är två män som dricker kaffe på Kungsholmen.|이건 심문이 아닙니다. 아무것도 적지 않을 거고요. 쿵스홀멘에서 남자 둘이 커피를 마시는 것뿐입니다.
 Viktor|A2|Ni har inte rört er kanelbulle.|시나몬롤엔 손도 안 대셨네요.
 Rydén|A2|Ni har inte rört ert kaffe.|기자님도 커피에 손도 안 대셨죠.
 Viktor|B1|Då är vi kvitt. Vad vill ni? Jag har ett möte klockan tio.|그럼 비긴 걸로 하죠. 원하시는 게 뭡니까? 10시에 회의가 있어서요.
@@ -46,18 +46,18 @@ Viktor|B1|Ingenting, enligt honom. Han ställde inga frågor och sa bara en sak:
 Amira|A1|Är det sant?|그게 사실이야?
 Viktor|B1|Jag vet inte. Jag sa ingenting om Sasha, inte ens att jag känner honom. Men han verkade veta att Sasha hjälper oss.|몰라. 난 사샤에 대해 아무 말도 안 했어. 아는 사이라는 것조차. 그런데 그 사람은 사샤가 우릴 돕는다는 걸 아는 것 같았어.
 Henrik|B1|Belgorod ligger alldeles vid gränsen, mitt emot Charkiv, där hans fru och dotter bor. Där är det inte långt mellan två släktingar – bara ett krig.|벨고로드는 국경 바로 옆이야. 하르키우 맞은편, 그 친구 아내랑 딸이 사는 데지. 거기선 친척 둘 사이가 멀지 않아. 전쟁 하나만 있을 뿐.
-Amira|B2|Och? Halva Ukraina har släkt på andra sidan gränsen. Det är precis därför det här kriget är så jävla grymt, och det säger ingenting om vad Sasha gör i Stockholm.|그래서? 우크라이나 사람 절반이 국경 건너편에 친척이 있어. 이 전쟁이 그렇게 지독하게 잔인한 게 바로 그래서고. 그게 사샤가 스톡홀름에서 뭘 하는지에 대해선 아무것도 말해 주지 않아.
+Amira|B2|Och? Halva Ukraina har släkt på andra sidan gränsen. Det är precis därför det här kriget är så jävla grymt, och det säger ingenting om vad Sasha gör i Stockholm.|그래서요? 우크라이나 사람 절반이 국경 건너편에 친척이 있어요. 이 전쟁이 그렇게 지독하게 잔인한 게 바로 그래서고요. 그게 사샤가 스톡홀름에서 뭘 하는지에 대해선 아무것도 말해 주지 않아요.
 Viktor|B1|Det håller jag med om. Men frågan är varför Säpo väljer att säga det till mig just nu, fem dagar efter dokumentet.|그건 나도 동의해. 근데 문제는 Säpo가 왜 하필 지금, 문서가 온 지 닷새 만에 그걸 나한테 말하기로 했냐는 거야.
 Henrik|B2|Kanske för att de har sett något som de inte kan visa oss utan att avslöja hur de såg det.|어떻게 봤는지 들키지 않고는 우리한테 보여 줄 수 없는 걸 봤기 때문이겠지.
-Amira|B2|Eller för att någon vill att vi ska slå sönder vårt eget team. Det vore väldigt praktiskt för den som skickade pdf:en, om vi började misstänka den enda ukrainaren i rummet.|아니면 누가 우리 팀을 우리 손으로 박살 내길 바라거나. PDF 보낸 사람한텐 아주 편리하겠지. 우리가 이 방의 유일한 우크라이나 사람을 의심하기 시작하면.
+Amira|B2|Eller för att någon vill att vi ska slå sönder vårt eget team. Det vore väldigt praktiskt för den som skickade pdf:en, om vi började misstänka den enda ukrainaren i rummet.|아니면 누가 우리 팀을 우리 손으로 박살 내길 바라거나요. PDF 보낸 사람한텐 아주 편리하겠죠. 우리가 이 방의 유일한 우크라이나 사람을 의심하기 시작하면요.
 Henrik|A2|Han är inte i rummet.|그 친구 이 방에 없어.
-Amira|A1|Du vet vad jag menar.|무슨 말인지 알잖아.
-Henrik|B1|Jag vet. Och jag gillar honom, Amira. Jag lånade honom min bästa lins till Helsingfors. Men jag kan inte låtsas att jag inte har tänkt på det.|알아. 그리고 나 그 친구 좋아해, 아미라. 헬싱키 갈 때 내 제일 좋은 렌즈도 빌려줬어. 하지만 생각 안 해 본 척은 못 하겠어.
+Amira|A1|Du vet vad jag menar.|무슨 말인지 알잖아요.
+Henrik|B1|Jag vet. Och jag gillar honom, Amira. Jag lånade ut min bästa lins till honom inför Helsingfors. Men jag kan inte låtsas att jag inte har tänkt på det.|알아. 그리고 나 그 친구 좋아해, 아미라. 헬싱키 갈 때 내 제일 좋은 렌즈도 빌려줬어. 하지만 생각 안 해 본 척은 못 하겠어.
 Viktor|A2|Tänkt på vad, Henrik? Säg det.|뭘 생각해 봤는데, 헨릭? 말해 봐.
 Henrik|B2|På Gotland frågade du hur han kände igen fören på den där tankern. Han sa ”en annan gång, inte här, inte i dag”. Det har gått tre veckor, och han har fortfarande inte sagt det.|고틀란드에서 네가 물었지. 그 유조선 뱃머리를 어떻게 알아봤냐고. 그 친구가 "다음에, 여기서 말고, 오늘은 말고" 그랬어. 3주가 지났는데 아직도 말 안 했어.
-Amira|B1|Det kan finnas tusen skäl. Han var officer i en flotta som är i krig. Han får kanske inte berätta.|이유는 천 가지일 수 있어. 전쟁 중인 해군의 장교였잖아. 말하면 안 되는 걸 수도 있고.
+Amira|B1|Det kan finnas tusen skäl. Han var officer i en flotta som är i krig. Han får kanske inte berätta.|이유는 천 가지일 수 있어요. 전쟁 중인 해군의 장교였잖아요. 말하면 안 되는 걸 수도 있고요.
 Henrik|B1|Kanske. Men en sjöman känner igen en annan sjöman, och den där pojken har något som han inte säger. Det känner jag.|그럴지도. 하지만 바다 사나이는 바다 사나이를 알아보는 법이야. 그 녀석은 말하지 않는 게 있어. 느낌이 와.
-Amira|B2|Då ska jag säga vad jag vet, inte vad jag känner. Han har ett papper på att han lämnade marinen 2023, Migrationsverket har prövat hans skydd, och i tre år har han hjälpt Chvylja att avslöja ryska fartyg – gratis, på nätterna, efter jobbet.|그럼 난 느끼는 게 아니라 아는 걸 말할게. 2023년에 해군을 떠났다는 서류가 있고, 이민청이 보호 지위를 심사했고, 3년 동안 Chvylja가 러시아 배들을 폭로하는 걸 도왔어. 공짜로, 밤에, 일 끝나고.
+Amira|B2|Då ska jag säga vad jag vet, inte vad jag känner. Han har ett papper på att han lämnade marinen 2023, Migrationsverket har prövat hans skydd, och i tre år har han hjälpt Chvylja att avslöja ryska fartyg – gratis, på nätterna, efter jobbet.|그럼 전 느끼는 게 아니라 아는 걸 말할게요. 2023년에 해군을 떠났다는 서류가 있고, 이민청이 보호 지위를 심사했고, 3년 동안 Chvylja가 러시아 배들을 폭로하는 걸 도왔어요. 공짜로, 밤에, 일 끝나고요.
 Henrik|B2|Och den bästa infiltratören är den som först ger en något äkta. Det lärde vi oss redan på åttiotalet, i bunkrarna i Fårösund.|그리고 최고의 침투 요원은 먼저 진짜를 내주는 놈이야. 그건 80년대에 이미 배웠어. 포로순드 벙커에서.
 Viktor|B1|Vänta. Låt oss lägga det vi vet på bordet. Fakta, inte känslor.|잠깐. 우리가 아는 걸 탁자 위에 올려 보자. 감정 말고 사실.
 Amira|A2|Okej. Jag börjar, för det värsta kommer från mig.|좋아. 내가 먼저 할게. 제일 나쁜 건 나한테서 나오니까.
@@ -68,13 +68,13 @@ Katja|A2|Förlåt, dörren stod öppen. Stör jag?|죄송해요, 문이 열려 �
 Viktor|A2|Lite. Vad gäller det, Katja?|조금요. 무슨 일이에요, 카탸?
 Katja|B1|Viktor, jag lovade bilder från Primorsk. Här är tre på ett usb-minne, gratis, så att ni kan se kvaliteten innan ni bestämmer er.|빅토르, 프리모르스크 사진 약속했잖아요. USB에 세 장 담아 왔어요. 공짜예요. 결정하시기 전에 화질 보시라고요.
 Amira|B1|Tack. Lägg den på bordet, så öppnar jag den på en dator som inte är kopplad till något.|고마워. 탁자에 놔 둬. 아무 데도 연결 안 된 컴퓨터에서 열어 볼게.
-Katja|B1|Självklart, Amira, det skulle jag också ha gjort. Jag hörde inte vad ni pratade om, och jag går nu. Men jag hörde namnet Sasha.|물론이죠, 아미라. 나라도 그렇게 했을 거예요. 무슨 얘기 하셨는지는 못 들었어요. 이제 갈게요. 그런데 사샤라는 이름은 들렸어요.
+Katja|B1|Självklart, Amira, det skulle jag också ha gjort. Jag hörde inte vad ni pratade om, och jag går nu. Men jag hörde namnet Sasha.|물론이죠, 아미라. 저라도 그렇게 했을 거예요. 무슨 얘기 하셨는지는 못 들었어요. 이제 갈게요. 그런데 사샤라는 이름은 들렸어요.
 Henrik|A2|Det var jag som lämnade dörren öppen. Mitt fel.|문 열어 둔 건 나야. 내 잘못이야.
 Katja|B2|Henrik, jag vill inte lägga mig i, och jag känner honom knappt. Men om det är honom ni oroar er för, så finns det en sak som jag skulle ha börjat med. Har någon kollat hans tid i flottan? Jag bara frågar.|헨릭, 끼어들고 싶진 않아요. 그 사람 거의 알지도 못하고요. 그런데 그 사람 때문에 걱정하시는 거라면, 저라면 먼저 확인했을 게 하나 있어요. 누가 그 사람 해군 시절 확인해 봤어요? 그냥 묻는 거예요.
 Viktor|B1|Tack, Katja. Det här är en intern sak, och jag vill att den stannar här.|고마워요, 카탸. 이건 내부 일이에요. 여기서 끝났으면 해요.
 Katja|A2|Förstås. Jag har inte hört något. Hej då.|물론이죠. 아무것도 못 들었어요. 안녕히 계세요.
 Henrik|B1|Hon har en poäng, faktiskt. Ingen av oss har sett något från hans tid i flottan, bara det som han själv har berättat.|사실 그 여자 말에 일리가 있어. 우리 중 누구도 그 친구 해군 시절 건 본 적이 없어. 본인이 말해 준 것뿐이지.
-Amira|B1|Jävlar, Henrik! Ska vi misstänka alla som har släkt i Ryssland nu, eller?|젠장, 헨릭! 이제 러시아에 친척 있는 사람은 다 의심하자는 거야?
+Amira|B1|Jävlar, Henrik! Ska vi misstänka alla som har släkt i Ryssland nu, eller?|젠장, 헨릭! 이제 러시아에 친척 있는 사람은 다 의심하자는 거예요?
 Henrik|B2|Nej. Men vi ska inte heller blunda för en svåger, en dörr och en fråga som han inte ville svara på, bara för att vi tycker om honom. Ingen rök utan eld, sa min far.|아니. 하지만 우리가 그 친구를 좋아한다고 처남 하나, 문 하나, 대답하기 싫어한 질문 하나에 눈 감아서도 안 돼. 아니 땐 굴뚝에 연기 나랴, 우리 아버지가 그러셨지.
 Viktor|B2|Och ibland är röken något som någon annan har tänt. Tre saker, Henrik, men inte ett enda bevis. Vi tar det till Sofia – nu, och med stängd dörr.|그리고 가끔은 연기를 피운 게 다른 누군가일 때도 있어. 세 가지야, 헨릭. 하지만 증거는 하나도 없어. 이거 소피아한테 가져가자. 지금, 문 닫고.
 # 장면 3 — 오전 11시, 소피아의 방 (닫힌 문, 블라인드를 내린 유리벽, 소피아의 노란 메모지)
@@ -121,7 +121,7 @@ Sasha|B1|För att ingen frågade. Och för att jag inte har någon svåger läng
 Viktor|A2|Berätta. Om du vill.|얘기해 줘. 네가 원하면.
 Sasha|B2|2014 låg jag i Sevastopol. När Krim togs fick vi officerare ett erbjudande: rysk uniform, högre lön, samma lägenhet. Ungefär hälften stannade. Jag packade en väska och körde till Odessa med Olena bredvid mig.|2014년에 전 세바스토폴에 있었어요. 크림반도가 넘어갔을 때, 우리 장교들한테 제안이 왔어요. 러시아 군복, 더 많은 월급, 같은 아파트. 절반쯤은 남았죠. 전 가방 하나 싸서 올레나를 옆에 태우고 오데사로 갔어요.
 Viktor|A1|Och Dmitrij?|그럼 드미트리는?
-Sasha|B1|Han ringde den natten från Belgorod och kallade mig förrädare. Dmitrij valde sida 2014. Det gjorde jag också. Vi har inte pratat sedan dess.|그날 밤 벨고로드에서 전화해서 절 배신자라고 불렀어요. 드미트리는 2014년에 편을 골랐어요. 나도 그랬고요. 그 뒤로 말 안 했어요.
+Sasha|B1|Han ringde den natten från Belgorod och kallade mig förrädare. Dmitrij valde sida 2014. Det gjorde jag också. Vi har inte pratat sedan dess.|그날 밤 벨고로드에서 전화해서 절 배신자라고 불렀어요. 드미트리는 2014년에 편을 골랐어요. 저도 그랬고요. 그 뒤로 말 안 했어요.
 Viktor|A2|Inte en enda gång? Inte ens 2022?|한 번도? 2022년에도?
 Sasha|B1|2022 skickade han ett meddelande till Olena: ”Snart är det över.” Hon raderade det och blockerade honom. Sedan dess finns han bara i hennes mammas böner.|2022년에 올레나한테 메시지를 보냈어요. "곧 끝날 거야." 올레나는 그걸 지우고 그 사람을 차단했어요. 그 뒤로 그 사람은 장모님 기도 속에만 있어요.
 Viktor|B1|Det finns en sak till, Sasha. Henrik frågade om fören, hur du kände igen tankern från Novorossijsk. Du lovade att berätta en annan gång.|하나 더 있어, 사샤. 헨릭이 뱃머리 얘길 꺼냈어. 노보로시스크의 그 유조선을 네가 어떻게 알아봤는지. 다음에 얘기하겠다고 했잖아.
@@ -175,7 +175,7 @@ Sasha|B1|Jag har förlorat mitt land en gång. Nu förlorar jag er också.|나�
 | 안보·법 | **säkerhetsprövning** | 보안 신원조사 | *säkerhet*(안전, 보안) + *prövning*(심사). 국가 안보에 민감한 업무를 맡을 사람의 충성심·신뢰성을 확인하는 절차로, 보안 등급 확인과 기록 조회를 포함한다. 동사형 *säkerhetspröva*(신원조사하다), 수동 *säkerhetsprövas* |
 
 ## 저널리즘·법 메모
-뤼덴이 "이건 신문이 아니다"라고 먼저 말한 데에는 이유가 있다. 기자가 경찰이나 보안경찰과 비공식적으로 만나는 것은 전적으로 자발적인 일이고, 기자는 그 자리에서 어떤 질문에도 답할 의무가 없다 — 그래서 빅토르는 사샤를 아는지조차 확인해 주지 않는다. 사샤처럼 보도를 위해 정보를 준 사람은 그가 팀의 '외부 협력자'든 아니든 *meddelare*(제보자)로서 취재원 보호의 대상이며, 기자와 편집국은 그의 동의 없이 신원을 밝히지 않을 침묵 의무(*tystnadsplikt*)를 진다. 공공기관이 취재원을 캐내는 것은 금지(*efterforskningsförbud*)되어 있지만, 그 의무는 편집국이 스스로 의심과 마주할 때 오히려 더 무겁게 다가온다. 소피아의 해법은 '판결' 대신 '조치'다: 한 사람에게만 낙인을 찍는 대신 모든 취재원의 암호 문구를 바꾸고, 절차를 알던 사람 전원 — 자기 이름부터 — 을 기록하고, 의심을 방 밖으로 내보내지 않는다.
+뤼덴이 "이건 심문이 아니다"라고 먼저 말한 데에는 이유가 있다. 기자가 경찰이나 보안경찰과 비공식적으로 만나는 것은 전적으로 자발적인 일이고, 기자는 그 자리에서 어떤 질문에도 답할 의무가 없다 — 그래서 빅토르는 사샤를 아는지조차 확인해 주지 않는다. 사샤처럼 보도를 위해 정보를 준 사람은 그가 팀의 '외부 협력자'든 아니든 *meddelare*(제보자)로서 취재원 보호의 대상이며, 기자와 편집국은 그의 동의 없이 신원을 밝히지 않을 침묵 의무(*tystnadsplikt*)를 진다. 공공기관이 취재원을 캐내는 것은 금지(*efterforskningsförbud*)되어 있지만, 그 의무는 편집국이 스스로 의심과 마주할 때 오히려 더 무겁게 다가온다. 소피아의 해법은 '판결' 대신 '조치'다: 한 사람에게만 낙인을 찍는 대신 모든 취재원의 암호 문구를 바꾸고, 절차를 알던 사람 전원 — 자기 이름부터 — 을 기록하고, 의심을 방 밖으로 내보내지 않는다.
 
 ## 문화·현안 메모
 - **벨고로드와 하르키우** — 러시아 벨고로드와 우크라이나 하르키우는 국경을 사이에 두고 약 80km 떨어진 이웃 도시다. 전쟁 전에는 두 도시를 오가며 일하고 결혼하는 가족이 많았고, 그래서 이 전쟁은 많은 가정을 국경선 위에서 둘로 갈라놓았다.

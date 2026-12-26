@@ -14,16 +14,16 @@ Dejan|A1|Typiskt.|그럼 그렇지.
 Viktor|A2|Amira ringer. Jag sätter på högtalaren.|아미라 전화다. 스피커로 할게.
 Amira|B1|Är ni framme? Jag har gått igenom Ebbas film en gång till, ruta för ruta, och jag står fast vid samma hus.|도착했어? 에바 영상 한 번 더 봤어, 프레임 하나하나. 그래도 같은 건물이야.
 Henrik|A2|Berätta igen. Dejan har inte hört det.|다시 말해 줘. 데얀은 못 들었어.
-Amira|B2|Pricken syns bara i tre sekunder, men Ebba hade zoomat in så mycket att man ser rondellen, busshållplatsen och formen på taken. När jag lade kartan över satellitbilden var det bara tre hus i Gottsunda som passade.|점은 3초밖에 안 보이는데, 에바가 엄청 확대해 놔서 로터리랑 버스 정류장이랑 지붕 모양까지 보여. 지도를 위성사진에 겹쳐 봤더니 고츠운다에서 맞는 건물이 세 동뿐이었어.
+Amira|B2|Pricken syns bara i tre sekunder, men Ebba hade zoomat in så mycket att man ser rondellen, busshållplatsen och formen på taken. När jag lade kartan över satellitbilden var det bara tre hus i Gottsunda som passade.|점은 3초밖에 안 보이는데, 에바가 엄청 확대해 놔서 로터리랑 버스 정류장이랑 지붕 모양까지 보여요. 지도를 위성사진에 겹쳐 봤더니 고츠운다에서 맞는 건물이 세 동뿐이었어요.
 Dejan|A2|Tre hus. Hur många lägenheter är det?|세 동. 집이 몇 개야?
-Amira|B1|Ungefär nittio. Men i ett av husen annonserades en etta i andra hand i september: "Kort tid, kontant, inga frågor."|90개쯤. 근데 그중 한 동에서 9월에 원룸 전대 광고가 올라왔어. "단기, 현금, 질문 사절."
+Amira|B1|Ungefär nittio. Men i ett av husen annonserades en etta i andra hand i september: ”Kort tid, kontant, inga frågor.”|90개쯤. 근데 그중 한 동에서 9월에 원룸 전대 광고가 올라왔어. "단기, 현금, 질문 사절."
 Dejan|A1|Walla. Det är den.|진짜. 거기야.
 Amira|B2|Det är en indikation, inte ett bevis. Annonsen togs bort efter två dagar, men jag hann spara en skärmdump med datum innan den som hade lagt upp den kom på att den borde försvinna.|그건 정황이지 증거가 아니야. 광고는 이틀 만에 내려갔는데, 올린 놈이 지워야겠다고 깨닫기 전에 날짜 나오게 캡처해 뒀어.
 Viktor|B1|Henrik åkte hit i eftermiddags medan du jobbade med filmen, och han hittade något som stämmer med annonsen.|네가 영상 보는 동안 헨릭이 오후에 여기 와 봤는데, 광고랑 맞아떨어지는 걸 찾았어.
 Henrik|B1|Jag fotograferade namntavlan i porten. Alla lägenheter har ett namn utom en: tolv noll tre, på tredje våningen.|입구 안 입주자 명판을 찍었어. 모든 집에 이름이 있는데 하나만 없어. 1203호, 3층.
-Amira|A2|Och fönstret? Du sa något om fönstret.|창문은? 창문 얘기 했잖아.
+Amira|A2|Och fönstret? Du sa något om fönstret.|창문은요? 창문 얘기 하셨잖아요.
 Henrik|B1|Det är täckt med silvertejp från insidan. Ingen student gör så, de hänger upp ett lakan.|안쪽에서 은색 테이프로 덮여 있어. 학생들은 그렇게 안 해. 시트를 걸지.
-Amira|B2|Okej. Jag skickar allt till polisen också, med tidsstämplar, så att de inte kan säga att vi bara har en känsla. Fan, jag hatar att sitta kvar i Källaren medan ni står där.|알았어. 경찰한테도 전부 보낼게, 타임스탬프 붙여서. 우리가 감으로만 말한다고 못 하게. 젠장, 너희는 거기 있는데 난 지하실에 앉아 있는 거 진짜 싫다.
+Amira|B2|Okej. Jag skickar allt till polisen också, med tidsstämplar, så att de inte kan säga att vi bara har en känsla. Fan, jag hatar att sitta kvar i Källaren medan ni står där.|알았어요. 경찰한테도 전부 보낼게요, 타임스탬프 붙여서. 우리가 감으로만 말한다고 못 하게요. 젠장, 다들 거기 있는데 저만 지하실에 앉아 있는 거 진짜 싫어요.
 Viktor|A1|Tack, Amira. Skicka.|고마워, 아미라. 보내.
 Henrik|A2|Där kommer polisen. Veva ner rutan.|경찰 온다. 창문 내려.
 Mikael|B1|Mikael Ström, polisen i Uppsala. Det är ni som har ringt om pojken från Stockholm?|미카엘 스트룀, 웁살라 경찰입니다. 스톡홀름에서 온 아이 일로 전화하신 분들이죠?
@@ -108,7 +108,7 @@ Liam|A1|Pizza?|피자?
 Mikael|A1|Polis! Visa händerna!|경찰이다! 손 보여!
 # 장면 4 — 저녁 8시, 주차장의 순찰차와 구급차 옆 (파란 경광등, 담요를 두른 리암은 구급차 안)
 Viktor|B1|Jag gick in 19.24 och kom ut med honom 19.31. Det står i mitt block, om ni vill ha tiderna.|저는 7시 24분에 들어갔고 7시 31분에 아이를 데리고 나왔어요. 시각은 제 수첩에 있어요, 필요하시면요.
-Mikael|B1|Ni kunde ha förstört hela ingripandet. Det här kommer att stå i min rapport.|작전 전체를 망칠 수도 있었어요. 이건 내 보고서에 들어갈 겁니다.
+Mikael|B1|Ni kunde ha förstört hela ingripandet. Det här kommer att stå i min rapport.|작전 전체를 망칠 수도 있었어요. 이건 제 보고서에 들어갈 겁니다.
 Viktor|A2|Jag förstår. Skriv allt.|알겠습니다. 다 쓰세요.
 Mikael|B2|Nej, du förstår inte. Killen med sopsäcken kom tillbaka medan du var där inne, och vi tog honom vid soprummet med en kniv i fickan. Hade han gått upp före oss hade du haft honom i ryggen.|아니요, 모르시는 거예요. 쓰레기봉투 든 남자가 당신이 안에 있는 동안 돌아왔고, 우리가 쓰레기장 옆에서 잡았는데 주머니에 칼이 있었어요. 그 사람이 우리보다 먼저 올라갔으면 당신 등 뒤에 있었을 겁니다.
 Henrik|A1|En kniv.|칼이라니.
@@ -172,7 +172,7 @@ Liam|B1|Jag har en till telefon. N sa att jag aldrig får visa den för nån.|�
 | `B1` | **Du skulle ha väntat på polisen, och det vet du.** | 경찰을 기다렸어야 했어. 너도 알잖아. | *skulle ha* + 과거분사 = ~했어야 했다(하지 않은 일에 대한 비판). *det vet du*는 목적어 *det*가 앞으로 나와 동사가 둘째 자리 — "그건 너도 알잖아" 하는 강조 |
 | `B2` | **I samma ögonblick som du gick in blev du en del av historien, inte den som berättar den.** | 네가 들어간 그 순간, 너는 이야기를 전하는 사람이 아니라 이야기의 일부가 됐어. | *i samma ögonblick som* = ~하는 바로 그 순간. 종속절이 앞에 오면 주절은 동사부터(*blev du*). *historia*는 "역사"이자 "이야기" |
 | 구어 | **gå över gränsen** | 선을 넘다 | 직역하면 "국경을 넘다". 헨릭: *Du gick över gränsen, Viktor, och den här gången hade du tur.* 비슷한 말로 *gå för långt*(너무 나가다) |
-| 언론·법 | **husrannsakan** | 가택 수색 | 집 안을 수색하는 강제 처분. 원칙적으로 수사 책임자나 검사의 결정이 필요하다. 미카엘이 문 앞에서 기다린 이유 — *Vi behöver ett beslut om husrannsakan.* (몸·소지품 수색은 *visitation*) |
+| 언론·법 | **husrannsakan** | 가택 수색 | 집 안을 수색하는 강제 처분. 원칙적으로 수사 책임자나 검사의 결정이 필요하다. 미카엘이 문 앞에서 기다린 이유 — *… behöver vi ett beslut om husrannsakan och fler kollegor …* (몸·소지품 수색은 *visitation*) |
 
 ## 저널리즘·법 메모
 기자는 사건을 바깥에서 기록하는 사람이지만, 문을 미는 순간 그 사건의 당사자가 된다. 스웨덴 언론윤리는 기자가 취재 대상에 영향을 미쳤다면 독자에게 그 사실을 숨기지 말 것을 요구하고, 그래서 빅토르는 경찰관 앞에서 자신이 들어간 시각(19시 24분)과 나온 시각(19시 31분)을 수첩에서 그대로 읽어 주고, 기사에 자기 개입을 밝히겠다고 약속한다. 그러나 헨릭의 말처럼 정직한 한 단락이 위험까지 지워 주지는 않는다. 가방에는 권총이 있었고, 쓰레기봉투를 든 청년의 주머니에는 칼이 있었다 — 경찰이 가택 수색(*husrannsakan*) 결정과 지원 인력을 기다린 데는 이유가 있었고, 기자의 개입은 작전과 증거, 그리고 무엇보다 구하려던 아이를 위태롭게 할 수 있었다. 빅토르의 행동이 긴급피난(*nödrätt*)으로 인정될지, 주거침입(*hemfridsbrott*)이 될지는 검사가 판단한다. 그 와중에도 지켜진 선이 있다: 헨릭은 리암을 한 장도 찍지 않았고, 빅토르는 차 안에서 아이를 인터뷰하지 않으며, 아이의 진술은 다음 날 어머니 옆에서 경찰이 받는다.
